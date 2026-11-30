@@ -185,8 +185,8 @@ export function ratePerMinute(amount, time) {
 // eslint-disable-next-line max-params
 export function addInfinityTime(time, realTime, ip, infinities) {
   let challenge = "";
-  if (player.challenge.normal.current) challenge = `Normal Challenge ${player.challenge.normal.current}`;
-  if (player.challenge.infinity.current) challenge = `Infinity Challenge ${player.challenge.infinity.current}`;
+  if (player.challenge.normal.current) challenge = `普通挑战 ${player.challenge.normal.current}`;
+  if (player.challenge.infinity.current) challenge = `无限挑战 ${player.challenge.infinity.current}`;
   player.records.recentInfinities.pop();
   player.records.recentInfinities.unshift([time, realTime, ip, infinities, challenge]);
   GameCache.bestRunIPPM.invalidate();
@@ -214,9 +214,9 @@ export function addEternityTime(time, realTime, ep, eternities) {
   if (player.challenge.eternity.current) {
     const currEC = player.challenge.eternity.current;
     const ec = EternityChallenge(currEC);
-    const challText = player.dilation.active ? "Dilated EC" : "Eternity Challenge";
+    const challText = player.dilation.active ? "膨胀永恒挑战" : "永恒挑战";
     challenge = `${challText} ${currEC} (${formatInt(ec.completions)}/${formatInt(ec.maxCompletions)})`;
-  } else if (player.dilation.active) challenge = "Time Dilation";
+  } else if (player.dilation.active) challenge = "时间膨胀";
   // If we call this function outside of dilation, it uses the existing AM and produces an erroneous number
   const gainedTP = player.dilation.active ? getTachyonGain() : DC.D0;
   player.records.recentEternities.pop();
@@ -730,7 +730,7 @@ function laitelaRealityTick(realDiff) {
 
   // Setting entropy to -1 on completion prevents the modal from showing up repeatedly
   if (laitelaInfo.entropy >= 1) {
-    let completionText = `Lai'tela's Reality has been destabilized after ${Time.thisRealityRealTime.toStringShort()}.`;
+    let completionText = `经过 ${Time.thisRealityRealTime.toStringShort()} 后，莱特拉的现实已被瓦解。`;
     laitelaInfo.entropy = -1;
     const oldInfo = {
       fastestCompletion: laitelaInfo.fastestCompletion,
@@ -751,36 +751,35 @@ function laitelaRealityTick(realDiff) {
       }
     }
     if (Laitela.realityReward > oldInfo.realityReward) {
-      completionText += `<br><br>Dark Matter Multiplier: ${formatX(oldInfo.realityReward, 2, 2)}
+      completionText += `<br><br>暗物质加成：${formatX(oldInfo.realityReward, 2, 2)}
       ➜ ${formatX(Laitela.realityReward, 2, 2)}`;
       if (oldInfo.fastestCompletion === 3600 || oldInfo.fastestCompletion === 300 && oldInfo.difficultyTier > 0) {
         if (Time.thisRealityRealTime.totalSeconds < 30) {
           // First attempt - destabilising
-          completionText += `<br>Best Completion Time: None ➜ Destabilized
-          <br>Highest Active Dimension: ${formatInt(8 - oldInfo.difficultyTier)} ➜
+          completionText += `<br>最快完成时间：无 ➜ 已瓦解
+          <br>最高可用维度：${formatInt(8 - oldInfo.difficultyTier)} ➜
           ${formatInt(8 - laitelaInfo.difficultyTier)}`;
         } else {
           // First attempt - not destabilising
-          completionText += `<br>Best Completion Time: None ➜
+          completionText += `<br>最快完成时间：无 ➜
             ${TimeSpan.fromSeconds(laitelaInfo.fastestCompletion).toStringShort()}
-            <br>Highest Active Dimension: ${formatInt(8 - laitelaInfo.difficultyTier)}`;
+            <br>最高可用维度：${formatInt(8 - laitelaInfo.difficultyTier)}`;
         }
       } else if (Time.thisRealityRealTime.totalSeconds < 30) {
         // Second+ attempt - destabilising
-        completionText += `<br>Best Completion Time: ${TimeSpan.fromSeconds(oldInfo.fastestCompletion).toStringShort()}
-          ➜ Destabilized
-          <br>Highest Active Dimension: ${formatInt(8 - oldInfo.difficultyTier)} ➜
+        completionText += `<br>最快完成时间：${TimeSpan.fromSeconds(oldInfo.fastestCompletion).toStringShort()}
+          ➜ 已瓦解
+          <br>最高可用维度：${formatInt(8 - oldInfo.difficultyTier)} ➜
           ${formatInt(8 - laitelaInfo.difficultyTier)}`;
       } else {
         // Second+ attempt - not destabilising
-        completionText += `<br>Best Completion Time: ${TimeSpan.fromSeconds(oldInfo.fastestCompletion).toStringShort()}
+        completionText += `<br>最快完成时间：${TimeSpan.fromSeconds(oldInfo.fastestCompletion).toStringShort()}
         ➜ ${TimeSpan.fromSeconds(laitelaInfo.fastestCompletion).toStringShort()}
-        <br>Highest Active Dimension: ${formatInt(8 - oldInfo.difficultyTier)}`;
+        <br>最高可用维度：${formatInt(8 - oldInfo.difficultyTier)}`;
       }
       player.records.bestReality.laitelaSet = Glyphs.copyForRecords(Glyphs.active.filter(g => g !== null));
     } else {
-      completionText += ` You need to destabilize in faster than
-        ${TimeSpan.fromSeconds(laitelaInfo.fastestCompletion).toStringShort()} to improve your multiplier.`;
+      completionText += ` 你需要在 ${TimeSpan.fromSeconds(laitelaInfo.fastestCompletion).toStringShort()} 以内完成瓦解，才能提高倍率。`;
     }
     if (Laitela.isFullyDestabilized) SpeedrunMilestones(24).tryComplete();
     Modal.message.show(completionText, {}, 2);
@@ -789,20 +788,19 @@ function laitelaRealityTick(realDiff) {
 
 function laitelaBeatText(disabledDim) {
   switch (disabledDim) {
-    case 1: return `<br><br>Lai'tela's Reality will now completely disable production from all Dimensions.
-        The Reality can still be entered, but further destabilization is no longer possible.
-        For completely destabilizing the Reality, you also get an additional ${formatX(8)} to Dark Energy gain.`;
-    case 2: return `<br><br>Lai'tela's Reality will now disable production from all 2nd Dimensions during
-      future runs, but the reward will be ${formatInt(100)} times stronger than before. Completely destabilizing
-      the Reality for the final Dimension will give you an additional ${formatX(8)} to Dark Energy gain.`;
-    case 3: return `<br><br>Lai'tela's Reality will now disable production from all 3rd Dimensions during
-        future runs, but the reward will be ${formatInt(100)} times stronger than before.`;
-    case 8: return `<br><br>Lai'tela's Reality will now disable production from all 8th Dimensions during
-        future runs, but the reward will be ${formatInt(100)} times stronger than before. This boost can be
-        repeated for each remaining Dimension by reaching destabilization within ${formatInt(30)} seconds again.`;
-    default: return `<br><br>Lai'tela's Reality will now disable production from all
-        ${disabledDim}th Dimensions during future runs, but the reward will be
-        ${formatInt(100)} times stronger than before.`;
+    case 1: return `<br><br>莱特拉的现实此后将完全禁用所有维度的生产。
+        你仍然可以进入该现实，但无法继续进一步瓦解。
+        由于已彻底瓦解此现实，你还将额外获得 ${formatX(8)} 暗能量获取加成。`;
+    case 2: return `<br><br>莱特拉的现实此后将在后续尝试中禁用所有第 2 维度的生产，
+      但奖励会比之前强 ${formatInt(100)} 倍。彻底瓦解最后一个维度后，
+      你还将额外获得 ${formatX(8)} 暗能量获取加成。`;
+    case 3: return `<br><br>莱特拉的现实此后将在后续尝试中禁用所有第 3 维度的生产，
+        但奖励会比之前强 ${formatInt(100)} 倍。`;
+    case 8: return `<br><br>莱特拉的现实此后将在后续尝试中禁用所有第 8 维度的生产，
+        但奖励会比之前强 ${formatInt(100)} 倍。只要再次在 ${formatInt(30)} 秒内完成瓦解，
+        就可以对其余维度重复获得此提升。`;
+    default: return `<br><br>莱特拉的现实此后将在后续尝试中禁用所有第 ${disabledDim} 维度的生产，
+        但奖励会比之前强 ${formatInt(100)} 倍。`;
   }
 }
 
@@ -994,19 +992,14 @@ export function simulateTime(seconds, real, fast) {
         asyncEntry: doneSoFar => {
           GameIntervals.stop();
           ui.$viewModel.modal.progressBar = {
-            label: "Offline Progress Simulation",
-            info: () => `The game is being run at a lower accuracy in order to quickly calculate the resources you
-              gained while you were away. See the How To Play entry on "Offline Progress" for technical details. If
-              you are impatient and want to get back to the game sooner, you can click the "Speed up" button to
-              simulate the rest of the time with half as many ticks (down to a minimum of ${formatInt(500)} ticks
-              remaining). The "SKIP" button will instead use all the remaining offline time in ${formatInt(10)}
-              ticks.`,
-            progressName: "Ticks",
+            label: "离线进度模拟",
+            info: () => `游戏正在以较低的精度运行，以便快速计算你离线期间获得的资源。技术细节请参阅游戏指南中的“离线进度”条目。如果你不想等待、希望更快回到游戏，可以点击“加速”按钮，将剩余时间压缩为一半的游戏刻数进行模拟（最低保留 ${formatInt(500)} 刻）。点击“跳过”按钮则会直接使用 ${formatInt(10)} 刻模拟完所有剩余的离线时间。`,
+            progressName: "游戏刻",
             current: doneSoFar,
             max: ticks,
             startTime: Date.now(),
             buttons: [{
-              text: "Speed up",
+              text: "加速",
               condition: (current, max) => max - current > 500,
               click: () => {
                 const newRemaining = Math.clampMin(Math.floor(progress.remaining / 2), 500);
@@ -1020,7 +1013,7 @@ export function simulateTime(seconds, real, fast) {
               }
             },
             {
-              text: "SKIP",
+              text: "跳过",
               condition: (current, max) => max - current > 10,
               click: () => {
                 // We jump to 10 from the end (condition guarantees there are at least 10 left).

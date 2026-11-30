@@ -191,7 +191,7 @@ export const AutomatorData = {
   },
   createNewScript(content, name) {
     const newScript = AutomatorScript.create(name, content);
-    GameUI.notify.automator(`Imported Script "${name}"`);
+    GameUI.notify.automator(`已导入脚本“${name}”`);
     player.reality.automator.state.editorScript = newScript.id;
     AutomatorData.clearUndoData();
     EventHub.dispatch(GAME_EVENT.AUTOMATOR_SAVE_CHANGED);
@@ -782,8 +782,8 @@ export const AutomatorBackend = {
     // and input 3000 comments in a row. If hasJustCompleted is true, then we actually broke out because the end of
     // the script has no-ops and we just looped through them, and therefore shouldn't show these messages
     if (!this.hasJustCompleted) {
-      GameUI.notify.error("Automator halted - too many consecutive no-ops detected");
-      AutomatorData.logCommandEvent("Automator halted due to excessive no-op commands", this.currentLineNumber);
+      GameUI.notify.error("自动机已停止 - 检测到过多连续空操作");
+      AutomatorData.logCommandEvent("由于连续空操作命令过多，自动机已停止", this.currentLineNumber);
     }
 
     this.stop();
@@ -831,7 +831,7 @@ export const AutomatorBackend = {
         }
         this.stop();
       } else if (this.stack.top.commandState && this.stack.top.commandState.advanceOnPop) {
-        AutomatorData.logCommandEvent(`Exiting IF block`, this.stack.top.commandState.ifEndLine);
+        AutomatorData.logCommandEvent(`退出 IF 代码块`, this.stack.top.commandState.ifEndLine);
         return this.nextCommand();
       }
     } else {
@@ -852,7 +852,7 @@ export const AutomatorBackend = {
   },
 
   _createDefaultScript() {
-    const defaultScript = AutomatorScript.create("New Script");
+    const defaultScript = AutomatorScript.create("新脚本");
     this._scripts = [defaultScript];
     this.state.topLevelScript = defaultScript.id;
     return defaultScript.id;
@@ -896,12 +896,12 @@ export const AutomatorBackend = {
     // Make sure the new script has a unique name
     const scriptNames = AutomatorBackend._scripts.map(s => s.name);
     let newScript;
-    if (scriptNames.includes("New Script")) {
+    if (scriptNames.includes("新脚本")) {
       let newIndex = 2;
-      while (scriptNames.includes(`New Script (${newIndex})`)) newIndex++;
-      newScript = AutomatorScript.create(`New Script (${newIndex})`);
+      while (scriptNames.includes(`新脚本 (${newIndex})`)) newIndex++;
+      newScript = AutomatorScript.create(`新脚本 (${newIndex})`);
     } else {
-      newScript = AutomatorScript.create("New Script");
+      newScript = AutomatorScript.create("新脚本");
     }
 
     this._scripts.push(newScript);

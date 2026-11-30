@@ -21,11 +21,11 @@ export const RichPresenceInfo = {
   get details() {
     const chall = this.challengeState;
     const stageName = typeof this.gameStage.name === "function" ? this.gameStage.name() : this.gameStage.name;
-    if (!chall) return `At ${stageName} (${this.gameStage.mainResource()})`;
+    if (!chall) return `阶段：${stageName}（${this.gameStage.mainResource()}）`;
     const challResStr = chall.resource()
-      ? `, ${chall.resource()}`
+      ? `，${chall.resource()}`
       : "";
-    return `At ${stageName} (In ${chall.name(chall.activityToken())}${challResStr})`;
+    return `阶段：${stageName}（进行中：${chall.name(chall.activityToken())}${challResStr}）`;
   },
   // Second line of info for DRP
   get state() {

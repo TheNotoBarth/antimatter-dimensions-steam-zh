@@ -26,15 +26,17 @@ function compileConditionLoop(evalComparison, commands, ctx, isUntil) {
     run: () => {
       const loopStr = isUntil ? "UNTIL" : "WHILE";
       if (!evalComparison()) {
-        AutomatorData.logCommandEvent(`Checked ${parseConditionalIntoText(ctx)} (${isUntil}),
-          exiting loop at line ${AutomatorBackend.translateLineNumber(ctx.RCurly[0].startLine + 1) - 1}
-          (end of ${loopStr} loop)`, ctx.startLine);
+        AutomatorData.logCommandEvent(
+          `检查条件 ${parseConditionalIntoText(ctx)}（${isUntil ? "成立" : "不成立"}），在第 ` +
+          `${AutomatorBackend.translateLineNumber(ctx.RCurly[0].startLine + 1) - 1} 行退出循环（${loopStr} 循环结束）`,
+          ctx.startLine);
         return AUTOMATOR_COMMAND_STATUS.NEXT_TICK_NEXT_INSTRUCTION;
       }
       AutomatorBackend.push(commands);
-      AutomatorData.logCommandEvent(`Checked ${parseConditionalIntoText(ctx)} (${!isUntil}),
-        moving to line ${AutomatorBackend.translateLineNumber(ctx.LCurly[0].startLine + 1) - 1}
-        (start of ${loopStr} loop)`, ctx.startLine);
+      AutomatorData.logCommandEvent(
+        `检查条件 ${parseConditionalIntoText(ctx)}（${isUntil ? "不成立" : "成立"}），跳转至第 ` +
+        `${AutomatorBackend.translateLineNumber(ctx.LCurly[0].startLine + 1) - 1} 行（${loopStr} 循环开始）`,
+        ctx.startLine);
       return AUTOMATOR_COMMAND_STATUS.SAME_INSTRUCTION;
     },
     blockCommands: commands,
@@ -65,7 +67,7 @@ function findLastPrestigeRecord(layer) {
       gainedEP = `${format(player.records.recentEternities[0][1], 2)} EP`;
       return addedECs === 0
         ? `${gainedEP}`
-        : `${gainedEP}, ${addedECs} completions`;
+        : `${gainedEP}，完成 ${addedECs} 次永恒挑战`;
     case "REALITY":
       return `${format(player.records.recentRealities[0][1], 2)} RM`;
     default:
@@ -96,8 +98,8 @@ export const AutomatorCommands = [
         const desired$ = ctx.PrestigeEvent[0].tokenType.$prestigeCurrency;
         const specified$ = ctx.currencyAmount[0].children.AutomatorCurrency[0].tokenType.name;
         if (desired$ !== specified$) {
-          V.addError(ctx.currencyAmount, `AutomatorCurrency doesn't match prestige (${desired$} vs ${specified$})`,
-            `Use ${desired$} for the specified prestige resource`);
+          V.addError(ctx.currencyAmount, `自动机货币与重置层级不匹配（应为 ${desired$}，实际为 ${specified$}）`,
+            `请为指定的重置层级使用 ${desired$}`);
           return false;
         }
       }
@@ -107,42 +109,40 @@ export const AutomatorCommands = [
       // Do not change to switch statement; T.XXX are Objects, not primitive values
       if (ctx.PrestigeEvent[0].tokenType === T.Infinity) {
         if (!Autobuyer.bigCrunch.isUnlocked) {
-          V.addError(ctx.PrestigeEvent, "Infinity autobuyer is not unlocked",
-            "Complete the Big Crunch Autobuyer challenge to use this command");
+          V.addError(ctx.PrestigeEvent, "无限自动购买器尚未解锁",
+            "请先完成大坍缩自动购买器挑战后再使用此命令");
           return false;
         }
         if (advSetting && !EternityMilestone.bigCrunchModes.isReached) {
           V.addError((ctx.duration || ctx.xHighest)[0],
-            "Advanced Infinity autobuyer settings are not unlocked",
-            `Reach ${quantifyInt("Eternity", EternityMilestone.bigCrunchModes.config.eternities)}
-            to use this command`);
+            "无限自动购买器高级设置尚未解锁",
+            `达到 ${formatInt(EternityMilestone.bigCrunchModes.config.eternities)} 次永恒后方可使用此命令`);
           return false;
         }
       }
       if (ctx.PrestigeEvent[0].tokenType === T.Eternity) {
         if (!EternityMilestone.autobuyerEternity.isReached) {
-          V.addError(ctx.PrestigeEvent, "Eternity autobuyer is not unlocked",
-            `Reach ${quantifyInt("Eternity", EternityMilestone.autobuyerEternity.config.eternities)}
-            to use this command`);
+          V.addError(ctx.PrestigeEvent, "永恒自动购买器尚未解锁",
+            `达到 ${formatInt(EternityMilestone.autobuyerEternity.config.eternities)} 次永恒后方可使用此命令`);
           return false;
         }
         if (advSetting && !RealityUpgrade(13).isBought) {
           V.addError((ctx.duration || ctx.xHighest)[0],
-            "Advanced Eternity autobuyer settings are not unlocked",
-            "Purchase the Reality Upgrade which unlocks advanced Eternity autobuyer settings");
+            "永恒自动购买器高级设置尚未解锁",
+            "请先购买解锁永恒自动购买器高级设置的现实升级");
           return false;
         }
       }
       if (ctx.PrestigeEvent[0].tokenType === T.Reality) {
         if (!RealityUpgrade(25).isBought) {
-          V.addError(ctx.PrestigeEvent, "Reality autobuyer is not unlocked",
-            "Purchase the Reality Upgrade which unlocks the Reality autobuyer");
+          V.addError(ctx.PrestigeEvent, "现实自动购买器尚未解锁",
+            "请先购买解锁现实自动购买器的现实升级");
           return false;
         }
         if (advSetting) {
           V.addError((ctx.duration || ctx.xHighest)[0],
-            "Auto Reality cannot be set to a duration or x highest",
-            "Use RM for Auto Reality");
+            "自动现实不能设置为按时间间隔或最高倍数的模式",
+            "请为自动现实指定现实机器（RM）数值");
           return false;
         }
       }
@@ -166,11 +166,11 @@ export const AutomatorCommands = [
           autobuyer.mode = durationMode;
           autobuyer.time = duration / 1000;
           // Can't do the units provided in the script because it's been parsed away like 4 layers up the call stack
-          currSetting = `${autobuyer.time > 1000 ? formatInt(autobuyer.time) : quantify("second", autobuyer.time)}`;
+          currSetting = `${autobuyer.time > 1000 ? `${formatInt(autobuyer.time)} 秒` : quantify("秒", autobuyer.time)}`;
         } else if (xHighest !== undefined) {
           autobuyer.mode = xHighestMode;
           autobuyer.xHighest = new Decimal(xHighest);
-          currSetting = `${format(xHighest, 2, 2)} times highest`;
+          currSetting = `最高的 ${format(xHighest, 2, 2)} 倍`;
         } else if (fixedAmount !== undefined) {
           autobuyer.mode = fixedMode;
           if (isReality) {
@@ -183,9 +183,12 @@ export const AutomatorCommands = [
         }
         // Settings are drawn from the actual automator text; it's not feasible to parse out all the settings
         // for every combination of autobuyers when they get turned off
-        const settingString = (autobuyer.isActive && currSetting !== "") ? `(Setting: ${currSetting})` : "";
-        AutomatorData.logCommandEvent(`Automatic ${ctx.PrestigeEvent[0].image}
-          turned ${autobuyer.isActive ? "ON" : "OFF"} ${settingString}`, ctx.startLine);
+        const settingString = (autobuyer.isActive && currSetting !== "") ? `（设置：${currSetting}）` : "";
+        const prestigeLabels = { infinity: "无限", eternity: "永恒", reality: "现实" };
+        const prestigeLabel = prestigeLabels[ctx.PrestigeEvent[0].image.toLowerCase()] ?? ctx.PrestigeEvent[0].image;
+        AutomatorData.logCommandEvent(
+          `自动${prestigeLabel}已${autobuyer.isActive ? "开启" : "关闭"}${settingString}`,
+          ctx.startLine);
         return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
       };
     },
@@ -232,11 +235,11 @@ export const AutomatorCommands = [
         if (on === BlackHoles.arePaused) BlackHoles.togglePause();
         let blackHoleEvent;
         if (BlackHole(1).isUnlocked) {
-          blackHoleEvent = `Black Holes toggled ${ctx.On ? "ON" : "OFF"}`;
+          blackHoleEvent = `黑洞已${ctx.On ? "开启" : "暂停"}`;
         } else if (Enslaved.isRunning || Pelle.isDisabled("blackhole")) {
-          blackHoleEvent = "Black Hole command ignored because BH is disabled in your current Reality";
+          blackHoleEvent = "黑洞命令已忽略：当前现实中黑洞已被禁用";
         } else {
-          blackHoleEvent = "Black Hole command ignored because BH is not unlocked";
+          blackHoleEvent = "黑洞命令已忽略：黑洞尚未解锁";
         }
         AutomatorData.logCommandEvent(blackHoleEvent, ctx.startLine);
         return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
@@ -305,13 +308,14 @@ export const AutomatorCommands = [
             ifEndLine: ctx.RCurly[0].startLine
           };
           if (!evalComparison()) {
-            AutomatorData.logCommandEvent(`Checked ${parseConditionalIntoText(ctx)} (false),
-              skipping to line ${AutomatorBackend.translateLineNumber(ctx.RCurly[0].startLine + 1)}`, ctx.startLine);
+            AutomatorData.logCommandEvent(
+              `检查条件 ${parseConditionalIntoText(ctx)}（不成立），跳转至第 ` +
+              `${AutomatorBackend.translateLineNumber(ctx.RCurly[0].startLine + 1)} 行`,
+              ctx.startLine);
             return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
           }
           AutomatorBackend.push(commands);
-          AutomatorData.logCommandEvent(`Checked ${parseConditionalIntoText(ctx)} (true),
-            entering IF block`, ctx.startLine);
+          AutomatorData.logCommandEvent(`检查条件 ${parseConditionalIntoText(ctx)}（成立），进入 IF 代码块`, ctx.startLine);
           return AUTOMATOR_COMMAND_STATUS.SAME_INSTRUCTION;
         },
         blockCommands: commands,
@@ -346,8 +350,8 @@ export const AutomatorCommands = [
     compile: ctx => {
       const notifyText = ctx.StringLiteral || ctx.StringLiteralSingleQuote;
       return () => {
-        GameUI.notify.automator(`Automator: ${notifyText[0].image}`);
-        AutomatorData.logCommandEvent(`NOTIFY call: ${notifyText[0].image}`, ctx.startLine);
+        GameUI.notify.automator(`自动机：${notifyText[0].image}`);
+        AutomatorData.logCommandEvent(`NOTIFY 通知：${notifyText[0].image}`, ctx.startLine);
         return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
       };
     },
@@ -371,9 +375,8 @@ export const AutomatorCommands = [
       let duration;
       if (ctx.Identifier) {
         if (!V.isValidVarFormat(ctx.Identifier[0], AUTOMATOR_VAR_TYPES.DURATION)) {
-          V.addError(ctx, `Constant ${ctx.Identifier[0].image} is not a valid time duration constant`,
-            `Ensure that ${ctx.Identifier[0].image} is a number of seconds less than
-            ${format(Number.MAX_VALUE / 1000)}`);
+          V.addError(ctx, `常量 ${ctx.Identifier[0].image} 不是有效的时间长度常量`,
+            `请确保 ${ctx.Identifier[0].image} 是小于 ${format(Number.MAX_VALUE / 1000)} 的秒数`);
           return false;
         }
         const lookup = V.lookupVar(ctx.Identifier[0], AUTOMATOR_VAR_TYPES.DURATION);
@@ -397,13 +400,13 @@ export const AutomatorCommands = [
         }
         if (S.commandState === null) {
           S.commandState = { timeMs: 0 };
-          AutomatorData.logCommandEvent(`Pause started (waiting ${timeString})`, ctx.startLine);
+          AutomatorData.logCommandEvent(`开始暂停（等待 ${timeString}）`, ctx.startLine);
         } else {
           S.commandState.timeMs += Math.max(Time.unscaledDeltaTime.totalMilliseconds, AutomatorBackend.currentInterval);
         }
         const finishPause = S.commandState.timeMs >= duration;
         if (finishPause) {
-          AutomatorData.logCommandEvent(`Pause finished (waited ${timeString})`, ctx.startLine);
+          AutomatorData.logCommandEvent(`暂停结束（已等待 ${timeString}）`, ctx.startLine);
           return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
         }
         return AUTOMATOR_COMMAND_STATUS.NEXT_TICK_SAME_INSTRUCTION;
@@ -435,21 +438,20 @@ export const AutomatorCommands = [
 
       if (ctx.PrestigeEvent && ctx.PrestigeEvent[0].tokenType === T.Eternity &&
         !EternityMilestone.autobuyerEternity.isReached) {
-        V.addError(ctx.PrestigeEvent, "Eternity autobuyer is not unlocked",
-          `Reach ${quantifyInt("Eternity", EternityMilestone.autobuyerEternity.config.eternities)}
-          to use this command`);
+        V.addError(ctx.PrestigeEvent, "永恒自动购买器尚未解锁",
+          `达到 ${formatInt(EternityMilestone.autobuyerEternity.config.eternities)} 次永恒后方可使用此命令`);
         return false;
       }
 
       if (ctx.PrestigeEvent && ctx.PrestigeEvent[0].tokenType === T.Reality && !RealityUpgrade(25).isBought) {
-        V.addError(ctx.PrestigeEvent, "Reality autobuyer is not unlocked",
-          "Purchase the Reality Upgrade which unlocks the Reality autobuyer");
+        V.addError(ctx.PrestigeEvent, "现实自动购买器尚未解锁",
+          "请先购买解锁现实自动购买器的现实升级");
         return false;
       }
 
       if (ctx.PrestigeEvent && ctx.PrestigeEvent[0].tokenType === T.Infinity && ctx.Respec) {
-        V.addError(ctx.Respec, "There's no 'respec' for infinity",
-          "Remove 'respec' from the command");
+        V.addError(ctx.Respec, "无限重置不支持 'respec' 参数",
+          "请从命令中移除 'respec'");
       }
       return true;
     },
@@ -461,14 +463,16 @@ export const AutomatorCommands = [
         const available = prestigeToken.$prestigeAvailable();
         if (!available) {
           if (!nowait) return AUTOMATOR_COMMAND_STATUS.NEXT_TICK_SAME_INSTRUCTION;
-          AutomatorData.logCommandEvent(`${ctx.PrestigeEvent.image} attempted, but skipped due to NOWAIT`,
+          AutomatorData.logCommandEvent(`尝试执行 ${ctx.PrestigeEvent[0].image}，但因 NOWAIT 已跳过`,
             ctx.startLine);
           return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
         }
         if (respec) prestigeToken.$respec();
         prestigeToken.$prestige();
         const prestigeName = ctx.PrestigeEvent[0].image.toUpperCase();
-        AutomatorData.logCommandEvent(`${prestigeName} triggered (${findLastPrestigeRecord(prestigeName)})`,
+        const prestigeLabels = { INFINITY: "无限", ETERNITY: "永恒", REALITY: "现实" };
+        AutomatorData.logCommandEvent(
+          `已触发${prestigeLabels[prestigeName] ?? prestigeName}重置（${findLastPrestigeRecord(prestigeName)}）`,
           ctx.startLine);
         // In the prestigeToken.$prestige() line above, performing a reality reset has code internal to the call
         // which makes the automator restart. However, in that case we also need to update the execution state here,
@@ -498,12 +502,12 @@ export const AutomatorCommands = [
     },
     compile: ctx => () => {
       if (player.dilation.active) {
-        AutomatorData.logCommandEvent(`Start Dilation encountered but ignored due to already being dilated`,
+        AutomatorData.logCommandEvent(`遇到开始时间膨胀命令，但已在时间膨胀中，已忽略`,
           ctx.startLine);
         return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
       }
       if (startDilatedEternity(true)) {
-        AutomatorData.logCommandEvent(`Dilation entered`, ctx.startLine);
+        AutomatorData.logCommandEvent(`已进入时间膨胀`, ctx.startLine);
         return AUTOMATOR_COMMAND_STATUS.NEXT_TICK_NEXT_INSTRUCTION;
       }
       return AUTOMATOR_COMMAND_STATUS.NEXT_TICK_SAME_INSTRUCTION;
@@ -525,7 +529,7 @@ export const AutomatorCommands = [
       return () => {
         const ec = EternityChallenge(ecNumber);
         if (ec.isRunning) {
-          AutomatorData.logCommandEvent(`Start EC encountered but ignored due to already being in the specified EC`,
+          AutomatorData.logCommandEvent(`遇到开始永恒挑战命令，但已处于该永恒挑战中，已忽略`,
             ctx.startLine);
           return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
         }
@@ -535,7 +539,7 @@ export const AutomatorCommands = [
           }
         }
         if (ec.start(true)) {
-          AutomatorData.logCommandEvent(`Eternity Challenge ${ecNumber} started`, ctx.startLine);
+          AutomatorData.logCommandEvent(`已开始永恒挑战 ${ecNumber}`, ctx.startLine);
           return AUTOMATOR_COMMAND_STATUS.NEXT_TICK_NEXT_INSTRUCTION;
         }
         return AUTOMATOR_COMMAND_STATUS.NEXT_TICK_SAME_INSTRUCTION;
@@ -560,8 +564,8 @@ export const AutomatorCommands = [
     validate: (ctx, V) => {
       ctx.startLine = ctx.StoreGameTime[0].startLine;
       if (!Enslaved.isUnlocked) {
-        V.addError(ctx.StoreGameTime[0], "You do not yet know how to store game time",
-          "Unlock the ability to store game time");
+        V.addError(ctx.StoreGameTime[0], "你尚未掌握储存游戏时间的能力",
+          "请先解锁储存游戏时间功能");
         return false;
       }
       return true;
@@ -570,9 +574,9 @@ export const AutomatorCommands = [
       if (ctx.Use) return () => {
         if (Enslaved.isUnlocked) {
           Enslaved.useStoredTime(false);
-          AutomatorData.logCommandEvent(`Stored game time used`, ctx.startLine);
+          AutomatorData.logCommandEvent(`已使用储存的游戏时间`, ctx.startLine);
         } else {
-          AutomatorData.logCommandEvent(`Attempted to use stored game time, but failed (not unlocked yet)`,
+          AutomatorData.logCommandEvent(`尝试使用储存的游戏时间，但失败（尚未解锁）`,
             ctx.startLine);
         }
         return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
@@ -580,7 +584,7 @@ export const AutomatorCommands = [
       const on = Boolean(ctx.On);
       return () => {
         if (on !== player.celestials.enslaved.isStoring) Enslaved.toggleStoreBlackHole();
-        AutomatorData.logCommandEvent(`Storing game time toggled ${ctx.On ? "ON" : "OFF"}`, ctx.startLine);
+        AutomatorData.logCommandEvent(`储存游戏时间已${ctx.On ? "开启" : "关闭"}`, ctx.startLine);
         return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
       };
     },
@@ -605,8 +609,8 @@ export const AutomatorCommands = [
       ctx.startLine = ctx.Studies[0].startLine;
       if (ctx.Identifier) {
         if (!V.isValidVarFormat(ctx.Identifier[0], AUTOMATOR_VAR_TYPES.STUDIES)) {
-          V.addError(ctx, `Constant ${ctx.Identifier[0].image} is not a valid Time Study constant`,
-            `Ensure that ${ctx.Identifier[0].image} is a properly-formatted Time Study string`);
+          V.addError(ctx, `常量 ${ctx.Identifier[0].image} 不是有效的时间研究常量`,
+            `请确保 ${ctx.Identifier[0].image} 是格式正确的时间研究字符串`);
           return false;
         }
         const varInfo = V.lookupVar(ctx.Identifier[0], AUTOMATOR_VAR_TYPES.STUDIES);
@@ -630,17 +634,19 @@ export const AutomatorCommands = [
         }
         if (prePurchasedStudies + purchasedStudies < studies.normal.length) {
           if (prePurchasedStudies + purchasedStudies === 0) {
-            AutomatorData.logCommandEvent(`Could not purchase any of the specified Time Studies`, ctx.startLine);
+            AutomatorData.logCommandEvent(`无法购买指定的任何时间研究`, ctx.startLine);
           }
           if (purchasedStudies > 0 && finalPurchasedTS) {
-            AutomatorData.logCommandEvent(`Purchased ${quantifyInt("Time Study", purchasedStudies)} and stopped at
-            Time Study ${finalPurchasedTS}, waiting to attempt to purchase more Time Studies`, ctx.startLine);
+            AutomatorData.logCommandEvent(
+              `已购买 ${formatInt(purchasedStudies)} 项时间研究并在时间研究 ${finalPurchasedTS} 处停止，` +
+              `正在等待尝试购买更多时间研究`,
+              ctx.startLine);
           }
           return AUTOMATOR_COMMAND_STATUS.NEXT_TICK_SAME_INSTRUCTION;
         }
         const hasEC = studies.ec ? TimeStudy.eternityChallenge(studies.ec).isBought : false;
         if (!studies.ec || (hasEC && !studies.startEC)) {
-          AutomatorData.logCommandEvent(`Purchased all specified Time Studies`, ctx.startLine);
+          AutomatorData.logCommandEvent(`已购买所有指定的时间研究`, ctx.startLine);
           return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
         }
         const unlockedEC = TimeStudy.eternityChallenge(studies.ec).purchase(true);
@@ -648,15 +654,18 @@ export const AutomatorCommands = [
           if (studies.startEC) {
             EternityChallenge(studies.ec).start(true);
             if (EternityChallenge(studies.ec).isRunning) {
-              AutomatorData.logCommandEvent(`Purchased all specified Time Studies, then unlocked and started running
-                Eternity Challenge ${studies.ec}`, ctx.startLine);
+              AutomatorData.logCommandEvent(
+                `已购买所有指定的时间研究，并解锁且开始运行永恒挑战 ${studies.ec}`,
+                ctx.startLine);
             } else {
-              AutomatorData.logCommandEvent(`Purchased all specified Time Studies and unlocked Eternity Challenge
-                ${studies.ec}, but failed to start it`, ctx.startLine);
+              AutomatorData.logCommandEvent(
+                `已购买所有指定的时间研究并解锁永恒挑战 ${studies.ec}，但启动失败`,
+                ctx.startLine);
             }
           } else {
-            AutomatorData.logCommandEvent(`Purchased all specified Time Studies and unlocked Eternity Challenge
-              ${studies.ec}`, ctx.startLine);
+            AutomatorData.logCommandEvent(
+              `已购买所有指定的时间研究并解锁永恒挑战 ${studies.ec}`,
+              ctx.startLine);
           }
           return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
         }
@@ -695,15 +704,15 @@ export const AutomatorCommands = [
         const split = idSplitter.exec(ctx.Id[0].image);
 
         if (!split || ctx.Id[0].isInsertedInRecovery) {
-          V.addError(ctx, "Missing preset id",
-            "Provide the id of a saved study preset slot from the Time Studies page");
+          V.addError(ctx, "缺少预设编号",
+            "请提供时间研究页面中已保存研究预设的槽位编号");
           return false;
         }
 
         const id = parseInt(split[1], 10);
         if (id < 1 || id > 6) {
-          V.addError(ctx.Id[0], `Could not find a preset with an id of ${id}`,
-            "Type in a valid id (1 - 6) for your study preset");
+          V.addError(ctx.Id[0], `找不到编号为 ${id} 的预设`,
+            "请为你的研究预设输入有效的编号（1 - 6）");
           return false;
         }
         ctx.$presetIndex = id;
@@ -714,16 +723,16 @@ export const AutomatorCommands = [
         const split = presetSplitter.exec(ctx.Name[0].image);
 
         if (!split || ctx.Name[0].isInsertedInRecovery) {
-          V.addError(ctx, "Missing preset name",
-            "Provide the name of a saved study preset from the Time Studies page");
+          V.addError(ctx, "缺少预设名称",
+            "请提供时间研究页面中已保存研究预设的名称");
           return false;
         }
 
         // If it's a name, we check to make sure it exists:
         const presetIndex = player.timestudy.presets.findIndex(e => e.name === split[1]) + 1;
         if (presetIndex === 0) {
-          V.addError(ctx.Name[0], `Could not find preset named ${split[1]} (Note: Names are case-sensitive)`,
-            "Check to make sure you typed in the correct name for your study preset");
+          V.addError(ctx.Name[0], `找不到名为 ${split[1]} 的预设（注意：名称区分大小写）`,
+            "请检查你输入的研究预设名称是否正确");
           return false;
         }
         ctx.$presetIndex = presetIndex;
@@ -746,10 +755,11 @@ export const AutomatorCommands = [
         const presetRepresentation = ctx.Name ? ctx.Name[0].image : ctx.Id[0].image;
 
         if (missingStudyCount === 0) {
-          AutomatorData.logCommandEvent(`Fully loaded study preset ${presetRepresentation}`, ctx.startLine);
+          AutomatorData.logCommandEvent(`已完整加载研究预设 ${presetRepresentation}`, ctx.startLine);
         } else if (afterCount > beforeCount) {
-          AutomatorData.logCommandEvent(`Partially loaded study preset ${presetRepresentation}
-            (missing ${quantifyInt("study", missingStudyCount)})`, ctx.startLine);
+          AutomatorData.logCommandEvent(
+            `已部分加载研究预设 ${presetRepresentation}（缺少 ${formatInt(missingStudyCount)} 项研究）`,
+            ctx.startLine);
         }
         return ctx.Nowait !== undefined || missingStudyCount === 0
           ? AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION
@@ -775,7 +785,7 @@ export const AutomatorCommands = [
     },
     compile: ctx => () => {
       player.respec = true;
-      AutomatorData.logCommandEvent(`Turned study respec ON`, ctx.startLine);
+      AutomatorData.logCommandEvent(`已开启重置时间研究`, ctx.startLine);
       return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
     },
     blockify: () => automatorBlocksMap["STUDIES RESPEC"]
@@ -795,16 +805,16 @@ export const AutomatorCommands = [
       const nowait = ctx.Nowait !== undefined;
       return () => {
         if (PlayerProgress.dilationUnlocked()) {
-          AutomatorData.logCommandEvent(`Skipped dilation unlock due to being already unlocked`, ctx.startLine);
+          AutomatorData.logCommandEvent(`时间膨胀已解锁，跳过解锁时间膨胀命令`, ctx.startLine);
           return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
         }
         const unlockedThisTick = TimeStudy.dilation.purchase(true);
         if (unlockedThisTick) {
-          AutomatorData.logCommandEvent(`Unlocked Dilation`, ctx.startLine);
+          AutomatorData.logCommandEvent(`已解锁时间膨胀`, ctx.startLine);
           return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
         }
         if (nowait) {
-          AutomatorData.logCommandEvent(`Skipped dilation unlock due to lack of requirements (NOWAIT)`,
+          AutomatorData.logCommandEvent(`未满足解锁条件，已跳过解锁时间膨胀（NOWAIT）`,
             ctx.startLine);
           return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
         }
@@ -833,16 +843,16 @@ export const AutomatorCommands = [
       const ecNumber = ctx.eternityChallenge[0].children.$ecNumber;
       return () => {
         if (EternityChallenge(ecNumber).isUnlocked) {
-          AutomatorData.logCommandEvent(`Skipped EC ${ecNumber} unlock due to being already unlocked`, ctx.startLine);
+          AutomatorData.logCommandEvent(`永恒挑战 ${ecNumber} 已解锁，跳过解锁命令`, ctx.startLine);
           return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
         }
         if (nowait) {
-          AutomatorData.logCommandEvent(`EC ${ecNumber} unlock failed and skipped (NOWAIT)`, ctx.startLine);
+          AutomatorData.logCommandEvent(`永恒挑战 ${ecNumber} 解锁失败并已跳过（NOWAIT）`, ctx.startLine);
           return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
         }
         const purchased = TimeStudy.eternityChallenge(ecNumber).purchase(true);
         if (purchased) {
-          AutomatorData.logCommandEvent(`EC ${ecNumber} unlocked`, ctx.startLine);
+          AutomatorData.logCommandEvent(`已解锁永恒挑战 ${ecNumber}`, ctx.startLine);
           return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
         }
         return AUTOMATOR_COMMAND_STATUS.NEXT_TICK_SAME_INSTRUCTION;
@@ -882,13 +892,13 @@ export const AutomatorCommands = [
       let prestigeName;
       switch (ctx.PrestigeEvent[0].tokenType) {
         case T.Infinity:
-          prestigeName = "Infinity";
+          prestigeName = "无限";
           break;
         case T.Eternity:
-          prestigeName = "Eternity";
+          prestigeName = "永恒";
           break;
         case T.Reality:
-          prestigeName = "Reality";
+          prestigeName = "现实";
           break;
         default:
           throw Error("Unrecognized prestige layer in until loop");
@@ -899,14 +909,15 @@ export const AutomatorCommands = [
             S.commandState = { prestigeLevel: 0 };
           }
           if (S.commandState.prestigeLevel >= prestigeLevel) {
-            AutomatorData.logCommandEvent(`${prestigeName} prestige has occurred, exiting until loop`,
+            AutomatorData.logCommandEvent(`${prestigeName}重置已发生，退出 UNTIL 循环`,
               ctx.startLine);
             return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
           }
           AutomatorBackend.push(commands);
-          AutomatorData.logCommandEvent(`${prestigeName} prestige has not occurred yet, moving to line
-            ${AutomatorBackend.translateLineNumber(ctx.LCurly[0].startLine + 1)} (start of until loop)`,
-          ctx.startLine);
+          AutomatorData.logCommandEvent(
+            `${prestigeName}重置尚未发生，跳转至第 ` +
+            `${AutomatorBackend.translateLineNumber(ctx.LCurly[0].startLine + 1)} 行（UNTIL 循环开始）`,
+            ctx.startLine);
           return AUTOMATOR_COMMAND_STATUS.SAME_INSTRUCTION;
         },
         blockCommands: commands
@@ -948,17 +959,18 @@ export const AutomatorCommands = [
       if (doneWaiting) {
         const timeWaited = TimeSpan.fromMilliseconds(Date.now() - AutomatorData.waitStart).toStringShort();
         if (AutomatorData.isWaiting) {
-          AutomatorData.logCommandEvent(`Continuing after WAIT
-            (${parseConditionalIntoText(ctx)} is true, after ${timeWaited})`, ctx.startLine);
+          AutomatorData.logCommandEvent(
+            `WAIT 等待结束，继续执行（${parseConditionalIntoText(ctx)} 已成立，耗时 ${timeWaited}）`,
+            ctx.startLine);
         } else {
-          AutomatorData.logCommandEvent(`WAIT skipped (${parseConditionalIntoText(ctx)} is already true)`,
+          AutomatorData.logCommandEvent(`已跳过 WAIT（${parseConditionalIntoText(ctx)} 已成立）`,
             ctx.startLine);
         }
         AutomatorData.isWaiting = false;
         return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
       }
       if (!AutomatorData.isWaiting) {
-        AutomatorData.logCommandEvent(`Started WAIT for ${parseConditionalIntoText(ctx)}`, ctx.startLine);
+        AutomatorData.logCommandEvent(`开始 WAIT 等待条件：${parseConditionalIntoText(ctx)}`, ctx.startLine);
         AutomatorData.waitStart = Date.now();
       }
       AutomatorData.isWaiting = true;
@@ -995,15 +1007,18 @@ export const AutomatorCommands = [
         }
         const prestigeOccurred = S.commandState.prestigeLevel >= prestigeLevel;
         const prestigeName = ctx.PrestigeEvent[0].image.toUpperCase();
+        const prestigeLabels = { INFINITY: "无限", ETERNITY: "永恒", REALITY: "现实" };
+        const prestigeLabel = prestigeLabels[prestigeName] ?? prestigeName;
         if (prestigeOccurred) {
           const timeWaited = TimeSpan.fromMilliseconds(Date.now() - AutomatorData.waitStart).toStringShort();
-          AutomatorData.logCommandEvent(`Continuing after WAIT (${prestigeName} occurred for
-            ${findLastPrestigeRecord(prestigeName)}, after ${timeWaited})`, ctx.startLine);
+          AutomatorData.logCommandEvent(
+            `WAIT 等待结束，继续执行（已发生${prestigeLabel}重置，获得 ${findLastPrestigeRecord(prestigeName)}，耗时 ${timeWaited}）`,
+            ctx.startLine);
           AutomatorData.isWaiting = false;
           return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
         }
         if (!AutomatorData.isWaiting) {
-          AutomatorData.logCommandEvent(`Started WAIT for ${prestigeName}`, ctx.startLine);
+          AutomatorData.logCommandEvent(`开始 WAIT 等待${prestigeLabel}重置`, ctx.startLine);
           AutomatorData.waitStart = Date.now();
         }
         AutomatorData.isWaiting = true;
@@ -1034,16 +1049,16 @@ export const AutomatorCommands = [
       // This input has the format "bh#"
       const holeID = ctx.BlackHoleStr ? Number(ctx.BlackHoleStr[0].image.charAt(2)) : 0;
       const bhCond = off ? !BlackHole(1).isActive : BlackHole(holeID).isActive;
-      const bhStr = off ? "inactive Black Holes" : `active Black Hole ${holeID}`;
+      const bhStr = off ? "黑洞未激活" : `黑洞 ${holeID} 激活`;
       if (bhCond) {
         const timeWaited = TimeSpan.fromMilliseconds(Date.now() - AutomatorData.waitStart).toStringShort();
-        AutomatorData.logCommandEvent(`Continuing after WAIT (waited ${timeWaited} for ${bhStr})`,
+        AutomatorData.logCommandEvent(`WAIT 等待结束，继续执行（等待${bhStr}，耗时 ${timeWaited}）`,
           ctx.startLine);
         AutomatorData.isWaiting = false;
         return AUTOMATOR_COMMAND_STATUS.NEXT_INSTRUCTION;
       }
       if (!AutomatorData.isWaiting) {
-        AutomatorData.logCommandEvent(`Started WAIT for ${bhStr}`, ctx.startLine);
+        AutomatorData.logCommandEvent(`开始 WAIT 等待${bhStr}`, ctx.startLine);
         AutomatorData.waitStart = Date.now();
       }
       AutomatorData.isWaiting = true;
@@ -1095,7 +1110,7 @@ export const AutomatorCommands = [
       return true;
     },
     compile: ctx => () => {
-      AutomatorData.logCommandEvent(`Automator execution stopped with STOP command`, ctx.startLine);
+      AutomatorData.logCommandEvent(`因 STOP 命令，自动机已停止运行`, ctx.startLine);
       return AUTOMATOR_COMMAND_STATUS.HALT;
     },
     blockify: () => ({

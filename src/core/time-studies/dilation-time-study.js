@@ -48,10 +48,9 @@ export class DilationTimeStudyState extends TimeStudyState {
     if (this.id === 6) {
       // ID 6 is the reality unlock study
       if (!PlayerProgress.realityUnlocked()) {
-        Modal.message.show(`Reality Machine gain for your first Reality is reduced above ${format("1e6000")} Eternity
-          Points and capped at ${format("1e8000")} Eternity Points. This is due to balance changes made in the Reality
-          update which affect the difficulty of reaching those amounts, such as the increased Time Dimension cost
-          scaling above ${format("1e6000")}.`, {}, 3);
+        Modal.message.show(`首次现实获得的现实机器数量在超过 ${format("1e6000")} 永恒点数后会有所衰减，
+          并在 ${format("1e8000")} 永恒点数时达到上限。这是由于现实更新中对平衡性做出了调整，
+          影响了达到这些数值的难度（例如时间维度价格在超过 ${format("1e6000")} 后的增长速度提高）。`, {}, 3);
         EventHub.dispatch(GAME_EVENT.REALITY_FIRST_UNLOCKED);
       }
       if (!Perk.autounlockReality.isBought) Tab.reality.glyphs.show();

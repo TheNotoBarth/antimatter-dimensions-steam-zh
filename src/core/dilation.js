@@ -206,7 +206,7 @@ export function getDilationTimeEstimate(goal) {
     const drain = Pelle.riftDrainPercent;
     const goalNetRate = rawDTGain.minus(Decimal.multiply(goal, drain));
     const currNetRate = rawDTGain.minus(currentDT.times(drain));
-    if (goalNetRate.lt(0)) return "Never affordable due to Rift drain";
+    if (goalNetRate.lt(0)) return "因裂痕消耗，永远无法负担";
     return TimeSpan.fromSeconds(currNetRate.div(goalNetRate).ln() / drain).toTimeEstimate();
   }
   return TimeSpan.fromSeconds(Decimal.sub(goal, currentDT)

@@ -171,33 +171,33 @@ export const AutoGlyphProcessor = {
   filterModeName(id) {
     switch (id) {
       case AUTO_GLYPH_SCORE.LOWEST_SACRIFICE:
-        return "Lowest Total Glyph Sacrifice";
+        return "最低符文献祭总量";
       case AUTO_GLYPH_SCORE.EFFECT_COUNT:
-        return "Number of Effects";
+        return "效果数量";
       case AUTO_GLYPH_SCORE.RARITY_THRESHOLD:
-        return "Rarity Threshold";
+        return "稀有度阈值";
       case AUTO_GLYPH_SCORE.SPECIFIED_EFFECT:
-        return "Specified Effect";
+        return "指定效果";
       case AUTO_GLYPH_SCORE.EFFECT_SCORE:
-        return "Effect Score";
+        return "效果评分";
       case AUTO_GLYPH_SCORE.LOWEST_ALCHEMY:
-        return "Lowest Alchemy Resource";
+        return "最低炼金资源";
       case AUTO_GLYPH_SCORE.ALCHEMY_VALUE:
-        return "Refinement Value";
+        return "精炼价值";
       default:
-        return "Invalid Glyph filter mode";
+        return "无效的符文筛选模式";
     }
   },
   trashModeDesc(id) {
     switch (id) {
       case AUTO_GLYPH_REJECT.SACRIFICE:
-        return "Always sacrifice";
+        return "始终献祭";
       case AUTO_GLYPH_REJECT.REFINE:
-        return "Always refine";
+        return "始终精炼";
       case AUTO_GLYPH_REJECT.REFINE_TO_CAP:
-        return "Refine to cap, then sacrifice";
+        return "精炼至上限后献祭";
       default:
-        return "Invalid Glyph trash mode";
+        return "无效的符文丢弃模式";
     }
   }
 };
@@ -248,25 +248,25 @@ function getGlyphLevelSources() {
   const eterBase = Effects.max(1, RealityUpgrade(18));
   return {
     ep: {
-      name: "EP",
+      name: "永恒点数",
       value: epBase,
       coeff: epCoeff,
       exp: 0.5,
     },
     repl: {
-      name: "Replicanti",
+      name: "复制器",
       value: replBase,
       coeff: replCoeff,
       exp: replPow,
     },
     dt: {
-      name: "DT",
+      name: "膨胀时间",
       value: dtBase,
       coeff: dtCoeff,
       exp: dtPow,
     },
     eternities: {
-      name: "Eternities",
+      name: "永恒次数",
       value: eterBase,
       // These are copied from Reality Upgrade 18's gameDB entry
       coeff: 0.45,

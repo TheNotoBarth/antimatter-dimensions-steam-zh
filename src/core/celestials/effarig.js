@@ -13,8 +13,8 @@ export const EFFARIG_STAGES = {
 };
 
 export const Effarig = {
-  displayName: "Effarig",
-  possessiveName: "Effarig's",
+  displayName: "鹿颈长",
+  possessiveName: "鹿颈长的",
   initializeRun() {
     clearCelestialRuns();
     player.celestials.effarig.run = true;
@@ -39,12 +39,12 @@ export const Effarig = {
   get currentStageName() {
     switch (this.currentStage) {
       case EFFARIG_STAGES.INFINITY:
-        return "Infinity";
+        return "无限";
       case EFFARIG_STAGES.ETERNITY:
-        return "Eternity";
+        return "永恒";
       case EFFARIG_STAGES.REALITY:
       default:
-        return "Reality";
+        return "现实";
     }
   },
   get eternityCap() {

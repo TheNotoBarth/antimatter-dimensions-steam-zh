@@ -26,7 +26,7 @@ export const ElectronRuntime = {
     }
 
     if (zoomFactor > MAX_ZOOM) {
-      GameUI.notify.info("Zoom Level is at Maximum");
+      GameUI.notify.info("缩放比例已达到最大值");
       return;
     }
 
@@ -39,7 +39,7 @@ export const ElectronRuntime = {
     }
 
     if (zoomFactor < MIN_ZOOM) {
-      GameUI.notify.info("Zoom Level is at Minimum");
+      GameUI.notify.info("缩放比例已达到最小值");
       return;
     }
 
@@ -62,7 +62,7 @@ export const ElectronRuntime = {
     zoomFactor = value;
     localStorage.setItem("Zoom", zoomFactor.toString());
     this.updateZoom();
-    GameUI.notify.info(`Size changed to ${Math.round(zoomFactor * 100)}%`);
+    GameUI.notify.info(`界面缩放已调整为 ${Math.round(zoomFactor * 100)}%`);
   },
 
   updateZoom() {

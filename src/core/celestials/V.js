@@ -82,8 +82,7 @@ class VRunUnlockState extends GameMechanicState {
     Decimal.gte(playerData.runRecords[this.id], this.conditionValue)) {
       if (!V.isFlipped && this.config.isHard) continue;
       this.completions++;
-      GameUI.notify.success(`You have unlocked V-Achievement
-        '${this.config.name}' tier ${formatInt(this.completions)}`);
+      GameUI.notify.success(`你已解锁薇成就“${this.config.name}”第 ${formatInt(this.completions)} 阶`);
 
       V.updateTotalRunUnlocks();
 
@@ -153,8 +152,8 @@ export const VUnlocks = mapGameDataToObject(
 );
 
 export const V = {
-  displayName: "V",
-  possessiveName: "V's",
+  displayName: "薇",
+  possessiveName: "薇的",
   spaceTheorems: 0,
   checkForUnlocks() {
     for (const unl of VUnlocks.all) {
@@ -178,7 +177,7 @@ export const V = {
   },
   unlockCelestial() {
     player.celestials.v.unlockBits |= (1 << VUnlocks.vAchievementUnlock.id);
-    GameUI.notify.success("You have unlocked V, The Celestial Of Achievements!", 10000);
+    GameUI.notify.success("你已解锁成就之神——薇！", 10000);
     V.quotes.unlock.show();
   },
   initializeRun() {

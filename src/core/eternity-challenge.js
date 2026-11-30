@@ -194,11 +194,11 @@ export class EternityChallengeState extends GameMechanicState {
     if (!this.isUnlocked) return false;
     const maxInversion = player.requirementChecks.reality.slowestBH <= 1e-300;
     if (this.id === 12 && ImaginaryUpgrade(24).isLockingMechanics && Ra.isRunning && maxInversion) {
-      if (!auto) ImaginaryUpgrade(24).tryShowWarningModal("enter Eternity Challenge 12");
+      if (!auto) ImaginaryUpgrade(24).tryShowWarningModal("进入永恒挑战 12");
       return false;
     }
     if (this.id === 7 && ImaginaryUpgrade(15).isLockingMechanics && TimeDimension(1).amount.gt(0)) {
-      if (!auto) ImaginaryUpgrade(15).tryShowWarningModal("enter Eternity Challenge 7");
+      if (!auto) ImaginaryUpgrade(15).tryShowWarningModal("进入永恒挑战 7");
       return false;
     }
 
@@ -250,25 +250,23 @@ export class EternityChallengeState extends GameMechanicState {
     let reason;
     if (auto) {
       if (this.id === 4) {
-        reason = restriction => `Auto Eternity Challenge completion completed ` +
-        `Eternity Challenge ${this.id} and made the next tier ` +
-        `require having less Infinities (${quantifyInt("Infinity", restriction)} ` +
-        `or less) than you had`;
+        reason = restriction => `自动完成永恒挑战完成了永恒挑战 ${this.id}，` +
+        `使下一层级要求的无限次数上限（不超过 ${formatInt(restriction)} 次无限）` +
+        `低于你当前的无限次数`;
       } else if (this.id === 12) {
-        reason = restriction => `Auto Eternity Challenge completion completed ` +
-        `Eternity Challenge ${this.id} and made the next tier ` +
-        `require spending less time in it (${quantify("in-game second", restriction, 0, 1)} ` +
-        `or less) than you had spent`;
+        reason = restriction => `自动完成永恒挑战完成了永恒挑战 ${this.id}，` +
+        `使下一层级要求的游戏内时间上限（不超过 ${format(restriction, 0, 1)} 游戏内秒）` +
+        `短于你已花费的时间`;
       }
     } else if (this.id === 4) {
-      reason = restriction => `You failed Eternity Challenge ${this.id} due to ` +
-      `having more than ${quantifyInt("Infinity", restriction)}`;
+      reason = restriction => `由于无限次数超过了 ${formatInt(restriction)} 次，` +
+      `你未能通过永恒挑战 ${this.id}`;
     } else if (this.id === 12) {
-      reason = restriction => `You failed Eternity Challenge ${this.id} due to ` +
-      `spending more than ${quantify("in-game second", restriction, 0, 1)} in it`;
+      reason = restriction => `由于在挑战中花费的游戏内时间超过了 ${format(restriction, 0, 1)} 秒，` +
+      `你未能通过永恒挑战 ${this.id}`;
     }
-    Modal.message.show(`${reason(this.config.restriction(this.completions))}, ` +
-    `which has caused you to exit it.`,
+    Modal.message.show(`${reason(this.config.restriction(this.completions))}，` +
+    `因此已自动退出该挑战。`,
     { closeEvent: GAME_EVENT.REALITY_RESET_AFTER }, 1);
     EventHub.dispatch(GAME_EVENT.CHALLENGE_FAILED);
   }

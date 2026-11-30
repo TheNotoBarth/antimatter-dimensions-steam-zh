@@ -56,7 +56,7 @@ const disabledMechanicUnlocks = {
 export const Pelle = {
   symbol: "♅",
   // Suppress the randomness for this form
-  possessiveName: "Pelle's",
+  possessiveName: "佩勒的",
 
   // This is called upon initial Dooming and after every Armageddon when using the modal
   initializeRun() {
@@ -68,15 +68,13 @@ export const Pelle = {
     Glyphs.harshAutoClean();
     if (!Glyphs.unequipAll()) {
       Modal.hideAll();
-      Modal.message.show(`Dooming your Reality will unequip your Glyphs. Some of your
-        Glyphs could not be unequipped due to lack of inventory space.`, 1);
+      Modal.message.show(`毁灭你的现实将会卸下所有已装备的符文。由于仓库空间不足，部分符文无法卸下。`, 1);
       return;
     }
     Glyphs.harshAutoClean();
     if (Glyphs.freeInventorySpace < 5) {
       Modal.hideAll();
-      Modal.message.show(`You must have enough empty unprotected Glyph slots for
-        ${formatInt(5)} additional Glyphs in order to Doom your Reality.`, 1);
+      Modal.message.show(`你必须留出至少 ${formatInt(5)} 个未受保护的空符文仓库槽位，才能毁灭你的现实。`, 1);
       return;
     }
     for (const type of BASIC_GLYPH_TYPES) Glyphs.addToInventory(GlyphGenerator.doomedGlyph(type));
@@ -121,7 +119,7 @@ export const Pelle = {
   },
 
   get displayName() {
-    return Date.now() % 4000 > 500 ? "Pelle" : wordShift.randomCrossWords("Pelle");
+    return Date.now() % 4000 > 500 ? "佩勒" : wordShift.randomCrossWords("佩勒");
   },
 
   get isUnlocked() {
@@ -234,28 +232,25 @@ export const Pelle = {
   getSpecialGlyphEffectDescription(type) {
     switch (type) {
       case "infinity":
-        return `Infinity Point gain ${player.challenge.eternity.current <= 8
+        return `无限点数获取 ${player.challenge.eternity.current <= 8
           ? formatX(Currency.infinityPoints.value.plus(1).pow(0.2), 2)
-          : formatX(DC.D1, 2)} (based on current IP)`;
+          : formatX(DC.D1, 2)}（基于当前无限点数）`;
       case "time":
-        return `Eternity Point gain ${formatX(Currency.eternityPoints.value.plus(1).pow(0.3), 2)}
-          (based on current EP)`;
+        return `永恒点数获取 ${formatX(Currency.eternityPoints.value.plus(1).pow(0.3), 2)}（基于当前永恒点数）`;
       case "replication":
-        return `Replication speed ${formatX(10 ** 53 ** (PelleRifts.vacuum.percentage), 2)} \
-        (based on ${wordShift.wordCycle(PelleRifts.vacuum.name)})`;
+        return `复制速度 ${formatX(10 ** 53 ** (PelleRifts.vacuum.percentage), 2)}（基于${wordShift.wordCycle(PelleRifts.vacuum.name)}）`;
       case "dilation":
-        return `Dilated Time gain ${formatX(Decimal.pow(player.dilation.totalTachyonGalaxies, 1.5).max(1), 2)}
-          (based on Tachyon Galaxies)`;
+        return `膨胀时间获取 ${formatX(Decimal.pow(player.dilation.totalTachyonGalaxies, 1.5).max(1), 2)}（基于超光速粒子星系）`;
       case "power":
-        return `Galaxies are ${formatPercents(0.02)} stronger`;
+        return `星系效果增强 ${formatPercents(0.02)}`;
       case "companion":
-        return `You feel ${formatPercents(0.34)} better`;
+        return `你感觉好多了 ${formatPercents(0.34)}`;
       // Undefined means that there is no glyph equipped, needs to be here since this function is used in
       // both Current Glyph Effects and Glyph Tooltip
       case undefined:
-        return "No Glyph equipped!";
+        return "未装备符文！";
       default:
-        return "You cannot equip this Glyph while Doomed!";
+        return "处于被毁灭的现实中时无法装备此符文！";
     }
   },
 
@@ -354,7 +349,7 @@ export const Pelle = {
     return zalgo(str, Math.floor(stage ** 2 * 7));
   },
 
-  endTabNames: "End Is Nigh Destruction Is Imminent Help Us Good Bye Forever".split(" "),
+  endTabNames: "终末 已然 临近 毁灭 迫在 眉睫 救救 我们 再见 就此 永别".split(" "),
 
   quotes: Quotes.pelle,
 };

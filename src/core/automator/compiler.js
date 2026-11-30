@@ -36,8 +36,8 @@ class Validator extends BaseVisitor {
         startLine: err.line,
         startOffset: err.offset,
         endOffset: err.offset + err.length,
-        info: `Unexpected characters: ${this.rawText.substr(err.offset, err.length)}`,
-        tip: `${this.rawText.substr(err.offset, err.length)} cannot be part of a command, remove them`
+        info: `意外的字符：${this.rawText.substr(err.offset, err.length)}`,
+        tip: `${this.rawText.substr(err.offset, err.length)} 不能作为命令的一部分，请将其移除`
       });
     }
   }
@@ -60,16 +60,16 @@ class Validator extends BaseVisitor {
         err = Validator.combinePositionRanges(err, Validator.getPositionRange(tokens[tokens.length - 1]));
       }
       // Deal with literal EOL in error message:
-      err.info = parseError.message.replace(/'\n\s*'/ui, "End of line");
+      err.info = parseError.message.replace(/'\n\s*'/ui, "行尾");
       const isEndToken = parseError.token.tokenType.name === "EOF" || parseError.token.tokenType.name === "EOL";
       if (parseError.name === "NoViableAltException") {
         if (!isEndToken) {
-          err.info = `Unexpected input ${parseError.token.image}`;
-          err.tip = `Remove ${parseError.token.image}`;
+          err.info = `意外的输入 ${parseError.token.image}`;
+          err.tip = `请移除 ${parseError.token.image}`;
         }
       } else if (parseError.name === "EarlyExitException") {
-        err.info = "Unexpected end of command";
-        err.tip = "Complete the command by adding the other parameters";
+        err.info = "命令意外结束";
+        err.tip = "请添加其余参数以补全此命令";
       }
       this.errors.push(err);
     }
@@ -147,20 +147,27 @@ class Validator extends BaseVisitor {
 
       if (err.info.match(/EOF but found.*\}/gu)) {
         err.info = err.info.replaceAll("--> ", "[").replaceAll(" <--", "]");
-        err.tip = "Remove }. Parser halted at this line and may miss errors farther down the script.";
+        err.tip = "请移除 }。解析器在此行中止，可能会遗漏脚本下方的错误。";
       } else if (err.info.match(/found.*\}/gu)) {
         err.info = err.info.replaceAll("--> ", "[").replaceAll(" <--", "]");
-        err.tip = "Remove }";
+        err.tip = "请移除 }";
       } else if (err.info.match(/Expecting/gu)) {
         err.info = err.info.replaceAll("--> ", "[").replaceAll(" <--", "]");
-        err.tip = "Use the appropriate type of data in the command as specified in the command help";
-      } else if (err.info.match(/End of line/gu)) {
-        err.tip = "Provide the remaining arguments to complete the incomplete command";
+        err.tip = "请按照命令帮助中的说明，在命令中使用正确类型的数据";
+      } else if (err.info.match(/End of line|行尾/gu)) {
+        err.tip = "请提供其余参数以补全不完整的命令";
       } else if (err.info.match(/EOF but found:/gu)) {
-        err.tip = "Remove extra command argument";
+        err.tip = "请移除多余的命令参数";
       } else {
-        err.tip = "This error's cause is unclear";
+        err.tip = "此错误的原因不明确";
       }
+      err.info = err.info
+        .replaceAll("Redundant input, expecting EOF but found:", "多余的输入，期望文件结尾但遇到：")
+        .replaceAll("Expecting token of type", "期望令牌类型")
+        .replaceAll("Expecting: one of these possible Token sequences:", "期望以下可能的令牌序列之一：")
+        .replaceAll("but found:", "但遇到：")
+        .replaceAll("but found", "但遇到")
+        .replaceAll("End of line", "行尾");
       modifiedErrors.push(err);
       lastLine = err.startLine;
     }
@@ -181,8 +188,8 @@ class Validator extends BaseVisitor {
   checkTimeStudyNumber(token) {
     const tsNumber = parseFloat(token.image);
     if (!TimeStudy(tsNumber) || (TimeStudy(tsNumber).isTriad && !Ra.canBuyTriad)) {
-      this.addError(token, `Invalid Time Study identifier ${tsNumber}`,
-        `Make sure you copied or typed in your time study IDs correctly`);
+      this.addError(token, `无效的时间研究编号 ${tsNumber}`,
+        `请确认你复制或输入的时间研究编号正确无误`);
       return 0;
     }
     return tsNumber;
@@ -193,8 +200,8 @@ class Validator extends BaseVisitor {
     const varInfo = {};
     const constants = player.reality.automator.constants;
     if (!Object.keys(constants).includes(varName)) {
-      this.addError(identifier, `Variable ${varName} has not been defined`,
-        `Use the definition panel to define ${varName} in order to reference it, or check for typos`);
+      this.addError(identifier, `变量 ${varName} 尚未定义`,
+        `请先在常量定义面板中定义 ${varName} 后再引用，或检查是否拼写错误`);
       return undefined;
     }
     const value = constants[varName];
@@ -246,12 +253,12 @@ class Validator extends BaseVisitor {
   duration(ctx) {
     if (ctx.$value) return ctx.$value;
     if (!ctx.TimeUnit || ctx.TimeUnit[0].isInsertedInRecovery) {
-      this.addError(ctx, "Missing time unit", "Provide a unit of time (eg. seconds or minutes)");
+      this.addError(ctx, "缺少时间单位", "请提供时间单位（例如 seconds 或 minutes）");
       return undefined;
     }
     const value = parseFloat(ctx.NumberLiteral[0].image) * ctx.TimeUnit[0].tokenType.$scale;
     if (isNaN(value)) {
-      this.addError(ctx, "Error parsing duration", "Provide a properly-formatted number for time");
+      this.addError(ctx, "解析时间长度出错", "请提供格式正确的时间数值");
       return undefined;
     }
     ctx.$value = value;
@@ -261,7 +268,7 @@ class Validator extends BaseVisitor {
   xHighest(ctx) {
     if (ctx.$value) return ctx.$value;
     if (!ctx.NumberLiteral || ctx.NumberLiteral[0].isInsertedInRecovery) {
-      this.addError(ctx, "Missing multiplier", "Provide a multiplier to set the autobuyer to");
+      this.addError(ctx, "缺少倍数", "请提供要为自动购买器设置的倍数");
       return undefined;
     }
     ctx.$value = new Decimal(ctx.NumberLiteral[0].image);
@@ -271,7 +278,7 @@ class Validator extends BaseVisitor {
   currencyAmount(ctx) {
     if (ctx.$value) return ctx.$value;
     if (!ctx.NumberLiteral || ctx.NumberLiteral[0].isInsertedInRecovery) {
-      this.addError(ctx, "Missing amount", "Provide a threshold to set the autobuyer to");
+      this.addError(ctx, "缺少数值", "请提供要为自动购买器设置的阈值");
       return undefined;
     }
     ctx.$value = new Decimal(ctx.NumberLiteral[0].image);
@@ -281,8 +288,8 @@ class Validator extends BaseVisitor {
   studyRange(ctx, studiesOut) {
     if (!ctx.firstStudy || ctx.firstStudy[0].isInsertedInRecovery ||
       !ctx.lastStudy || ctx.lastStudy[0].isInsertedInRecovery) {
-      this.addError(ctx, "Missing Time Study number in range",
-        "Provide starting and ending IDs for Time Study number ranges");
+      this.addError(ctx, "时间研究范围缺少编号",
+        "请为时间研究编号范围提供起始和结束编号");
       return;
     }
     const first = this.checkTimeStudyNumber(ctx.firstStudy[0]);
@@ -300,7 +307,7 @@ class Validator extends BaseVisitor {
     }
     if (ctx.NumberLiteral) {
       if (ctx.NumberLiteral[0].isInsertedInRecovery) {
-        this.addError(ctx, "Missing Time Study number", "Provide a Time Study ID to purchase");
+        this.addError(ctx, "缺少时间研究编号", "请提供要购买的时间研究编号");
         return;
       }
       const id = this.checkTimeStudyNumber(ctx.NumberLiteral[0]);
@@ -327,13 +334,13 @@ class Validator extends BaseVisitor {
     };
     if (ctx.ECNumber) {
       if (ctx.ECNumber.isInsertedInRecovery) {
-        this.addError(ctx.Pipe[0], "Missing Eternity Challenge number",
-          "Specify which Eternity Challenge is being referred to");
+        this.addError(ctx.Pipe[0], "缺少永恒挑战编号",
+          "请指定要引用的永恒挑战");
       }
       const ecNumber = parseFloat(ctx.ECNumber[0].image);
       if (!Number.isInteger(ecNumber) || ecNumber < 0 || ecNumber > 12) {
-        this.addError(ctx.ECNumber, `Invalid Eternity Challenge ID ${ecNumber}`,
-          `Eternity Challenge ${ecNumber} does not exist, use an integer between ${format(1)} and ${format(12)}`);
+        this.addError(ctx.ECNumber, `无效的永恒挑战编号 ${ecNumber}`,
+          `永恒挑战 ${ecNumber} 不存在，请使用 ${format(1)} 到 ${format(12)} 之间的整数`);
       }
       ctx.$cached.ec = ecNumber;
     }
@@ -346,8 +353,8 @@ class Validator extends BaseVisitor {
       ctx.$value = new Decimal(ctx.NumberLiteral[0].image);
     } else if (ctx.Identifier) {
       if (!this.isValidVarFormat(ctx.Identifier[0], AUTOMATOR_VAR_TYPES.NUMBER)) {
-        this.addError(ctx, `Constant ${ctx.Identifier[0].image} cannot be used for comparison`,
-          `Ensure that ${ctx.Identifier[0].image} contains a properly-formatted number and not a Time Study string`);
+        this.addError(ctx, `常量 ${ctx.Identifier[0].image} 不能用于比较`,
+          `请确保 ${ctx.Identifier[0].image} 包含格式正确的数值，而不是时间研究字符串`);
       }
       const varLookup = this.lookupVar(ctx.Identifier[0], AUTOMATOR_VAR_TYPES.NUMBER);
       if (varLookup) ctx.$value = ctx.Identifier[0].image;
@@ -358,23 +365,23 @@ class Validator extends BaseVisitor {
     super.comparison(ctx);
     if (!ctx.compareValue || ctx.compareValue[0].recoveredNode ||
       ctx.compareValue.length !== 2 || ctx.compareValue[1].recoveredNode) {
-      this.addError(ctx, "Missing value for comparison", "Ensure that the comparison has two values");
+      this.addError(ctx, "比较缺少数值", "请确保比较运算包含两个数值");
     }
     if (!ctx.ComparisonOperator || ctx.ComparisonOperator[0].isInsertedInRecovery) {
-      this.addError(ctx, "Missing comparison operator (<, >, <=, >=)", "Insert the appropriate comparison operator");
+      this.addError(ctx, "缺少比较运算符（<, >, <=, >=）", "请插入合适的比较运算符");
       return;
     }
     if (ctx.ComparisonOperator[0].tokenType === T.OpEQ || ctx.ComparisonOperator[0].tokenType === T.EqualSign) {
-      this.addError(ctx, "Please use an inequality comparison (>, <, >=, <=)",
-        "Comparisons cannot be done with equality, only with inequality operators");
+      this.addError(ctx, "请使用不等号进行比较（>, <, >=, <=）",
+        "比较不能使用等号，只能使用不等号运算符");
     }
   }
 
   badCommand(ctx) {
     const firstToken = ctx.badCommandToken[0].children;
     const firstTokenType = Object.keys(firstToken)[0];
-    this.addError(firstToken[firstTokenType][0], `Unrecognized command "${firstToken[firstTokenType][0].image}"`,
-      "Check to make sure you have typed in the command name correctly");
+    this.addError(firstToken[firstTokenType][0], `无法识别的命令“${firstToken[firstTokenType][0].image}”`,
+      "请检查你输入的命令名称是否正确");
   }
 
   eternityChallenge(ctx) {
@@ -386,13 +393,13 @@ class Validator extends BaseVisitor {
       ecNumber = parseFloat(ctx.NumberLiteral[0].image);
       errToken = ctx.NumberLiteral[0];
     } else {
-      this.addError(ctx, "Missing Eternity Challenge number",
-        "Specify which Eternity Challenge is being referred to");
+      this.addError(ctx, "缺少永恒挑战编号",
+        "请指定要引用的永恒挑战");
       return;
     }
     if (!Number.isInteger(ecNumber) || ecNumber < 1 || ecNumber > 12) {
-      this.addError(errToken, `Invalid Eternity Challenge ID ${ecNumber}`,
-        `Eternity Challenge ${ecNumber} does not exist, use an integer between ${format(1)} and ${format(12)}`);
+      this.addError(errToken, `无效的永恒挑战编号 ${ecNumber}`,
+        `永恒挑战 ${ecNumber} 不存在，请使用 ${format(1)} 到 ${format(12)} 之间的整数`);
     }
     ctx.$ecNumber = ecNumber;
   }
@@ -400,13 +407,13 @@ class Validator extends BaseVisitor {
   checkBlock(ctx, commandToken) {
     let hadError = false;
     if (!ctx.RCurly || ctx.RCurly[0].isInsertedInRecovery) {
-      this.addError(commandToken[0], "Missing closing }",
-        "This loop has mismatched brackets, add a corresponding } on another line to close the loop");
+      this.addError(commandToken[0], "缺少闭合的 }",
+        "此循环的括号不匹配，请在另一行添加对应的 } 以闭合循环");
       hadError = true;
     }
     if (!ctx.LCurly || ctx.LCurly[0].isInsertedInRecovery) {
-      this.addError(commandToken[0], "Missing opening {",
-        "This line has an extra } closing a loop which does not exist, remove the }");
+      this.addError(commandToken[0], "缺少起始的 {",
+        "此行包含多余的 }，试图闭合一个不存在的循环，请移除该 }");
       hadError = true;
     }
     return !hadError;

@@ -83,7 +83,7 @@ class SingularityMilestoneState extends GameMechanicState {
 
   get effectDisplay() {
     if (Number.isFinite(this.effectValue)) return this.config.effectFormat(this.effectValue);
-    return "N/A";
+    return "无";
   }
 
   get nextEffectDisplay() {
@@ -281,7 +281,7 @@ EventHub.logic.on(GAME_EVENT.GAME_LOAD, () => SingularityMilestones.lastNotified
 EventHub.logic.on(GAME_EVENT.SINGULARITY_RESET_AFTER, () => {
   const newMilestones = SingularityMilestones.unnotifiedMilestones.length;
   if (newMilestones === 0) return;
-  if (newMilestones === 1) GameUI.notify.blackHole(`You reached a Singularity milestone!`);
-  else GameUI.notify.blackHole(`You reached ${formatInt(newMilestones)} Singularity milestones!`);
+  if (newMilestones === 1) GameUI.notify.blackHole(`你达成了一项奇点里程碑！`);
+  else GameUI.notify.blackHole(`你达成了 ${formatInt(newMilestones)} 项奇点里程碑！`);
   SingularityMilestones.lastNotified = Currency.singularities.value;
 });

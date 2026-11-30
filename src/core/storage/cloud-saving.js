@@ -55,11 +55,11 @@ export const Cloud = {
     try {
       await signInWithPopup(this.auth, this.provider);
       ShopPurchaseData.syncSTD();
-      if (player.options.hideGoogleName) GameUI.notify.success(`Successfully logged in to Google Account`);
-      else GameUI.notify.success(`Successfully logged in as ${this.user.displayName}`);
+      if (player.options.hideGoogleName) GameUI.notify.success(`已成功登录 Google 账号`);
+      else GameUI.notify.success(`已成功以 ${this.user.displayName} 身份登录`);
       if (ShopPurchaseData.isIAPEnabled) Speedrun.setSTDUse(true);
     } catch (e) {
-      GameUI.notify.error("Google Account login failed");
+      GameUI.notify.error("Google 账号登录失败");
     }
   },
 
@@ -175,12 +175,12 @@ export const Cloud = {
     // since the hiding motivation was identifying info, and Steam usernames are generally more publicly
     // visible than Google info. Also affects the visibility of the button in the Options/Saving subtab
     if (STEAM) {
-      GameUI.notify.info(`Game saved (slot ${slot + 1}) to cloud as user ${this.user.displayName}`);
+      GameUI.notify.info(`游戏已保存至云端（存档槽位 ${slot + 1}，用户：${this.user.displayName}）`);
       return;
     }
 
-    if (player.options.hideGoogleName) GameUI.notify.info(`Game saved (slot ${slot + 1}) to cloud`);
-    else GameUI.notify.info(`Game saved (slot ${slot + 1}) to cloud as user ${this.user.displayName}`);
+    if (player.options.hideGoogleName) GameUI.notify.info(`游戏已保存至云端（存档槽位 ${slot + 1}）`);
+    else GameUI.notify.info(`游戏已保存至云端（存档槽位 ${slot + 1}，用户：${this.user.displayName}）`);
   },
 
   async loadCheck() {
@@ -190,8 +190,8 @@ export const Cloud = {
 
     const save = await this.load();
     if (save === null) {
-      if (player.options.hideGoogleName) GameUI.notify.info(`No cloud save for current Google Account`);
-      else GameUI.notify.info(`No cloud save for user ${this.user.displayName}`);
+      if (player.options.hideGoogleName) GameUI.notify.info(`当前 Google 账号下没有云存档`);
+      else GameUI.notify.info(`用户 ${this.user.displayName} 下没有云存档`);
     } else {
       const cloudSave = save;
       const saveId = GameStorage.currentSlot;
@@ -203,12 +203,12 @@ export const Cloud = {
         GameStorage.overwriteSlot(saveId, cloudSave);
 
         if (STEAM) {
-          GameUI.notify.info(`Cloud save loaded`);
+          GameUI.notify.info(`云存档已加载`);
           return;
         }
 
-        if (player.options.hideGoogleName) GameUI.notify.info(`Cloud save (slot ${saveId + 1}) loaded`);
-        else GameUI.notify.info(`Cloud save (slot ${saveId + 1}) loaded for user ${this.user.displayName}`);
+        if (player.options.hideGoogleName) GameUI.notify.info(`已加载云存档（存档槽位 ${saveId + 1}）`);
+        else GameUI.notify.info(`已为用户 ${this.user.displayName} 加载云存档（存档槽位 ${saveId + 1}）`);
       };
 
       // If the comparison fails, we assume the cloud data is corrupted and show the relevant modal

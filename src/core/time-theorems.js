@@ -111,8 +111,8 @@ TimeTheoremPurchaseType.ep = new class extends TimeTheoremPurchaseType {
 export const TimeTheorems = {
   checkForBuying(auto) {
     if (PlayerProgress.realityUnlocked() || TimeDimension(1).bought) return true;
-    if (!auto) Modal.message.show(`You need to buy at least ${formatInt(1)} Time Dimension before you can purchase
-      Time Theorems.`, { closeEvent: GAME_EVENT.REALITY_RESET_AFTER });
+    if (!auto) Modal.message.show(`在购买时间之理之前，你需要先购买至少 ${formatInt(1)} 个时间维度。`,
+      { closeEvent: GAME_EVENT.REALITY_RESET_AFTER });
     return false;
   },
 

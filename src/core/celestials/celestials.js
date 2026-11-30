@@ -18,45 +18,44 @@ export const Celestials = {
 
 GameDatabase.celestials.descriptions = [
   {
-    name: "Teresa",
+    name: "特蕾莎",
     effects() {
-      return `Glyph Time Theorem generation is disabled.
-      You gain less Infinity Points and Eternity Points (x^${format(0.55, 2, 2)}).`;
+      return `禁用符文的时间之理生成效果。
+      无限点数和永恒点数的获取大幅降低（x^${format(0.55, 2, 2)}）。`;
     },
   },
   {
-    name: "Effarig",
+    name: "鹿颈长",
     effects() {
-      return `All Dimension multipliers, game speed, and tickspeed are severely lowered, like Dilation.
-      Infinity Power reduces the production and game speed penalties and Time Shards reduce the tickspeed penalty.
-      Glyph levels are temporarily capped to ${formatInt(Effarig.glyphLevelCap)}, rarity is unaffected.`;
+      return `所有维度倍率、游戏速度和计数频率均像处于时间膨胀中一样大幅降低。
+      无限之力会减轻产能和游戏速度惩罚，时间碎片会减轻计数频率惩罚。
+      符文等级暂时限制在 ${formatInt(Effarig.glyphLevelCap)}，稀有度不受影响。`;
     },
     description() {
-      return `You will exit Effarig's Reality when you complete a Layer of it for the first time.`;
+      return `首次完成鹿颈长的现实中的某一阶段后，你将退出该现实。`;
     }
   },
   {
-    name: "The Nameless Ones",
+    name: "无名氏",
     effects() {
-      return `Glyph levels are boosted to a minimum of ${formatInt(5000)}.
-      Infinity, Time, and 8th Antimatter Dimension purchases are limited to ${formatInt(1)} each.
-      Antimatter Dimension multipliers are always Dilated (the Glyph effect still only applies in actual Dilation).
-      Time Study 192 (uncapped Replicanti) is locked.
-      The Black Hole is disabled.
-      Tachyon Particle production and Dilated Time production are severely reduced.
-      Time Theorem generation from Dilation Glyphs is disabled.
-      Certain challenge goals are increased.
-      Stored game time is discharged at a reduced effectiveness (exponent^${format(0.55, 2, 2)}).`;
+      return `符文等级至少提升至 ${formatInt(5000)}。
+      无限维度、时间维度与第八反物质维度各自限购 ${formatInt(1)} 次。
+      反物质维度倍率始终处于膨胀状态（相关符文效果仍仅在实际时间膨胀中生效）。
+      时间研究 192（移除复制器上限）被锁定。
+      黑洞被禁用。
+      超光速粒子与膨胀时间的获取大幅降低。
+      禁用时间膨胀符文的时间之理生成效果。
+      部分挑战的目标提高。
+      释放储存的游戏时间时效果大幅削弱（指数^${format(0.55, 2, 2)}）。`;
     }
   },
   {
-    name: "V",
+    name: "薇",
     effects() {
-      const vEffect = `All Dimension multipliers, Eternity Point gain, Infinity Point gain, and Dilated Time gain\
-      per second are square-rooted. 
-      The Replicanti interval is squared.`;
+      const vEffect = `所有维度倍率、永恒点数获取、无限点数获取以及每秒膨胀时间获取均取平方根。
+      复制器间隔取平方。`;
       const vEffectAdditional = `
-      The Exponential Glyph Alchemy effect is disabled.`;
+      禁用增幅秘术符文炼金效果。`;
 
       return Ra.unlocks.unlockGlyphAlchemy.canBeApplied
         ? vEffect + vEffectAdditional
@@ -64,50 +63,45 @@ GameDatabase.celestials.descriptions = [
     }
   },
   {
-    name: "Ra",
+    name: "太阳神",
     effects() {
-      return `You only have ${formatInt(4)} Dimension Boosts and can not gain any more.
-      The Tickspeed purchase multiplier is fixed at ${formatX(1.1245, 0, 3)}.`;
+      return `你只有 ${formatInt(4)} 次维度提升，且无法获得更多。
+      购买计数频率的倍率固定为 ${formatX(1.1245, 0, 3)}。`;
     },
   },
   {
-    name: "Lai'tela",
+    name: "莱特拉",
     effects() {
       let disabledDims;
       const highestActive = 8 - Laitela.difficultyTier;
+      const tierNames = ["", "第二", "第三", "第四", "第五", "第六", "第七", "第八"];
       switch (highestActive) {
         case 0:
-          disabledDims = "all Dimensions";
-          break;
-        case 1:
-          disabledDims = "2nd and higher Dimensions";
-          break;
-        case 2:
-          disabledDims = "3rd and higher Dimensions";
+          disabledDims = "所有维度";
           break;
         case 7:
-          disabledDims = "8th Dimensions";
+          disabledDims = "第八维度";
           break;
         default:
-          disabledDims = `${highestActive + 1}th and higher Dimensions`;
+          disabledDims = `${tierNames[highestActive]}及更高维度`;
           break;
       }
       const disabledText = highestActive === 8
         ? ""
-        : `Production from ${disabledDims} is disabled.`;
+        : `${disabledDims}的产能被禁用。`;
 
-      return `Infinity Point and Eternity Point gain are Dilated.
-      Game speed is reduced to ${formatInt(1)} and gradually comes back over ${formatInt(10)} minutes.
-      Black Hole storing, discharging, pulsing, and inversion are all disabled.
+      return `无限点数和永恒点数的获取处于膨胀状态。
+      游戏速度降至 ${formatInt(1)}，并在 ${formatInt(10)} 分钟内逐渐恢复。
+      黑洞的储存、释放、脉冲与反转均被禁用。
       ${disabledText}`;
     },
     description() {
-      return `Antimatter generates entropy inside of this Reality.\
-      At ${formatPercents(1)} entropy, the Reality becomes destabilized\
-      and you gain a reward based on how quickly you reached ${formatPercents(1)}.
-      Destabilizing the Reality in less than ${formatInt(30)} seconds makes it become significantly more difficult,\
-      in exchange for giving a much stronger reward.\
-      Doing this ${formatInt(8)} times will also give a ${formatX(8)} to Dark Energy gain.`;
+      return `反物质会在此现实中产生熵。\
+      当熵达到 ${formatPercents(1)} 时，现实将发生瓦解，\
+      你将根据达到 ${formatPercents(1)} 的速度获得奖励。
+      在不到 ${formatInt(30)} 秒内瓦解现实会使其难度大幅提升，\
+      作为回报你将获得更强大的奖励。\
+      完成 ${formatInt(8)} 次还将使暗能量获取 ${formatX(8)}。`;
     }
   },
 

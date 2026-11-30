@@ -72,10 +72,10 @@ export class ScriptTemplate {
       this.storedTreeStr = `studies${nowaitStr} purchase ${params.treeStudies}`;
       this.storedTreeObj = new TimeStudyTree(params.treeStudies);
     }
-    if (this.storedTreeObj.invalidStudies.length > 0) this.warnings.push("Tree contains invalid Study IDs");
+    if (this.storedTreeObj.invalidStudies.length > 0) this.warnings.push("时间研究树包含无效的研究编号");
     if (this.storedTreeObj.purchasedStudies.length < this.storedTreeObj.selectedStudies.length) {
-      this.warnings.push("Tree structure results in some unbought studies when imported with an empty tree");
-      if (!params.treeNowait) this.warnings.push(`Automator may possibly get stuck with "Keep buying Studies" setting`);
+      this.warnings.push("在空研究树状态下导入时，此研究树结构会导致部分研究无法购买");
+      if (!params.treeNowait) this.warnings.push(`在“持续购买时间研究”设置下，自动机可能会卡住`);
     }
   }
 
@@ -109,8 +109,8 @@ export class ScriptTemplate {
    * @param {Object} params.autoEterValue   Multiplier threshold or time for eternity autobuyer
    */
   templateClimbEP(params) {
-    this.lines.push("// Template: Climb EP");
-    this.lines.push(`notify "Running Template Climb EP (to ${format(params.finalEP)})"`);
+    this.lines.push("// 模板：提升永恒点数");
+    this.lines.push(`notify "正在运行模板：提升永恒点数（目标 ${format(params.finalEP)}）"`);
     this.storeTreeData(params);
     this.lines.push(`auto infinity ${this.parseAutobuyerProp(params.autoInfMode, params.autoInfValue)}`);
     this.lines.push(`auto eternity ${this.parseAutobuyerProp(params.autoEterMode, params.autoEterValue)}`);
@@ -130,8 +130,8 @@ export class ScriptTemplate {
    * @param {Decimal} params.eternities           Eternity count at which to stop grinding and move on
    */
   templateGrindEternities(params) {
-    this.lines.push("// Template: Grind Eternities");
-    this.lines.push(`notify "Running Template Grind Eternities (to ${format(params.eternities)})"`);
+    this.lines.push("// 模板：刷取永恒次数");
+    this.lines.push(`notify "正在运行模板：刷取永恒次数（目标 ${format(params.eternities)}）"`);
     this.storeTreeData(params);
     this.lines.push(this.storedTreeStr);
     this.lines.push("auto eternity 0 ep");
@@ -157,18 +157,17 @@ export class ScriptTemplate {
    *  slower due to some resources needing to be rebuilt every eternity
    */
   templateGrindInfinities(params) {
-    this.lines.push("// Template: Grind Infinities");
-    this.lines.push(`notify "Running Template Grind Infinities (to ${format(params.infinities)})"`);
+    this.lines.push("// 模板：刷取无限次数");
+    this.lines.push(`notify "正在运行模板：刷取无限次数（目标 ${format(params.infinities)}）"`);
     this.storeTreeData(params);
     this.lines.push(this.storedTreeStr);
     this.lines.push("auto eternity off");
     this.lines.push(`auto infinity 5s`);
     if (params.isBanked) {
       const has191 = this.storedTreeObj.purchasedStudies.includes(TimeStudy(191));
-      if (!has191) this.warnings.push(`TS191 is not reachable from an empty tree; banking anything in this template
-        will require Achievement "${Achievement(131).name}"`);
+      if (!has191) this.warnings.push(`从空研究树无法到达时间研究 191；使用此模板储备无限次数需要成就“${Achievement(131).name}”`);
       const bankRate = has191 ? 0.1 : 0.05;
-      this.lines.push("// Note: This template attempts to get all the Banked Infinities within a single Eternity");
+      this.lines.push("// 注意：此模板会尝试在单次永恒内获取全部储备无限次数");
       this.lines.push(`wait infinities > ${this.format(params.infinities.dividedBy(bankRate), 2)}`);
       this.lines.push("eternity");
     } else {
@@ -188,8 +187,8 @@ export class ScriptTemplate {
    * @param {Object} params.autoInfValue    Multiplier threshold or time for infinity autobuyer
    */
   templateDoEC(params) {
-    this.lines.push("// Template: Complete Eternity Challenge");
-    this.lines.push(`notify "Running Template Complete Eternity Challenge (EC${params.ec})"`);
+    this.lines.push("// 模板：完成永恒挑战");
+    this.lines.push(`notify "正在运行模板：完成永恒挑战（EC${params.ec}）"`);
     // Force an eternity in order to buy the study tree first
     this.lines.push("eternity respec");
 
@@ -201,18 +200,18 @@ export class ScriptTemplate {
       this.lines.push(`unlock ec ${params.ec}`);
       // Attempt to buy it, supplying an error if we can't actually reach it
       if (!tree.hasRequirements(TimeStudy.eternityChallenge(params.ec), true)) {
-        this.warnings.push("Specified Study Tree cannot reach specified EC");
+        this.warnings.push("指定的时间研究树无法到达目标永恒挑战");
       }
-    } else if (tree.ec !== params.ec) this.warnings.push("Specified Study Tree already has a different EC unlocked");
+    } else if (tree.ec !== params.ec) this.warnings.push("指定的时间研究树已解锁其他永恒挑战");
 
     // Apply autobuyer settings; we specifically want to turn auto-eternity off so that we can manually trigger the
     // prestige - otherwise, the autobuyer may end up preempting multiple completions
     this.lines.push(`auto infinity ${this.parseAutobuyerProp(params.autoInfMode, params.autoInfValue)}`);
     this.lines.push(`auto eternity off`);
-    if (!TimeStudy.eternityChallenge(params.ec)) this.warnings.push(`Specified template EC does not exist`);
+    if (!TimeStudy.eternityChallenge(params.ec)) this.warnings.push("模板中指定的永恒挑战不存在");
     this.lines.push(`start ec ${params.ec}`);
 
-    if (params.completions > 5) this.warnings.push(`ECs cannot be completed more than ${formatInt(5)} times`);
+    if (params.completions > 5) this.warnings.push(`永恒挑战最多只能完成 ${formatInt(5)} 次`);
     this.lines.push(`wait pending completions >= ${params.completions}`);
     this.lines.push("eternity");
   }
@@ -227,11 +226,11 @@ export class ScriptTemplate {
    * @param {Object} params.autoEterValue   Multiplier threshold or time for eternity autobuyer
    */
   templateUnlockDilation(params) {
-    this.lines.push("// Template: Unlock Dilation");
-    this.lines.push(`notify "Running Template Unlock Dilation"`);
+    this.lines.push("// 模板：解锁时间膨胀");
+    this.lines.push(`notify "正在运行模板：解锁时间膨胀"`);
     this.storeTreeData(params);
     if (![231, 232, 233, 234].some(s => this.storedTreeObj.purchasedStudies.includes(TimeStudy(s)))) {
-      this.warnings.push("Specified Study Tree cannot reach Dilation");
+      this.warnings.push("指定的时间研究树无法到达时间膨胀");
     }
     this.lines.push(`auto infinity off`);
     this.lines.push(`auto eternity ${this.parseAutobuyerProp(params.autoEterMode, params.autoEterValue)}`);

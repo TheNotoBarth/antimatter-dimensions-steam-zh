@@ -85,8 +85,8 @@ export function checkPerkValidity() {
   dev.respecPerks();
   if (Currency.perkPoints.gte(Perks.all.length)) {
     dev.buyAllPerks();
-    Modal.message.show("Some of your Perks were invalid, but you auto-bought all valid perks.");
+    Modal.message.show("你的部分复兴节点无效，但系统已为你自动重新购买了所有有效的复兴节点。");
   } else {
-    Modal.message.show("Some of your Perks were invalid, so your Perks have been reset and your Perk Points refunded.");
+    Modal.message.show("你的部分复兴节点无效，因此你的复兴树已重置并返还了所有复兴点数。");
   }
 }
