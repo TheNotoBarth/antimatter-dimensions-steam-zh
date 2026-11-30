@@ -1,6 +1,7 @@
-// Replace the following with your app's Firebase project configuration
-// See: https://firebase.google.com/docs/web/learn-more#config-object
-export const firebaseConfig = {
+// Runtime Steam Firebase config can be injected via AppFiles/js/steam-firebase-config.js
+// (extracted automatically from the user's original Steam installation by the patcher),
+// falling back to build-time FIREBASE_CONFIG or null.
+const defaultFirebaseConfig = {
   "apiKey": null,
   "authDomain": null,
   "databaseURL": null,
@@ -9,3 +10,6 @@ export const firebaseConfig = {
   "messagingSenderId": null,
   "appId": null,
 };
+
+export const firebaseConfig =
+  (typeof window !== "undefined" && window.__AD_FIREBASE_CONFIG__) || defaultFirebaseConfig;

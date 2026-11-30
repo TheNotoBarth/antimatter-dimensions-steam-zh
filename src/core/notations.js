@@ -1,9 +1,35 @@
 import * as ADNotations from "@antimatter-dimensions/notations";
 
+const NOTATION_DISPLAY_NAMES = {
+  "Scientific": "科学计数法",
+  "Engineering": "工程计数法",
+  "Letters": "字母",
+  "Standard": "标准",
+  "Emoji": "表情",
+  "Mixed scientific": "混合科学",
+  "Mixed engineering": "混合工程",
+  "Logarithm": "对数",
+  "Brackets": "括号",
+  "Infinity": "无限",
+  "Roman": "罗马数字",
+  "Dots": "点阵",
+  "Zalgo": "乱码",
+  "Hex": "十六进制",
+  "Imperial": "英制单位",
+  "Clock": "时钟",
+  "Prime": "质数",
+  "Bar": "条形",
+  "Shi": "施氏食狮史",
+  "Blind": "盲文",
+  "Blobs": "液滴",
+  "All": "全部",
+};
+
 export const Notation = (function() {
   const N = ADNotations;
   const notation = type => {
     const n = new type();
+    n.displayName = NOTATION_DISPLAY_NAMES[n.name] || n.name;
     n.setAsCurrent = () => {
       player.options.notation = n.name;
       ui.notationName = n.name;

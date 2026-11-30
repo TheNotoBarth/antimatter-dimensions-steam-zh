@@ -1,0 +1,49 @@
+/* Chinese typography and layout adjustments for Antimatter Dimensions Steam Zh-CN */
+
+:root {
+  --ad-zh-font-sans: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Source Han Sans SC", "Hiragino Sans GB", sans-serif;
+  --ad-zh-font-mono: Typewriter, "PT Mono", Consolas, "Microsoft YaHei UI", "PingFang SC", monospace;
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  font-family: Typewriter, var(--ad-zh-font-sans);
+}
+
+/* Preserve iconic game fonts on special secret themes & code editor */
+.CodeMirror,
+.CodeMirror pre,
+.CodeMirror-code {
+  font-family: "PT Mono", Consolas, "Courier New", var(--ad-zh-font-sans);
+}
+
+/* Prevent awkward Chinese wrapping or overflow in tight buttons & cards */
+.o-tab-btn,
+.o-subtab-btn,
+.o-primary-btn,
+.o-shop-button-button,
+.o-infinity-upgrade-btn,
+.o-eternity-upgrade-btn,
+.o-reality-upgrade-btn,
+.o-dilation-upgrade-btn,
+.o-pelle-upgrade-btn,
+.o-time-study {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  line-height: 1.28;
+}
+
+.c-modern-sidebar-resource__name,
+.o-sidebar-currency {
+  white-space: nowrap;
+}
+
+.o-achievement__tooltip,
+.c-tt-buy-button__tooltip,
+.c-glyph-tooltip {
+  line-height: 1.45;
+  text-align: left;
+}

@@ -8,7 +8,7 @@ const STEAM = process.env.VUE_APP_STEAM === "true";
 module.exports = {
   publicPath: "./",
   lintOnSave: false,
-  outputDir: STEAM ? "../AppFiles" : "dist",
+  outputDir: process.env.VUE_APP_OUTPUT_DIR || (STEAM ? "dist-steam" : "dist"),
   configureWebpack: {
     devtool: DEV ? "eval-source-map" : "source-map",
   }

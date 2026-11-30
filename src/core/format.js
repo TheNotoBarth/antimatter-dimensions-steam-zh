@@ -145,8 +145,13 @@ const pluralDatabase = new Map([
  * @return {string} - if the {amount} is anything other than one, return the {plural} provided or the
  *                    plural form of the input {word}. If the {amount} is singular, return {word}
  */
+const CJK_REGEXP = /[\u4e00-\u9fff]/u;
+
 window.pluralize = function pluralize(word, amount, plural) {
   if (word === undefined || amount === undefined) throw "Arguments must be defined";
+
+  // Chinese nouns do not inflect for plural
+  if (CJK_REGEXP.test(word)) return word;
 
   if (isSingular(amount)) return word;
   const existingPlural = plural ?? pluralDatabase.get(word);
@@ -210,8 +215,8 @@ window.quantifyInt = function quantifyInt(name, value) {
 window.makeEnumeration = function makeEnumeration(items) {
   if (items.length === 0) return "";
   if (items.length === 1) return items[0];
-  if (items.length === 2) return `${items[0]} and ${items[1]}`;
-  const commaSeparated = items.slice(0, items.length - 1).join(", ");
+  if (items.length === 2) return `${items[0]}和${items[1]}`;
+  const commaSeparated = items.slice(0, items.length - 1).join("、");
   const last = items[items.length - 1];
-  return `${commaSeparated}, and ${last}`;
+  return `${commaSeparated}和${last}`;
 };

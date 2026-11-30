@@ -1,4 +1,6 @@
 dist
+dist-steam
+release
 .tmp
 
 .vscode

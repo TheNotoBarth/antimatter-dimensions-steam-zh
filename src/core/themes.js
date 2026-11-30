@@ -1,5 +1,16 @@
 import { sha512_256 } from "js-sha512";
 
+const THEME_DISPLAY_NAMES = {
+  "Normal": "默认",
+  "Metro": "现代",
+  "Dark": "暗色",
+  "Dark Metro": "暗色现代",
+  "Inverted": "反色",
+  "Inverted Metro": "反色现代",
+  "AMOLED": "纯黑",
+  "AMOLED Metro": "纯黑现代",
+};
+
 export const Theme = function Theme(name, config) {
   this.name = name;
 
@@ -26,7 +37,7 @@ export const Theme = function Theme(name, config) {
   };
 
   this.displayName = function() {
-    if (!this.isSecret || !this.isAvailable()) return name;
+    if (!this.isSecret || !this.isAvailable()) return THEME_DISPLAY_NAMES[name] || name;
     // Secret themes are stored as "S9Whatever", so we need to strip the SN part
     return player.secretUnlocks.themes.find(theme => theme.match(/^S[0-9]*/u)[0] === name).replace(/^S[0-9]*/u, "");
   };
@@ -114,10 +125,10 @@ Theme.tryUnlock = function(name) {
   Theme.set(prefix);
   SecretAchievement(25).unlock();
   if (!isAlreadyUnlocked) {
-    GameUI.notify.success(`You have unlocked the ${name.capitalize()} theme!`, 5000);
+    GameUI.notify.success(`你已解锁 ${name.capitalize()} 主题！`, 5000);
     if (Theme.current().isAnimated) {
-      setTimeout(Modal.message.show(`This secret theme has animations. If they are giving you performance issues,
-        you can turn them off in the Options/Visual tab to reduce lag.`), 100);
+      setTimeout(() => Modal.message.show(`该隐藏主题包含动态背景动画。如果出现卡顿或性能问题，
+        你可以在“设置 → 显示”中关闭背景动画以降低负载。`), 100);
     }
   }
   return true;

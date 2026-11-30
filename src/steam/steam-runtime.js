@@ -59,10 +59,10 @@ export const SteamRuntime = {
 
   get screenName() {
     if (!this.isActive) {
-      return "Non-Steam user";
+      return "非 Steam 用户";
     }
 
-    return Greenworks.getSteamId()?.screenName ?? "Steam user";
+    return Greenworks.getSteamId()?.screenName ?? "Steam 用户";
   },
 
   activateAchievement(id) {
@@ -96,7 +96,7 @@ export const SteamRuntime = {
 
   async purchaseShopItem(key, cost, cosmeticId) {
     if (!this.isActive) {
-      GameUI.notify.error("Shop purchases are not available.");
+      GameUI.notify.error("商店购买当前不可用。");
       return false;
     }
 
@@ -123,9 +123,9 @@ async function loginPlayFab(steamId) {
     const screenName = steamId.screenName;
     const ticket = await Greenworks.getAuthSessionTicket();
     await loginPlayFabWithSteam(ticket.ticket.toString("hex"), screenName);
-    GameUI.notify.info("Logged in to PlayFab Cloud");
+    GameUI.notify.info("已登录 PlayFab 云服务");
   } catch (error) {
-    GameUI.notify.error("Couldn't log in to PlayFab Cloud.");
+    GameUI.notify.error("无法登录 PlayFab 云服务。");
     throw error;
   }
 }

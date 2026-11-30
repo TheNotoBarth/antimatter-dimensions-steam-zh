@@ -65,7 +65,7 @@ async function validatePurchase(orderId) {
   const stdsBought = Number(purchaseName.replace("STD", ""));
   pendingValidations = pendingValidations.filter(item => item !== orderId);
   await PlayFab.AddUserVirtualCurrency(stdsBought, "ST");
-  GameUI.notify.info(`${stdsBought} STDs Obtained!`);
+  GameUI.notify.info(`已获得 ${stdsBought} STD 币！`);
   syncIAP();
 }
 
