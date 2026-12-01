@@ -137,7 +137,7 @@ export default {
       V.checkForUnlocks();
     },
     reductionTooltip(hex) {
-      return `花费 ${quantify("点复兴点数", hex.reductionCost, 2, 0)}以降低 ${format(hex.config.perReductionStep)} 的需求`;
+      return `花费 ${quantify("复兴点数", hex.reductionCost, 2, 0)}以降低目标 ${format(hex.config.perReductionStep)}`;
     },
     hexColor(hex) {
       const completions = hex.completions;
@@ -190,8 +190,8 @@ export default {
           @click="toggleFlipped"
         >
           <span v-if="wantsFlipped">隐藏</span>
-          <span v-else>隐藏困难的薇挑战</span>
-          显示困难的薇挑战
+          <span v-else>显示</span>
+          困难薇挑战
         </PrimaryButton>
         <PrimaryButton
           class="o-primary-btn--subtab-option l-cursed-glyph-creation"
@@ -200,15 +200,15 @@ export default {
           获得一个诅咒符文
         </PrimaryButton>
         <br>
-        诅咒符文可在这或鹿颈长标签页获得。
+        可在这里或鹿颈长标签页制造诅咒符文。
         <br>
         诅咒符文在所有基于符文数的需求中视为 {{ formatInt(-3) }} 个符文。
         <br>
-        <span v-if="!isDoomed">现在黑洞达到永久生效后，可以用来减缓时间。</span>
+        <span v-if="!isDoomed">两个黑洞都永久激活后，就能用黑洞减缓时间。</span>
         <br><br>
         每项困难薇成就按两项薇成就计算，奖励 {{ formatInt(2) }} 个空间定理，普通薇成就奖励 {{ formatInt(1) }} 个。
         <br>
-        对应困难的薇成就，降低目标所需的价格会明显增加。
+        降低困难薇成就目标的费用要高得多。
       </div>
       <div
         v-if="showReduction"
@@ -245,7 +245,7 @@ export default {
             </p>
             <div v-if="showRecord(hex)">
               <p class="o-v-unlock-record">
-                最佳: {{ hex.config.formatRecord(runRecords[hex.id]) }}
+                最佳： {{ hex.config.formatRecord(runRecords[hex.id]) }}
               </p>
               <p>
                 <GlyphSetPreview
@@ -278,7 +278,7 @@ export default {
             >
               <span v-if="isRunning">你正处于 </span>
               <span v-else>开始 </span>
-              开始薇的现实
+              薇的现实
             </b>
             <br>
             <div :style="{ 'font-size': hasAlchemy ? '1.2rem' : '' }">
@@ -294,14 +294,14 @@ export default {
         </li>
       </div>
       <div class="c-v-info-text">
-        在薇的现实中完成的薇成就会永久保留。
+        薇成就只能在薇的现实中完成，一旦达成就会永久保留。
       </div>
       <div class="c-v-info-text">
         你已经完成了 {{ formatInt(totalUnlocks) }} 个薇成就。
         <span v-if="!isDoomed">
           每完成一个薇成就，可以获得 {{ formatInt(1) }} 个空间定理，它可以用于购买通常情况下无法购买的时间研究。
           <br>
-          空间定理同样也可以作为货币在自动机中使用。
+          自动机脚本也可以读取空间定理作为资源。
         </span>
       </div>
       <br>

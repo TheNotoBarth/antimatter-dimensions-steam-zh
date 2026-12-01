@@ -60,10 +60,10 @@ export default {
       return this.pet.unlocks;
     },
     chunkTooltip() {
-      return `基于 ${this.pet.chunkGain}`;
+      return `碎片产量取决于${this.pet.chunkGain}`;
     },
     memoryGainTooltip() {
-      return `基于 ${this.pet.memoryGain}`;
+      return `记忆产量取决于${this.pet.memoryGain}`;
     },
   },
   methods: {
@@ -168,10 +168,10 @@ export default {
                 class="c-ra-pet-upgrade__tooltip"
               >
                 <div class="c-ra-pet-upgrade__tooltip__name">
-                  {{ name }} 的记忆
+                  {{ name }}的回忆
                 </div>
                 <div class="c-ra-pet-upgrade__tooltip__description">
-                  你可以多获得 {{ formatPercents(0.3) }} 的记忆。
+                  记忆产量增加 {{ formatPercents(0.3) }}。
                 </div>
                 <div class="c-ra-pet-upgrade__tooltip__footer">
                   价格：{{ quantify("份记忆", memoryUpgradeCost, 2, 2) }}
@@ -187,7 +187,7 @@ export default {
                 class="c-ra-pet-upgrade__tooltip"
               >
                 <div class="c-ra-pet-upgrade__tooltip__name">
-                  {{ name }} 的记忆
+                  {{ name }}的回忆
                 </div>
                 <div class="c-ra-pet-upgrade__tooltip__description">
                   已达到上限：{{ formatX(currentMemoryMult, 2, 2) }}
@@ -212,7 +212,7 @@ export default {
                 class="c-ra-pet-upgrade__tooltip"
               >
                 <div class="c-ra-pet-upgrade__tooltip__name">
-                  {{ name }} 的记忆碎片
+                  {{ name }}的记忆碎片
                 </div>
                 <div class="c-ra-pet-upgrade__tooltip__description">
                   记忆碎片获取量增加 {{ formatPercents(0.5) }}
@@ -231,7 +231,7 @@ export default {
                 class="c-ra-pet-upgrade__tooltip"
               >
                 <div class="c-ra-pet-upgrade__tooltip__name">
-                  {{ name }} 的记忆碎片
+                  {{ name }}的记忆碎片
                 </div>
                 <div class="c-ra-pet-upgrade__tooltip__description">
                   已达到上限：{{ formatX(currentChunkMult, 2, 2) }}
@@ -263,7 +263,7 @@ export default {
         </div>
       </div>
       <div v-if="memoryMultiplier > 1 && !isRaCapped">
-        所有记忆产出提升 {{ format(memoryMultiplier, 2, 3) }} 倍
+        所有记忆产量乘以 {{ format(memoryMultiplier, 2, 3) }}
         <span :ach-tooltip="memoryGainTooltip">
           <i class="fas fa-question-circle" />
         </span>

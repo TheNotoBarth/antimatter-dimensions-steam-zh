@@ -165,7 +165,7 @@ export default {
           {{ runDescription }}
           <br><br>
           <div>
-            该现实可以重复完成，基于在现实中拥有的反物质获得更强大的奖励。
+            你可以反复完成这个现实。在其中获得的反物质越多，奖励就越强。
             <br><br>
             <span v-if="showRunReward">
               你在特蕾莎现实中的最高反物质纪录为 {{ format(bestAM, 2) }}，达成时使用了 {{ lastMachinesString }}。
@@ -194,7 +194,7 @@ export default {
           class="c-teresa-unlock"
         >
           <span :class="{ 'o-pelle-disabled': isDoomed }">
-            每秒钟，你获得本次现实永恒点数峰值的 {{ formatPercents(0.01) }}。
+            每秒获得的永恒点数，等于本次现实中最高每分钟永恒点数收益的 {{ formatPercents(0.01) }}。
           </span>
         </div>
       </div>
@@ -219,7 +219,7 @@ export default {
             :style="{ height: percentage}"
           >
             <div class="c-rm-store-label">
-              {{ formatX(rmMult, 2, 2) }} RM 获取量
+              {{ formatX(rmMult, 2, 2) }} 现实机器收益
               <br>
               {{ format(pouredAmount, 2, 2) }}/{{ format(pouredAmountCap, 2, 2) }}
             </div>

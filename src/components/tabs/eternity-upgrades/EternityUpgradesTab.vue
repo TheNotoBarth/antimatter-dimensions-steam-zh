@@ -47,9 +47,9 @@ export default {
     </div>
     <EPMultiplierButton />
     <div>
-      在永恒点数达到 {{ formatX(5) }} 倍率的价格阈值 {{ format(costIncreases[0]) }}、{{ formatPostBreak(costIncreases[1], 2) }} 和 {{ formatPostBreak(costIncreases[2]) }} 时，该升级价格的增长幅度会提高。
+      当 {{ formatX(5) }} 永恒点数升级的价格达到 {{ format(costIncreases[0]) }}、{{ formatPostBreak(costIncreases[1], 2) }} 或 {{ formatPostBreak(costIncreases[2]) }} 永恒点数时，后续购买的涨幅会提高。
       <br>
-      永恒点数超过 {{ formatPostBreak(costIncreases[3]) }} 后，价格呈超指数增长。
+      价格超过 {{ formatPostBreak(costIncreases[3]) }} 永恒点数后，将呈超指数增长。
     </div>
   </div>
 </template>

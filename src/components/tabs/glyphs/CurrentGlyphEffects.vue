@@ -41,7 +41,7 @@ export default {
         `<span style="color: ${GlyphAppearanceHandler.getBorderColor("effarig")};">鹿颈长</span>`);
       if (this.hasReality) uniqueGlyphs.push(
         `<span style="animation: a-reality-glyph-description-cycle 10s infinite;">现实</span>`);
-      return `装备限制：${uniqueGlyphs.join("、")}符文各限一枚。`;
+      return `装备限制：${uniqueGlyphs.map(name => `${name}符文`).join("、")}各限装备一枚。`;
     },
     noEffects() {
       return !this.effects.length;
@@ -103,11 +103,11 @@ export default {
       v-if="isSoftcapActive"
       class="l-current-glyph-effects__capped-header"
     >
-      <span class="c-current-glyph-effects__effect--capped">斜体</span> 表示的加成，表示该项加成已达到软上限
+      <span class="c-current-glyph-effects__effect--capped">斜体</span> 显示的效果因软上限而略有减弱。
     </div>
     <br>
     <div v-if="noEffects">
-      无（装备符文才能应用符文的加成效果）
+      无（装备符文后才会生效）
     </div>
     <CurrentGlyphEffect
       v-for="effect in effects"

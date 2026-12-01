@@ -109,12 +109,12 @@ export default {
     <div class="c-ra-memory-header">
       <CelestialQuoteHistory celestial="ra" />
       <div v-if="!isRaCapped">
-        每个记忆碎片的基础产量为每秒一份记忆<span v-if="memoriesPerChunk > 1">，其已被提升至每秒 {{ quantify("份记忆", memoriesPerChunk, 2, 3) }}</span>.
+        每个记忆碎片的基础产量为每秒一份记忆<span v-if="memoriesPerChunk > 1">，目前已提升到每秒 {{ quantify("份记忆", memoriesPerChunk, 2, 3) }}</span>。
         <br>
         储存现实时间会暂停记忆碎片的生成，记忆仍照常产生。
         <span v-if="memoriesPerChunk > 1">
           <br>
-          该项提升基于{{ memoryBoosts }}。
+          增益来源：{{ memoryBoosts }}。
         </span>
       </div>
       <div v-else>
@@ -138,7 +138,7 @@ export default {
         <h2 :class="{ 'o-pelle-disabled': isDoomed }">
           <span v-if="isRunning">你正处于 </span>
           <span v-else>开始 </span>
-          拉的现实
+          太阳神的现实
         </h2>
         <div
           :class="runButtonClassObject"
@@ -165,7 +165,7 @@ export default {
           追忆
         </h1>
         <span :style="petStyle">
-          被选中追忆的天神获得的记忆碎片 {{ formatX(remembranceMult) }}，其余天神获得的记忆碎片 {{ formatX(remembranceNerf, 1, 1) }}。
+          追忆对象的记忆碎片获取量乘以 {{ formatX(remembranceMult) }}，其余天神乘以 {{ formatX(remembranceNerf, 1, 1) }}。
         </span>
         <div
           v-if="hasRemembrance"
@@ -181,7 +181,7 @@ export default {
           v-else
           class="c-ra-remembrance-unlock-inner"
         >
-          总共获得 {{ formatInt(remembranceReq) }} 个天神记忆等级以解锁（你还需要 {{ formatInt(remembranceReq - totalLevels) }} 个）
+          天神记忆总等级达到 {{ formatInt(remembranceReq) }} 级时解锁（还差 {{ formatInt(remembranceReq - totalLevels) }} 级）。
         </div>
       </div>
     </div>

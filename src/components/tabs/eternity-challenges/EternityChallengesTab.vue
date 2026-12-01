@@ -34,12 +34,12 @@ export default {
     },
     nextECText() {
       return this.untilNextEC.totalMilliseconds === 0 && !this.autoEC
-        ? "重新启用自动完成永恒挑战时"
+        ? "恢复自动完成后立即结算"
         : `现实时间经过 ${this.untilNextEC} 后`;
     },
     allECText() {
       return this.untilAllEC.totalMilliseconds === 0 && !this.autoEC
-        ? "重新启用自动完成永恒挑战时"
+        ? "恢复自动完成后立即结算"
         : `现实时间经过 ${this.untilAllEC} 后`;
     }
   },
@@ -77,7 +77,7 @@ export default {
   <div class="l-challenges-tab">
     <ChallengeTabHeader />
     <div v-if="isAutoECVisible">
-      启用自动完成永恒挑战后，将按序号顺序自动完成永恒挑战。完成下一个永恒挑战之前，需要完成所有序号在该永恒挑战之前的永恒挑战。
+      永恒挑战按编号自动完成。前面的挑战全部完成后，才会继续完成下一项。
     </div>
     <div
       v-if="isAutoECVisible && remainingECTiers > 0"
@@ -100,18 +100,18 @@ export default {
       </div>
     </div>
     <div>
-      再次完成永恒挑战可获得更高奖励，最多可重复 {{ formatInt(5) }} 次。<br>
+      再次完成永恒挑战可获得更高奖励，每项最多完成 {{ formatInt(5) }} 次。<br>
       奖励效果永久生效，也无需购买对应的永恒挑战时间研究。
     </div>
     <div v-if="!hasECR">
-      当你重置已解锁的永恒挑战时，无需重新达成次要解锁条件<br>
-      即可再次解锁（直至完成该挑战）；仅需消耗时间之理数。
+      重置研究树后，已解锁的永恒挑战只需消耗时间之理即可再次解锁。<br>
+      完成该挑战后，再次解锁才会重新检查额外条件。
     </div>
     <div v-if="unlockedCount !== 12">
-      你已解锁 {{ formatInt(unlockedCount) }} / {{ formatInt(12) }} 个永恒挑战。
+      你已见过 {{ formatInt(unlockedCount) }} / {{ formatInt(12) }} 项永恒挑战。
     </div>
     <div v-else>
-      你已解锁全部 {{ formatInt(12) }} 个永恒挑战。
+      你已见过全部 {{ formatInt(12) }} 项永恒挑战。
     </div>
     <ChallengeGrid
       v-slot="{ challenge }"

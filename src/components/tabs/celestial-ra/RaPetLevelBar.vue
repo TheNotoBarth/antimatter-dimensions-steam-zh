@@ -82,7 +82,7 @@ export default {
       const effarigAlchemyResource = AlchemyResources.all.filter(res => res.unlockedAt === this.level + 1)[0];
       switch (this.pet.name) {
         case "Teresa":
-          return "可充能的无限升级加 1";
+          return "可额外为一项无限升级充能";
         case "Effarig":
           return `解锁符文炼金的 ${effarigAlchemyResource.name} 资源，${effarigAlchemyResource.description}`;
         case "Enslaved":
@@ -129,7 +129,7 @@ export default {
       <span class="fas fa-arrow-up" />
       <div class="c-ra-pet-upgrade__tooltip">
         <div class="c-ra-pet-upgrade__tooltip__name">
-          等级 {{ pet.name }} 到 {{ formatInt(level + 1) }}
+          将{{ pet.name }}升至 {{ formatInt(level + 1) }} 级
         </div>
         <div class="c-ra-pet-upgrade__tooltip__description">
           {{ reward }}

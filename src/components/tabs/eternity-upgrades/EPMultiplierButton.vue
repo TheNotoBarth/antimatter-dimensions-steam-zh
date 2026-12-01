@@ -70,7 +70,7 @@ export default {
       @click="purchaseUpgrade"
     >
       <div :class="{ 'o-pelle-disabled': isDoomed }">
-        将所有来源的永恒点数乘以 {{ formatX(5) }}
+        所有来源的永恒点数收益乘以 {{ formatX(5) }}
         <br>
         当前：{{ formatX(multiplier, 2, 0) }}
       </div>
@@ -81,12 +81,12 @@ export default {
       class="l--spoon-btn-group__little-spoon o-primary-btn--small-spoon"
       @click="upgrade.buyMax(false)"
     >
-      最大化永恒点数倍率
+      买满永恒点数倍率升级
     </PrimaryButton>
     <PrimaryToggleButton
       v-if="isAutoUnlocked"
       v-model="isAutobuyerActive"
-      label="自动购买永恒点数倍增："
+      label="自动购买永恒点数倍率升级："
       class="l--spoon-btn-group__little-spoon o-primary-btn--small-spoon"
     />
   </div>

@@ -34,7 +34,7 @@ export default {
 
 <template>
   <div class="l-eternity-milestone-grid">
-    <div>你拥有 {{ quantify("永恒", eternityCount, 3) }}。</div>
+    <div>你拥有 {{ quantify("次永恒", eternityCount, 3) }}。</div>
     <div>
       离线生产的里程碑只在特定的条件下才会有效，将鼠标停留在里程碑上即可查看。
     </div>

@@ -50,10 +50,10 @@ export default {
     @click="toggleRemembrance"
   >
     <span v-if="hasRemembrance">
-      正在追忆 {{ name }}
+      追忆对象：{{ name }}
     </span>
     <span v-else>
-      追忆 {{ name }}
+      追忆{{ name }}
     </span>
   </button>
 </template>

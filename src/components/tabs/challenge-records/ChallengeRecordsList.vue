@@ -45,10 +45,10 @@ export default {
     </div>
     <br>
     <div v-if="completedAllChallenges">
-      {{ name }}时间纪录的总和是 {{ timeDisplayShort(timeSum) }}
+      {{ name }}纪录用时合计：{{ timeDisplayShort(timeSum) }}
     </div>
     <div v-else>
-      所有{{ name }}尚未完成
+      尚未完成全部{{ name }}。
     </div>
   </div>
 </template>

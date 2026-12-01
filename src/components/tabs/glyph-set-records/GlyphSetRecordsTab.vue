@@ -16,10 +16,10 @@ export default {
       const bestReality = player.records.bestReality;
       const laitelaDim = 8 - Laitela.difficultyTier;
       this.recordGlyphInfo = [
-        [true, Glyphs.copyForRecords(bestReality.RMSet), "在一次现实中获得现实机器的最大数量",
+        [true, Glyphs.copyForRecords(bestReality.RMSet), "单次现实的最高现实机器收益",
           `${format(bestReality.RM, 2, 2)} 现实机器`],
-        [true, Glyphs.copyForRecords(bestReality.RMminSet), "在一次现实中获得现实机器的最大速度",
-          `${format(bestReality.RMmin, 2, 2)} 现实机器/分`],
+        [true, Glyphs.copyForRecords(bestReality.RMminSet), "最高每分钟现实机器收益",
+          `${format(bestReality.RMmin, 2, 2)} 现实机器/分钟`],
         [true, Glyphs.copyForRecords(bestReality.glyphLevelSet), "最高符文等级",
           `${formatInt(bestReality.glyphLevel)} 级`],
         [true, Glyphs.copyForRecords(bestReality.bestEPSet), "最高永恒点数",
@@ -30,7 +30,7 @@ export default {
           `${Teresa.possessiveName}现实中的最高反物质`,
           `${format(player.celestials.teresa.bestRunAM, 2, 2)} 反物质`],
         [Currency.imaginaryMachines.gt(0), Glyphs.copyForRecords(bestReality.iMCapSet),
-          "虚幻机器数量上限的最大值",
+          "最高虚幻机器上限",
           `${format(MachineHandler.currentIMCap, 2, 2)} 虚幻机器`],
         [Laitela.isUnlocked, Glyphs.copyForRecords(bestReality.laitelaSet),
           `${Laitela.displayName}的现实最快瓦解记录`,
