@@ -50,7 +50,7 @@ export default {
   <AutobuyerBox
     :autobuyer="autobuyer"
     :is-modal="isModal"
-    name="Automatic Antimatter Galaxies"
+    name="自动反物质星系"
     :show-interval="!isBuyMaxUnlocked"
   >
     <template
@@ -81,7 +81,7 @@ export default {
           type="checkbox"
           class="o-clickable"
         >
-        Limit Antimatter Galaxies to:
+        反物质星系上限：
       </label>
       <AutobuyerInput
         :autobuyer="autobuyer"

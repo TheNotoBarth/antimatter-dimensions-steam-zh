@@ -81,7 +81,7 @@ export default {
       @click="toggleGroup"
     />
     <div class="l-autobuyer-box__title">
-      {{ name }}<br>Autobuyers
+      {{ name }}<br>自动购买器
       <!-- If we're showing as a group, then all attributes are the same and we can arbitrarily take the first one -->
       <AutobuyerIntervalLabel
         v-if="displayLabelAsGroup"
@@ -111,9 +111,9 @@ export default {
     v-else-if="isADBox && continuumActive"
     class="c-autobuyer-box-row"
   >
-    Continuum replaces your Antimatter Dimension and Tickspeed Autobuyers, as your production multipliers
+    连续统接管反物质维度和计数频率的购买，
     <br>
-    now automatically and continuously scale based on how many purchases you would have had otherwise.
+    根据原本可购买的数量持续调整生产倍率。
   </span>
 </template>
 
