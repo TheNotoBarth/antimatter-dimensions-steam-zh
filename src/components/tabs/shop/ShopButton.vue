@@ -39,7 +39,7 @@ export default {
       this.iapDisabled = !ShopPurchaseData.isIAPEnabled;
       this.cost = Math.clampMin(this.purchase.cost, 0);
       this.hasChosen = GlyphAppearanceHandler.chosenFromModal !== null;
-      this.chosenSet = GlyphAppearanceHandler.chosenFromModal?.name ?? "Not Selected";
+      this.chosenSet = GlyphAppearanceHandler.chosenFromModal?.name ?? "未选择";
       this.lockedCount = GlyphAppearanceHandler.lockedSets.length;
     },
     openSelectionModal() {
@@ -72,7 +72,7 @@ export default {
         class="o-shop-button-multiplier"
         :class="{ 'o-shop-button-multiplier--disabled': iapDisabled }"
       >
-        Currently {{ purchase.formatEffect(currentMult) }}, next: {{ purchase.formatEffect(nextMult) }}
+        当前 {{ purchase.formatEffect(currentMult) }}，下一级：{{ purchase.formatEffect(nextMult) }}
       </span>
     </div>
     <div>
@@ -81,16 +81,16 @@ export default {
           v-if="allSetsUnlocked"
           class="o-shop-button-multiplier"
         >
-          All Sets unlocked!
+          已解锁所有符文皮肤！
         </div>
         <div v-else>
           <button
             class="o-shop-button-button"
             @click="openSelectionModal"
           >
-            Choose Set
+            选择符文皮肤
           </button>
-          Chosen Set: {{ chosenSet }}
+          已选皮肤：{{ chosenSet }}
         </div>
       </div>
       <div
@@ -98,10 +98,10 @@ export default {
         class="o-shop-button-multiplier"
       >
         <div v-if="allSetsUnlocked">
-          All Sets unlocked!
+          已解锁所有符文皮肤！
         </div>
         <div v-else>
-          Will unlock {{ quantify("set", lockedCount) }}
+          将解锁 {{ quantify("套", lockedCount) }}
         </div>
       </div>
     </div>
@@ -109,7 +109,7 @@ export default {
       :class="purchaseButtonObject()"
       @click="performPurchase"
     >
-      Cost: {{ cost }}
+      价格：{{ cost }}
       <img
         src="images/std_coin.png"
         class="o-shop-button-button__img"
@@ -119,7 +119,7 @@ export default {
       v-if="!purchase.isUnlocked()"
       class="o-shop-button-locked-text"
     >
-      This affects a feature you have not unlocked yet ({{ purchase.lockText }})
+      这将影响尚未解锁的功能（{{ purchase.lockText }}）
     </div>
   </div>
 </template>

@@ -8,12 +8,9 @@ export default {
   },
   computed: {
     upgrades: () => RealityUpgrades.all,
-    costScalingTooltip: () => `Prices start increasing faster above ${format(1e30)} RM and then even faster
-      above ${format(Decimal.NUMBER_MAX_VALUE, 1)} RM`,
-    possibleTooltip: () => `Checkered upgrades are impossible to unlock this Reality. Striped upgrades are
-      still possible.`,
-    lockTooltip: () => `This will only function if you have not already failed the condition or
-      unlocked the upgrade.`,
+    costScalingTooltip: () => `现实机器超过 ${format(1e30)} 台时，价格增长加快。超过 ${format(Decimal.NUMBER_MAX_VALUE, 1)} 台时，价格增长会进一步加快。`,
+    possibleTooltip: () => `棋盘格表示本次现实已无法解锁该升级，条纹表示仍有机会解锁。`,
+    lockTooltip: () => `条件尚未失败且升级尚未解锁时才可使用。`,
   },
   methods: {
     id(row, column) {
@@ -26,30 +23,27 @@ export default {
 <template>
   <div class="l-reality-upgrade-grid">
     <div class="c-reality-upgrade-infotext">
-      Mouseover <i class="fas fa-question-circle" /> icons for additional information.
+      将鼠标悬停在 <i class="fas fa-question-circle" /> 图标以查看更多信息。
       <br>
-      The first row of upgrades can be purchased endlessly for increasing costs
+      首行升级可反复购买，价格逐次提高，
       <span :ach-tooltip="costScalingTooltip">
         <i class="fas fa-question-circle" />
       </span>
-      and the rest are single-purchase.
+      其余只能购买一次。
       <br>
-      Single-purchase upgrades also have requirements which, once completed, permanently unlock the ability
-      to purchase the upgrades at any point.
+      达成一次性升级的解锁条件后，即可随时购买。
       <span :ach-tooltip="possibleTooltip">
         <i class="fas fa-question-circle" />
       </span>
       <br>
-      Locked upgrades show their requirement and effect by default; unlocked ones show
-      their effect, current bonus, and cost. Hold shift to swap this behavior.
+      默认情况下，未解锁的升级会显示解锁条件和效果，已解锁的升级会显示效果、当前加成和价格。按住 Shift 可切换两种显示方式。
       <br>
-      You can shift-click upgrades with <i class="fas fa-lock-open" /> to make the game prevent you
-      from doing anything this Reality which would cause you to fail their unlock condition.
+      按住 Shift 点击带有 <i class="fas fa-lock-open" /> 的升级即可锁定解锁条件，阻止本次现实中会让该条件失败的操作。
       <span :ach-tooltip="lockTooltip">
         <i class="fas fa-question-circle" />
       </span>
       <br>
-      Every completed row of purchased upgrades increases your Glyph level by {{ formatInt(1) }}.
+      每完成一排已购买的升级，你的符文等级都会提高{{ formatInt(1) }}。
     </div>
     <div
       v-for="row in 5"

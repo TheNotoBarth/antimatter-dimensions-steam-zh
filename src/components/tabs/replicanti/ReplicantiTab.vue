@@ -48,8 +48,8 @@ export default {
     replicantiChanceSetup() {
       return new ReplicantiUpgradeButtonSetup(
         ReplicantiUpgrade.chance,
-        value => `Replicate chance: ${formatPercents(value)}`,
-        cost => `+${formatPercents(0.01)} Costs: ${format(cost)} IP`
+        value => `复制概率：${formatPercents(value)}`,
+        cost => `+${formatPercents(0.01)}　价格：${format(cost)} 无限点数`
       );
     },
     replicantiIntervalSetup() {
@@ -65,16 +65,16 @@ export default {
           // Checking isCapped() prevents text overflow when formatted as "__ ➜ __"
           return TimeSpan.fromMilliseconds(intervalNum).toStringShort(false);
         }
-        if (actualInterval.lt(0.01)) return `< ${format(0.01, 2, 2)}ms`;
+        if (actualInterval.lt(0.01)) return `< ${format(0.01, 2, 2)}毫秒`;
         if (actualInterval.gt(1000))
           return `${format(actualInterval.div(1000), 2, 2)}s`;
-        return `${format(actualInterval, 2, 2)}ms`;
+        return `${format(actualInterval, 2, 2)}毫秒`;
       }
       return new ReplicantiUpgradeButtonSetup(
         upgrade,
-        value => `Interval: ${formatInterval(value)}`,
+        value => `复制间隔：${formatInterval(value)}`,
         cost =>
-          `➜ ${formatInterval(upgrade.nextValue)} Costs: ${format(cost)} IP`
+          `➜ ${formatInterval(upgrade.nextValue)}　价格：${format(cost)} 无限点数`
       );
     },
     maxGalaxySetup() {
@@ -82,7 +82,7 @@ export default {
       return new ReplicantiUpgradeButtonSetup(
         upgrade,
         value => {
-          let description = `Max Replicanti Galaxies: `;
+          let description = `复制器星系上限： `;
           const extra = upgrade.extra;
           if (extra > 0) {
             const total = value + extra;
@@ -92,35 +92,29 @@ export default {
           }
           return description;
         },
-        cost => `+${formatInt(1)} Costs: ${format(cost)} IP`
+        cost => `+${formatInt(1)}　价格：${format(cost)} 无限点数`
       );
     },
     boostText() {
       const boostList = [];
-      boostList.push(`a <span class="c-replicanti-description__accent">${formatX(this.mult, 2, 2)}</span>
-        multiplier on all Infinity Dimensions`);
+      boostList.push(`所有无限维度获得 <span class="c-replicanti-description__accent">${formatX(this.mult, 2, 2)}</span> 倍率`);
       if (this.hasTDMult) {
-        boostList.push(`a <span class="c-replicanti-description__accent">${formatX(this.multTD, 2, 2)}</span>
-          multiplier on all Time Dimensions from a Dilation Upgrade`);
+        boostList.push(`受时间膨胀升级影响，所有时间维度获得 <span class="c-replicanti-description__accent">${formatX(this.multTD, 2, 2)}</span> 倍率`);
       }
       if (this.hasDTMult) {
-        const additionalEffect = GlyphAlteration.isAdded("replication") ? "and Replicanti speed " : "";
-        boostList.push(`a <span class="c-replicanti-description__accent">${formatX(this.multDT, 2, 2)}</span>
-          multiplier to Dilated Time ${additionalEffect}from Glyphs`);
+        const additionalEffect = GlyphAlteration.isAdded("replication") ? "和复制速度" : "";
+        boostList.push(`受符文影响，膨胀时间产量${additionalEffect}获得 <span class="c-replicanti-description__accent">${formatX(this.multDT, 2, 2)}</span> 倍率`);
       }
       if (this.hasIPMult) {
-        boostList.push(`a <span class="c-replicanti-description__accent">${formatX(this.multIP)}</span>
-          multiplier to Infinity Points from Glyph Alchemy`);
+        boostList.push(`受符文炼金影响，无限点数获得 <span class="c-replicanti-description__accent">${formatX(this.multIP)}</span> 倍率`);
       }
-      if (boostList.length === 1) return `${boostList[0]}.`;
-      if (boostList.length === 2) return `${boostList[0]}<br> and ${boostList[1]}.`;
-      return `${boostList.slice(0, -1).join(",<br>")},<br> and ${boostList[boostList.length - 1]}.`;
+      return `${boostList.join("。<br>")}。`;
     },
     hasMaxText: () => PlayerProgress.realityUnlocked() && !Pelle.isDoomed,
     toMaxTooltip() {
       if (this.amount.lte(this.replicantiCap)) return null;
       return this.estimateToMax.lt(0.01)
-        ? "Currently Increasing"
+        ? "正在增长"
         : TimeSpan.fromSeconds(this.estimateToMax.toNumber()).toStringShort();
     }
   },
@@ -155,7 +149,7 @@ export default {
       if (this.hasRaisedCap) {
         const mult = this.replicantiCap.div(Decimal.NUMBER_MAX_VALUE);
         this.capMultText = TimeStudy(31).canBeApplied
-          ? `Base: ${formatX(mult.pow(1 / TimeStudy(31).effectValue), 2)}; after TS31: ${formatX(mult, 2)}`
+          ? `基础值：${formatX(mult.pow(1 / TimeStudy(31).effectValue), 2)}。计入时间研究 31 后：${formatX(mult, 2)}`
           : formatX(mult, 2);
       }
       this.distantRG = ReplicantiUpgrade.galaxies.distantRGStart;
@@ -195,33 +189,32 @@ export default {
       class="o-primary-btn--replicanti-unlock"
       onclick="Replicanti.unlock();"
     >
-      Unlock Replicanti
+      解锁复制器
       <br>
-      Cost: {{ format(unlockCost) }} IP
+      价格：{{ format(unlockCost) }} 无限点数
     </PrimaryButton>
     <template v-else>
       <div
         v-if="isDoomed"
         class="modified-cap"
       >
-        Your Replicanti cap has been removed due to the second {{ scrambledText }} milestone.
+        由于第二个 {{ scrambledText }} 里程碑，已移除复制器上限。
       </div>
       <div
         v-else-if="hasRaisedCap"
         class="modified-cap"
       >
-        Completion of Effarig's Infinity is giving you the following rewards:
+        完成鹿颈长的无限将给予你以下奖励：
         <br>
-        Your Replicanti cap without TS192 is now {{ format(replicantiCap, 2) }}
-        ({{ capMultText }})
+        在没有时间研究192的情况下，你的复制器上限已提升至 {{ format(replicantiCap, 2) }}
+({{ capMultText }})
         <br>
-        {{ quantifyInt("extra Replicanti Galaxy", effarigInfinityBonusRG) }}
-        (Next Replicanti Galaxy at {{ format(nextEffarigRGThreshold, 2) }} cap)
+        {{ quantifyInt("个额外的复制器星系", effarigInfinityBonusRG) }}（下一个复制器星系将在 {{ format(nextEffarigRGThreshold, 2) }} 上限时获得）
       </div>
       <p class="c-replicanti-description">
-        You have
+        你拥有
         <span class="c-replicanti-description__accent">{{ format(amount, 2, 0) }}</span>
-        Replicanti, translated to
+        复制器，相当于
         <br>
         <span v-html="boostText" />
       </p>
@@ -229,7 +222,7 @@ export default {
         v-if="hasMaxText"
         class="c-replicanti-description"
       >
-        Your maximum Replicanti reached this Reality is
+        此次现实中最大的复制器数量是
         <span
           v-tooltip="toMaxTooltip"
           class="max-accent"
@@ -237,7 +230,7 @@ export default {
       </div>
       <br>
       <div v-if="isInEC8">
-        You have {{ quantifyInt("purchase", ec8Purchases) }} left within Eternity Challenge 8.
+        永恒挑战 8 中还能购买 {{ quantifyInt("次", ec8Purchases) }}。
       </div>
       <div class="l-replicanti-upgrade-row">
         <ReplicantiUpgradeButton :setup="replicantiChanceSetup" />
@@ -245,10 +238,10 @@ export default {
         <ReplicantiUpgradeButton :setup="maxGalaxySetup" />
       </div>
       <div>
-        The Max Replicanti Galaxy upgrade can be purchased endlessly, but costs increase
+        复制器星系上限升级可以反复购买，但价格会
         <br>
-        more rapidly above {{ formatInt(distantRG) }} Replicanti Galaxies
-        and even more so above {{ formatInt(remoteRG) }} Replicanti Galaxies.
+        会在超过 {{ formatInt(distantRG) }} 复制器星系时大幅增加，
+超过 {{ formatInt(remoteRG) }} 复制器星系后会更加剧烈。
       </div>
       <br><br>
       <ReplicantiGainText />

@@ -51,7 +51,9 @@ export default {
     },
     points() {
       const rawText = this.layer.currency;
-      return rawText === "RM" && this.hasIM ? "iM Cap" : rawText;
+      if (rawText === "RM" && this.hasIM) return "虚幻机器上限";
+      const labels = { RM: "现实机器", EP: "永恒点数", IP: "无限点数" };
+      return labels[rawText] ?? rawText;
     },
     condition() {
       return this.layer.condition();
@@ -80,7 +82,7 @@ export default {
       this.hasIM = MachineHandler.currentIMCap > 0;
 
       // We have 4 different "useful" stat pairings we could display, but this ends up being pretty boilerplatey
-      const names = [this.points, `${this.points} Rate`, this.plural, `${this.singular} Rate`];
+      const names = [this.points, `${this.points}收益速率`, `${this.plural}次数`, `${this.plural}次数增长速率`];
       switch (this.resourceType) {
         case RECENT_PRESTIGE_RESOURCE.ABSOLUTE_GAIN:
           this.selectedResources = [0, 2];
@@ -121,9 +123,9 @@ export default {
     },
     infoArray(run, index) {
       let name;
-      if (index === 0) name = "Last";
-      else if (index === 10) name = "Average";
-      else name = `${formatInt(index + 1)} ago`;
+      if (index === 0) name = "最近一次";
+      else if (index === 10) name = "平均";
+      else name = `最近第 ${formatInt(index + 1)} 次`;
 
       const cells = [name, this.gameTime(run)];
       if (this.hasRealTime) cells.push(this.realTime(run));
@@ -145,10 +147,10 @@ export default {
       return cells;
     },
     infoCol() {
-      const cells = ["Run", this.hasRealTime ? "Game Time" : "Time in Run"];
-      if (this.hasRealTime) cells.push("Real Time");
+      const cells = ["记录", this.hasRealTime ? "游戏时间" : "本次耗时"];
+      if (this.hasRealTime) cells.push("现实时间");
       cells.push(...this.resourceTitles);
-      if (this.hasChallenges) cells.push("Challenge");
+      if (this.hasChallenges) cells.push("挑战");
 
       for (let index = 0; index < this.layer.extra?.length && cells.length <= this.longestRow; index++) {
         if (!this.layer.showExtra[index]()) continue;
@@ -165,11 +167,11 @@ export default {
       return timeDisplayShort(run[1]);
     },
     prestigeCurrencyGain(run) {
-      if (this.hasIM && this.layer.name === "Reality") return `${format(run[7], 2)} iM`;
+      if (this.hasIM && this.layer.name === "Reality") return `${format(run[7], 2)} 虚幻机器`;
       return `${format(run[2], 2)} ${this.points}`;
     },
     prestigeCountGain(run) {
-      return quantify(this.singular, run[3]);
+      return quantify(`次${this.plural}`, run[3]);
     },
     prestigeCurrencyRate(run) {
       if (this.hasIM && this.layer.name === "Reality") return "N/A";
@@ -182,13 +184,13 @@ export default {
       const time = run[1];
       const rpm = ratePerMinute(amount, time);
       return Decimal.lt(rpm, 1)
-        ? `${format(Decimal.mul(rpm, 60), 2, 2)} per hour`
-        : `${format(rpm, 2, 2)} per min`;
+        ? `${format(Decimal.mul(rpm, 60), 2, 2)}/小时`
+        : `${format(rpm, 2, 2)}/分钟`;
     },
     challengeText(run) {
       // Special-case Nameless reality in order to keep this column small and not force a linebreak
       const rawText = run[4];
-      return rawText === "The Nameless Ones" ? "Nameless" : rawText;
+      return rawText === "The Nameless Ones" ? "无名氏" : rawText;
     },
     toggleShown() {
       player.shownRuns[this.singular] = !player.shownRuns[this.singular];
@@ -236,7 +238,7 @@ export default {
         <i :class="dropDownIconClass" />
       </span>
       <span>
-        <h3>Last {{ formatInt(10) }} {{ plural }}:</h3>
+        <h3>最近 {{ formatInt(10) }} 次{{ plural }}</h3>
       </span>
     </div>
     <div v-show="shown">
@@ -258,11 +260,10 @@ export default {
           class="c-empty-row"
         >
           <i v-if="index === 10">
-            An average cannot be calculated with no {{ plural }}.
+            没有任何 {{ plural }} 时无法计算平均值。
           </i>
           <i v-else>
-            You have not done {{ formatInt(index + 1) }}
-            {{ index === 0 ? singular : plural }} yet.
+            你尚未进行过 {{ formatInt(index + 1) }} 次{{ plural }}。
           </i>
         </span>
         <span

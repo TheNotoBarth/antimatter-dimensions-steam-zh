@@ -39,11 +39,11 @@ export default {
       return ShopPurchase.all;
     },
     enableText() {
-      return `In-app Purchases: ${this.IAPsEnabled ? "Enabled" : "Disabled"}`;
+      return `应用内购买：${this.IAPsEnabled ? "已启用" : "已禁用"}`;
     },
     respecText() {
-      if (!this.loggedIn) return "Not logged in!";
-      if (!this.canRespec) return "No respec available! (Purchase STDs or wait 3 days since your last one)";
+      if (!this.loggedIn) return "尚未登录！";
+      if (!this.canRespec) return "当前无法重置！（购买 STD，或等待距上次重置满 3 天）";
       return null;
     },
     hiddenName() {
@@ -69,7 +69,7 @@ export default {
       if (this.creditsClosed) return;
       SecretAchievement(33).unlock();
       if (this.loggedIn) Modal.shop.show();
-      else Modal.message.show("You cannot purchase STD coins without logging in first.");
+      else Modal.message.show("请先登录，然后才能购买 STD 币。");
     },
     onCancel() {
       Payments.cancelPurchase(false);
@@ -97,18 +97,16 @@ export default {
 <template>
   <div class="tab shop">
     <div class="c-shop-disclaimer">
-      Disclaimer: These are not required to progress in the game, they are just for supporting the developer.
-      The game is balanced without the use of any microtransactions.
+      声明：这些商品并非推进游戏所必需，仅用于支持开发者。游戏平衡不依赖任何微交易。
     </div>
     <div>
-      Note: Shop purchases made on the Android, Steam, and Web versions are
-      separate and non-transferable due to legal reasons.
+      注意：由于法律原因，Android、Steam 与网页版本的商店购买相互独立，无法转移。
     </div>
     <div class="c-subtab-option-container">
       <PrimaryButton
         class="o-primary-btn--subtab-option"
         :class="{ 'o-pelle-disabled-pointer': creditsClosed }"
-        label="Disable in-app-purchases:"
+        label="禁用应用内购买："
         @click="toggleEnable()"
       >
         {{ enableText }}
@@ -119,27 +117,27 @@ export default {
         :class="respecClass()"
         @click="respec()"
       >
-        Respec Shop
+        重置商店购买
       </PrimaryButton>
     </div>
     <div v-if="loggedIn && !canRespec && !STEAM">
-      Time until respec available: {{ respecTimeStr }}
+      距离可重置还有：{{ respecTimeStr }}
     </div>
     <div
       v-if="loggedIn"
       class="c-login-info"
     >
       <template v-if="STEAM">
-        You are logged in as {{ username }}.
+        当前登录身份：{{ username }}。
       </template>
       <template v-else>
-        <span v-if="hiddenName">You are logged in. <i>(name hidden)</i></span>
-        <span v-else>You are logged in as {{ username }}.</span>
+        <span v-if="hiddenName">你已登录。 <i>（名称已隐藏）</i></span>
+        <span v-else>当前登录身份：{{ username }}。</span>
         <button
           class="o-shop-button-button"
           onclick="GameOptions.logout()"
         >
-          Disconnect Google Account
+          断开 Google 账号
         </button>
       </template>
     </div>
@@ -147,16 +145,16 @@ export default {
       v-else
       class="c-login-info"
     >
-      You must be logged in to purchase STD coins or use these upgrades.
+      必须登录后才能购买 STD 币或使用这些升级。
       <button
         class="o-shop-button-button"
         onclick="GameOptions.login()"
       >
-        Login with Google
+        使用 Google 登录
       </button>
     </div>
     <div class="c-shop-header">
-      <span>You have {{ availableSTD }}</span>
+      <span>你拥有 {{ availableSTD }}</span>
       <img
         src="images/std_coin.png"
         class="c-shop-header__img"
@@ -166,10 +164,10 @@ export default {
         :class="{ 'o-shop-button-button--disabled': !loggedIn }"
         @click="showStore()"
       >
-        Buy More
+        购买更多
       </button>
     </div>
-    Note: All numbers on this page are intentionally unaffected by your notation settings
+    注意：此页面上的所有数值均不受记数法设置影响
     <div class="l-shop-buttons-container">
       <ShopButton
         v-for="purchase in purchases"

@@ -11,30 +11,30 @@ export default {
       layers: {
         reality: {
           name: "Reality",
-          plural: "Realities",
+          plural: "现实",
           currency: "RM",
           condition: () => PlayerProgress.realityUnlocked(),
           getRuns: () => player.records.recentRealities,
-          extra: ["Glyph Level", "Relic Shards"],
+          extra: ["符文等级", "遗迹碎片"],
           showExtra: [() => true, () => TeresaUnlocks.effarig.canBeApplied],
           formatExtra: [x => formatInt(x), x => format(x, 2)],
           allowRate: [false, true],
-          rateString: ["", "Relic Shard Rate"],
+          rateString: ["", "遗迹碎片获得率"],
         },
         eternity: {
           name: "Eternity",
-          plural: "Eternities",
+          plural: "永恒",
           currency: "EP",
           condition: () => PlayerProgress.eternityUnlocked(),
           getRuns: () => player.records.recentEternities,
-          extra: ["Tachyon Particles"],
+          extra: ["超光速粒子"],
           showExtra: [() => PlayerProgress.dilationUnlocked()],
           formatExtra: [x => format(x, 2)],
           allowRate: [false],
         },
         infinity: {
           name: "Infinity",
-          plural: "Infinities",
+          plural: "无限",
           currency: "IP",
           condition: () => PlayerProgress.infinityUnlocked(),
           getRuns: () => player.records.recentInfinities,
@@ -47,13 +47,13 @@ export default {
     resourceText() {
       switch (this.resourceType) {
         case RECENT_PRESTIGE_RESOURCE.ABSOLUTE_GAIN:
-          return "total resource gain";
+          return "总收益";
         case RECENT_PRESTIGE_RESOURCE.RATE:
-          return "resource gain rate";
+          return "收益速率";
         case RECENT_PRESTIGE_RESOURCE.CURRENCY:
-          return "prestige currency";
+          return "重置所得资源";
         case RECENT_PRESTIGE_RESOURCE.PRESTIGE_COUNT:
-          return "prestige count";
+          return "重置次数";
         default:
           throw new Error("Unrecognized Statistics tab resource type");
       }
@@ -78,7 +78,7 @@ export default {
         class="o-primary-btn o-primary-btn--subtab-option"
         @click="cycleButton()"
       >
-        Showing {{ resourceText }}
+        显示 {{ resourceText }}
       </button>
     </div>
     <PastPrestigeRunsContainer
