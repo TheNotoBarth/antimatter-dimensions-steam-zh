@@ -174,7 +174,7 @@ export const newsPart6 = [
   },
   {
     id: "ai486",
-    text: "“点这里解锁秘密成就。”（点开就会被 Rickroll。）",
+    text: "“点这里解锁隐藏成就。”（点开就会被 Rickroll。）",
     onClick() { window.open("https://www.youtube.com/watch?v=dQw4w9WgXcQ"); }
   },
   {
@@ -235,7 +235,7 @@ export const newsPart6 = [
   },
   {
     id: "ai501",
-    text: "“如何拿到第一个秘密成就”：“打开应用，点‘获取更多反物质’，然后点‘提交’。”"
+    text: "“如何拿到第一个隐藏成就”：“打开应用，点‘获取更多反物质’，然后点‘提交’。”"
   },
   {
     id: "ai502",
@@ -287,7 +287,7 @@ export const newsPart6 = [
   },
   {
     id: "ai514",
-    text: "冻住了，毫无希望？按住“购买最大”就行。"
+    text: "冻住了，毫无希望？按住“全部最大”就行。"
   },
   {
     id: "ai515",

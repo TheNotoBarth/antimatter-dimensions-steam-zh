@@ -54,7 +54,7 @@ export default {
       gainedResources.push(`${formatInt(this.simRealities)} 复兴点数`);
       gainedResources.push(`${format(this.realityMachines, 2)} 台现实机器`);
       if (this.effarigUnlocked) {
-        gainedResources.push(`${format(this.shardsGained, 2)} 遗物碎片`);
+        gainedResources.push(`${format(this.shardsGained, 2)} 遗迹碎片`);
       }
       return `你将获得 ${makeEnumeration(gainedResources)}。`;
     },
