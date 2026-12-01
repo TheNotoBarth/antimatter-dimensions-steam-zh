@@ -15,16 +15,12 @@ export const newsPart3 = [
   {
     id: "a372",
     text:
-      `如果你在森林中迷路，就看看周围的树。据说苔藓长在北面，所以等你
-看完一棵树时，某位游荡的吉他手就会跑过来，问你想不想听
-《Wonderwall》。`
+      `要是在森林里迷路了，就看看周围的树。据说苔藓长在树的北面，所以等你看完一棵树，就会有个游荡的吉他手跑过来，问你想不想听《Wonderwall》。`
   },
   {
     id: "a373",
     text:
-      `作为物质与人类友谊的象征反物质周期表,它们已经交换了
-要素。 摩尼的元素现在属于反物质周期表,同时添加锑
-改为普通定期表格。`
+      `为纪念物质元素周期表与反物质元素周期表之间的友谊，双方交换了元素。现在，Mony 归入反物质元素周期表，而锑（Antimony）加入普通元素周期表。`
   },
   {
     id: "a374",
@@ -33,7 +29,7 @@ export const newsPart3 = [
   {
     id: "a375",
     text:
-      `你或许知道，人们传统上会用特定材料制成的礼物来纪念周年：最经典的是 25 周年赠银、50 周年赠金。下面是一些鲜为人知的周年礼物：菠萝——37 周年；地狱石——66 周年；蜥蜴石——82 周年；Nitrowhisperin——86 周年；铁燧岩——95 周年；Hatchettite——100 周年；琥珀金——110 周年；Yakitoda——111 周年；福特矿——119 周年；血石——120 周年；天青石——125 周年；煤玉——140 周年；石油——145 周年；钢——150 周年；硅镁石——198 周年；混凝土——200 周年；Laserblue——210 周年；铝硼锆钙石——250 周年；磷灰石——255 周年；寄生物——260 周年；碳纳米管——300 周年；汞——310 周年；火星土壤——340 周年；镎——370 周年；铀——380 周年；钚——390 周年；Xium——400 周年；烈焰棒——420 周年；石棉——430 周年；尖牙陆鲨——444 周年；猩红矿——666 周年；Lagga——777 周年。`
+      `你可能知道，人们习惯送特定材质的礼物来纪念周年。最经典的是 25 周年送银、50 周年送金。以下是一些鲜为人知的周年礼物：37 周年送菠萝，66 周年送地狱石，82 周年送利蛇纹石，86 周年送 Nitrowhisperin，95 周年送铁燧岩，100 周年送 Hatchettite，110 周年送金银合金，111 周年送 Yakitoda，119 周年送福特石，120 周年送血石，125 周年送天青石，140 周年送煤玉，145 周年送石油，150 周年送钢，198 周年送镁铁闪石，200 周年送混凝土，210 周年送 Laserblue，250 周年送硼铝石，255 周年送 Parisite，260 周年送寄生虫，300 周年送碳纳米管，310 周年送汞，340 周年送火星土壤，370 周年送镎，380 周年送铀，390 周年送钚，400 周年送 Xium，420 周年送烈焰棒，430 周年送石棉，444 周年送尖牙陆鲨，666 周年送猩红矿，777 周年送 Lagga。`
   },
   {
     id: "a376",
@@ -43,16 +39,11 @@ export const newsPart3 = [
   {
     id: "a377",
     text:
-      `与新的机器人Os,和机器人20新的内部代号系统
-已经显示。 目前的第一个代号是“反物质“......”。 这很方便
-与预测的将使用的手机的生成Android 20- 这些电话是最爆炸的
-因为它们的毁灭动力源。 来源告诉我们 10亿美元的研究单位
-正在研究机器人的名称21,按照传统从B,“这听起来并不太糟糕,当你认为
-有关这个问题”。 `
+      `安卓 20 预计将在不久的将来推出，新的内部代号规则也随之揭晓。目前拟定的第一个代号是“反物质”。这恰好符合下一代安卓手机的预测：以湮灭供能的它们将是史上最会爆炸的手机。消息人士称，一支耗资十亿美元的研究团队正为安卓 21 寻找一个按惯例以 B 开头的名字，要求是“仔细想想也没那么难听”。`
   },
   {
     id: "a378",
-    text: "如果有的话反物质是一个苹果,你会有足够的 使所有的医生远离3000年份"
+    text: "如果每单位反物质都能换成一个苹果，你手里的苹果够让全天下的医生绕道走三千年。"
   },
   {
     id: "a379",
@@ -63,7 +54,7 @@ export const newsPart3 = [
   {
     id: "a380",
     text:
-      `FitnessGram 往返跑测试是一项多阶段有氧能力测试，会随着进行逐渐变难。20 米往返跑将在 30 秒后开始，请在起点列队。跑步速度起初较慢，但每当听到这个信号后，每分钟都会加快。[哔声] 每次听到这个声音时都应完成一圈。[叮声] 请沿直线奔跑，并尽可能坚持。第二次未能在提示音前完成一圈时，测试结束。听到“开始”后测试正式进行。各就各位，准备，开始。`
+      `FitnessGram 往返跑是一项多阶段有氧能力测试，难度会逐步提高。20 米往返跑将在 30 秒后开始，请在起跑线列队。起初速度较慢。听到这个信号，速度就会加快，每分钟加速一次。[哔] 每次听到这个声音前，都应跑完一个单程。[叮] 请沿直线跑，尽可能坚持。第二次未能在提示音前跑完一个单程时，测试结束。听到“开始”后起跑。各就各位，预备，开始。`
   },
   {
     id: "a381",
@@ -81,17 +72,16 @@ export const newsPart3 = [
   },
   {
     id: "a384",
-    text: "点击这里使无事发生 。"
+    text: "点这里，什么也不会发生。"
   },
   {
     id: "a385",
     text:
-      `真奇怪……苹果为什么跳过 iPhone 9，微软又为什么跳过 Windows 9……
-难道他们被某位游戏开发者收买了？`
+      `真奇怪……苹果为什么跳过 iPhone 9，微软又为什么跳过 Windows 9……难道他们被某位游戏开发者收买了？`
   },
   {
     id: "a386",
-    text: "9调出10医生建议不要碰反物质我们还没从第10回话"
+    text: "十位医生中有九位建议你千万别碰反物质。第十位至今杳无音信。"
   },
   {
     id: "a387",
@@ -105,23 +95,21 @@ export const newsPart3 = [
   },
   {
     id: "a389",
-    text: "如果我们能凝聚反物质在宇宙变成饼干..."
+    text: "要是能把宇宙里的反物质压成饼干就好了……"
   },
   {
     id: "a390",
     text:
-      `你们敢信吗？更新只剩五小时。五小时后就更新。哇哦，知道这个消息我太开心了。
-更新只剩五小时。天哪，敢信吗？再五小时就更新。它来得真是
-太快了。更新，只剩五小时。`
+      `你们敢信吗？离更新只剩五小时。再过五小时就更新啦。哇哦，听到这个消息我太开心了。离更新只剩五小时。天哪，敢信吗？再五小时就更新。也来得太快了。更新，只剩五小时。`
   },
   {
     id: "l1",
-    text: "你刚刚做了你的1,000,000,000,0001 000个反物质这个味道像鸡肉",
+    text: "你刚刚造出了第 1,000,000,000,000,000 个反物质。这个吃起来像鸡肉。",
     get unlocked() { return Currency.antimatter.exponent === 15; }
   },
   {
     id: "l2",
-    text: "请把星系弄死",
+    text: "求削弱星系。",
     get unlocked() { return player.galaxies === 2 || Currency.infinities.gt(0); }
   },
   {
@@ -131,19 +119,18 @@ export const newsPart3 = [
   },
   {
     id: "l4",
-    text: "多少钱无限-至少每个人一次",
+    text: "“无限到底有多大？”——实打实每个人都至少问过一次。",
     get unlocked() { return AntimatterDimension(8).amount.eq(190) || Currency.infinities.gt(0); }
   },
   {
     id: "l5",
-    text: "额,第四维度没事...",
+    text: "嗯，第 4 维度还行吧……",
     get unlocked() { return AntimatterDimension(4).amount.gt(0) && AntimatterDimension(5).amount.eq(0); }
   },
   {
     id: "l6",
     text:
-      `反物质人们似乎更害怕13胜过我们 他们摧毁了
-整个星系只是去除13从他们的百分数。`,
+      `反物质居民似乎比我们更怕数字 13。他们为了让百分比里不出现 13，连整个星系都毁掉了。`,
     get unlocked() { return player.galaxies > 0 || Currency.infinities.gt(0); }
   },
   {
@@ -153,24 +140,23 @@ export const newsPart3 = [
   },
   {
     id: "l8",
-    text: "A新的数字标准化小组 提出了一个新的格式 涉及emoji的。",
+    text: "一个新成立的数字标准化小组提出了一种数字表示法，用表情符号来表示数字。",
     get unlocked() { return player.requirementChecks.permanent.emojiGalaxies > 0; }
   },
   {
     id: "l9",
-    text: "反物质冰激凌摊最近开张了 他们的口味太浓了",
+    text: "反物质冰淇淋摊最近开张了，口味多达 10²⁷ 种！",
     get unlocked() { return player.records.totalAntimatter.e >= 27; }
   },
   {
     id: "l10",
     text:
-      `天界佩勒制造了太多反物质，只好再创造一个星系。
-如今在西南天空便能看到它。`,
+      `天界佩勒制造了太多反物质，只好再创造一个星系。如今在西南方的天空就能看到它。`,
     get unlocked() { return player.galaxies > 0 || Currency.infinities.gt(0); }
   },
   {
     id: "l11",
-    text: "第九届维度是一个谎言。",
+    text: "第 9 维度是个谎言。",
     get unlocked() {
       return DimBoost.totalBoosts >= 5 ||
       player.galaxies > 0 ||
@@ -197,7 +183,7 @@ export const newsPart3 = [
   },
   {
     id: "l14",
-    text: "为什么没有第 9 维度？因为 7 吃了 9。",
+    text: "为什么没有第 9 维度？因为 7 吃了 9（英语里 8 和“吃了”同音）。",
     get unlocked() {
       return DimBoost.totalBoosts >= 5 ||
       player.galaxies > 0 ||
@@ -216,8 +202,7 @@ export const newsPart3 = [
   {
     id: "l16",
     text:
-      `如果你打破了第四面墙... 还有第五,第六,第七和第八面
-在遇到坏事之前,你应该没事`,
+      `就算打破了第四面墙，在摊上坏事之前也还有第五、第六、第七和第八面墙要打破，应该没事。`,
     get unlocked() {
       return DimBoost.totalBoosts >= 5 ||
       player.galaxies > 0 ||
@@ -227,7 +212,7 @@ export const newsPart3 = [
   {
     id: "l17",
     text:
-      `Hevipelle 想要睡觉，必须满足若干条件。第一，天上必须出现蓝月。第二，北极地区某座特定城镇必须整整一个月不见阳光。第三，他必须发布一次《反物质维度》更新。最后，Discord 里不能有任何人抵达第九维度。只有这样，他才能休息至多六小时，然后为了避免获得离线成就，被迫重新醒来。`,
+      `Hevipelle 要睡觉，得满足几个条件。首先，天上得出现蓝月。其次，北极圈内得有一座指定城镇整整一个月没见过阳光。再次，他得发布一次《反物质维度》更新。最后，Discord 上不能有人抵达第 9 维度。只有这样他才能睡，最多睡六个小时，然后硬把自己叫醒，免得拿到离线成就。`,
     get unlocked() {
       return DimBoost.totalBoosts >= 5 ||
       player.galaxies > 0 ||
@@ -236,7 +221,7 @@ export const newsPart3 = [
   },
   {
     id: "l18",
-    text: "如果第 9 维度是万恶之源，那 3 就是万恶的平方根吗？",
+    text: "如果第 9 维度代表一切邪恶，3 就是万恶之根吗？",
     get unlocked() {
       return DimBoost.totalBoosts >= 5 ||
       player.galaxies > 0 ||
@@ -246,8 +231,7 @@ export const newsPart3 = [
   {
     id: "l19",
     text:
-      `我要 1e29 份 9 号，1 份 1e9 加大，1 份 6 号多加复制器，1 份 1e7，2 份 4e5，
-其中一份加物质，再来一个大型时间涡旋。`,
+      `我要 1e29 份 9 号餐，一份加大号的 1e9 号餐，一份多加复制器的 6 号餐，一份 1e7 号餐，两份 4e5 号餐，其中一份加物质，再来一份大号时间涡旋。`,
     get unlocked() {
       return DimBoost.totalBoosts >= 5 ||
       player.galaxies > 0 ||
@@ -271,7 +255,7 @@ export const newsPart3 = [
   },
   {
     id: "l23",
-    text: "要是这游戏由 Valve 制作，“零死亡”就永远不可能实现。",
+    text: "要是这游戏由 Valve 制作，“零死亡”成就就永远拿不到了。",
     get unlocked() { return Achievement(64).isUnlocked; }
   },
   {
@@ -281,30 +265,30 @@ export const newsPart3 = [
   },
   {
     id: "l25",
-    text: "\"做了一半的成绩 不算什么成就\"-Boo",
+    text: "“才完成一半的成就，也算不得什么成就。”——Boo",
     get unlocked() { return Achievements.effectiveCount >= GameDatabase.achievements.normal.length / 2; }
   },
   {
     id: "l26",
     text:
-      `塔诺斯要是出现 拥有全能的电源无限勇士,还有Hevi有全能电源永恒胆小鬼。`,
+      `灭霸戴着满配无限手套登场，发现 Hevi 戴的是满配永恒手套，肯定要大失所望。`,
     get unlocked() { return PlayerProgress.eternityUnlocked(); }
   },
   {
     id: "l27",
     text:
-      "发现了新的奇怪材料。 它似乎呈指数增长,但只是帮助反物质生产。",
+      "发现了一种奇特的新材料。它似乎能呈指数增长，但只对反物质的生产有帮助。",
     get unlocked() { return PlayerProgress.replicantiUnlocked() && player.replicanti.chance === 0.01; }
   },
   {
     id: "l28",
-    text: "看来这个\"复制器\"现在不会发展得更快了",
+    text: "看来这种叫“复制器”的东西，增殖速度已经到头了。",
     get unlocked() { return player.replicanti.chance === 1 && player.replicanti.interval === 1; }
   },
   {
     id: "l29",
     text:
-      `如果你写下来3数字一秒钟,它会花费你少 时间写你反物质数额大于Hevipelle来更新游戏。`,
+      `就算你一秒只写三个数字，写完当前反物质量也比等 Hevipelle 更新游戏要快。`,
     get unlocked() { return Currency.antimatter.exponent >= 100000; }
   },
   {
@@ -329,12 +313,12 @@ export const newsPart3 = [
   },
   {
     id: "l34",
-    text: "需要更多的报价!-Hevipelle",
+    text: "再来点投稿！——Hevipelle",
     get unlocked() { return NewsHandler.uniqueTickersSeen >= 135; }
   },
   {
     id: "l35",
-    text: "一名男子用反物质毁灭了已知宇宙，又因不堪寂寞而写起了新闻滚动条。",
+    text: "一名男子用反物质毁灭了已知宇宙。为了排解孤独，他开始写滚动新闻。",
     get unlocked() { return NewsHandler.uniqueTickersSeen >= 150; }
   },
   {
@@ -349,7 +333,7 @@ export const newsPart3 = [
   },
   {
     id: "l38",
-    text: "他妈的黑客",
+    text: "你这该死的开挂佬。",
     get unlocked() { return NewsHandler.uniqueTickersSeen > GameDatabase.news.length; }
   },
   {
@@ -360,21 +344,18 @@ export const newsPart3 = [
   {
     id: "l40",
     text:
-      `我打破了第 8 面墙，那里只有混沌。Slabdrill 正举行仪式，将反物质献祭给第 9
-维度。这将是我最后的记录。愿 Hevipelle 怜悯我们的灵魂。我们没有听劝，
-我们本该听的。`,
+      `我打破了第 8 面墙。那里只有混沌。Slabdrill 正举行仪式，把反物质献给第 9 维度。这是我的最后一条记录。愿 Hevipelle 怜悯我们的灵魂。我们没听劝，当初真该听的。`,
     get unlocked() { return NewsHandler.hasSeenNews("l58"); }
   },
   {
     id: "l41",
-    text: "我以为更新是5几个小时后...5游戏时间",
+    text: "“不是说五小时后就更新吗……”——玩了五个多小时的新玩家",
     get unlocked() { return Time.totalTimePlayed.totalHours >= 5; }
   },
   {
     id: "l42",
     text:
-      `昨天有人叫我等五小时更新，可今天都到了，
-更新还是没来！我该怎么办？`,
+      `昨天有人叫我等五小时更新。今天都到了，更新怎么还没来！我该怎么办？`,
     get unlocked() { return Time.totalTimePlayed.totalHours >= 5; }
   },
   {
@@ -399,7 +380,7 @@ export const newsPart3 = [
   },
   {
     id: "l47",
-    text: "成就是两百万,不是二十亿...",
+    text: "成就只要求两百万，可没要你刷到二十亿……",
     get unlocked() { return Currency.infinities.gt(2e9); }
   },
   {
@@ -409,12 +390,12 @@ export const newsPart3 = [
   },
   {
     id: "l49",
-    text: "总有一天你会停止不断磨磨。",
+    text: "总有一天，你会停下这没完没了的刷刷刷。",
     get unlocked() { return Currency.eternities.gt(50000); }
   },
   {
     id: "l50",
-    text: "你可能可以停止耕作 的道德现在...",
+    text: "差不多可以收手，别再刷永恒次数了……",
     get unlocked() { return Currency.eternities.gt(DC.D2E6); }
   },
   {
@@ -446,8 +427,8 @@ export const newsPart3 = [
       while (game2Name === game1Name) {
         game2Name = names.randomElement();
       }
-      return `宝可梦${game1Name}和${game2Name}刚刚发布！这一新世代使总数 ` +
-        "宝可梦总数增至 1e151。祝你早日全部收服！";
+      return `《宝可梦 ${game1Name}》和《宝可梦 ${game2Name}》刚刚发售！新一代登场后，` +
+        "宝可梦总数已达 1e151。祝你早日全部收服！";
     },
     get unlocked() { return PlayerProgress.eternityUnlocked(); },
     isAdvertising: true
@@ -462,19 +443,19 @@ export const newsPart3 = [
         "无限蛋糕：取一些无限点数，放进烤箱，看它们把时空震碎。"
       ];
       const recipe = recipes.randomElement();
-      return `怎样烤?${recipe}`;
+      return `怎么烤${recipe}`;
     },
     get unlocked() { return PlayerProgress.eternityUnlocked(); }
   },
   {
     id: "l56",
-    text: "现实挑战是新的第九维度这是新的橙色。",
+    text: "现实挑战是新的第 9 维度，第 9 维度是新的橙色。",
     get unlocked() { return PlayerProgress.realityUnlocked(); }
   },
   {
     id: "l57",
     text:
-      `Jake 放学回家时捡到一个奇怪的小物体：透明却不透明，闪耀却阴沉，沉重却没有重量。他把它拿给母亲看。母亲惊恐地让他立刻把东西扔出去，但它突然开始以不可思议的速度复制。母亲抱紧 Jake，含泪说：“⭔⭚⦕꒜ 牌复制器……”复制器越来越快地增殖，先填满房屋，再淹没街区、城市、国家、整个星球、太阳系与银河。全部。`,
+      `杰克在学校熬过了漫长的一天，回家路上遇到一个古怪的小东西。透明，却看不透。闪闪发光，却又暗沉。沉甸甸的，却没有重量。他把它带给妈妈看。“妈妈，我在人行道上捡到这个，能留下吗？”妈妈转过身，看清儿子手里的东西，瞳孔骤然放大：“杰克，立刻把那东西拿出屋！”杰克很困惑，这东西看着毫无危险。“可是妈妈，为什——”他还没说完，那东西就以难以置信的速度分裂了。刚复制出来的一份从他手里滑落在地。妈妈冲过来想抓住它，它却又复制了一次。“杰克……不管发生什么，记住妈妈爱你。”她把他搂进怀里。“妈、妈妈，这是怎么了？”杰克的声音因恐惧而颤抖。妈妈落下一滴眼泪，沉声说：“⭔⭚⦕꒜ 牌复制器……”复制器不断增殖，而且越来越快。它们先填满了房屋底部的三分之一，接着是一半，再接着是整幢房子。母子俩夹在家里的墙壁和复制器之间，只能在这口无机的棺材里耗尽肺中最后的空气。但这远远没有结束。复制器开始在屋外增殖，如同闪闪发光的泥石流倾泻而出。几个邻居发现了这些近乎液态的异物，转身想跑。可复制器仍在加速复制。不一会儿，它们就盖住了整个街区，整个街区成了它们。接着是好几个街区。整座城市。周边的城市。全国。所有国家。整个星球。整个太阳系。整个银河系。一切。`,
     get unlocked() { return player.replicanti.unl; }
   },
   {
@@ -486,9 +467,7 @@ export const newsPart3 = [
   {
     id: "l59",
     text:
-      `关于 " 单一形式 " 的辩论复制器愤怒。 "Replicantus"队的基地被洗劫一空
-由团队"同样复制器" ,其许多维度被盗。 团队"多元是复制器s"
-在他们黑进字典的计划失败后 仍然低调地躺着`,
+      `关于 Replicanti 的单数形式，各派依然吵得不可开交。“单数是 Replicantus”派的基地遭到“单数也是 Replicanti”派洗劫，许多维度被抢走了。“复数才是 Replicantis”派试图黑进词典，失败后至今还在避风头。`,
     get unlocked() { return player.replicanti.unl; }
   },
   {
@@ -501,8 +480,7 @@ export const newsPart3 = [
   {
     id: "l61",
     text:
-      `反物质专家称，千禧一代正在毁掉挑战产业：“如今他们开局就完成挑战、突破无限，
-世道已经和从前不一样了。”`,
+      `反物质专家表示，千禧一代正在毁掉挑战产业。“现在这些人一开局就完成了挑战，还突破了无限。跟以前真不一样了。”`,
     get unlocked() { return PlayerProgress.infinityUnlocked(); }
   },
   {
@@ -529,17 +507,13 @@ export const newsPart3 = [
   {
     id: "l65",
     text:
-      `原来没人知道无限点数看起来像。 即使是那些从事储存工作的人
-他们被告知不要看他们 因为他们显然"杀死任何看他们的人"
-以至于有时被蒙住眼睛 但今天情况将发生变化。我就在这里,在前面
-一、导 言无限点数Depot,准备好告诉大家他们的样子3, 2, 1-`,
+      `原来根本没人知道无限点数长什么样。就连负责储存它的人也被明确禁止观看，据说是因为“看一眼就会死”，所以他们有时得蒙着眼睛工作。但今天就不同了。我现在就站在无限点数仓库门口，马上就能告诉大家它们长什么样。三、二、一——`,
     get unlocked() { return PlayerProgress.infinityUnlocked(); }
   },
   {
     id: "l66",
     text:
-      `时间膨胀实验失败，在时空中造成可见故障，人类为之震惊。如今夜空中
-天球赤道正上方就能看到它。`,
+      `时间膨胀实验失败，导致时空出现肉眼可见的异常，举世震惊。如今只要抬头，就能在夜空中看到它，就在天球赤道正上方。`,
     get unlocked() { return PlayerProgress.dilationUnlocked(); }
   },
   {
@@ -563,14 +537,13 @@ export const newsPart3 = [
       else
         protestText =
           `最后，我们来和这位似乎哪边都不站的女性聊聊。你对此事有何看法？“就我个人而言，我觉得计数频率自动购买器挑战比那两个都要糟——” “抓住她！！” “等等，不要——” 好吧，事情似乎急转直下，所以我要尽快远离这是非之地。我是你们的本地新闻主持人，我们会在……某天带着更多消息回来。`;
-      return `你好,这是你当地可靠的新闻来源 今天人们正在接管街道
-当他们争先恐后无限挑战更严重。${protestText}`;
+      return `大家好，这里是向来可靠的本地新闻。今天大批民众涌上街头，为哪个无限挑战最难吵得不可开交。${protestText}`;
     },
     get unlocked() { return InfinityChallenge(1).isUnlocked || PlayerProgress.eternityUnlocked(); }
   },
   {
     id: "l69",
-    text: "友谊结束复制器现在复制器星系是我的新好友,我很高兴见到你",
+    text: "我跟复制器绝交了。复制器星系才是我最好的朋友。",
     get unlocked() { return PlayerProgress.replicantiUnlocked(); }
   },
   {
@@ -581,7 +554,7 @@ export const newsPart3 = [
   },
   {
     id: "l71",
-    text: "其他语言等待...我需要成为程序员",
+    text: "还有其他语言等着支持……我得先学会编程。",
     get unlocked() { return Player.canEternity || PlayerProgress.eternityUnlocked(); }
   },
   {
@@ -589,7 +562,7 @@ export const newsPart3 = [
     get text() {
       const scenarios = [
         `选手们在永恒挑战 8 的荒原上挣扎求生，复制器和无限维度都快用完了，他们该怎么办？`,
-        "我们正在调查一起时间碎片矿井在26:90坍塌的事故报告。",
+        "我们来调查一则报道，据称有座时间碎片矿井在 26:90 坍塌了。",
         "我们请来一位业余玩家聊聊无限挑战 9 会给什么奖励。",
         "我们在 ANN 的朋友们将为我们讲解他们是如何制作节目的。",
         "我们请来了本地的放置类玩家，让他们讲解自己是如何游玩心爱游戏的。",
@@ -601,10 +574,10 @@ export const newsPart3 = [
         "我们伟大崇高的统治者准许我们拥有一单位反物质。",
         `比尔·奈将解释复制器如何复制，还会教你辨识危险的阴谋论，例如「吃反物质完全没事」和「反物质星系不值得买」。`,
         "世界上最杰出的哲学家将辩论：我们才是真正的反物质吗？",
-        "驻场面包师将为你讲解，普通物品如何在无人时刻盯着的情况下变形为蛋糕。"
+        "本台面包师将解释，普通物品怎么一没人盯着就变成了蛋糕。"
       ];
       const scenario = scenarios.randomElement();
-      return `下一次在RealitV上,${scenario}`;
+      return `RealiTV 下期预告：${scenario}`;
     },
     get unlocked() { return PlayerProgress.realityUnlocked(); }
   },
@@ -626,18 +599,18 @@ export const newsPart3 = [
   },
   {
     id: "l76",
-    text: "所以,你达到了威望的层次无限是时候了...",
+    text: "所以，你终于到了无限之后的重置阶段？也该到时间了……",
     get unlocked() { return PlayerProgress.eternityUnlocked(); }
   },
   {
     id: "l77",
-    text: "通过选择性繁殖和尖端遗传学技术改善你的优势。",
+    text: "借助选择性繁育和尖端表观遗传学技术，改良你的复兴特权。",
     get unlocked() { return PlayerProgress.realityUnlocked(); }
   },
   {
     id: "l78",
     text:
-      `警告——转基因复兴点数不适合食用、身体接触、吸入、呼出、精神接触，也不适合被肉眼或不可见之眼反复端详。请勿将其置于可燃、易燃、导电、绝缘、可变、生物或机械物质附近。存在风险由你自行承担。`,
+      `警告：转基因复兴点数严禁食用、触碰、吸入、呼出、意念接触、用可见或不可见的眼睛来回扫视。请远离易燃的、可燃的、导电的、绝缘的、可变的、生物的或机械的物质。继续存在，风险自负。`,
     get unlocked() { return PlayerProgress.realityUnlocked(); }
   },
   {
@@ -649,17 +622,14 @@ export const newsPart3 = [
   {
     id: "l80",
     get text() {
-      return `"豪华的人生产${format("3e999999996", 2)} 反物质一年"的事实 实际上是统计
-错误。 平均产量0 反物质每年。 "开发者维度住在洞穴里的格奥尔格
-生产结束${format("1e1000000000", 2)}每天,都是外人,不应该被计算在内。`;
+      return `“平均每人每年生产 ${format("3e999999996", 2)} 反物质”其实是统计错误。普通人一年的产量是 0。住在山洞里的“开发者维度”格奥尔格每天生产超过 ${format("1e1000000000", 2)}，属于异常值，本来就不该纳入统计。`;
     },
     get unlocked() { return PlayerProgress.hasBroken(); }
   },
   {
     id: "l81",
     text:
-      `数学定律遭到改写，世界陷入混乱！许多过去被认为
-无限的东西，如今不过是非常大的数字！`,
+      `数学定律遭到改写，世界陷入混乱！许多曾被认为是无限的东西，如今不过是特别大的数字！`,
     get unlocked() { return PlayerProgress.hasBroken(); }
   },
   {
@@ -674,21 +644,20 @@ ${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()} 之后
   {
     id: "l83",
     text:
-      `AD 补丁说明：清理了天神问题；让反物质更重视湮灭；添加了嘴；移除了嘴；阻止不速之客恶意收购商店；修复新闻条悬在空中的问题；死亡的复制器会留在原星系；重新定义“不速之客”，不再包括[已编辑]；超光速粒子会卡在屏幕左上角并抹除时间；为星系旋转方向加入科里奥利效应。`,
+      `《反物质维度》更新说明：处理了天神问题。让反物质更加关注湮灭。添加了嘴。移除了嘴。阻止不速之客恶意收购商店。修复新闻条悬在半空的问题。死亡的复制器会留在原来的星系。将[已删节]从“不速之客”的定义中移除。超光速粒子会卡在屏幕左上角并抹掉时间。为星系旋转方向加入科里奥利效应。`,
     get unlocked() { return Teresa.isUnlocked; }
   },
   {
     id: "l84",
     get text() {
-      return `郑重记录：你目前拥有 ${player.news.specialTickerData.paperclips} 个
-无用回形针。或许该找个地方把它们花掉。`;
+      return `顺带一提，你目前有 ${player.news.specialTickerData.paperclips} 个无用回形针。也许该找个地方把它们花掉。`;
     },
     get unlocked() { return player.news.specialTickerData.paperclips > 0; }
   },
   {
     id: "l85",
     text:
-      `在“反着来日”，新更新只剩 -5 小时就要发布。你开始增加物质。获得海量物质后，你必须变得无穷小。继续积累无穷小点数，你最终可以“瞬间”，也就是最短的时间单位。经过足够久，你的瞬间不断积累，于是你将“收缩时间”。收缩时间会提供足够的增益，让你最终进入“幻想”，维护层的最后阶段。然而，你发现这一切都只是一场梦。你的反物质安然无恙，而新更新依旧还要 5 小时才会发布。`,
+      `在“反着来日”，离下次更新还有 -5 小时。你先开始积攒物质。囤下海量物质后，就得进入“无穷小”。等无穷小点数足够多，你就可以进入“瞬息”，也就是最短的时间单位。过上一段时间，等你攒够了瞬息，就能收缩时间。靠收缩时间带来的提升，你最终能进入“幻想”，也就是维护的最后一层。可最后你发现，一切只是一场梦。你的反物质安然无恙，离下次更新依然还有 5 小时。`,
     get unlocked() { return PlayerProgress.realityUnlocked(); }
   },
   {
@@ -700,8 +669,7 @@ ${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()} 之后
   {
     id: "l87",
     text:
-      `“一沙一世界，一花一天堂。掌中握无限，
-刹那含永恒，现实约五小时后到™️。”——反威廉·布莱克 `,
+      `“一沙一世界，一花一天堂。掌中握无限，一小时里见永恒，再过五小时左右见现实™️。”——反威廉·布莱克`,
     get unlocked() { return PlayerProgress.realityUnlocked(); }
   },
   {
@@ -726,7 +694,7 @@ ${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()} 之后
   /* eslint-disable max-len */
   {
     id: "ai1",
-    text: "如果你是游戏,那么你可以利用欺骗来解锁一个秘密成就... 但代价是e1100反物质!?!"
+    text: "如果你就是游戏本身，那你可以作弊解锁一个秘密成就……不过得花 e1100 反物质！？"
   },
   {
     id: "ai2",
@@ -734,49 +702,49 @@ ${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()} 之后
   },
   {
     id: "ai3",
-    text: "我以为游戏在永生后会很难重置,但后来我随机开始我的第一个没有保存文件的游戏QQ",
+    text: "我以为永恒之后得彻底重置游戏，结果随机把我分到了一局没有存档的开局 😦",
     get unlocked() { return PlayerProgress.eternityUnlocked(); }
   },
   {
     id: "ai4",
-    text: "我以为更新是5几小时前...我看来我们要放回去了5小时"
+    text: "我还以为五小时前就更新了……看来只能再把更新推迟五小时。"
   },
   {
     id: "ai5",
-    get text() { return `本地人发现${format(Number.MAX_VALUE, 2)}普朗克的冰柜里有很多卷`; }
+    get text() { return `本地男子在冰柜里发现了 ${format(Number.MAX_VALUE, 2)} 个普朗克体积。`; }
   },
   {
     id: "ai6",
-    text: "错误的提示"
+    text: "啊哈哈，这滚动新闻的点子可真烂。"
   },
   {
     id: "ai7",
-    text: "我看着你用空胃玩这个游戏 然后用空钱包开始玩这个游戏"
+    text: "你现在是空着肚子玩，接下来就该空着钱包玩了。"
   },
   {
     id: "ai8",
-    text: "开始... 点击 不要考虑浪费时间。 只要做到这一点。"
+    text: "先……点起来。别想着浪费时间。动手就是了。"
   },
   {
     id: "ai9",
-    text: "九维创造八维的想法是疯狂的"
+    text: "说什么第 9 维度产生第 8 维度，这也太离谱了。"
   },
   {
     id: "ai10",
-    text: "……这是否意味着[已编辑]维度会生产[已编辑]维度？"
+    text: "……这么说来，[已删节]维度会生产[已删节]维度？"
   },
   {
     id: "ai11",
-    text: "\"点击这里购买一叠纸盘\" (点击时获得 Rickroll)",
+    text: "“点此购买一摞回形针。”（点开就会被 Rickroll。）",
     onClick() { window.open("https://www.youtube.com/watch?v=dQw4w9WgXcQ"); }
   },
   {
     id: "ai12",
-    text: "我空闲时间我阅读短篇小说T. H白色的 白色的 白色的"
+    text: "我闲下来会读 T. H. 怀特的短篇小说。"
   },
   {
     id: "ai13",
-    text: "天啊,这太疯狂了"
+    text: "天哪，这也太离谱了。"
   },
   {
     id: "ai14",
@@ -784,11 +752,11 @@ ${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()} 之后
   },
   {
     id: "ai15",
-    text: "如果你能读到这个 你从游戏中逃脱了"
+    text: "能看到这句话，就说明你已经逃出了游戏。"
   },
   {
     id: "ai16",
-    text: "\"帽子戏法我- 诺亚·费尔德曼"
+    text: "“帽子戏法？我可太想看了。”——诺亚·费尔德曼"
   },
   {
     id: "ai17",
@@ -796,11 +764,11 @@ ${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()} 之后
   },
   {
     id: "ai18",
-    text: "我刚从摩托帮偷到\"反\"旗我装上炸药,炸药,炸药..."
+    text: "我刚从摩托帮手里偷了面“反”字旗，现在正往里面塞炸药、炸药、炸药、炸药……"
   },
   {
     id: "ai19",
-    text: "不管多少钱反物质事情总是比反物质更严重"
+    text: "无论你有多少反物质，物质总会比反物质更有分量。"
   },
   {
     id: "ai20",
@@ -836,7 +804,7 @@ ${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()} 之后
   },
   {
     id: "ai28",
-    text: "等等,这里有个..."
+    text: "等等，还有第九——"
   },
   {
     id: "ai29",
@@ -852,7 +820,7 @@ ${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()} 之后
   },
   {
     id: "ai32",
-    text: "九维并不存在,因为我们在使用非维度"
+    text: "第 9 维度不存在，因为我们用的是九进制。"
   },
   {
     id: "ai33",
@@ -864,11 +832,11 @@ ${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()} 之后
   },
   {
     id: "ai35",
-    text: "本地疯子试图卖反-cookies"
+    text: "本地疯子试图兜售反饼干。"
   },
   {
     id: "ai36",
-    text: "欢迎来到《反物质维度：起源》，邪典经典 AD:GO 的免费续作。"
+    text: "欢迎来到《反物质维度：起源》，经典小众游戏《AD:GO》的免费续作。"
   },
   {
     id: "ai37",
@@ -880,7 +848,7 @@ ${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()} 之后
   },
   {
     id: "ai39",
-    text: "我们是真正重要的人"
+    text: "我们才是真正有分量的人。"
   },
   {
     id: "ai40",
@@ -892,15 +860,15 @@ ${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()} 之后
   },
   {
     id: "ai42",
-    text: "\"boo!\" (新闻提示器移动)90学位)"
+    text: "“哇！”（新闻条转了 90 度。）"
   },
   {
     id: "ai43",
-    text: "买A罐装贴纸 优质贴纸 优质贴纸"
+    text: "贴纸按罐卖！优质贴纸，上好的贴纸！"
   },
   {
     id: "ai44",
-    text: "我新闻,你读它。"
+    text: "我写了条新闻，你读了这条新闻。"
   },
   {
     id: "ai45",
@@ -908,11 +876,11 @@ ${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()} 之后
   },
   {
     id: "ai46",
-    text: "我不要做新闻。"
+    text: "我可不写新闻。"
   },
   {
     id: "ai47",
-    text: "你做新闻和我获取[已编辑]新闻"
+    text: "你写新闻，我接收这[已删节]新闻！"
   },
   {
     id: "ai48",
@@ -928,15 +896,15 @@ ${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()} 之后
   },
   {
     id: "ai51",
-    text: "我尝试在google上搜索“第9维”这个短语,我说得没错,因为它描述的很真实"
+    text: "我试着在 Google 上搜“第 9 维度”。这么说也没问题，因为它指的东西确确实实存在。"
   },
   {
     id: "ai52",
-    text: "你在这里没有权力。"
+    text: "你在这儿能有什么本事？"
   },
   {
     id: "ai53",
-    text: "有些人无法突破无限，只好满足于 10 个维度。所谓大坍缩，结果不过是时间中的一小段空间。"
+    text: "有些人突破不了无限，只好凑合用 10 个维度。大坍缩到头来也就占了一小截时间。"
   },
   {
     id: "ai54",
@@ -948,11 +916,11 @@ ${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()} 之后
   },
   {
     id: "ai56",
-    text: "今天就来竞拍反物质吧！"
+    text: "今天就拿你的反物质来出价吧！"
   },
   {
     id: "ai57",
-    text: "我阿尔法半人马座,正版001我的研究发现,如果你活在第九维度,邪恶已经占据了你的维度,并试图制定计划,来控制你的思维和反向时间。 你必须尽全力阻止这个计划 现在"
+    text: "我是半人马座 α，Prime 001。研究显示，如果你生活在第 9 维度，邪恶势力已经接管了你的维度，正试图控制你的思想、逆转时间。立刻竭尽全力阻止他们的计划。"
   },
   {
     id: "ai58",
@@ -960,11 +928,11 @@ ${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()} 之后
   },
   {
     id: "ai59",
-    text: "我正在修复错误5小时"
+    text: "修好 bug 只要五个小时。"
   },
   {
     id: "ai60",
-    text: "如果你读这个,这意味着你可以读这个。"
+    text: "如果你能读到这里，就说明你能读到这里。"
   },
   {
     id: "ai61",
@@ -976,7 +944,7 @@ ${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()} 之后
   },
   {
     id: "ai63",
-    text: "(右左移动它做)"
+    text: "（它让往右到左移）"
   },
   {
     id: "ai64",
@@ -988,7 +956,7 @@ ${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()} 之后
   },
   {
     id: "ai66",
-    text: "这不是私人恩怨,兄弟 - 所有村民类型"
+    text: "不是冲你来的，兄弟。——所有类型的村民"
   },
   {
     id: "ai67",
@@ -996,11 +964,11 @@ ${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()} 之后
   },
   {
     id: "ai68",
-    text: "垛...我不知道怎样我最后在这里。我甚至不知道,如果我应该在这里我坐在这里,想象一下如果我没有停下来。 哦,上帝,什么可能已经..."
+    text: "嗯……我不知道自己怎么到了这里，甚至不知道我该不该在这里。我就坐在这里想，如果当时没停下来，会变成什么样。天哪，本来会变成什么样……"
   },
   {
     id: "ai69",
-    text: "胡说八道我终于黑到了C21的锁上 老大"
+    text: "哎呀，老大，我总算一路开挂开到解锁 C21 了！"
   },
   {
     id: "ai70",
@@ -1020,7 +988,7 @@ ${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()} 之后
   },
   {
     id: "ai74",
-    get text() { return `附加奖金:美元${format(Number.MAX_VALUE, 2)}(狂野队)`; }
+    get text() { return `广告奖金：${format(Number.MAX_VALUE, 2)} 美元（随机队伍）`; }
   },
   {
     id: "ai75",
