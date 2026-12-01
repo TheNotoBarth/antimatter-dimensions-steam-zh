@@ -28,7 +28,7 @@ export default {
     },
     automatorModeTooltip() {
       if (this.automatorType === AUTOMATOR_TYPE.BLOCK) return "切换至文本编辑器";
-      return "切换至积木块编辑器";
+      return "切换至方块编辑器";
     },
     tutorialClass() {
       return {

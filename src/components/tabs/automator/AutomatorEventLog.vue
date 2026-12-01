@@ -86,7 +86,7 @@ export default {
         case AUTOMATOR_EVENT_TIMESTAMP_MODE.DISABLED:
           return "";
         case AUTOMATOR_EVENT_TIMESTAMP_MODE.THIS_REALITY:
-          return `，现实 ${TimeSpan.fromSeconds(entry.thisReality).toStringShort()} （现实时间）`;
+          return `，本次现实开始后 ${TimeSpan.fromSeconds(entry.thisReality).toStringShort()}（现实时间）`;
         case AUTOMATOR_EVENT_TIMESTAMP_MODE.RELATIVE_NOW:
           return `，${TimeSpan.fromMilliseconds(this.currentTime - entry.timestamp).toStringShort()} 前`;
         case AUTOMATOR_EVENT_TIMESTAMP_MODE.RELATIVE_PREV:
@@ -117,10 +117,10 @@ const AUTOMATOR_EVENT_TIMESTAMP_MODE = {
 <template>
   <div class="c-automator-docs-page">
     <div>
-      此面板持续记录自动机最近执行的所有命令，并提供一些命令的额外信息。如果您的自动机在某些地方卡住，此功能可能有助于您找到问题所在。
+      这里记录自动机最近执行的指令，部分指令还附有详情。脚本卡住时，可以在这里找原因。
       <br>
       <br>
-      请注意，虽然您的设置保存在您的存档文件中，但实际事件不会保存，并且会在刷新后消失。
+      日志设置会写入存档，事件记录会在刷新后清空。
       <br>
       <br>
       <b>排序方式：</b>
@@ -160,7 +160,7 @@ const AUTOMATOR_EVENT_TIMESTAMP_MODE = {
       />
     </div>
     <div>
-      <b>时间戳风格：</b>
+      <b>时间显示方式：</b>
       <button
         v-tooltip="'无时间戳'"
         :style="timestampStyle('DISABLED')"
@@ -169,14 +169,14 @@ const AUTOMATOR_EVENT_TIMESTAMP_MODE = {
         @click="setTimestampMode('DISABLED')"
       />
       <button
-        v-tooltip="'本次现实的当前时间'"
+        v-tooltip="'距本次现实开始的时长'"
         :style="timestampStyle('THIS_REALITY')"
         :class="buttonClassObject"
         class="fa-stopwatch"
         @click="setTimestampMode('THIS_REALITY')"
       />
       <button
-        v-tooltip="'自事件起的耗时'"
+        v-tooltip="'事件发生在多久前'"
         :style="timestampStyle('RELATIVE_NOW')"
         :class="buttonClassObject"
         class="fa-clock"
@@ -201,7 +201,7 @@ const AUTOMATOR_EVENT_TIMESTAMP_MODE = {
       v-for="(event, id) in events"
       :key="id"
     >
-      <b>第 {{ event.line }} 行：{{ timestamp(event) }}</b>
+      <b>第 {{ event.line }} 行{{ timestamp(event) }}：</b>
       <button
         v-tooltip="'跳转到指定行'"
         :class="buttonClassObject"

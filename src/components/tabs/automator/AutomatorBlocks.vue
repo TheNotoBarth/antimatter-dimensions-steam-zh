@@ -201,12 +201,12 @@ export const automatorBlocksMap = automatorBlocks.mapToObject(b => b.cmd, b => b
     </p>
     <br>
     <p>
-      带有 <span class="c-automator-input-optional">棕色</span> 输入框为可选参数，
+      <span class="c-automator-input-optional">棕色</span> 输入框为可选参数，
       <span class="c-automator-input-required">青色</span> 输入框为必填参数。
-      <span class="c-automator-block-row-error">红色</span> 输入框存在错误，必须修正后才能运行脚本。详情请查看脚本信息面板。
+      <span class="c-automator-block-row-error">红色</span> 输入框存在错误，必须修正后才能运行脚本。详情请查看脚本编写信息面板。
     </p>
     <p>
-      下拉菜单中带*号的选项将替换为文本框。点击文本框右侧的 <i class="fa-solid fa-circle-xmark" /> 可恢复为下拉菜单。
+      选中下拉菜单里以 * 开头的选项时，下拉菜单会变成文本框。点击文本框右侧的 <i class="fa-solid fa-circle-xmark" /> 可恢复为下拉菜单。
     </p>
     <draggable
       class="block-container"

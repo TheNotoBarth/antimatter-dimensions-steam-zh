@@ -12,8 +12,8 @@ export default {
     templates: () => GameDatabase.reality.automator.templates.scripts,
     pasteText() {
       return this.isBlock
-        ? `创建一个特殊积木块，将其拖拽至自动机中的目标位置，该积木块将自动填充模板所需的所有独立积木块。`
-        : `此面板将把脚本模板复制到剪贴板，你可以随时将脚本模板直接粘贴到自动机中。`;
+        ? `生成一个模板方块。把它拖到脚本中的目标位置，就会自动展开为整组方块`
+        : `把模板复制到剪贴板，供你粘贴到脚本中的任意位置`;
     }
   },
   methods: {
@@ -54,7 +54,7 @@ export default {
 
 <template>
   <div>
-    这些脚本模板能让你在自动机中做一些更普遍的操作。脚本模板可能比手写脚本略慢，但你无需具备编程经验。点击以下任一按钮都会弹出一个提示窗口，你需要在其中输入一些内容。输入需要的内容后，将会生成一个能粘贴到自动机中的脚本模板。
+    模板提供了几种常用自动机脚本，无需编程经验就能用，运行速度可能比手写脚本略慢。点选一个模板并填写所需参数，就能生成脚本。
     <button
       v-for="template in templates"
       :key="template.name"
@@ -63,7 +63,7 @@ export default {
     >
       模板：{{ template.name }}
     </button>
-    由于你当前使用的是 {{ isBlock ? "积木" : "文本" }} 编辑器，此面板将会 {{ pasteText }}。
+    当前使用的是{{ isBlock ? "方块" : "文本" }}编辑器，本面板会{{ pasteText }}。
     <br>
     <br>
     <draggable

@@ -34,11 +34,10 @@ export default {
       return this.fullScreen ? "fa-compress-arrows-alt" : "fa-expand-arrows-alt";
     },
     intervalText() {
-      const speedupText = `每次现实会让执行速度提高 ${formatPercents(0.006, 1)}，最多每秒 ${formatInt(1000)} 条命令。`;
+      const speedupText = `每次现实会让执行速度提高 ${formatPercents(0.006, 1)}，最多每秒 ${formatInt(1000)} 条指令。`;
       return this.interval === 1
-        ? `自动机正以最大速度运行
-（每秒 ${formatInt(1000)} 条指令）`
-        : `自动机每秒执行 ${quantify("条命令", 1000 / this.interval, 2, 2)}。${speedupText}`;
+        ? `自动机已达最高速度（每现实秒 ${formatInt(1000)} 条指令）。`
+        : `自动机每现实秒执行 ${format(1000 / this.interval, 2, 2)} 条指令。${speedupText}`;
     },
     maxScriptChars() {
       return AutomatorData.MAX_ALLOWED_SCRIPT_CHARACTERS;

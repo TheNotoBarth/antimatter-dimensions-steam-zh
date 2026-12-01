@@ -34,9 +34,9 @@ export default {
       return this.$viewModel.tabs.reality.automator.editorScriptID;
     },
     playTooltip() {
-      if (this.isPaused) return "恢复自动机执行";
+      if (this.isPaused) return "继续运行自动机";
       if (!this.isRunning) return "运行自动机";
-      return "暂停自动机执行";
+      return "暂停自动机";
     },
     playButtonClass() {
       return {
@@ -53,7 +53,7 @@ export default {
       let lineNum = `0000${this.currentLine}`;
       lineNum = lineNum.slice(lineNum.length - digits);
 
-      if (this.isPaused) return `已暂停：${this.statusName} （于第 ${lineNum} 行恢复）`;
+      if (this.isPaused) return `已暂停：${this.statusName}（从第 ${lineNum} 行继续）`;
       if (this.isRunning) return `运行中：${this.statusName}（第 ${lineNum} 行）`;
       if (this.hasErrors) return `已停止：${this.statusName} 有错误（无法运行）`;
       return `已停止：将开始运行 ${this.statusName}`;
@@ -144,19 +144,19 @@ export default {
           @click="step"
         />
         <AutomatorButton
-          v-tooltip="'脚本运行至末尾时自动重新启动'"
+          v-tooltip="'脚本运行到末尾后从头再运行'"
           class="fa-sync-alt"
           :class="{ 'c-automator__button--active' : repeatOn }"
           @click="repeat"
         />
         <AutomatorButton
-          v-tooltip="'在完成或重启现实时自动重新启动当前活动脚本'"
+          v-tooltip="'完成或重启现实时，从头运行当前脚本'"
           class="fa-reply"
           :class="{ 'c-automator__button--active' : forceRestartOn }"
           @click="restart"
         />
         <AutomatorButton
-          v-tooltip="'滚动自动机以跟随当前行'"
+          v-tooltip="'自动滚动到当前执行行'"
           class="fa-indent"
           :class="{ 'c-automator__button--active' : followExecution }"
           @click="follow"

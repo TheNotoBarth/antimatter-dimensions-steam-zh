@@ -54,7 +54,7 @@ export default {
 
 <template>
   <div class="l-panel-padding">
-    你可以在此面板定义区分大小写的常量，它们可以用于代替数字或者导入时间研究的字符串。你最多能定义 {{ maxConstantCount }} 个常量。在不同的脚本中，同一个常量的值是相同的。常量名和常量值的长度限制分别为 {{ maxNameLength }} 和 {{ maxValueLength }} 字符。只有重新启动正在运行的脚本后，对常量所做的更改才会生效。
+    这里定义的常量区分大小写，可以代替数字或时间研究导入字符串。所有脚本共享同一组常量，上限为 {{ maxConstantCount }} 个。名称最多 {{ maxNameLength }} 个字符，值最多 {{ maxValueLength }} 个字符。正在运行的脚本需要重启，才会读取更新后的常量。
     <br>
     <br>
     举个例子，定义

@@ -38,7 +38,7 @@ export default {
     <div class="l-automator-points-list-container">
       <div class="l-automator-points-list-side-col c-automator-points-list-col">
         <span class="c-automator-points-list-symbol fas fa-project-diagram" />
-        <span class="c-automator-points-list-ap--large">{{ formatInt(fromPerks) }} 点自动机点数</span>
+        <span class="c-automator-points-list-ap--large">{{ formatInt(fromPerks) }} 自动机点数</span>
         <span class="l-large-text">
           复兴
         </span>
@@ -95,11 +95,11 @@ export default {
     </div>
     <br>
     <div>
-      自动机可以购买时间研究、进入永恒挑战或进入时间膨胀。
+      自动机可以购买整棵时间研究树、进入永恒挑战或启动时间膨胀。
       <br>
-      它还能在满足条件时直接进行重置，或调整自动购买器的设置。
+      它还能独立于自动购买器，在条件满足时直接执行重置，也能修改部分自动购买器设置。
       <br>
-      自动机的运行速度会随着现实次数的不断增加而逐渐加快。如果自动机现在解锁，它将以每秒 {{ format(1000 / automatorInterval, 2, 2) }} 条指令的速度运行。
+      现实次数越多，自动机就越快。以目前的进度，解锁后每现实秒可执行 {{ format(1000 / automatorInterval, 2, 2) }} 条指令。
     </div>
   </div>
 </template>

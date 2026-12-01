@@ -12,7 +12,7 @@ export default {
     这里概述自动机的功能。各项功能的细节见「游戏指南」或相应标签页。
     <br>
     <br>
-    <b>脚本语言：</b> 自动机使用独特的脚本语言，输入对应的指令，来执行某些游戏内的操作。点击 <div class="fas fa-list c-automator-button-icon" /> 即可打开可用指令列表。你还可以为各种数值定义常量作为简称，相关设置位于
+    <b>脚本语言：</b> 自动机通过专用脚本语言执行游戏操作。点击 <div class="fas fa-list c-automator-button-icon" /> 即可打开可用指令列表。你还可以为各种数值定义常量作为简称，相关设置位于
     <div class="fas fa-book c-automator-button-icon" /> 页面。
     <br>
     <br>
@@ -31,16 +31,16 @@ export default {
     <b>编写脚本：</b> 在方块编辑器中，可从方块面板
     <div class="fas fa-cubes c-automator-button-icon" />拖入命令。在文本编辑器中，可直接在左侧输入命令。两种模式都可以使用模板生成器 <div class="fas fa-file-code c-automator-button-icon" />提供的小型预设脚本。可使用 <div class="fas fa-arrow-rotate-left c-automator-button-icon" /> 或
     <div class="fas fa-arrow-rotate-right c-automator-button-icon" />（或对应快捷键）执行有限次数的撤销/重做操作。
-切换编辑器模式、转换脚本格式或删除脚本时，编辑历史将被清空。
+    切换脚本、转换脚本格式或删除脚本时，编辑历史会清空。
     <br>
     <br>
-    <b>调试：</b> 调试脚本的两个主要工具是错误列表
-    <div class="fas fa-exclamation-triangle c-automator-button-icon" /> 以修复导致脚本无法运行的错误。指令事件日志 <div class="fas fa-eye c-automator-button-icon" /> 用于确定脚本是否按你的预期运行。
+    <b>调试：</b> 脚本无法运行时，可查看错误列表
+    <div class="fas fa-exclamation-triangle c-automator-button-icon" />。脚本能运行但表现不符合预期时，可查看事件日志 <div class="fas fa-eye c-automator-button-icon" />。
     <br>
     <br>
     <b>导入/导出：</b> 若要以文本格式导出或导入自动机脚本，可分别使用
     <div class="fas fa-file-export c-automator-button-icon" /> 和
-    <div class="fas fa-file-import c-automator-button-icon" /> 按钮来导出和导入自动机脚本，若有需要，你可以点击 <div class="fas fa-window-restore c-automator-button-icon" /> 按钮来导出该脚本对应的额外数据（如常量的值和时间研究预设）。
+    <div class="fas fa-file-import c-automator-button-icon" /> 按钮。也可点击 <div class="fas fa-window-restore c-automator-button-icon" /> 导出脚本附带的数据，如常量值和时间研究预设。
     <br>
     <br>
     <b>保存脚本：</b> 脚本的改动可能不会立即写入存档，详见「游戏指南」的自动机章节。自动机顶部显示两项字符限制，用于减少卡顿。

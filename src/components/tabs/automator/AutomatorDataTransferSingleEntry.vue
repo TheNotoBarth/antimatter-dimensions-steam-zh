@@ -66,8 +66,8 @@ export default {
           v-for="id in presets"
           :key="id"
         >
-          <span v-if="presetData[id].name">"{{ presetData[id].name }}" (槽位 {{ id + 1 }}):</span>
-          <span v-else>预设时间研究树槽位：{{ id + 1 }}</span>
+          <span v-if="presetData[id].name">“{{ presetData[id].name }}”（槽位 {{ id + 1 }}）：</span>
+          <span v-else>时间研究预设槽位 {{ id + 1 }}：</span>
           <br>
           <div class="l-value-padding">
             <span v-if="presetData[id].studies">{{ presetData[id].studies }}</span>
