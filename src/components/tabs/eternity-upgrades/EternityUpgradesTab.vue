@@ -47,10 +47,9 @@ export default {
     </div>
     <EPMultiplierButton />
     <div>
-      The cost for the {{ formatX(5) }} multiplier jumps at {{ format(costIncreases[0]) }},
-      {{ formatPostBreak(costIncreases[1], 2) }}, and {{ formatPostBreak(costIncreases[2]) }} Eternity Points.
+      在永恒点数达到 {{ formatX(5) }} 倍率的价格阈值 {{ format(costIncreases[0]) }}、{{ formatPostBreak(costIncreases[1], 2) }} 和 {{ formatPostBreak(costIncreases[2]) }} 时，该升级价格的增长幅度会提高。
       <br>
-      The cost increases super-exponentially after {{ formatPostBreak(costIncreases[3]) }} Eternity Points.
+      永恒点数超过 {{ formatPostBreak(costIncreases[3]) }} 后，价格呈超指数增长。
     </div>
   </div>
 </template>

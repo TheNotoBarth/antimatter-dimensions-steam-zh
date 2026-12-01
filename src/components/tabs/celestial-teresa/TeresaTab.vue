@@ -73,15 +73,15 @@ export default {
       };
     },
     pourText() {
-      return this.isPouredAmountCapped ? "Filled" : "Pour RM";
+      return this.isPouredAmountCapped ? "已注满" : "倾注现实机器";
     },
     runDescription() {
       return GameDatabase.celestials.descriptions[0].effects();
     },
     lastMachinesString() {
       return this.lastMachines.lt(DC.E10000)
-        ? `${quantify("Reality Machine", this.lastMachines, 2)}`
-        : `${quantify("Imaginary Machine", this.lastMachines.dividedBy(DC.E10000), 2)}`;
+        ? `${quantify("台现实机器", this.lastMachines, 2)}`
+        : `${quantify("台虚幻机器", this.lastMachines.dividedBy(DC.E10000), 2)}`;
     },
     unlockInfoTooltipArrowStyle() {
       return {
@@ -145,7 +145,7 @@ export default {
   <div class="l-teresa-celestial-tab">
     <CelestialQuoteHistory celestial="teresa" />
     <div>
-      You have {{ quantify("Reality Machine", rm, 2, 2) }}.
+      你拥有 {{ quantify("现实机器", rm, 2, 2) }}。
     </div>
     <div class="l-mechanics-container">
       <div
@@ -154,7 +154,7 @@ export default {
       >
         <div class="c-teresa-unlock c-teresa-run-button">
           <span :class="{ 'o-pelle-disabled': isDoomed }">
-            Start Teresa's Reality.
+            开启特蕾莎的现实。
           </span>
           <div
             :class="runButtonClassObject"
@@ -165,22 +165,21 @@ export default {
           {{ runDescription }}
           <br><br>
           <div>
-            This Reality can be repeated for a stronger reward based on the antimatter gained within it.
+            该现实可以重复完成，基于在现实中拥有的反物质获得更强大的奖励。
             <br><br>
             <span v-if="showRunReward">
-              Your record antimatter in Teresa's Reality is {{ format(bestAM, 2) }},
-              achieved with {{ lastMachinesString }}.
+              你在特蕾莎现实中的最高反物质纪录为 {{ format(bestAM, 2) }}，达成时使用了 {{ lastMachinesString }}。
               <br><br>
-              Glyph Set used:
+              使用的符文组合：
               <GlyphSetPreview
-                text="Teresa's Best Glyph Set"
+                text="特蕾莎的最佳符文组合"
                 :text-hidden="true"
                 :force-name-color="false"
                 :glyphs="bestAMSet"
               />
             </span>
             <span v-else>
-              You have not completed Teresa's Reality yet.
+              你还没有完成特蕾莎的现实。
             </span>
           </div>
         </div>
@@ -188,14 +187,14 @@ export default {
           v-if="showRunReward"
           class="c-teresa-unlock"
         >
-          Teresa Reality reward: Glyph Sacrifice power {{ formatX(runReward, 2, 2) }}
+          特蕾莎的现实奖励：符文献祭加成 {{ formatX(runReward, 2, 2) }}
         </div>
         <div
           v-if="hasEPGen"
           class="c-teresa-unlock"
         >
           <span :class="{ 'o-pelle-disabled': isDoomed }">
-            Every second, you gain {{ formatPercents(0.01) }} of your peaked Eternity Points per minute this Reality.
+            每秒钟，你获得本次现实永恒点数峰值的 {{ formatPercents(0.01) }}。
           </span>
         </div>
       </div>
@@ -220,7 +219,7 @@ export default {
             :style="{ height: percentage}"
           >
             <div class="c-rm-store-label">
-              {{ formatX(rmMult, 2, 2) }} RM gain
+              {{ formatX(rmMult, 2, 2) }} RM 获取量
               <br>
               {{ format(pouredAmount, 2, 2) }}/{{ format(pouredAmountCap, 2, 2) }}
             </div>
@@ -255,14 +254,14 @@ export default {
         class="c-teresa-shop"
       >
         <span class="o-teresa-pp">
-          You have {{ quantify("Perk Point", perkPoints, 2, 0) }}.
+          你拥有 {{ quantify("复兴点数", perkPoints, 2, 0) }}。
         </span>
         <PerkShopUpgradeButton
           v-for="upgrade in upgrades"
           :key="upgrade.id"
           :upgrade="upgrade"
         />
-        You can now modify the appearance of your Glyphs to look like Music Glyphs.
+        你现在可以修改符文的外观，使其看起来像音乐符文。
       </div>
       <div
         v-else
