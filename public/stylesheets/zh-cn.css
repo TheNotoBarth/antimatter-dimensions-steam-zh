@@ -1,8 +1,24 @@
 /* Chinese typography and layout adjustments for Antimatter Dimensions Steam Zh-CN */
 
 :root {
-  --ad-zh-font-sans: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Source Han Sans SC", "Hiragino Sans GB", sans-serif;
-  --ad-zh-font-mono: Typewriter, "PT Mono", Consolas, "Microsoft YaHei UI", "PingFang SC", monospace;
+  --ad-zh-font-sans: "Noto Sans SC", "Noto Sans CJK SC", "Microsoft YaHei UI", "Microsoft YaHei",
+    "PingFang SC", "Source Han Sans SC", "Hiragino Sans GB", Typewriter, sans-serif;
+  --ad-zh-font-mono: "PT Mono", Consolas, "Courier New", var(--ad-zh-font-sans);
+}
+
+/* Many game controls name Typewriter directly. Keep the bundled face available for private-use game glyphs. */
+@font-face {
+  font-family: Typewriter;
+  src: local("Noto Sans SC"), local("NotoSansSC-Thin");
+  font-weight: 100 900;
+  unicode-range: U+0000-D7FF, U+F900-FFFF, U+10000-2FFFF;
+}
+
+@font-face {
+  font-family: Typewriter;
+  src: url("BlobEmoji-Bold.ttf"), url("MonospaceTypewriter.ttf");
+  font-weight: 100 900;
+  unicode-range: U+E000-F8FF;
 }
 
 body,
@@ -10,14 +26,16 @@ button,
 input,
 select,
 textarea {
-  font-family: Typewriter, var(--ad-zh-font-sans);
+  font-family: var(--ad-zh-font-sans);
+  font-variant-numeric: tabular-nums;
 }
 
-/* Preserve iconic game fonts on special secret themes & code editor */
 .CodeMirror,
+.c-automator-editor .CodeMirror,
 .CodeMirror pre,
-.CodeMirror-code {
-  font-family: "PT Mono", Consolas, "Courier New", var(--ad-zh-font-sans);
+.CodeMirror-code,
+.CodeMirror-hint {
+  font-family: var(--ad-zh-font-mono);
 }
 
 /* Prevent awkward Chinese wrapping or overflow in tight buttons & cards */
