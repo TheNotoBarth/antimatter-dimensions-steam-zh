@@ -127,7 +127,7 @@ export default {
         :class="{ 'o-primary-btn--disabled' : !enabled }"
         @click="resetSingle"
       >
-        仅限这种
+        当前类型
       </PrimaryButton>
       <br>
       <i>这会保留每枚符文单独设置的外观。</i>
@@ -160,17 +160,17 @@ export default {
       <br>
       <br>
       <span v-if="hasSpecialTypes">
-        启用该设置后，你可以使用已解锁的符文皮肤，来更改单个符文的外观。
+        启用后，可以给单个符文应用已解锁的特殊外观。
       </span>
       <span v-else>
-        当前没有可用的特殊外观。
+        目前切换这个选项不会产生任何效果。
       </span>
     </div>
     <PrimaryButton
       class="o-primary-btn--subtab-option"
       @click="resetIndividual"
     >
-      重置所有个人修改的符文皮肤
+      重置所有单独修改过的符文外观
     </PrimaryButton>
   </div>
 </template>

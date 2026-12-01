@@ -80,7 +80,7 @@ export default {
     <br>
     <br>
     <div class="c-single-slider">
-      <b class="o-digit-text">指数中使用逗号的最小值：{{ formatInt(commaDigits) }} 位</b>
+      <b class="o-digit-text">指数使用逗号分隔的最低位数：{{ formatInt(commaDigits) }} 位</b>
       <SliderComponent
         class="o-primary-btn--slider__slider o-slider"
         v-bind="sliderProps"
@@ -89,7 +89,7 @@ export default {
       />
     </div>
     <div class="c-single-slider">
-      <b class="o-digit-text">指数使用记数法的最低位数：{{ formatInt(notationDigits) }} 位</b>
+      <b class="o-digit-text">指数使用记数法缩写的最低位数：{{ formatInt(notationDigits) }} 位</b>
       <SliderComponent
         class="o-primary-btn--slider__slider o-slider"
         v-bind="sliderProps"
@@ -109,7 +109,7 @@ export default {
       </span>
     </div>
     <br>
-    界面通常针对阈值为 {{ formatInt(5) }} 位和 {{ formatInt(9) }} 位的科学记数法优化。与这些值相差较大时，部分文本可能显示异常或超出边框。某些记数法下，这两项设置可能不会改变显示。
+    界面通常针对阈值为 {{ formatInt(5) }} 位和 {{ formatInt(9) }} 位的科学记数法优化。如果调整幅度较大，部分文本可能显示异常或超出边框。某些记数法下，这两项设置可能不会改变显示。
   </ModalWrapper>
 </template>
 

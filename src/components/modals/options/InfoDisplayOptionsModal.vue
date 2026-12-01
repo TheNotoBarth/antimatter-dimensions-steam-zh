@@ -91,25 +91,25 @@ export default {
     <div class="c-modal-options__button-container">
       <ModalOptionsToggleButton
         v-model="showPercentage"
-        text="显示百分比增益："
+        text="以百分比显示增益："
       />
       <ModalOptionsToggleButton
         v-model="achievements"
-        text="成就序号："
+        text="成就编号："
       />
       <ModalOptionsToggleButton
         v-model="achievementUnlockStates"
-        text="成就解锁状态指示："
+        text="成就解锁状态标记："
       />
       <ModalOptionsToggleButton
         v-if="infinityUnlocked"
         v-model="challenges"
-        text="挑战序号："
+        text="挑战编号："
       />
       <ModalOptionsToggleButton
         v-if="eternityUnlocked"
         v-model="studies"
-        text="时间研究 ID："
+        text="时间研究编号："
       />
       <ModalOptionsToggleButton
         v-if="realityUnlocked"
@@ -132,6 +132,6 @@ export default {
         text="炼金资源数量："
       />
     </div>
-    注意：按住 Shift 时，上述所有类型的附加信息将始终显示。
+    按住 Shift 即可查看上述所有附加信息。
   </ModalWrapperOptions>
 </template>

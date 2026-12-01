@@ -37,9 +37,9 @@ export default {
         case GLYPH_BG_SETTING.AUTO:
           return "自动";
         case GLYPH_BG_SETTING.LIGHT:
-          return "明亮";
+          return "浅色";
         case GLYPH_BG_SETTING.DARK:
-          return "黑暗";
+          return "深色";
         default:
           throw new Error("Unrecognized Glyph BG setting");
       }

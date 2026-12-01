@@ -41,7 +41,7 @@ export default {
       {{ name }}符文的外观选项
     </span>
     <div v-if="type === 'companion'">
-      同伴符文不能修改外观。
+      同伴符文无法更改符号。
     </div>
     <GlyphCustomizationSlidingWindow
       v-else

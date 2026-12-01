@@ -107,7 +107,7 @@ export default {
       {{ newsOnOffLabel }}
     </PrimaryButton>
     <div class="o-primary-btn o-primary-btn--option-wide o-primary-btn--slider">
-      <b>新闻去重窗口：{{ formatInt(parseInt(repeatBuffer)) }} 条</b>
+      <b>最近 {{ formatInt(parseInt(repeatBuffer)) }} 条新闻不重复播出</b>
       <SliderComponent
         class="o-primary-btn--slider__slider"
         v-bind="sliderPropsRepeatBuffer"

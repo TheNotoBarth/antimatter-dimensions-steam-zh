@@ -32,8 +32,8 @@ export default {
       const contents = [];
       // We explicitly pass in x => x as the formatting function in order to override END formatting; if we don't,
       // this modal will show END symbols/colors when opened at game completion
-      if (this.symbols) contents.push(quantify("种符号", this.symbols.length, 0, 0, x => x));
-      if (this.colors) contents.push(quantify("套配色", this.colors.length, 0, 0, x => x));
+      if (this.symbols) contents.push(`${formatInt(this.symbols.length)} 种符号`);
+      if (this.colors) contents.push(`${formatInt(this.colors.length)} 套配色`);
       return contents.join("和");
     },
     symbols() {
@@ -83,7 +83,7 @@ export default {
     @confirm="chooseSet"
   >
     <template #header>
-      选择一组符文皮肤
+      选择一套符文外观
     </template>
     <div class="c-center">
       <ExpandingControlBox
@@ -101,7 +101,7 @@ export default {
         </template>
       </ExpandingControlBox>
       <div v-if="currentSet">
-        “{{ currentSet.name }}”配置包含以下{{ setContents }}：
+        “{{ currentSet.name }}”套装包含 {{ setContents }}：
         <br>
         <span
           v-for="symbol of symbols"
