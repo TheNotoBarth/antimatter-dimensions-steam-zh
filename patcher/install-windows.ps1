@@ -1,4 +1,4 @@
-﻿<#
+<#
 .SYNOPSIS
   《反物质维度》Steam 源码级完全汉化 — 零依赖 Windows 一键安装 / 还原脚本
   无需安装 Node.js、Python 或 7-Zip，直接使用 Windows 内置 PowerShell 修补本地 app.asar。
@@ -214,16 +214,13 @@ if ($null -eq $origAppJs) {
 $fbJson = $null
 if ($null -ne $origAppJs) {
   $ascii = [System.Text.Encoding]::ASCII.GetString($origAppJs)
-  $m = [regex]::Match($ascii, 'apiKey\s*:\s*"([^"]+)"\s*,\s*authDomain\s*:\s*"([^"]+)"\s*,\s*databaseURL\s*:\s*"([^"]+)"\s*,\s*projectId\s*:\s*"([^"]+)"\s*,\s*storageBucket\s*:\s*"([^"]+)"\s*,\s*messagingSenderId\s*:\s*"([^"]+)"\s*,\s*appId\s*:\s*"([^"]+)"')
+  $firebaseKeys = @("apiKey", "authDomain", "databaseURL", "projectId", "storageBucket", "messagingSenderId", "appId")
+  $firebasePattern = ($firebaseKeys | ForEach-Object { '(?:(?<!\w){0}|"{0}")\s*:\s*"([^"]+)"' -f $_ }) -join '\s*,\s*'
+  $m = [regex]::Match($ascii, $firebasePattern)
   if ($m.Success) {
-    $fbObj = [ordered]@{
-      apiKey = $m.Groups[1].Value
-      authDomain = $m.Groups[2].Value
-      databaseURL = $m.Groups[3].Value
-      projectId = $m.Groups[4].Value
-      storageBucket = $m.Groups[5].Value
-      messagingSenderId = $m.Groups[6].Value
-      appId = $m.Groups[7].Value
+    $fbObj = [ordered]@{}
+    for ($i = 0; $i -lt $firebaseKeys.Count; $i++) {
+      $fbObj[$firebaseKeys[$i]] = $m.Groups[$i + 1].Value
     }
     $fbJson = ($fbObj | ConvertTo-Json -Compress)
     Write-Host "已自动提取并保留 Steam 云存档配置 (Firebase)。" -ForegroundColor Green

@@ -64,7 +64,7 @@ export default {
       #intervalSlot
     >
       <div class="c-autobuyer-box__small-text">
-        Activates every X seconds:
+        每隔 X 秒触发：
       </div>
       <AutobuyerInput
         :autobuyer="autobuyer"

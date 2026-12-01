@@ -117,7 +117,7 @@ export default {
     v-else
     :class="classObject"
   >
-    Unlock requirement: {{ unlockRequirement }}
+    解锁条件：{{ unlockRequirement }}
   </div>
 </template>
 

@@ -69,7 +69,7 @@ export default {
         class="c-autobuyer-box__small-text"
       >
         <br>
-        Activates every X seconds:
+        每隔 X 秒触发：
       </div>
       <AutobuyerInput
         :autobuyer="autobuyer"

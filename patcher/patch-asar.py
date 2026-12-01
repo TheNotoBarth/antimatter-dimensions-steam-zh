@@ -24,15 +24,11 @@ OBSOLETE_ZH_FILES = {
     "AppFiles/stylesheets/fonts/OFL.txt",
 }
 
-FIREBASE_PATTERN = re.compile(
-    rb'apiKey\s*:\s*"([^"]+)"\s*,\s*'
-    rb'authDomain\s*:\s*"([^"]+)"\s*,\s*'
-    rb'databaseURL\s*:\s*"([^"]+)"\s*,\s*'
-    rb'projectId\s*:\s*"([^"]+)"\s*,\s*'
-    rb'storageBucket\s*:\s*"([^"]+)"\s*,\s*'
-    rb'messagingSenderId\s*:\s*"([^"]+)"\s*,\s*'
-    rb'appId\s*:\s*"([^"]+)"'
-)
+FIREBASE_KEYS = ("apiKey", "authDomain", "databaseURL", "projectId", "storageBucket", "messagingSenderId", "appId")
+FIREBASE_PATTERN = re.compile(rb"\s*,\s*".join(
+    fr'(?:(?<!\w){key}|"{key}")\s*:\s*"([^"]+)"'.encode("ascii")
+    for key in FIREBASE_KEYS
+))
 
 
 def read_asar_header(asar_path: Path):
@@ -84,8 +80,7 @@ def extract_firebase_config(app_js_bytes: bytes):
     m = FIREBASE_PATTERN.search(app_js_bytes)
     if not m:
         return None
-    keys = ["apiKey", "authDomain", "databaseURL", "projectId", "storageBucket", "messagingSenderId", "appId"]
-    return {k: m.group(i + 1).decode("utf-8") for i, k in enumerate(keys)}
+    return dict(zip(FIREBASE_KEYS, (value.decode("utf-8") for value in m.groups())))
 
 
 def detect_preserved_scripts(old_index_bytes: bytes):
