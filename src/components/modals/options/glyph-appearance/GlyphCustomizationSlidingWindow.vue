@@ -213,7 +213,7 @@ export default {
       v-else
       class="c-no-options"
     >
-      You have no custom options for changing Glyph {{ attrString }}s.
+      暂无可用于更改符文{{ isSymbol ? "符号" : "颜色" }}的外观选项。
     </div>
   </div>
 </template>

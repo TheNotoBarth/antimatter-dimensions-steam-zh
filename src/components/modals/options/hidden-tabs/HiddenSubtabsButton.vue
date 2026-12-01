@@ -54,7 +54,7 @@ export default {
 
 <template>
   <div
-    v-tooltip="hidable ? isCurrentSubtab ? 'You cannot hide the tab you are on' : '' : 'Options tabs cannot be hidden'"
+    v-tooltip="hidable ? isCurrentSubtab ? '无法隐藏当前所在的标签页' : '' : '设置标签页无法隐藏'"
     :class="classObject"
     @click="toggleVisibility"
   >

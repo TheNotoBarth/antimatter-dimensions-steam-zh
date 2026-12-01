@@ -74,16 +74,13 @@ export default {
 <template>
   <ModalWrapper>
     <template #header>
-      Exponent Notation Settings
+      指数记数法设置
     </template>
-    You can adjust what your numbers look like when very large. With small values, the exponent will
-    be directly displayed with no additional formatting. Larger values will have commas inserted into the exponent
-    for clarity, and the largest values will apply notation formatting to the exponent in order to shorten it. You can
-    adjust the two thresholds between these regions below:
+    你可以调整数字非常大时的显示方式。数值较小时，指数会直接显示，不附加额外格式。更大的数值会在指数中插入逗号以便阅读，而最大的数值会对指数应用记数法格式以缩短其长度。你可以在下方调整这几个区间之间的两个阈值：
     <br>
     <br>
     <div class="c-single-slider">
-      <b class="o-digit-text">Minimum for commas in exponent: {{ formatInt(commaDigits) }} digits</b>
+      <b class="o-digit-text">指数中使用逗号的最小值：{{ formatInt(commaDigits) }} 位</b>
       <SliderComponent
         class="o-primary-btn--slider__slider o-slider"
         v-bind="sliderProps"
@@ -92,7 +89,7 @@ export default {
       />
     </div>
     <div class="c-single-slider">
-      <b class="o-digit-text">Minimum for notation in exponent: {{ formatInt(notationDigits) }} digits</b>
+      <b class="o-digit-text">指数使用记数法的最低位数：{{ formatInt(notationDigits) }} 位</b>
       <SliderComponent
         class="o-primary-btn--slider__slider o-slider"
         v-bind="sliderProps"
@@ -101,7 +98,7 @@ export default {
       />
     </div>
     <br>
-    Sample numbers for exponent formatting:
+    指数格式的示例数字：
     <div class="c-sample-numbers">
       <span
         v-for="(num, id) in sampleNums"
@@ -112,10 +109,7 @@ export default {
       </span>
     </div>
     <br>
-    Note: The interface is generally optimized for Scientific notation with settings of {{ formatInt(5) }}
-    and {{ formatInt(9) }} digits. Some text may look odd or overflow out of boxes if you
-    differ significantly from these values. Additionally, these settings might not cause any visual changes
-    when using certain notations.
+    界面通常针对阈值为 {{ formatInt(5) }} 位和 {{ formatInt(9) }} 位的科学记数法优化。与这些值相差较大时，部分文本可能显示异常或超出边框。某些记数法下，这两项设置可能不会改变显示。
   </ModalWrapper>
 </template>
 
