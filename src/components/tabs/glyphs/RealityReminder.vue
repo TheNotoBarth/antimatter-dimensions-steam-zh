@@ -59,7 +59,7 @@ export default {
       };
     },
     clickText() {
-      return `(click to ${this.isExpanded ? "collapse" : "expand"})`;
+      return `（点击以${this.isExpanded ? "收起" : "展开"}）`;
     },
     realityReminderClass() {
       return {
@@ -108,15 +108,14 @@ export default {
     @click="clicked"
   >
     <span v-if="!canReality">
-      You still need to unlock Reality in the Time Study Tree.
+      你仍需在时间研究树中解锁现实。
     </span>
     <span v-else-if="suggestions.length === 0">
-      Ready to Reality! You have unlocked every available upgrade within this Reality.
+      已准备现实！你已解锁本次现实中所有可用的升级！
     </span>
     <span v-else>
       <i :class="dropDownIconClass" />
-      You have {{ quantifyInt("thing", suggestions.length) }}
-      you may want to do before Reality. {{ clickText }}
+      现实前还有 {{ quantifyInt("件", suggestions.length) }}可做的事。{{ clickText }}
       <div
         v-if="isExpanded"
         class="l-suggestions"

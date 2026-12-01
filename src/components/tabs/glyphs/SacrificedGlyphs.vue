@@ -23,8 +23,8 @@ export default {
     types: () => GLYPH_TYPES.filter(type => type !== "cursed" && type !== "companion"),
     lastMachines() {
       return this.lastMachinesTeresa.lt(DC.E10000)
-        ? `${quantify("Reality Machine", this.lastMachinesTeresa, 2)}`
-        : `${quantify("Imaginary Machine", this.lastMachinesTeresa.dividedBy(DC.E10000), 2)}`;
+        ? `${quantify("台现实机器", this.lastMachinesTeresa, 2)}`
+        : `${quantify("台虚幻机器", this.lastMachinesTeresa.dividedBy(DC.E10000), 2)}`;
     },
     dropDownIconClass() {
       return this.hideAlteration ? "far fa-plus-square" : "far fa-minus-square";
@@ -121,11 +121,11 @@ export default {
         v-if="isDoomed"
         class="pelle-current-glyph-effects"
       >
-        You cannot sacrifice Glyphs while Doomed.
+        你不能在被毁灭的现实中献祭符文。
       </span>
       <span v-else>
-        <div>Drag Glyphs here or shift-click to Sacrifice.</div>
-        <div>The confirmation can be disabled in Options or by holding Ctrl.</div>
+        <div>将符文拖到此处，或按住 Shift 点击符文进行献祭。</div>
+        <div>可在设置中关闭此确认提示，也可按住 Ctrl 暂时跳过。</div>
       </span>
     </div>
     <div v-if="hasAlteration">
@@ -134,37 +134,37 @@ export default {
         @click="toggleAlteration"
       >
         <i :class="dropDownIconClass" />
-        <b> Altered Glyphs</b>
+        <b> 异变符文</b>
       </span>
       <br>
       <div v-if="hideAlteration">
-        (Details hidden, click to unhide)
+        （已隐藏详情，点击以打开）
       </div>
       <div v-else>
-        Glyph types will have one of their effects improved<br>
-        when their Glyph type's total sacrifice value is above:
+        当某种符文类型的总献祭值高于以下数值时
+该符文类型的某个效果将得到提升：<br>
+        当其符文类型的总献祭值高于以下数值时：
         <br><br>
         <b>
-          <span :style="addStyle">{{ format(addThreshold) }} - an additional secondary effect</span>
+          <span :style="addStyle">{{ format(addThreshold) }} - 额外增加一个次级效果</span>
           <br>
-          <span :style="empowerStyle">{{ format(empowerThreshold) }} - formula drastically improved</span>
+          <span :style="empowerStyle">{{ format(empowerThreshold) }} - 大幅改进效果公式</span>
           <br>
-          <span :style="boostStyle">{{ format(boostThreshold) }} - a boost depending on Glyph Sacrifice</span>
+          <span :style="boostStyle">{{ format(boostThreshold) }} - 基于符文献祭，提供额外加成</span>
         </b>
         <br><br>
-        All effects from Glyph Sacrifice can no longer be increased once they reach {{ format(maxSacrifice) }}.
+        当符文献祭效果达到 {{ format(maxSacrifice) }} 后，所有效果将无法继续提升。
       </div>
     </div>
     <br>
     <div class="c-sacrificed-glyphs__header">
-      Glyph Sacrifice Boosts:
+      符文献祭加成：
     </div>
     <div v-if="anySacrifices && !isDoomed">
       <div v-if="teresaMult > 1">
-        Glyph sacrifice values are multiplied by {{ formatX(teresaMult, 2, 2) }};
-        Teresa was last done at {{ lastMachines }}.
+        符文献祭值会乘以 {{ formatX(teresaMult, 2, 2) }}；特蕾莎上次完成时的值为 {{ lastMachines }}。
         <span v-if="hasSeenRealityGlyph">
-          Reality Glyphs are unaffected by this multiplier and have no altered effects.
+          现实符文不受此倍率影响，也不会获得异变效果。
         </span>
       </div>
       <template v-for="type in types">
@@ -179,10 +179,10 @@ export default {
       v-else-if="isDoomed"
       class="pelle-current-glyph-effects"
     >
-      All boosts from Glyph Sacrifice are disabled while Doomed, including changes to effects due to Altered Glyphs.
+      在末日状态下，符文献祭提供的所有加成都会被禁用，包括因变异符文而产生的效果变化。
     </div>
     <div v-else>
-      You haven't Sacrificed any Glyphs yet!
+      你尚未献祭过任何符文！
     </div>
   </div>
 </template>

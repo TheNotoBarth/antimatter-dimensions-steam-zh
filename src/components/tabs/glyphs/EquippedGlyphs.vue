@@ -29,21 +29,21 @@ export default {
       return this.slotCount + 1;
     },
     respecTooltip() {
-      const reset = Pelle.isDoomed ? "Armageddon" : "Reality";
+      const reset = Pelle.isDoomed ? "末日" : "现实";
       return this.respec
-        ? `Respec is active and will place your currently - equipped Glyphs into your inventory after ${reset}.`
-        : `Your currently-equipped Glyphs will stay equipped on ${reset}.`;
+        ? `已开启卸下符文。${reset}后，已装备的符文会移回背包。`
+        : `${reset}后会保留当前装备的符文。`;
     },
     undoTooltip() {
-      if (!this.undoSlotsAvailable) return "You do not have available inventory space to unequip Glyphs to";
+      if (!this.undoSlotsAvailable) return "仓库空间不足，无法卸下符文。";
       return this.undoAvailable
-        ? ("Unequip the last equipped Glyph and rewind Reality to when you equipped it." +
-          " (Most resources will be fully reset)")
-        : "Undo is only available for Glyphs equipped during this Reality";
+        ? ("卸下最后装备的符文，并将现实回退到装备前。" +
+          " 撤销最近装备的符文，并将现实返回至装备前的状态（多数资源将完全重置）。")
+        : "仅可撤销本轮现实中装备的符文操作。";
     },
     unequipText() {
-      if (Pelle.isDoomed) return "Unequip Glyphs on Armageddon";
-      return "Unequip Glyphs on Reality";
+      if (Pelle.isDoomed) return "在末日时卸下符文";
+      return "在现实时卸下符文";
     },
     isDoomed() {
       return Pelle.isDoomed;
@@ -204,23 +204,23 @@ export default {
         :ach-tooltip="undoTooltip"
         @click="undo"
       >
-        <span>Rewind to <b>undo</b> the last equipped Glyph</span>
+        <span>返回至 <b>撤销</b> 最近装备的符文</span>
       </button>
       <button
         class="l-glyph-equip-button c-reality-upgrade-btn"
         @click="toggleRespecIntoProtected"
       >
-        Unequip Glyphs to:
+        符文卸下后移动到
         <br>
-        <span v-if="respecIntoProtected">Protected slots</span>
-        <span v-else>Main inventory</span>
+        <span v-if="respecIntoProtected">保护格</span>
+        <span v-else>主仓库</span>
       </button>
       <button
         class="l-glyph-equip-button-short c-reality-upgrade-btn"
         :class="{'tutorial--glow': cosmeticGlow}"
         @click="showOptionModal"
       >
-        Open Glyph Visual Options
+        打开符文显示设置
       </button>
     </div>
   </div>

@@ -34,9 +34,7 @@ export default {
       };
     },
     questionmarkTooltip() {
-      return `Glyph score is rarity, minus ${formatInt(200)} for every missing effect.
-        Glyphs with less than the specified rarity are sacrificed. Additional effects
-        beyond ones specified will not increase Glyph score.`;
+      return `符文得分以稀有度为基础，每缺少一项指定效果便扣 ${formatInt(200)} 分。得分低于阈值的符文会被献祭。额外效果不加分。`;
     }
   },
   methods: {
@@ -62,7 +60,7 @@ export default {
       >
         ?
       </span>
-      Selected Glyphs will have at least
+      选择至少拥有
       <input
         ref="effectCount"
         type="number"
@@ -72,7 +70,7 @@ export default {
         :value="effectCount"
         @blur="setEffectCount"
       >
-      effects total, which must include <i>all</i> of the following effects:
+      项效果，且必须包含以下 <i>所有</i> 项指定效果：
     </div>
     <div
       v-for="effect in effects"
@@ -86,7 +84,7 @@ export default {
         :style="descStyle"
       />
     </div>
-    Click to toggle individual effects on/off
+    点击可分别启用或禁用各项效果
   </div>
 </template>
 

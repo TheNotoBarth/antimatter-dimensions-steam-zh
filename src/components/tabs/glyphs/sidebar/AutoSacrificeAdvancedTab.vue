@@ -37,7 +37,7 @@ export default {
       };
     },
     questionmarkTooltip() {
-      return "The score of a Glyph is its rarity percentage, plus the specified amount for each effect it has.";
+      return "符文得分等于稀有度百分比与其各项效果分值之和。";
     },
     // This is an absolute value limit (ie. it's allowed to go negative down to negative this value)
     weightInputLimit() {
@@ -87,7 +87,7 @@ export default {
         >
           ?
         </div>
-        <b> Threshold score</b> (rarity % + effect scores)
+        <b> 阈值分数</b> （稀有度百分比 + 各项效果分值）
       </div>
       <input
         ref="scoreThreshold"
