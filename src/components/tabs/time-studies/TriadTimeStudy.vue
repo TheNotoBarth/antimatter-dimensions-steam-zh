@@ -42,7 +42,7 @@ export default {
       type="studies"
       class="l-hint-text--time-study"
     >
-      {{ id }} Triad
+      三元研究 {{ id }}
     </HintText>
     <DescriptionDisplay :config="study.config" />
     <EffectDisplay

@@ -106,7 +106,7 @@ export default {
           <br>
           <DescriptionDisplay
             :config="requirementConfig"
-            label="Requirement:"
+            label="解锁条件："
             class="c-reality-upgrade-btn__requirement"
           />
         </template>
@@ -119,11 +119,11 @@ export default {
             v-if="!isBought"
             :config="config"
             br
-            name="Reality Machine"
+            name="现实机器"
           />
         </template>
         <b v-if="automatorPoints && !isBought">
-          (+{{ formatInt(automatorPoints) }} AP)
+          （+{{ formatInt(automatorPoints) }} 自动机点数）
         </b>
       </span>
     </button>
@@ -143,7 +143,7 @@ export default {
     <PrimaryToggleButton
       v-if="isRebuyable && isAutoUnlocked"
       v-model="isAutobuyerOn"
-      label="Auto:"
+      label="自动购买："
       class="l--spoon-btn-group__little-spoon-reality-btn o-primary-btn--reality-upgrade-toggle"
     />
   </div>

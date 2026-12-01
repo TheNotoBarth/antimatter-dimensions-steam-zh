@@ -88,7 +88,7 @@ export default {
     },
     isShowingStateInfo() {
       // Prestiging for a static amount is zero in both AUTO_CRUNCH_MODE and AUTO_ETERNITY_MODE
-      return this.isActive && ["Infinity", "Eternity"].includes(this.autobuyer.name) && this.currMode !== 0;
+      return this.isActive && [Autobuyer.bigCrunch, Autobuyer.eternity].includes(this.autobuyer) && this.currMode !== 0;
     },
     extraInfo() {
       // This logic takes advantage of AUTO_CRUNCH_MODE and AUTO_ETERNITY_MODE being identical
@@ -99,7 +99,7 @@ export default {
             : "满足条件后立即触发";
         case AUTO_ETERNITY_MODE.X_HIGHEST:
         default:
-          return `将在 ${format(this.nextValue, 2)} ${this.autobuyer.name === "Infinity" ? "无限点数" : "永恒点数"} 时触发`;
+          return `将在 ${format(this.nextValue, 2)} ${this.autobuyer === Autobuyer.bigCrunch ? "无限点数" : "永恒点数"} 时触发`;
       }
     }
   },

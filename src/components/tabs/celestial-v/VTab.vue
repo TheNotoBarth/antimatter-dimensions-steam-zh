@@ -241,7 +241,7 @@ export default {
               已将目标{{ mode(hex) }} {{ reductionValue(hex) }}
             </p>
             <p class="o-v-unlock-amount">
-              {{ formatInt(hex.completions) }}/{{ formatInt(hex.config.values.length) }} done
+              已完成 {{ formatInt(hex.completions) }}/{{ formatInt(hex.config.values.length) }} 次
             </p>
             <div v-if="showRecord(hex)">
               <p class="o-v-unlock-record">

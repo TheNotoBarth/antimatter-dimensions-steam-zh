@@ -52,8 +52,8 @@ export const eternityChallenges = [
     restriction: completions => Math.max(16 - 4 * completions, 0),
     checkRestriction: restriction => Currency.infinities.lte(restriction),
     formatRestriction: restriction => (restriction === 0
-      ? "且不进行任何无限"
-      : `且不超过 ${quantifyInt("次无限", restriction)}`),
+      ? "，且不得进行无限"
+      : `，且无限次数不得超过 ${formatInt(restriction)} 次`),
     failedRestriction: "（无限次数过多，无法继续完成）",
     reward: {
       description: "基于未消耗无限点数的无限维度加成",
@@ -190,7 +190,7 @@ export const eternityChallenges = [
     goalIncrease: DC.E12000,
     restriction: completions => Math.max(10 - 2 * completions, 1) / 10,
     checkRestriction: restriction => Time.thisEternity.totalSeconds < restriction,
-    formatRestriction: restriction => `且在 ${quantify("游戏内秒", restriction, 0, 1)}内。`,
+    formatRestriction: restriction => `，且须在 ${format(restriction, 0, 1)} 游戏秒内达成。`,
     failedRestriction: "（速度过慢，无法继续完成）",
     reward: {
       description: "降低无限维度价格倍率",

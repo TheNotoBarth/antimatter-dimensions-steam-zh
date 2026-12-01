@@ -31,7 +31,7 @@ export default {
     intervalText() {
       // We want to special-case auto-crunch because break infinity relies on getting its interval below 0.1s, which
       // may otherwise render as "Instant" with slow update rates
-      if (this.interval < player.options.updateRate && this.autobuyer.name !== "Infinity") return "立即";
+      if (this.interval < player.options.updateRate && this.autobuyer !== Autobuyer.bigCrunch) return "立即";
       return `${format(TimeSpan.fromMilliseconds(this.interval).totalSeconds, 2, 2)} 秒`;
     },
     bulkText() {

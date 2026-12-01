@@ -18,8 +18,8 @@ export default {
   },
   methods: {
     formatTheoremCost(tt, st) {
-      const strTT = `${formatWithCommas(tt)} TT`;
-      const strST = `${formatWithCommas(st)} ST`;
+      const strTT = `${formatWithCommas(tt)} 时间之理`;
+      const strST = `${formatWithCommas(st)} 空间定理`;
       return st === 0 ? strTT : `${strTT} + ${strST}`;
     }
   },
