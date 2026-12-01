@@ -6,62 +6,44 @@ export default {
 
 <template>
   <div>
-    Welcome to the Antimatter Dimensions Automator!
+    欢迎使用自动机！
     <br>
     <br>
-    This page is an introduction page which gives a very broad overview of everything you can do with the Automator.
-    Specific details on various functionality can be found in the How To Play or their respective tabs (when relevant).
+    这里概述自动机的功能。各项功能的细节见「游戏指南」或相应标签页。
     <br>
     <br>
-    <b>Scripting Language:</b> The Automator uses a custom scripting language in order to perform certain game actions
-    for you. Click <div class="fas fa-list c-automator-button-icon" /> to bring up a list of available commands. You can
-    also define constants as shorthand names for various values on the
-    <div class="fas fa-book c-automator-button-icon" /> page.
+    <b>脚本语言：</b> 自动机使用独特的脚本语言，输入对应的指令，来执行某些游戏内的操作。点击 <div class="fas fa-list c-automator-button-icon" /> 即可打开可用指令列表。你还可以为各种数值定义常量作为简称，相关设置位于
+    <div class="fas fa-book c-automator-button-icon" /> 页面。
     <br>
     <br>
-    <b>Layout:</b> This Automator itself is split up into two halves; the left half contains your script and controls
-    for starting, stopping, and repeating its execution, and the right half contains Automator information. Clicking
-    <div class="fas fa-expand-arrows-alt c-automator-button-icon" /> in the top-right corner will expand the Automator
-    to take up the whole browser page for easier editing.
+    <b>布局：</b> 左侧是脚本编辑区，可启动、停止脚本或设置循环执行。右侧是文档和其他面板。点击右上角的
+    <div class="fas fa-expand-arrows-alt c-automator-button-icon" /> 将自动机展开至全屏，方便编辑。
     <br>
     <br>
-    <b>Editor Modes:</b> There are two different editors you can use to write your automator scripts - a block-based
-    editor (default) and a text-based editor. You can swap between the two editor types with the switch in the
-    top-right corner of the left half. Note that scripts with errors may not properly convert between the two modes,
-    which can cause part of your script to be deleted.
+    <b>编辑器模式：</b> 可用方块编辑器（默认）或文本编辑器编写脚本。使用左侧面板右上角的开关在两种模式之间切换。含有错误的脚本可能无法完整转换，部分内容可能丢失。
     <br>
     <br>
-    <b>Making Scripts:</b> You can switch between multiple scripts or make new scripts using the dropdown on the
-    second row of buttons. The current script can be renamed or deleted with the
-    <div class="fas fa-edit c-automator-button-icon" /> and
-    <div class="fas fa-trash c-automator-button-icon" /> buttons. The Automator will always contain at
-    least one script for you to edit; deleting your last one will automatically create a new blank one.
+    <b>切换脚本：</b> 你可以在第二行按钮的“当前脚本”下拉列表中，在多个脚本之间进行切换，或新建脚本。点击
+    <div class="fas fa-edit c-automator-button-icon" /> 和
+    <div class="fas fa-trash c-automator-button-icon" /> 按钮可重命名或删除正在显示的脚本。自动机将保留至少一个脚本，以便编辑。删除最后一个脚本后，自动机将自动创建一个空白脚本。
     <br>
     <br>
-    <b>Writing Scripts:</b> Scripts in the block editor are made by going to the block tab
-    <div class="fas fa-cubes c-automator-button-icon" />, while scripts in the text editor are made by typing into
-    the left half as a text box. In either editor mode, you can also use some smaller premade scripts from the
-    template generator <div class="fas fa-file-code c-automator-button-icon" />. You can undo or redo a limited
-    number of edits using <div class="fas fa-arrow-rotate-left c-automator-button-icon" /> or
-    <div class="fas fa-arrow-rotate-right c-automator-button-icon" />, or by using the respective hotkeys. Edit history
-    is cleared upon switching, converting, or deleting scripts.
+    <b>编写脚本：</b> 在方块编辑器中，可从方块面板
+    <div class="fas fa-cubes c-automator-button-icon" />拖入命令。在文本编辑器中，可直接在左侧输入命令。两种模式都可以使用模板生成器 <div class="fas fa-file-code c-automator-button-icon" />提供的小型预设脚本。可使用 <div class="fas fa-arrow-rotate-left c-automator-button-icon" /> 或
+    <div class="fas fa-arrow-rotate-right c-automator-button-icon" />（或对应快捷键）执行有限次数的撤销/重做操作。
+切换编辑器模式、转换脚本格式或删除脚本时，编辑历史将被清空。
     <br>
     <br>
-    <b>Debugging:</b> The two main tools you have for fixing your scripts are the Error Log
-    <div class="fas fa-exclamation-triangle c-automator-button-icon" /> for when you can't get your script to run at
-    all, and the Event Log <div class="fas fa-eye c-automator-button-icon" /> for when it runs but doesn't do what you
-    expect it to do.
+    <b>调试：</b> 调试脚本的两个主要工具是错误列表
+    <div class="fas fa-exclamation-triangle c-automator-button-icon" /> 以修复导致脚本无法运行的错误。指令事件日志 <div class="fas fa-eye c-automator-button-icon" /> 用于确定脚本是否按你的预期运行。
     <br>
     <br>
-    <b>Importing/Exporting:</b> Automator scripts can be exported and imported in text format by using the
-    <div class="fas fa-file-export c-automator-button-icon" /> and
-    <div class="fas fa-file-import c-automator-button-icon" /> buttons respectively. You can also access additional
-    extended exporting options <div class="fas fa-window-restore c-automator-button-icon" /> if desired.
+    <b>导入/导出：</b> 若要以文本格式导出或导入自动机脚本，可分别使用
+    <div class="fas fa-file-export c-automator-button-icon" /> 和
+    <div class="fas fa-file-import c-automator-button-icon" /> 按钮来导出和导入自动机脚本，若有需要，你可以点击 <div class="fas fa-window-restore c-automator-button-icon" /> 按钮来导出该脚本对应的额外数据（如常量的值和时间研究预设）。
     <br>
     <br>
-    <b>Script saving:</b> Script changes are not immediately saved to your computer under all conditions;
-    check the Automator How To Play entries for more details. Additionally there are two character limits to reduce lag,
-    shown above the automator panels.
+    <b>保存脚本：</b> 脚本的改动可能不会立即写入存档，详见「游戏指南」的自动机章节。自动机顶部显示两项字符限制，用于减少卡顿。
   </div>
 </template>
 

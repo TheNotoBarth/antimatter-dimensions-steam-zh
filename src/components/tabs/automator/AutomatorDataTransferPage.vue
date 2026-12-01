@@ -33,16 +33,10 @@ export default {
 
 <template>
   <div class="l-panel-padding">
-    This page lets you import and export scripts with additional data attached; the encoded text will also include data
-    for any Time Study presets or constants used within the script. This will allow you to more easily transfer working
-    scripts between different save files, but you may have to overwrite existing data in the process due to limited
-    space for study presets and constants. Data exported from this page is also imported in the same way that single
-    script data is imported.
+    此页可导入和导出带附加数据的脚本。导出的字符串也包含脚本使用的时间研究预设和常量，方便在存档之间转移完整脚本。预设和常量的空间有限，导入时可能要覆盖现有数据。导入完整脚本数据的操作与导入单个脚本相同。
     <br>
     <br>
-    Note: Any mentions of constant names or full study-buying commands within comments will also be counted as being
-    "used" within a script. This is intentional, as the comment is assumed to be indicative of what the script itself
-    is attempting to do with presets or constants.
+    注意：注释中任何提及常量名称或完整研究购买命令的内容也将被视为在脚本中“使用”。这是有意为之，因为假定注释表明脚本本身试图使用预设或常量进行操作。
     <br>
     <br>
     <div

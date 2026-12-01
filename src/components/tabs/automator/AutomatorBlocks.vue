@@ -197,20 +197,16 @@ export const automatorBlocksMap = automatorBlocks.mapToObject(b => b.cmd, b => b
     draggable=".draggable-blocks"
   >
     <p>
-      Drag and drop these blocks to the area on the left! The blocks have names matching the commands in the reference
-      page, but may change appearance after being placed to describe what they do in a more natural-sounding manner.
-      If a block changes in this way, the alternate text will be shown as a tooltip when going to drag it over.
+      把方块拖到左侧编辑区。方块名称与命令参考一致，放置后可能改用更易懂的描述。悬停可查看放置后显示的文字。
     </p>
     <br>
     <p>
-      Inputs with a <span class="c-automator-input-optional">brown</span> color are optional, while inputs with a
-      <span class="c-automator-input-required">teal</span> color are required.
-      <span class="c-automator-block-row-error">Red</span> inputs are causing errors and must be changed before the
-      script can be run. For more details, check the Scripting Information pane.
+      带有 <span class="c-automator-input-optional">棕色</span> 输入框为可选参数，
+      <span class="c-automator-input-required">青色</span> 输入框为必填参数。
+      <span class="c-automator-block-row-error">红色</span> 输入框存在错误，必须修正后才能运行脚本。详情请查看脚本信息面板。
     </p>
     <p>
-      Options in dropdown menus which start with a * will be replaced with a text box. This can be turned back into a
-      dropdown by clicking the <i class="fa-solid fa-circle-xmark" /> on the right side of the text box.
+      下拉菜单中带*号的选项将替换为文本框。点击文本框右侧的 <i class="fa-solid fa-circle-xmark" /> 可恢复为下拉菜单。
     </p>
     <draggable
       class="block-container"
@@ -229,7 +225,7 @@ export const automatorBlocksMap = automatorBlocks.mapToObject(b => b.cmd, b => b
       </div>
     </draggable>
     <p>
-      Note: Blocks and their contents count towards the character limits as if the command was typed in text mode.
+      方块及其内容按转换为文本命令后的长度计入字符上限。
     </p>
   </draggable>
 </template>
