@@ -54,7 +54,7 @@ export default {
     @click="handleClick"
   >
     <span>
-      … 你的 … 潜力无穷 …
+      ……你……潜力无穷……
       <br>
       <br>
       价格：{{ format(-enslavedTT) }} 时间之理

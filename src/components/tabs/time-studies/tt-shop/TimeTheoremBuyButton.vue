@@ -42,6 +42,6 @@ export default {
     :class="enabledClass"
     @click="action"
   >
-    {{ isLocked ? "需要一次永恒才能解锁" : formatCost(cost) }}
+    {{ isLocked ? "完成一次永恒后解锁" : formatCost(cost) }}
   </button>
 </template>

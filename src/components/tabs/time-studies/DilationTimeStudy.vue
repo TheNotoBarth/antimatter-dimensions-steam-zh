@@ -31,10 +31,10 @@ export default {
     },
     requirement() {
       if (this.id === 1) {
-        return `解锁条件：完成永恒挑战 11 和永恒挑战 12 各 ${formatInt(5)} 次，且时间之理总数达到 ${formatInt(this.maxTT)}/${formatInt(TimeStudy.dilation.totalTimeTheoremRequirement)}`;
+        return `解锁条件：完成永恒挑战 11 和永恒挑战 12 各 ${formatInt(5)} 次，时间之理总数需达到 ${formatInt(TimeStudy.dilation.totalTimeTheoremRequirement)}（已有 ${formatInt(this.maxTT)}）`;
       }
       if (this.id === 6) {
-        const achRows = Perk.firstPerk.isBought ? "" : ` 和 ${formatInt(13)} 行成就`;
+        const achRows = Perk.firstPerk.isBought ? "" : `，并完成前 ${formatInt(13)} 行成就`;
         return `解锁条件：${format("1e4000")} 永恒点数${achRows}`;
       }
       return "";

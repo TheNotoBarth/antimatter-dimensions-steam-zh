@@ -76,7 +76,7 @@ export default {
       return !this.isRecent(this.lastNotEmptyAt);
     },
     disabledText() {
-      if (!this.resource.isBase) return `最终效果无效、已禁用或降低到 ${formatX(1)}`;
+      if (!this.resource.isBase) return `总效果未生效、已禁用或已降至 ${formatX(1)}`;
       return Decimal.eq(this.resource.mult, 0)
         ? `无法获取此资源（未满足重置要求）`
         : `当前无资源加成（重置时将获得 ${format(1)}）`;
@@ -345,8 +345,7 @@ export default {
       const formatFn = resource.isBase
         ? x => format(x, 2, 2)
         : x => formatX(x, 2, 2);
-      return `膨胀效果：指数${formatPow(this.dilationExponent, 2, 3)}
-(${formatFn(beforeMult, 2, 2)} ➜ ${formatFn(afterMult, 2, 2)})`;
+      return `膨胀效果：指数 ${formatPow(this.dilationExponent, 2, 3)}（${formatFn(beforeMult, 2, 2)} ➜ ${formatFn(afterMult, 2, 2)}）`;
     },
     isRecent(date) {
       return (this.now - date) < 200;
@@ -444,10 +443,10 @@ export default {
         class="c-no-effect"
       >
         <div>
-          "基础维度产量"是指：假设你在献祭后等待固定时长（根据反物质维度数量，通常为 {{ formatInt(10) }} 到 {{ formatInt(40) }} 秒），在现有维度条件下可产生的反物质量。若维度已持续生产较长时间，该值可能与实际产量存在偏差，但随着游戏进程推进和数值增长，相对误差将逐渐减小。
+          “反物质维度基础产量”是估算值：按当前升级，计算献祭后等待固定时长时的反物质产速。等待时长为 {{ formatInt(10) }} 至 {{ formatInt(40) }} 秒，取决于反物质维度数量。若维度已生产了一段时间，实际产速可能不同。随着进度推进、数值增大，相对偏差会缩小。
         </div>
         <div v-if="inNC12">
-          在普通挑战12中，此标签页的分解数据可能部分不准确，且会计入全局反物质维度加成（而非仅显示维度的专属加成）。
+          在普通挑战 12 中，部分明细可能不准确，可能额外计入适用于所有反物质维度的倍率。
         </div>
       </div>
     </div>

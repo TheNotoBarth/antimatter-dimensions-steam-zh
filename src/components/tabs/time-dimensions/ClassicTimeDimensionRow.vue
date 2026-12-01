@@ -52,7 +52,7 @@ export default {
     },
     tooltipContents() {
       if (this.showTTCost) return `${this.formattedEPCost}<br>${this.timeEstimate}`;
-      if (this.isCapped) return `无名氏阻止你购买超过 ${format(1)} 个时间维度`;
+      if (this.isCapped) return `无名氏将这一阶时间维度的购买上限设为 ${format(1)} 个`;
       return `已购买 ${formatInt(this.bought)} 次`;
     },
     showRow() {
@@ -62,7 +62,7 @@ export default {
       return `解锁：${format(this.ttCost)} 时间之理`;
     },
     formattedEPCost() {
-      return this.isCapped ? "已达到上限" : `${this.showCostTitle ? "Cost: " : ""}${format(this.cost, 2)} 永恒点数`;
+      return this.isCapped ? "已达到上限" : `${this.showCostTitle ? "价格：" : ""}${format(this.cost, 2)} 永恒点数`;
     },
     hasLongText() {
       return this.buttonContents.length > 20;
@@ -157,7 +157,7 @@ export default {
         class="o-primary-btn--buy-td-auto"
         @click="buyMaxTimeDimension"
       >
-        最大购买
+        买满
       </PrimaryButton>
     </div>
   </div>

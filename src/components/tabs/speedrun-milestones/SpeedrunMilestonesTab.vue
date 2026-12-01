@@ -36,7 +36,7 @@ export default {
       this.maxMilestone = this.milestoneTimes.map(i => Boolean(i)).lastIndexOf(true) + 1;
       this.startTimeStr = player.speedrun.startDate === 0
         ? "未开始速通"
-        : `速通开始于 ${Time.toDateTimeString(player.speedrun.startDate)}`;
+        : `速通开始时间：${Time.toDateTimeString(player.speedrun.startDate)}`;
       this.displayAll = player.speedrun.displayAllMilestones;
       this.isSpectating = GameEnd.endState > END_STATE_MARKERS.SPECTATE_GAME;
     },
@@ -49,7 +49,7 @@ export default {
     <PrimaryToggleButton
       v-model="displayAll"
       class="o-primary-btn--subtab-option"
-      label="里程碑说明："
+      label="显示所有里程碑说明："
     />
     <br>
     <b>{{ startTimeStr }}</b>

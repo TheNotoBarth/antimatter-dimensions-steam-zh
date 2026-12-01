@@ -72,7 +72,7 @@ export default {
       解锁隐藏成就
       <br>
       <br>
-      （再次点击可隐藏）
+      （双击可隐藏）
     </span>
   </button>
 </template>

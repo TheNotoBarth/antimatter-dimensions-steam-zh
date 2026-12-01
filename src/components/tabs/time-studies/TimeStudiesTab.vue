@@ -147,7 +147,7 @@ export default {
         :class="respecClassObject"
         @click="respec = !respec"
       >
-        下次永恒后重置时间研究树
+        下次永恒时重置时间研究树
       </PrimaryButton>
       <PrimaryButton
         class="o-primary-btn--subtab-option"

@@ -69,7 +69,7 @@ export default {
       return DilationUpgrade.ttGenerator;
     },
     baseGalaxyText() {
-      return `${formatInt(this.baseGalaxies)} 基础值`;
+      return `基础 ${formatInt(this.baseGalaxies)} 个`;
     },
     hasMaxText: () => PlayerProgress.realityUnlocked() && !Pelle.isDoomed,
     allRebuyables() {
@@ -128,7 +128,7 @@ export default {
     <span>
       你拥有
       <span class="c-dilation-tab__tachyons">{{ format(tachyons, 2, 1) }}</span>
-      {{ pluralize("超光速粒子", tachyons) }}.
+      超光速粒子。
     </span>
     <div
       @mouseover="isHovering = true"
@@ -144,8 +144,8 @@ export default {
     </span>
     <span>
       下次获得
-      <span v-if="tachyonGalaxyGain > 1">{{ formatInt(tachyonGalaxyGain) }} 个</span>
-      超光速粒子星系需要
+      <span v-if="tachyonGalaxyGain > 1">{{ formatInt(tachyonGalaxyGain) }}</span><span v-else>一</span>
+      个超光速粒子星系需要
       <span
         class="c-dilation-tab__galaxy-threshold"
         :ach-tooltip="galaxyTimeEstimate"
@@ -158,7 +158,7 @@ export default {
       个超光速粒子星系。
     </span>
     <span v-if="hasMaxText">
-      此次现实中膨胀时间的最大值是
+      本次现实的最高膨胀时间为
       <span
         v-tooltip="toMaxTooltip"
         class="max-accent"

@@ -9,7 +9,7 @@ const MULT_TAB_OPTIONS = [
   { id: 3, key: "IP", text: "无限点数" },
   { id: 4, key: "ID", text: "无限维度" },
   { id: 5, key: "infinities", text: "无限次数" },
-  { id: 6, key: "replicanti", text: "复制速度" },
+  { id: 6, key: "replicanti", text: "复制器增殖速度" },
   { id: 7, key: "EP", text: "永恒点数" },
   { id: 8, key: "TD", text: "时间维度" },
   { id: 9, key: "eternities", text: "永恒次数" },
@@ -95,7 +95,7 @@ export default {
         :is-root="true"
       />
       <div class="c-multiplier-tab-text-line">
-        注：仅当条目包含多个可能数值不同的来源项时才可展开。例如：任何对所有维度全局生效的效果，不会展开为八个相同数值的列表。
+        注：当条目包含多个可能取不同数值的来源时，才可以展开。作用于同类所有维度且效果相同的倍率只显示一项。
         <br>
         <b>
           完全展开部分条目可能导致卡顿。为减轻快速画面变化带来的不适，界面会在 200 毫秒内逐渐调整大小，重置后可能短暂显示异常。

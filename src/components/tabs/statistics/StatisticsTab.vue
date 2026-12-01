@@ -62,13 +62,13 @@ export default {
       const num = this.infinity.count;
       return num.gt(0)
         ? `${this.formatDecimalAmount(num)} 次无限`
-        : "尚未完成任何无限";
+        : "0 次无限";
     },
     eternityCountString() {
       const num = this.eternity.count;
       return num.gt(0)
         ? `${this.formatDecimalAmount(num)} 次永恒`
-        : "尚未完成任何永恒";
+        : "0 次永恒";
     },
     fullGameCompletions() {
       return player.records.fullGameCompletions;
@@ -181,17 +181,17 @@ export default {
         <div>你累计制造了 {{ format(totalAntimatter, 2, 1) }} 反物质。</div>
         <div>你已经游玩了 {{ realTimePlayed }}（现实时间）。</div>
         <div v-if="reality.isUnlocked">
-          你的存在已跨越 {{ reality.totalTimePlayed }}（游戏时间）。
+          累计游玩 {{ reality.totalTimePlayed }}（游戏时间）。
         </div>
         <div>
           你的存档创建于 {{ startDate }}（{{ saveAge }}前）。
         </div>
         <br>
         <div>
-          你总共见过 {{ quantifyInt("条新闻消息", totalNews) }}。
+          你总共见过 {{ quantifyInt("条滚动新闻", totalNews) }}。
         </div>
         <div>
-          你见过 {{ quantifyInt("条独特新闻消息", uniqueNews) }}。
+          其中不重复的有 {{ quantifyInt("条", uniqueNews) }}。
         </div>
         <div>
           你已解锁了 {{ quantifyInt("个隐藏成就", secretAchievementCount) }}。
@@ -231,7 +231,7 @@ export default {
         无限
       </div>
       <div>
-        你拥有 {{ infinityCountString }}<span v-if="eternity.isUnlocked"> （本次永恒）</span>.
+        你拥有 {{ infinityCountString }}<span v-if="eternity.isUnlocked"> （本次永恒）</span>。
       </div>
       <div v-if="infinity.banked.gt(0)">
         你拥有 {{ formatDecimalAmount(infinity.banked.floor()) }} {{ pluralize("储备无限次数", infinity.banked.floor()) }}。
@@ -240,7 +240,7 @@ export default {
         最快一次无限用时 {{ infinity.best.toStringShort() }}。
       </div>
       <div v-else>
-        尚无最快无限记录<span v-if="eternity.isUnlocked"> （本次永恒）</span>.
+        尚无最快无限记录<span v-if="eternity.isUnlocked"> （本次永恒）</span>。
       </div>
       <div>
         本次无限已经用时 {{ infinity.this.toStringShort() }}。
@@ -263,7 +263,7 @@ export default {
         永恒
       </div>
       <div>
-        你拥有 {{ eternityCountString }}<span v-if="reality.isUnlocked"> （本次现实）</span>.
+        你拥有 {{ eternityCountString }}<span v-if="reality.isUnlocked"> （本次现实）</span>。
       </div>
       <div v-if="infinity.projectedBanked.gt(0)">
         你将在永恒时获得 {{ formatDecimalAmount(infinity.projectedBanked.floor()) }} {{ pluralize("储备无限次数", infinity.projectedBanked.floor()) }}（{{ formatDecimalAmount(infinity.bankRate) }}/分钟）。
@@ -275,7 +275,7 @@ export default {
         最快一次永恒用时 {{ eternity.best.toStringShort() }}。
       </div>
       <div v-else>
-        尚无最快永恒记录<span v-if="reality.isUnlocked"> （本次现实）</span>.
+        尚无最快永恒记录<span v-if="reality.isUnlocked"> （本次现实）</span>。
       </div>
       <div>
         本次永恒已经用时 {{ eternity.this.toStringShort() }}。
@@ -310,7 +310,7 @@ export default {
         你已处于毁灭状态 {{ realTimeDoomed.toStringShort() }}（现实时间）。
       </div>
       <div>
-        在一次现实中获得现实机器的最大速度：{{ format(reality.bestRate, 2, 2) }}/分
+        现实机器每分钟最高收益：{{ format(reality.bestRate, 2, 2) }}。
       </div>
       <div>符文稀有度的最大值为 {{ formatRarity(reality.bestRarity) }}。</div>
       <br>

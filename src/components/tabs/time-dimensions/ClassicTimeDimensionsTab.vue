@@ -66,18 +66,18 @@ export default {
     </div>
     <div>
       <p>
-        你已获得了
-        <span class="c-time-dim-description__accent">{{ formatInt(totalUpgrades) }}</span> 个计数频率升级来自
+        你已获得
+        <span class="c-time-dim-description__accent">{{ formatInt(totalUpgrades) }}</span> 次计数频率升级，来自
         <span class="c-time-dim-description__accent">{{ format(timeShards, 2, 1) }}</span> 时间碎片。
       </p>
       <p>
         下一个计数频率升级需要
-        <span class="c-time-dim-description__accent">{{ format(upgradeThreshold, 2, 1) }}</span>下一个计数频率提升需要
-        <span class="c-time-dim-description__accent">{{ formatX(multPerTickspeed, 2, 2) }}</span> ，每获得一个计数频率升级增加
+        <span class="c-time-dim-description__accent">{{ format(upgradeThreshold, 2, 1) }}</span> 时间碎片。每获得一次计数频率升级，门槛乘以
+        <span class="c-time-dim-description__accent">{{ formatX(multPerTickspeed, 2, 2) }}</span>。
       </p>
     </div>
     <div>
-      计数频率所需的时间碎片会在 {{ formatInt(tickspeedSoftcap) }} 个升级后增加。
+      通过时间碎片获得超过 {{ formatInt(tickspeedSoftcap) }} 次计数频率升级后，每次升级的门槛会开始涨得更快。
     </div>
     <div>
       你每秒获得 {{ format(shardsPerSecond, 2, 0) }} 个{{ incomeType }}。
@@ -91,15 +91,15 @@ export default {
       />
     </div>
     <div>
-      时间维度的价格倍率在 {{ format(costIncreases[0], 2, 2) }} 和
-{{ format(costIncreases[1]) }} 永恒点数时增加。
+      时间维度价格达到 {{ format(costIncreases[0], 2, 2) }} 和
+      {{ format(costIncreases[1]) }} 永恒点数时，涨幅会提高。
       <br>
-      {{ format(costIncreases[2]) }} 永恒点数后，进一步提高时间维度的价格倍率。
+      价格超过 {{ format(costIncreases[2]) }} 永恒点数后，涨幅进一步提高。
       <br>
       <div v-if="showLockedDimCostNote">
         按住 Shift 可查看未解锁时间维度所需的永恒点数。
       </div>
-      超过{{ format(1e8) }}后购买的任意第8时间维度都不会再进一步提高倍率。
+      第 8 时间维度的购买量超过 {{ format(1e8) }} 后，继续购买不会再提高倍率。
     </div>
   </div>
 </template>

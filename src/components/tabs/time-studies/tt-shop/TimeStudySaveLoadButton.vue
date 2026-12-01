@@ -53,7 +53,7 @@ export default {
       this.hideContextMenu();
       this.preset.studies = GameCache.currentStudyTree.value.exportString;
       const presetName = this.name ? `时间研究预设“${this.name}”` : "时间研究预设";
-      GameUI.notify.eternity(`${presetName}保存到槽位 ${this.saveslot}`);
+      GameUI.notify.eternity(`已将${presetName}保存到槽位 ${this.saveslot}。`);
     },
     load() {
       this.hideContextMenu();
@@ -66,9 +66,9 @@ export default {
         TimeStudyTree.commitToGameState(combinedTree.purchasedStudies, false, combinedTree.startEC);
 
         const presetName = this.name ? `时间研究预设“${this.name}”` : "时间研究预设";
-        GameUI.notify.eternity(`已从槽位 ${presetName} 加载${this.saveslot}`);
+        GameUI.notify.eternity(`已从槽位 ${this.saveslot} 载入${presetName}。`);
       } else {
-        Modal.message.show("该预设时间研究树目前没有时间研究");
+        Modal.message.show("该预设没有任何时间研究。");
       }
     },
     respecAndLoad() {
@@ -82,13 +82,13 @@ export default {
     deletePreset() {
       this.hideContextMenu();
       if (this.preset.studies) Modal.studyString.show({ id: this.saveslot - 1, deleting: true });
-      else Modal.message.show("该预设时间研究树目前没有时间研究");
+      else Modal.message.show("该预设没有任何时间研究。");
     },
     handleExport() {
       this.hideContextMenu();
       copyToClipboard(this.preset.studies);
       const presetName = this.name ? `时间研究预设“${this.name}”` : "时间研究预设";
-      GameUI.notify.eternity(`来自槽 ${presetName} 的 ${this.saveslot} 已导出至粘贴板。`);
+      GameUI.notify.eternity(`已将槽位 ${this.saveslot} 的${presetName}导出到剪贴板。`);
     },
     edit() {
       Modal.studyString.show({ id: this.saveslot - 1 });
@@ -144,7 +144,7 @@ export default {
             class="c-tt-save-load-btn__menu-item"
             @click="load"
           >
-            读取
+            载入
           </div>
           <div class="c-tt-save-load-btn__menu-item__hover-options">
             <div

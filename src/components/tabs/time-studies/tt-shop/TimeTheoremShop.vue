@@ -52,13 +52,13 @@ export default {
     },
     TTgenRateText() {
       if (this.theoremGeneration.lt(1 / 3600)) {
-        return `你每 ${TimeSpan.fromSeconds(
-          this.theoremGeneration.reciprocal().toNumber()).toStringShort(false)} 获得一个时间之理。`;
+        return `每隔 ${TimeSpan.fromSeconds(
+          this.theoremGeneration.reciprocal().toNumber()).toStringShort(false)} 获得一枚时间之理`;
       }
       if (this.theoremGeneration.lt(0.1)) {
-        return `你每小时获得 ${format(this.theoremGeneration.times(3600), 2, 2)} 时间之理。`;
+        return `每小时获得 ${format(this.theoremGeneration.times(3600), 2, 2)} 枚时间之理`;
       }
-      return `你每秒获得 ${format(this.theoremGeneration, 2, 2)} 时间之理。`;
+      return `每秒获得 ${format(this.theoremGeneration, 2, 2)} 枚时间之理`;
     },
     totalTimeTheoremText() {
       return `累计获得 ${quantify("枚时间之理", this.totalTimeTheorems, 2, 2, this.formatTimeTheoremType)}`;
@@ -70,7 +70,7 @@ export default {
       };
     },
     saveLoadText() {
-      return this.$viewModel.shiftDown ? "保存：" : "加载：";
+      return this.$viewModel.shiftDown ? "保存：" : "载入：";
     },
     shopBottomRowHeightStyle() {
       return {
@@ -175,7 +175,7 @@ export default {
             <span
               v-if="hasTTGen"
               class="checkbox-margin"
-              ach-tooltip="默认显示时间之理的生成量，按住 Shift 时显示总量。勾选此项可对调两种显示方式。"
+              ach-tooltip="默认显示时间之理的获取速度，按住 Shift 时显示总量。勾选此项可对调两种显示方式。"
             >
               <input
                 v-model="invertTTgenDisplay"
@@ -186,10 +186,10 @@ export default {
               >
             </span>
             <span v-if="showTTGen">
-              你正在获得 {{ TTgenRateText }}。
+              {{ TTgenRateText }}。
             </span>
             <span v-else>
-              你拥有 {{ totalTimeTheoremText }}。
+              {{ totalTimeTheoremText }}。
             </span>
           </div>
         </div>

@@ -18,7 +18,7 @@ export default {
   computed: {
     disableText() {
       // Doesn't need to be reactive or check strike status; it's always permanent once entered in Doomed
-      return Pelle.isDoomed ? "时间膨胀永久生效。" : "禁用时间膨胀";
+      return Pelle.isDoomed ? "时间膨胀永久生效" : "退出时间膨胀";
     }
   },
   methods: {
@@ -54,9 +54,9 @@ export default {
     :class="isUnlocked ? 'o-dilation-btn--unlocked' : 'o-dilation-btn--locked'"
     @click="dilate()"
   >
-    <span v-if="!isUnlocked">解锁时间膨胀后解锁。</span>
+    <span v-if="!isUnlocked">购买时间膨胀研究后解锁。</span>
     <span v-else-if="!isRunning">
-      进行时间膨胀。
+      让时间膨胀
       <div v-if="showRequirement">
         需要 {{ format(remnantRequirement, 2) }} 遗物
       </div>
@@ -69,7 +69,7 @@ export default {
     <span v-else-if="hasGain">
       {{ disableText }}
       <br>
-      达到 {{ quantify("无限点数", eternityGoal, 1, 0) }} 即可进入永恒并获得超光速粒子。
+      达到 {{ quantify("无限点数", eternityGoal, 1, 0) }} 即可完成永恒并获得超光速粒子。
     </span>
     <span v-else>
       {{ disableText }}

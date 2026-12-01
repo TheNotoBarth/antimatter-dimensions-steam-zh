@@ -84,10 +84,10 @@ export default {
       永恒挑战{{ id }}
     </HintText>
     永恒挑战 {{ id }}
-({{ formatInt(completions) }}<span v-if="showTotalCompletions">/{{ formatInt(5) }}</span>)
+    （{{ formatInt(completions) }}<span v-if="showTotalCompletions">/{{ formatInt(5) }}</span>）
     <template v-if="hasRequirement">
       <br>
-      解锁条件:
+      解锁条件：
       <br v-if="needsFirstLinebreak">
       <span v-if="config.secondary.path">仅使用{{ config.secondary.path }}路径</span>
       <span v-else>
