@@ -23,13 +23,9 @@ export default {
       return `color: ${this.pet.color}`;
     },
     gainText() {
-      // We need to special-case the grammar for Nameless
-      const isPlural = this.pet.id === "enslaved";
-      const gain = isPlural ? "gain" : "gains";
-      const has = isPlural ? "have" : "has";
       return this.pet.level === 25
-        ? `${has} regained all Memories`
-        : `${gain} Memory Chunks based on ${this.chunkGain}`;
+        ? "已找回全部记忆"
+        : `获得记忆碎片，数量取决于${this.chunkGain}`;
     },
     chunkGain() {
       return this.pet.chunkGain;
@@ -48,7 +44,7 @@ export default {
     v-if="isUnlocked"
     :style="color"
   >
-    {{ name }} {{ gainText }}.
+    {{ name }}{{ gainText }}。
     <br>
   </span>
 </template>

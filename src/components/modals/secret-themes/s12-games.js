@@ -10,12 +10,12 @@ export default {
     image: "game--trimps.png"
   },
   {
-    name: "Mine Defense",
+    name: "矿井防御（Mine Defense）",
     link: "http://scholtek.com/minedefense",
     image: "game--mine-defense.png"
   },
   {
-    name: "Wizard and Minion Idle",
+    name: "巫师与随从放置（Wizard and Minion Idle）",
     link: "https://www.kongregate.com/games/Oninou/wami",
     image: "game--wami.png"
   },
@@ -30,7 +30,7 @@ export default {
     image: "game--synergism.png"
   },
   {
-    name: "Universal Paperclips",
+    name: "通用回形针（Universal Paperclips）",
     link: "https://www.decisionproblem.com/paperclips/",
     image: "game--universal-paperclips.png"
   },
@@ -45,7 +45,7 @@ export default {
     image: "game--alkahistorian.png"
   },
   {
-    name: "Melvor Idle",
+    name: "梅尔沃放置（Melvor Idle）",
     link: "https://melvoridle.com/",
     image: "game--melvor-idle.svg"
   }],

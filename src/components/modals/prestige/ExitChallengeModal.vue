@@ -47,22 +47,22 @@ export default {
     @confirm="handleYesClick"
   >
     <template #header>
-      You are about to {{ isRestarting ? "restart" : "exit" }} {{ challengeName }}
+      你即将{{ isRestarting ? "重试" : "退出" }}{{ challengeName }}
     </template>
 
     <div class="c-modal-message__text">
       <span v-if="isRestarting">
-        You will immediately re-enter {{ challengeName }} again after confirming this modal.
+        确认此弹窗后，你会立即重新进入 {{ challengeName }}。
       </span>
       <span v-else>
-        This will place you back into a regular {{ normalName }} without any restrictions.
+        这会将你放回一个没有任何限制的普通 {{ normalName }} 中。
       </span>
       <span v-if="hasHigherLayers">
-        Other effects coming from higher-layer restrictions will still continue to apply.
+        来自更高层级限制的其他效果仍将继续生效。
       </span>
     </div>
     <template #confirm-text>
-      {{ isRestarting ? "Restart" : "Exit" }}
+      {{ isRestarting ? "重试" : "退出" }}
     </template>
   </ModalWrapperChoice>
 </template>

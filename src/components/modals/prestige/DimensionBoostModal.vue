@@ -14,16 +14,15 @@ export default {
   },
   computed: {
     topLabel() {
-      return `You are about to do a Dimension Boost Reset`;
+      return `你将要进行一次维度提升`;
     },
     message() {
       const keepDimensions = Perk.antimatterNoReset.canBeApplied || Achievement(111).canBeApplied ||
         PelleUpgrade.dimBoostResetsNothing.isBought
-        ? `not actually reset anything due to an upgrade you have which prevents Antimatter and Antimatter Dimensions
-          from being reset in this situation. You will still gain the multiplier from the Boost, as usual.`
-        : `reset your Antimatter and Antimatter Dimensions. Are you sure you want to do this?`;
+        ? `你已解锁防止反物质和反物质维度重置的升级。本次维度提升会保留这些资源，并照常提供倍率。`
+        : `本次维度提升会重置你的反物质和反物质维度。要继续吗？`;
 
-      return `This will ${keepDimensions}`;
+      return `${keepDimensions}`;
     },
   },
   methods: {

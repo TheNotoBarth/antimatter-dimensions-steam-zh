@@ -31,28 +31,21 @@ export default {
   },
   computed: {
     firstRealityText() {
-      return `Reality will reset everything except Challenge records and anything under the General header on the
-        Statistics tab. The first ${formatInt(13)} rows of Achievements are also reset,
-        but you will automatically get one Achievement back every
-        ${timeDisplayNoDecimals(30 * 60000)}. You will also gain Reality Machines based on your Eternity Points, a
-        Glyph with a level based on your Eternity Points, Replicanti, and Dilated Time, a Perk Point to spend
-        on quality of life upgrades, and unlock various upgrades.`;
+      return `现实会重置大部分游戏进度，保留你的挑战记录和「统计」页「常规」栏的数据。前 ${formatInt(13)} 行成就也会重置，此后每隔 ${timeDisplayNoDecimals(30 * 60000)} 自动恢复一个成就。现实会根据永恒点数给予现实机器，还会奖励一枚符文，其等级取决于永恒点数、复制器和膨胀时间。你也会获得一点复兴点数，可用来购买复兴，并解锁各项升级。`;
     },
     canSacrifice() {
       return RealityUpgrade(19).isEffectActive;
     },
     warnText() {
       if (!this.hasChoice) {
-        return `You currently only have a single option for new Glyphs every
-          Reality. You can unlock the ability to choose from multiple Glyphs by canceling out of this modal and
-          purchasing the START Perk.`;
+        return `每次现实时，你只有一个备选符文。你需要关闭这个弹窗，在复兴树中购买 START 节点，才能增加备选符文的数量。`;
       }
 
       if (this.hasFilter && this.selectedGlyph === undefined) {
-        return `If you do not choose a Glyph, one will be automatically selected using your Glyph filter.`;
+        return `若不选择符文，系统将根据你的符文筛选器自动选择。`;
       }
       return this.selectedGlyph === undefined
-        ? `You must select a Glyph in order to continue.`
+        ? `必须选择符文才能继续。`
         : null;
     },
     gained() {
@@ -63,14 +56,13 @@ export default {
       if (this.effarigUnlocked) {
         gainedResources.push(`${quantify("Relic Shard", this.shardsGained, 2)}`);
       }
-      return `You will gain ${makeEnumeration(gainedResources)}`;
+      return `你将获得 ${makeEnumeration(gainedResources)}`;
     },
     levelStats() {
-      // Bit annoying to read due to needing >, <, and =, with = needing a different format.
-      return `You will get a level ${formatInt(this.level)} Glyph on Reality, which is
-        ${this.level === this.bestLevel ? "equal to" : `
-        ${quantifyInt("level", this.levelDifference)}
-        ${this.level > this.bestLevel ? "higher" : "lower"} than`} your best.`;
+      const comparison = this.level === this.bestLevel
+        ? "与最高纪录持平"
+        : `比最高纪录${this.level > this.bestLevel ? "高" : "低"} ${formatInt(this.levelDifference)} 级`;
+      return `现实时将获得一枚 ${formatInt(this.level)} 级的符文，${comparison}。`;
     },
     confirmationToDisable() {
       return ConfirmationTypes.glyphSelection.isUnlocked() ? "glyphSelection" : undefined;
@@ -141,7 +133,7 @@ export default {
     @confirm="confirmModal(false)"
   >
     <template #header>
-      You are about to Reality
+      你将要进行一次现实
     </template>
     <div
       v-if="firstReality"
@@ -177,33 +169,30 @@ export default {
     </div>
     <div v-if="simRealities > 1">
       <br>
-      After choosing this Glyph the game will simulate the rest of your Realities,
+      选择此符文后，游戏将模拟你剩余的现实，
       <br>
-      automatically choosing another {{ quantifyInt("Glyph", simRealities - 1) }}
-      based on your Glyph filter settings.
+      并根据符文筛选设置自动选择另外 {{ quantifyInt("枚符文", simRealities - 1) }}。
     </div>
     <div v-if="willAutoPurge">
       <br>
-      Auto-purge is currently enabled; your selected Glyph
+      已开启自动清理。你选择的符文
       <br>
-      may not appear in your inventory after it triggers.
+      可能在清理时被移出背包。
     </div>
     <div
       v-if="!hasSpace"
       class="o-warning"
     >
       <span v-if="simRealities > 1">
-        You will be simulating more Realities than you have open inventory space for;
-        this may result in some Glyphs being Sacrificed.
+        你将模拟的现实数量超过你可用的背包空间；这可能导致部分符文被献祭。
       </span>
       <span v-else>
-        You do not have any free inventory space - your selected Glyph will be automatically
-        {{ canSacrifice ? "Sacrificed" : "deleted" }}!
+        你没有任何空闲的背包空间——你选择的符文将被自动 {{ canSacrifice ? "献祭" : "删除" }}！
       </span>
     </div>
     <div v-if="confirmationToDisable">
       <br>
-      You can force this modal to appear (even if disabled) by Shift-clicking the Reality button.
+      你可以通过 Shift 点击现实按钮来强制显示此弹窗（即使其已被禁用）。
     </div>
     <template
       v-if="canSacrifice && canConfirm"
@@ -213,7 +202,7 @@ export default {
         class="o-primary-btn--width-medium c-modal-message__okay-btn"
         @click="confirmModal(true)"
       >
-        Sacrifice
+        献祭
       </PrimaryButton>
     </template>
   </ModalWrapperChoice>
