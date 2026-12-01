@@ -2,129 +2,129 @@ export const raQuotes = {
   unlock: {
     id: 0,
     lines: [
-      "A... visitor?",
-      "I am here! I am the one you are looking for... I think...",
-      "What even was I again?",
-      "Oh right, the Celestial of Memories.",
+      "有……访客？",
+      "我在这里！我就是你在找的那个人……我想应该是吧……",
+      "我以前到底是什么来着？",
+      "哦对了，记忆之神。",
     ]
   },
   realityEnter: {
     id: 1,
     lines: [
-      "I have not seen the others in so long...",
-      "Can you help me remember them?",
-      "I could give you powers in exchange.",
+      "我已经好久好久没有见过其他天神了……",
+      "你能帮我记起他们吗？",
+      "作为交换，我可以赐予你力量。",
     ]
   },
   teresaStart: {
     id: 2,
     requirement: () => Ra.pets.teresa.level >= 2,
     lines: [
-      "Te... re... sa...",
-      "I think I remember.",
+      "特……蕾……莎……",
+      "我想，我记起来了。",
     ]
   },
   teresaLate: {
     id: 3,
     requirement: () => Ra.pets.teresa.level >= 15,
     lines: [
-      "Teresa dealt with machines, I believe.",
-      "I remember visiting Teresa’s shop a few times.",
-      "Wait, someone else had a shop too, right?",
+      "特蕾莎好像是和机器打交道的。",
+      "我记得去过特蕾莎的商店好几次。",
+      "等等，是不是还有别的天神也开着一家店？",
     ]
   },
   effarigStart: {
     id: 4,
     requirement: () => Ra.pets.effarig.level >= 2,
     lines: [
-      "Eff... a... rig",
-      "I remember Effarig being friendly.",
+      "鹿……颈……长……",
+      "我记得鹿颈长很友善呢。",
     ]
   },
   effarigLate: {
     id: 5,
     requirement: () => Ra.pets.effarig.level >= 15,
     lines: [
-      "Effarig was very particular?",
-      "And I also remember a frightening Reality...",
-      "It was about... suffering?",
+      "鹿颈长是不是非常挑剔来着？",
+      "而且我还记得一个令人战栗的现实……",
+      "那是关于……苦难的吗？",
     ]
   },
   enslavedStart: {
     id: 6,
     requirement: () => Ra.pets.enslaved.level >= 2,
     lines: [
-      "I cannot remember this one completely...",
+      "这一位，我怎么也想不完全……",
     ]
   },
   enslavedLate: {
     id: 7,
     requirement: () => Ra.pets.enslaved.level >= 15,
     lines: [
-      "I am starting to remember...",
-      "Why I am here...",
-      "Why I am alone...",
-      "Help me.",
+      "我开始记起来了……",
+      "我为什么会在这里……",
+      "我为什么孤身一人……",
+      "救救我。",
     ]
   },
   vStart: {
     id: 8,
     requirement: () => Ra.pets.v.level >= 2,
     lines: [
-      "Had I met this one?",
-      "So lonely, yet willingly so...",
+      "我见过这一位吗？",
+      "如此孤独，却又心甘情愿……",
     ]
   },
   vLate: {
     id: 9,
     requirement: () => Ra.pets.v.level >= 15,
     lines: [
-      "I think I met V once...",
-      "I can remember the achievements.",
+      "我好像曾经见过薇一面……",
+      "我记得那些成就。",
     ]
   },
   remembrance: {
     id: 10,
     requirement: () => Ra.remembrance.isUnlocked,
     lines: [
-      "I remembered something!",
-      "Watch this!",
-      "Remembrance!",
-      "I can focus even harder on remembering them now!",
+      "我想起了一件事！",
+      "快看这个！",
+      "追忆！",
+      "现在我可以更加专注地去回想他们了！",
     ]
   },
   midMemories: {
     id: 11,
     requirement: () => Ra.totalPetLevel >= 50,
     lines: [
-      "Realities are my homes, yet I cannot make my own Reality.",
-      "I can only copy the ones of my friends.",
-      "But... why am I hearing voices?",
-      "Are they asking for help?",
+      "诸般现实是我的家园，可我却无法创造属于自己的现实。",
+      "我只能效仿朋友们的现实。",
+      "可是……为什么我听见了声音？",
+      "他们是在向我呼救吗？",
     ]
   },
   lateMemories: {
     id: 12,
     requirement: () => Ra.totalPetLevel >= 80,
     lines: [
-      "I think they are telling me to stop.",
-      "You... whatever you are?",
-      "What is happening?",
-      "Am I doing something wrong?",
+      "我觉得，他们是在叫我停手。",
+      "你……无论你究竟是什么存在？",
+      "究竟发生了什么？",
+      "我是不是做错了什么？",
     ]
   },
   maxLevels: {
     id: 13,
     requirement: () => Ra.totalPetLevel === Ra.maxTotalPetLevel,
     lines: [
-      "Finally, I remember everything.",
-      "This darkness that banished me.",
-      "Lai'tela...",
-      "They were right to banish me.",
-      "My powers...",
-      "They steal, they corrupt.",
-      "Please leave.",
-      "I do not want to hurt you too.",
+      "终于，我想起了一切。",
+      "那片将我放逐的黑暗。",
+      "莱特拉……",
+      "他们放逐我，是对的。",
+      "我的力量……",
+      "它会窃取，它会腐化。",
+      "求你离开吧。",
+      "我不想也伤害到你。",
     ]
   },
 };

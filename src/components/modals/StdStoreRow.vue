@@ -31,7 +31,7 @@ export default {
 <template>
   <div class="c-modal-store-btn-container">
     <div class="o-modal-store-label">
-      {{ amount }} STDs
+      {{ amount }} STD 币
     </div>
     <button
       class="o-modal-store-btn"

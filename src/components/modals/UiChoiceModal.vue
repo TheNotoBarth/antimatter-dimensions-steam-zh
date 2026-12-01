@@ -9,11 +9,9 @@ export default {
   computed: {
     listEntries() {
       return [
-        `Many more game events now have animations. If these impact your performance or gameplay, they can be
-        disabled in the Visual Options tab.`,
-        `New confirmation windows have replaced the default Javascript alert windows. These can be disabled in the
-        Gameplay Options tab.`,
-        "The game now also has a new sleek layout which was designed with more Modern design practices in mind."
+        `现在有更多游戏事件加入了动画效果。如果这些动画影响了你的性能或游戏体验，可以在“显示设置”标签页中将其关闭。`,
+        `新的确认弹窗已取代默认的 JavaScript 警告窗口。你可以在“游戏玩法设置”标签页中将其关闭。`,
+        "游戏现在还拥有全新的简洁布局，采用更加现代的设计理念打造。"
       ];
     }
   },
@@ -28,10 +26,10 @@ export default {
 <template>
   <ModalWrapperChoice @confirm="handleYesClick">
     <template #header>
-      Visual Changes
+      界面改动
     </template>
     <div class="c-modal-message__text">
-      We noticed that you've loaded an old save; a few visual changes have been made since older versions of the game:
+      我们检测到你加载了一个旧存档；自旧版本以来，游戏进行了以下几项界面改动：
       <br>
       <br>
       <div class="c-visual-change-list">
@@ -46,14 +44,13 @@ export default {
       </div>
       <br>
       <br>
-      You can change between the Classic UI which older versions of the game used and the newer Modern UI in the Visual
-      Options tab at any time. Would you like to swap to the Modern UI now?
+      你可以随时在“显示设置”标签页中，于旧版游戏使用的经典界面和全新的现代界面之间自由切换。你现在想切换到现代界面吗？
     </div>
     <template #cancel-text>
-      Remain
+      保持不变
     </template>
     <template #confirm-text>
-      Swap
+      切换
     </template>
   </ModalWrapperChoice>
 </template>

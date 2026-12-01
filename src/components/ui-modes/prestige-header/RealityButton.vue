@@ -23,36 +23,36 @@ export default {
   },
   computed: {
     formatMachinesGained() {
-      if (this.machinesGained.gt(0)) return `Machines gained: ${format(this.machinesGained, 2)}`;
-      return "No Machines gained";
+      if (this.machinesGained.gt(0)) return `可获得机器：${format(this.machinesGained, 2)}`;
+      return "无法获得机器";
     },
     formatMachineStats() {
       if (!PlayerProgress.realityUnlocked() && this.nextMachineEP.gt("1e8000")) {
-        return `(Capped this Reality!)`;
+        return `（本次现实已达上限！）`;
       }
       if (this.machinesGained.gt(0) && this.machinesGained.lt(100)) {
-        return `(Next at ${format(this.nextMachineEP, 2)} EP)`;
+        return `（下一个需 ${format(this.nextMachineEP, 2)} EP）`;
       }
       if (this.machinesGained.eq(0) && this.newIMCap === 0) {
-        return `(Projected: ${format(this.projectedRM, 2)} RM)`;
+        return `（预计：${format(this.projectedRM, 2)} RM）`;
       }
       if (this.newIMCap !== 0) {
-        return `(iM Cap: ${formatMachines(0, this.newIMCap)})`;
+        return `（iM 上限：${formatMachines(0, this.newIMCap)}）`;
       }
       if (this.machinesGained.lt(Number.MAX_VALUE)) {
-        return `(${format(this.machinesGained.divide(this.realityTime), 2, 2)} RM/min)`;
+        return `（${format(this.machinesGained.divide(this.realityTime), 2, 2)} RM/分）`;
       }
       return "";
     },
     formatGlyphLevel() {
-      if (this.glyphLevel >= 10000) return `Glyph level: ${formatInt(this.glyphLevel)}`;
-      return `Glyph level: ${formatInt(this.glyphLevel)} (${this.nextGlyphPercent} to next)`;
+      if (this.glyphLevel >= 10000) return `符文等级：${formatInt(this.glyphLevel)}`;
+      return `符文等级：${formatInt(this.glyphLevel)}（距下一级 ${this.nextGlyphPercent}）`;
     },
     showShardsRate() {
       return this.currentShardsRate;
     },
     shardsGainedText() {
-      return quantify("Relic Shard", this.shardsGained, 2);
+      return quantify("遗迹碎片", this.shardsGained, 2);
     },
     classObject() {
       return {
@@ -105,13 +105,13 @@ export default {
       this.bestShardRateVal = player.records.thisReality.bestRSminVal * multiplier;
 
       const teresaReward = this.formatScalingMultiplierText(
-        "Glyph Sacrifice",
+        "符文献祭",
         Teresa.runRewardMultiplier,
         Math.max(Teresa.runRewardMultiplier, Teresa.rewardMultiplier(Currency.antimatter.value)));
       const teresaThreshold = this.formatThresholdText(
         Teresa.rewardMultiplier(Currency.antimatter.value) > Teresa.runRewardMultiplier,
         player.celestials.teresa.bestRunAM,
-        "antimatter");
+        "反物质");
       this.celestialRunText = [
         [Teresa.isRunning, teresaReward, teresaThreshold]];
     },
@@ -125,7 +125,7 @@ export default {
     },
     formatThresholdText(condition, threshold, resourceName) {
       if (condition) return "";
-      return `(${format(threshold, 2, 2)} ${resourceName} to improve)`;
+      return `（达到 ${format(threshold, 2, 2)} ${resourceName}以提升）`;
     },
     // Make the button have a visual animation if Realitying will give a reward
     hasSpecialReward() {
@@ -149,27 +149,27 @@ export default {
       <div class="l-reality-button__contents">
         <template v-if="canReality">
           <div class="c-reality-button__header">
-            Make a new Reality
+            创造新的现实
           </div>
           <div>{{ formatMachinesGained }} {{ formatMachineStats }}</div>
           <div>{{ formatGlyphLevel }}</div>
         </template>
         <template v-else-if="hasRealityStudy">
-          <div>Get {{ format("1e4000") }} Eternity Points to unlock a new Reality</div>
+          <div>获得 {{ format("1e4000") }} 永恒点数以解锁新的现实</div>
         </template>
         <template v-else>
-          <div>Purchase the study in the Eternity tab to unlock a new Reality</div>
+          <div>在永恒标签页中购买相应研究以解锁新的现实</div>
         </template>
         <div
           v-if="canReality"
           class="infotooltiptext"
         >
-          <div>Other resources gained:</div>
-          <div>{{ quantifyInt("Perk Point", ppGained) }}</div>
+          <div>可获得的其他资源：</div>
+          <div>{{ quantifyInt("复兴点数", ppGained) }}</div>
           <div v-if="shardsGained !== 0">
-            {{ shardsGainedText }} ({{ format(currentShardsRate, 2) }}/min)
+            {{ shardsGainedText }}（{{ format(currentShardsRate, 2) }}/分）
             <br>
-            Peak: {{ format(bestShardRate, 2) }}/min at {{ format(bestShardRateVal, 2) }} RS
+            峰值：{{ format(bestShardRate, 2) }}/分（于 {{ format(bestShardRateVal, 2) }} 遗迹碎片时）
           </div>
           <div
             v-for="(celestialInfo, i) in celestialRunText"

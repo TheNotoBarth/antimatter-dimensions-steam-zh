@@ -17,8 +17,8 @@ function rebuyable(config) {
       (value => {
         const afterECText = config.afterEC ? config.afterEC() : "";
         return value === config.maxUpgrades
-          ? `Currently: ${formatX(10 - value)} ${afterECText}`
-          : `Currently: ${formatX(10 - value)} | Next: ${formatX(10 - value - 1)}`;
+          ? `当前：${formatX(10 - value)} ${afterECText}`
+          : `当前：${formatX(10 - value)} | 下一级：${formatX(10 - value - 1)}`;
       }),
     formatCost: value => format(value, 2, 0),
     noLabel,
@@ -30,41 +30,41 @@ export const breakInfinityUpgrades = {
   totalAMMult: {
     id: "totalMult",
     cost: 1e4,
-    description: "Antimatter Dimensions gain a multiplier based on total antimatter produced",
+    description: "基于累计生产的反物质总量为反物质维度提供加成",
     effect: () => Math.pow(player.records.totalAntimatter.exponent + 1, 0.5),
     formatEffect: value => formatX(value, 2, 2)
   },
   currentAMMult: {
     id: "currentMult",
     cost: 5e4,
-    description: "Antimatter Dimensions gain a multiplier based on current antimatter",
+    description: "基于当前反物质数量为反物质维度提供加成",
     effect: () => Math.pow(Currency.antimatter.exponent + 1, 0.5),
     formatEffect: value => formatX(value, 2, 2)
   },
   galaxyBoost: {
     id: "postGalaxy",
     cost: 5e11,
-    description: () => `All Galaxies are ${formatPercents(0.5)} stronger`,
+    description: () => `所有星系增强 ${formatPercents(0.5)}`,
     effect: 1.5
   },
   infinitiedMult: {
     id: "infinitiedMult",
     cost: 1e5,
-    description: "Antimatter Dimensions gain a multiplier based on Infinities",
+    description: "基于无限次数为反物质维度提供加成",
     effect: () => 1 + Currency.infinitiesTotal.value.pLog10() * 10,
     formatEffect: value => formatX(value, 2, 2)
   },
   achievementMult: {
     id: "achievementMult",
     cost: 1e6,
-    description: "Antimatter Dimensions gain a multiplier based on Achievements completed",
+    description: "基于已完成的成就数量为反物质维度提供加成",
     effect: () => Math.max(Math.pow((Achievements.effectiveCount - 30), 3) / 40, 1),
     formatEffect: value => formatX(value, 2, 2)
   },
   slowestChallengeMult: {
     id: "challengeMult",
     cost: 1e7,
-    description: "Antimatter Dimensions gain a multiplier based on how fast your slowest challenge run is",
+    description: "基于最慢挑战的完成速度为反物质维度提供加成",
     effect: () => Decimal.clampMin(50 / Time.worstChallenge.totalMinutes, 1),
     formatEffect: value => formatX(value, 2, 2),
     hasCap: true,
@@ -73,10 +73,10 @@ export const breakInfinityUpgrades = {
   infinitiedGen: {
     id: "infinitiedGeneration",
     cost: 2e7,
-    description: "Passively generate Infinities based on your fastest Infinity",
+    description: "基于最快无限速度被动产生无限次数",
     effect: () => player.records.bestInfinity.time,
     formatEffect: value => {
-      if (value === Number.MAX_VALUE && !Pelle.isDoomed) return "No Infinity generation";
+      if (value === Number.MAX_VALUE && !Pelle.isDoomed) return "不产生无限次数";
       let infinities = DC.D1;
       infinities = infinities.timesEffectsOf(
         RealityUpgrade(5),
@@ -85,29 +85,29 @@ export const breakInfinityUpgrades = {
       );
       infinities = infinities.times(getAdjustedGlyphEffect("infinityinfmult"));
       const timeStr = Time.bestInfinity.totalMilliseconds <= 50
-        ? `${TimeSpan.fromMilliseconds(100).toStringShort()} (capped)`
+        ? `${TimeSpan.fromMilliseconds(100).toStringShort()}（已达上限）`
         : `${Time.bestInfinity.times(2).toStringShort()}`;
-      return `${quantify("Infinity", infinities)} every ${timeStr}`;
+      return `每 ${timeStr} 获得 ${quantify("次无限", infinities)}`;
     }
   },
   autobuyMaxDimboosts: {
     id: "autobuyMaxDimboosts",
     cost: 5e9,
-    description: "Unlock the buy max Dimension Boost Autobuyer mode"
+    description: "解锁维度提升自动购买器的“购买最大”模式"
   },
   autobuyerSpeed: {
     id: "autoBuyerUpgrade",
     cost: 1e15,
-    description: "Autobuyers unlocked or improved by Normal Challenges work twice as fast"
+    description: "通过普通挑战解锁或强化的自动购买器工作速度翻倍"
   },
   tickspeedCostMult: rebuyable({
     id: 0,
     initialCost: 1e6,
     costIncrease: 5,
     maxUpgrades: 8,
-    description: "Reduce post-infinity Tickspeed Upgrade cost multiplier scaling",
+    description: "降低无限后计数频率升级的价格倍率增长",
     afterEC: () => (EternityChallenge(11).completions > 0
-      ? `After EC11: ${formatX(Player.tickSpeedMultDecrease, 2, 2)}`
+      ? `经 EC11 加成后：${formatX(Player.tickSpeedMultDecrease, 2, 2)}`
       : ""
     ),
     noLabel: true,
@@ -118,9 +118,9 @@ export const breakInfinityUpgrades = {
     initialCost: 1e7,
     costIncrease: 5e3,
     maxUpgrades: 7,
-    description: "Reduce post-infinity Antimatter Dimension cost multiplier scaling",
+    description: "降低无限后反物质维度的价格倍率增长",
     afterEC: () => (EternityChallenge(6).completions > 0
-      ? `After EC6: ${formatX(Player.dimensionMultDecrease, 2, 2)}`
+      ? `经 EC6 加成后：${formatX(Player.dimensionMultDecrease, 2, 2)}`
       : ""
     ),
     noLabel: true,
@@ -133,14 +133,14 @@ export const breakInfinityUpgrades = {
     maxUpgrades: 10,
     effect: value => Player.bestRunIPPM.times(value / 20),
     description: () => {
-      let generation = `Generate ${formatInt(5 * player.infinityRebuyables[2])}%`;
+      let generation = `以最近 10 次无限中最高每分钟无限点数的 ${formatInt(5 * player.infinityRebuyables[2])}%`;
       if (!BreakInfinityUpgrade.ipGen.isCapped) {
         generation += ` ➜ ${formatInt(5 * (1 + player.infinityRebuyables[2]))}%`;
       }
-      return `${generation} of your best IP/min from your last 10 Infinities`;
+      return `${generation} 产生无限点数`;
     },
     isDisabled: effect => effect.eq(0),
-    formatEffect: value => `${format(value, 2, 1)} IP/min`,
+    formatEffect: value => `${format(value, 2, 1)} IP/分钟`,
     noLabel: false
   })
 };

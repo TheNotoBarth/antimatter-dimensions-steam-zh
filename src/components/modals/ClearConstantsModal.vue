@@ -29,17 +29,17 @@ export default {
     @confirm="deleteConstants"
   >
     <template #header>
-      Deleting Automator Constants
+      删除自动机常量
     </template>
     <div class="c-modal-message__text">
-      Are you sure you wish to delete all of your currently-defined automator constants?
+      你确定要删除所有当前已定义的自动机常量吗？
       <br>
       <span class="l-lost-text">
-        This will irreversibly delete {{ quantify("constant", constantCount) }}!
+        此操作将不可逆地删除 {{ quantify("个常量", constantCount) }}！
       </span>
     </div>
     <template #confirm-text>
-      Delete All
+      全部删除
     </template>
   </ModalWrapperChoice>
 </template>

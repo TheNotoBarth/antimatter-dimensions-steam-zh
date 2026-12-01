@@ -9,12 +9,11 @@ export default {
   computed: {
     message() {
       const infinity = formatPostBreak(Number.MAX_VALUE, 2);
-      return `Breaking Infinity will allow you to gain antimatter past ${infinity}${PlayerProgress.eternityUnlocked()
-        ? "." : `, and allow you to read numbers past ${infinity}.`}
-        Dimensions and Tickspeed Upgrades will scale in cost faster after ${infinity} antimatter.
-        You will gain additional Infinity Points on Big Crunch based on antimatter produced over ${infinity}.\
-        ${EternityMilestone.keepAutobuyers.isReached ? "" : `\nIt will also unlock Break Infinity Upgrades and max\
-        all Normal Challenge Autobuyers.`}`.split("\n");
+      return `打破无限将使你能够获得超过 ${infinity} 的反物质${PlayerProgress.eternityUnlocked()
+        ? "。" : `，并允许查看超过 ${infinity} 的数值。`}
+        反物质超过 ${infinity} 后，维度和计数频率升级的价格增长速度将会加快。
+        大坍缩时，你将根据超过 ${infinity} 的反物质产量获得额外的无限点数。\
+        ${EternityMilestone.keepAutobuyers.isReached ? "" : `\n此外，这还将解锁打破无限升级，并将所有普通挑战自动购买器升至满级。`}`.split("\n");
     },
   },
   methods: {
@@ -31,7 +30,7 @@ export default {
     @confirm="handleYesClick"
   >
     <template #header>
-      You are Breaking Infinity
+      你即将打破无限
     </template>
     <div class="c-modal-message__text">
       <span
@@ -42,7 +41,7 @@ export default {
       </span>
     </div>
     <template #confirm-text>
-      Break
+      打破无限
     </template>
   </ModalWrapperChoice>
 </template>

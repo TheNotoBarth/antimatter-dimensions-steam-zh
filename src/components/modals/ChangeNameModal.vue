@@ -34,7 +34,7 @@ export default {
 <template>
   <ModalWrapperChoice @confirm="confirmChange">
     <template #header>
-      Change your Speedrun Player Name
+      更改你的速通玩家名称
     </template>
     <input
       ref="input"
@@ -46,13 +46,13 @@ export default {
       @keyup.esc="emitClose"
     >
     <i>
-      This can no longer be changed once the timer starts, and there is a limit of {{ formatInt(40) }} characters.
+      计时器启动后将无法再更改此名称，长度上限为 {{ formatInt(40) }} 个字符。
     </i>
     <div>
-      Your new name will be {{ actualName }}
+      你的新名称将为：{{ actualName }}
     </div>
     <template #confirm-text>
-      Change Name
+      更改名称
     </template>
   </ModalWrapperChoice>
 </template>

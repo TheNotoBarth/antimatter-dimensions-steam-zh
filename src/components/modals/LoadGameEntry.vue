@@ -42,14 +42,14 @@ export default {
 
 <template>
   <div class="l-modal-options__save-record">
-    <h3>Save #{{ saveId + 1 }}:<span v-if="isSelected"> (selected)</span></h3>
-    <span v-if="fileName">File name: {{ fileName }}</span>
-    <span>Antimatter: {{ formatAntimatter(antimatter) }}</span>
+    <h3>存档 #{{ saveId + 1 }}：<span v-if="isSelected">（当前选中）</span></h3>
+    <span v-if="fileName">存档名称：{{ fileName }}</span>
+    <span>反物质：{{ formatAntimatter(antimatter) }}</span>
     <PrimaryButton
       class="o-primary-btn--width-medium"
       @click="load"
     >
-      Load
+      读取
     </PrimaryButton>
   </div>
 </template>

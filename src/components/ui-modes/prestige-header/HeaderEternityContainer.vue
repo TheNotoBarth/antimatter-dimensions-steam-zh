@@ -39,10 +39,10 @@ export default {
       v-if="showEP"
       class="c-eternity-points"
     >
-      You have
+      你拥有
       <span class="c-game-header__ep-amount">{{ format(eternityPoints, 2) }}</span>
-      {{ pluralize("Eternity Point", eternityPoints) }}.
-      <span v-if="showNextEP">(Next EP at {{ format(nextEP, 1) }} IP)</span>
+      永恒点数。
+      <span v-if="showNextEP">（下一个 EP 需要 {{ format(nextEP, 1) }} IP）</span>
     </div>
     <UnlockInfinityDimButton />
     <EternityButton />

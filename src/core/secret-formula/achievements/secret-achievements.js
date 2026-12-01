@@ -1,35 +1,34 @@
 export const secretAchievements = [
   {
     id: 11,
-    name: "The first one's always free",
-    description: "Click on this Achievement."
+    name: "第一个总是免费的",
+    description: "点击这个成就。"
   },
   {
     id: 12,
-    name: "Just in case",
-    get description() { return `Save ${formatInt(100)} times without refreshing.`; }
+    name: "以防万一",
+    get description() { return `在不刷新页面的情况下保存 ${formatInt(100)} 次。`; }
   },
   {
     id: 13,
-    name: "It pays to have respect",
-    description: "Pay respects."
+    name: "致敬总有回报",
+    description: "致以敬意。"
   },
   {
     id: 14,
-    name: "So do I",
-    description: "Say something naughty."
+    name: "我也是",
+    description: "说点调皮的话。"
   },
   {
     id: 15,
-    name: "Do a barrel roll!",
-    description: "Do a barrel roll.",
+    name: "来个桶滚翻！",
+    description: "做一次桶滚翻。",
   },
   {
     id: 16,
-    name: "Do you enjoy pain?",
+    name: "你很享受痛苦吗？",
     get description() {
-      return `Use a "painful" notation for ${formatInt(10)} real-time minutes
-      after doing an Eternity.`;
+      return `在达到过一次永恒后，使用“折磨人”的记数法持续 ${formatInt(10)} 分钟（现实时间）。`;
     },
     checkRequirement: () => AchievementTimers.pain
       .check(PlayerProgress.eternityUnlocked() && Notations.current.isPainful, 600),
@@ -37,49 +36,49 @@ export const secretAchievements = [
   },
   {
     id: 17,
-    name: "30 Lives",
-    description: "Input the konami code."
+    name: "30 条命",
+    description: "输入科乐美秘籍。"
   },
   {
     id: 18,
-    name: "Do you feel lucky? Well do ya punk?",
+    name: "觉得自己够幸运吗，小子？",
     get description() {
-      return `You have a ${formatInt(1)}/${formatInt(1e5)} chance of getting this achievement every second.`;
+      return `每秒都有 ${formatInt(1)}/${formatInt(1e5)} 的几率获得此成就。`;
     }
   },
   {
     id: 21,
-    name: "Go study in real life instead",
-    description: "Purchase the secret Time Study."
+    name: "快去现实里好好学习吧",
+    description: "购买隐藏的时间研究。"
   },
   {
     id: 22,
-    name: "Deep fried",
-    get description() { return `Buy ${formatInt(1e5)} Antimatter Galaxies in total while using emoji notation.`; },
+    name: "深度油炸",
+    get description() { return `在使用表情符号记数法时，累计购买 ${formatInt(1e5)} 个反物质星系。`; },
     checkRequirement: () => player.requirementChecks.permanent.emojiGalaxies >= 1e5,
     checkEvent: GAME_EVENT.GALAXY_RESET_AFTER
   },
   {
     id: 23,
-    name: "Stop right there criminal scum!",
-    description: "Open the console."
+    name: "站住，你这犯罪败类！",
+    description: "打开控制台。"
   },
   {
     id: 24,
-    name: "Real news",
-    description: "Click on a news ticker message that does something when you click on it."
+    name: "真新闻",
+    description: "点击一条点击后会触发效果的新闻条消息。"
   },
   {
     id: 25,
-    name: "Shhh... It's a secret",
-    description: "Discover a secret theme."
+    name: "嘘……这是个秘密",
+    description: "发现一个隐藏主题。"
   },
   {
     id: 26,
-    name: "You're a failure",
+    name: "你真是个失败者",
     get description() {
-      return `Fail Eternity Challenges ${formatInt(10)} times without refreshing.
-      What are you doing with your life...`;
+      return `在不刷新页面的情况下，在永恒挑战中失败 ${formatInt(10)} 次。
+      你这辈子到底在干什么啊……`;
     },
     checkRequirement: (function() {
       let count = 0;
@@ -89,26 +88,26 @@ export const secretAchievements = [
   },
   {
     id: 27,
-    name: "It's not called matter dimensions is it?",
-    description: "Get Infinite matter.",
+    name: "这游戏又不叫《物质维度》，对吧？",
+    description: "获得无限多的物质。",
     checkRequirement: () => Currency.matter.gte(Decimal.NUMBER_MAX_VALUE),
     checkEvent: GAME_EVENT.GAME_TICK_AFTER
   },
   {
     id: 28,
-    name: "Nice.",
-    description: "Don't act like you don't know what you did."
+    name: "妙啊。",
+    description: "别装作不知道自己干了什么。"
   },
   {
     id: 31,
-    name: "You should download some more RAM",
-    get description() { return `Set your update rate to ${formatInt(200)}ms.`; }
+    name: "你该多下载点内存了",
+    get description() { return `将刷新间隔设为 ${formatInt(200)} 毫秒。`; }
   },
   {
     id: 32,
-    name: "Less than or equal to 0.001",
+    name: "小于等于 0.001",
     get description() {
-      return `Get a fastest infinity or eternity time of less than or equal to ${format(0.001, 3, 3)} seconds.`;
+      return `使最快无限或最快永恒用时小于等于 ${format(0.001, 3, 3)} 秒。`;
     },
     checkRequirement: () =>
       Time.bestInfinity.totalMilliseconds <= 1 ||
@@ -117,79 +116,79 @@ export const secretAchievements = [
   },
   {
     id: 33,
-    name: "A sound financial decision",
-    description: "Click on the button to purchase STD coins."
+    name: "英明的理财决策",
+    description: "点击购买 STD 币的按钮。"
   },
   {
     id: 34,
-    name: "You do know how these work, right?",
-    description: "Respec with an empty Time Study Tree."
+    name: "你知道这玩意怎么用吧？",
+    description: "在时间研究树为空时执行重置。"
   },
   {
     id: 35,
-    name: "Should we tell them about buy max...",
-    get description() { return `Buy single Tickspeed upgrades ${formatInt(1e5)} times.`; },
+    name: "要不要告诉他们可以全部最大呢……",
+    get description() { return `单独购买计数频率升级 ${formatInt(1e5)} 次。`; },
     checkRequirement: () => player.requirementChecks.permanent.singleTickspeed >= 1e5,
     checkEvent: GAME_EVENT.GAME_TICK_AFTER
   },
   {
     id: 36,
-    name: "While you were away... Nothing happened.",
-    description: "See nothing happen while you were away."
+    name: "在你离开期间……什么也没发生。",
+    description: "看到在你离开期间什么也没发生。"
   },
   {
     id: 37,
-    name: "You followed the instructions",
-    description: "Follow instructions."
+    name: "你照着说明做了",
+    description: "听从指示。"
   },
   {
     id: 38,
-    name: "Knife's edge",
-    description: "Close the Hard Reset modal after typing in the confirmation."
+    name: "悬崖勒马",
+    description: "输入确认文字后关闭硬重置弹窗。"
   },
   {
     id: 41,
-    name: "That dimension doesn’t exist",
-    description: "Try to purchase the 9th dimension."
+    name: "那个维度不存在",
+    description: "尝试购买第九维度。"
   },
   {
     id: 42,
-    name: "SHAME ON ME",
-    description: "Try to use EC12 to speed up time."
+    name: "我真可耻",
+    description: "尝试利用永恒挑战 12 来加速时间。"
   },
   {
     id: 43,
-    name: "A cacophonous chorus",
-    description: "Have all equipped Glyphs be Music Glyphs.",
+    name: "魔音贯耳",
+    description: "使所有已装备的符文均为音乐符文。",
     checkRequirement: () => Glyphs.active.length && Glyphs.active.every(x => Glyphs.isMusicGlyph(x)),
     checkEvent: GAME_EVENT.GLYPHS_EQUIPPED_CHANGED
   },
   {
     id: 44,
-    name: "Are you statisfied now?",
-    get description() { return `Stare intently at the statistics tab for ${formatInt(15)} real-time minutes.`; },
+    name: "这下统计满意了吗？",
+    get description() { return `目不转睛地盯着统计标签页看满 ${formatInt(15)} 分钟（现实时间）。`; },
     checkRequirement: () => AchievementTimers.stats.check(Tab.statistics.isOpen, 900),
     checkEvent: GAME_EVENT.GAME_TICK_AFTER
   },
   {
     id: 45,
-    name: "This dragging is dragging on",
-    description: "Drag the Perks around for a minute.",
+    name: "拖来拖去没完没了",
+    description: "拖动复兴节点满一分钟。",
     checkRequirement: () => player.requirementChecks.permanent.perkTreeDragging++ / 100 >= 60
   },
   {
     id: 46,
-    name: "For a rainy day",
-    description: "Store a day of real time."
+    name: "未雨绸缪",
+    description: "储存一整天的现实时间。"
   },
   {
     id: 47,
-    name: "ALT+",
-    description: "Hide every possible tab."
+    name: "ALT+ 隐身",
+    description: "隐藏所有可隐藏的标签页。"
   },
   {
     id: 48,
-    name: "Stack overflow",
-    description: "Have more Automator errors than lines."
+    name: "栈溢出",
+    description: "使自动机的报错数量超过代码行数。"
   },
 ];

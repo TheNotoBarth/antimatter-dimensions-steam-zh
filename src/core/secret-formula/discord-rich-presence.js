@@ -38,41 +38,41 @@ export const discordRichPresence = {
    */
   challenges: [
     {
-      name: () => `${Teresa.possessiveName} Reality`,
+      name: () => `${Teresa.possessiveName}现实`,
       activityToken: () => Teresa.isRunning,
       // Reward is based on antimatter, but EP is more meaningful pre-completion
       resource: () => (Teresa.runCompleted
-        ? `${format(player.antimatter, 2, 1)} AM`
-        : `${format(player.eternityPoints, 2)} EP`),
+        ? `${format(player.antimatter, 2, 1)} 反物质`
+        : `${format(player.eternityPoints, 2)} 永恒点数`),
     },
     {
-      name: () => `${Effarig.possessiveName} Reality - ${Effarig.currentStageName}`,
+      name: () => `${Effarig.possessiveName}现实 - ${Effarig.currentStageName}`,
       activityToken: () => Effarig.isRunning,
       resource: () => {
         switch (Effarig.currentStage) {
           case EFFARIG_STAGES.INFINITY:
-            return `${format(player.antimatter, 2, 1)} AM`;
+            return `${format(player.antimatter, 2, 1)} 反物质`;
           case EFFARIG_STAGES.ETERNITY:
-            return `${format(player.infinityPoints, 2)} IP`;
+            return `${format(player.infinityPoints, 2)} 无限点数`;
           case EFFARIG_STAGES.REALITY:
           default:
-            return `${format(player.eternityPoints, 2)} EP`;
+            return `${format(player.eternityPoints, 2)} 永恒点数`;
         }
       },
     },
     {
-      name: () => `${Enslaved.possessiveName} Reality`,
+      name: () => `${Enslaved.possessiveName}现实`,
       activityToken: () => Enslaved.isRunning,
-      resource: () => `${format(player.eternityPoints, 2)} EP`,
+      resource: () => `${format(player.eternityPoints, 2)} 永恒点数`,
     },
     {
-      name: () => `${V.possessiveName} Reality`,
+      name: () => `${V.possessiveName}现实`,
       activityToken: () => V.isRunning,
       resource: () => null,
       // V displays achievements normally and its value is standardized outside of its era
     },
     {
-      name: () => `${Ra.possessiveName} Reality`,
+      name: () => `${Ra.possessiveName}现实`,
       activityToken: () => Ra.isRunning,
       resource: () => null,
       // Ra doesn't have a meaningful in-reality resource to display
@@ -80,19 +80,19 @@ export const discordRichPresence = {
     {
       name: () => {
         const dims = Laitela.maxAllowedDimension;
-        const dimStr = dims ? `D${dims} max` : "Final";
-        return `${Laitela.possessiveName} Reality - ${dimStr}`;
+        const dimStr = dims ? `最高第 ${dims} 维度` : "最终阶段";
+        return `${Laitela.possessiveName}现实 - ${dimStr}`;
       },
       activityToken: () => Laitela.isRunning,
-      resource: () => `${formatPercents(player.celestials.laitela.entropy, 2, 2)} Entropy`,
+      resource: () => `${formatPercents(player.celestials.laitela.entropy, 2, 2)} 熵`,
     },
     {
-      name: () => "Dilation",
+      name: () => "时间膨胀",
       activityToken: () => player.dilation.active,
-      resource: () => `${format(player.antimatter, 2, 1)} AM`,
+      resource: () => `${format(player.antimatter, 2, 1)} 反物质`,
     },
     {
-      name: token => `EC ${token}`,
+      name: token => `永恒挑战 ${token}`,
       // This results in "EC 3x3" (for example) when there are remaining completions, and just "EC 3" if not
       activityToken: () => {
         if (!player.challenge.eternity.current) return false;
@@ -100,17 +100,17 @@ export const discordRichPresence = {
         const ec = EternityChallenge(num);
         return ec.remainingCompletions ? `${num}x${ec.completions + 1}` : num;
       },
-      resource: () => `${format(player.infinityPoints, 2)} IP`,
+      resource: () => `${format(player.infinityPoints, 2)} 无限点数`,
     },
     {
-      name: token => `IC ${token}`,
+      name: token => `无限挑战 ${token}`,
       activityToken: () => player.challenge.infinity.current,
-      resource: () => `${format(player.antimatter, 2, 1)} AM`,
+      resource: () => `${format(player.antimatter, 2, 1)} 反物质`,
     },
     {
-      name: token => `NC ${token}`,
+      name: token => `普通挑战 ${token}`,
       activityToken: () => player.challenge.normal.current,
-      resource: () => `${format(player.antimatter, 2, 1)} AM`,
+      resource: () => `${format(player.antimatter, 2, 1)} 反物质`,
     },
   ],
 
@@ -132,134 +132,134 @@ export const discordRichPresence = {
    */
   stages: [
     {
-      name: "Pre-Infinity",
+      name: "无限前",
       hasReached: () => true,
-      mainResource: () => `${format(player.antimatter, 2, 1)} AM`,
+      mainResource: () => `${format(player.antimatter, 2, 1)} 反物质`,
       resourceList: [
-        () => quantify("Boost", player.dimensionBoosts, 0, 0, formatInt),
-        () => quantify("Galaxy", player.galaxies, 0, 0, formatInt),
+        () => quantify("次维度提升", player.dimensionBoosts, 0, 0, formatInt),
+        () => quantify("个反物质星系", player.galaxies, 0, 0, formatInt),
       ],
     },
     {
-      name: "Infinity",
+      name: "无限",
       hasReached: () => PlayerProgress.infinityUnlocked(),
-      mainResource: () => `${format(player.infinityPoints, 2)} IP`,
-      resourceList: [() => quantify("Infinity", player.infinities, 0, 0, formatInt)],
+      mainResource: () => `${format(player.infinityPoints, 2)} 无限点数`,
+      resourceList: [() => quantify("次无限", player.infinities, 0, 0, formatInt)],
     },
     {
-      name: "Broken Infinity",
+      name: "打破无限",
       hasReached: () => player.break,
-      mainResource: () => `${format(player.infinityPoints, 2)} IP`,
-      resourceList: [() => quantify("Infinity", player.infinities, 2, 0, format)],
+      mainResource: () => `${format(player.infinityPoints, 2)} 无限点数`,
+      resourceList: [() => quantify("次无限", player.infinities, 2, 0, format)],
     },
     {
-      name: "Eternity",
+      name: "永恒",
       hasReached: () => PlayerProgress.eternityUnlocked(),
-      mainResource: () => `${format(player.eternityPoints, 2)} EP`,
-      resourceList: [() => quantify("Eternity", player.eternities, 0, 0, formatInt)],
+      mainResource: () => `${format(player.eternityPoints, 2)} 永恒点数`,
+      resourceList: [() => quantify("次永恒", player.eternities, 0, 0, formatInt)],
     },
     {
       // Eternity Challenge era
-      name: "Eternity",
+      name: "永恒",
       hasReached: () => player.eternityChalls.eterc1 > 0,
-      mainResource: () => `${format(player.eternityPoints, 2)} EP`,
+      mainResource: () => `${format(player.eternityPoints, 2)} 永恒点数`,
       resourceList: [
-        () => quantify("EC completion",
+        () => quantify("次永恒挑战完成",
           Object.values(player.eternityChalls).reduce((sum, c) => sum + c, 0), 0, 0, formatInt)
       ]
     },
     {
-      name: "Time Dilation",
+      name: "时间膨胀",
       hasReached: () => PlayerProgress.dilationUnlocked(),
-      mainResource: () => `${format(player.eternityPoints, 2)} EP`,
-      resourceList: [() => `${format(player.dilation.dilatedTime, 2, 2)} DT`],
+      mainResource: () => `${format(player.eternityPoints, 2)} 永恒点数`,
+      resourceList: [() => `${format(player.dilation.dilatedTime, 2, 2)} 膨胀时间`],
     },
     {
-      name: "Reality",
+      name: "现实",
       hasReached: () => player.realities > 0,
-      mainResource: () => `${format(player.reality.realityMachines, 2)} RM`,
+      mainResource: () => `${format(player.reality.realityMachines, 2)} 现实机器`,
       resourceList: [
-        () => quantify("Reality", player.realities, 0, 0, formatInt),
-        () => `Best Glyph Level: ${formatInt(player.records.bestReality.glyphLevel)}`
+        () => quantify("次现实", player.realities, 0, 0, formatInt),
+        () => `最高符文等级：${formatInt(player.records.bestReality.glyphLevel)}`
       ]
     },
     {
       name: () => Teresa.displayName,
       hasReached: () => Teresa.isUnlocked,
-      mainResource: () => `${format(player.reality.realityMachines, 2)} RM`,
+      mainResource: () => `${format(player.reality.realityMachines, 2)} 现实机器`,
       resourceList: [
-        () => quantify("Reality", player.realities, 0, 0, formatInt),
-        () => `Best GL: ${formatInt(player.records.bestReality.glyphLevel)}`,
-        () => `Poured: ${format(player.celestials.teresa.pouredAmount, 2)} RM`
+        () => quantify("次现实", player.realities, 0, 0, formatInt),
+        () => `最高符文等级：${formatInt(player.records.bestReality.glyphLevel)}`,
+        () => `已倾注：${format(player.celestials.teresa.pouredAmount, 2)} 现实机器`
       ]
     },
     {
       name: () => Effarig.displayName,
       hasReached: () => TeresaUnlocks.effarig.isUnlocked,
-      mainResource: () => `${format(player.reality.realityMachines, 2)} RM`,
+      mainResource: () => `${format(player.reality.realityMachines, 2)} 现实机器`,
       resourceList: [
-        () => `Best GL: ${formatInt(player.records.bestReality.glyphLevel)}`,
-        () => quantify("Relic Shard", player.celestials.effarig.relicShards, 2, 0, format)
+        () => `最高符文等级：${formatInt(player.records.bestReality.glyphLevel)}`,
+        () => quantify("遗迹碎片", player.celestials.effarig.relicShards, 2, 0, format)
       ]
     },
     {
       name: () => Enslaved.displayName,
       hasReached: () => EffarigUnlock.eternity.isUnlocked,
-      mainResource: () => `${format(player.reality.realityMachines, 2)} RM`,
+      mainResource: () => `${format(player.reality.realityMachines, 2)} 现实机器`,
       resourceList: [
-        () => `Best GL: ${formatInt(player.records.bestReality.glyphLevel)}`,
-        () => `Charged: ${format(TimeSpan.fromMilliseconds(player.celestials.enslaved.stored).totalYears, 2)} years`
+        () => `最高符文等级：${formatInt(player.records.bestReality.glyphLevel)}`,
+        () => `已储存：${format(TimeSpan.fromMilliseconds(player.celestials.enslaved.stored).totalYears, 2)} 年`
       ],
     },
     {
       name: () => V.displayName,
       hasReached: () => Achievement(151).isUnlocked,
-      mainResource: () => `${format(player.reality.realityMachines, 2)} RM`,
+      mainResource: () => `${format(player.reality.realityMachines, 2)} 现实机器`,
       resourceList: [
-        () => `Best GL: ${formatInt(player.records.bestReality.glyphLevel)}`,
-        () => quantify("V-Achievement", player.celestials.v.runUnlocks.sum(), 0, 0, formatInt)],
+        () => `最高符文等级：${formatInt(player.records.bestReality.glyphLevel)}`,
+        () => quantify("个薇成就", player.celestials.v.runUnlocks.sum(), 0, 0, formatInt)],
     },
     {
       name: () => Ra.displayName,
       hasReached: () => VUnlocks.raUnlock.isUnlocked,
-      mainResource: () => `${format(player.reality.realityMachines, 2)} RM`,
+      mainResource: () => `${format(player.reality.realityMachines, 2)} 现实机器`,
       resourceList: [
-        () => `Best GL: ${formatInt(player.records.bestReality.glyphLevel)}`,
-        () => `Ra Levels: ${Ra.pets.all.map(p => formatInt(p.level)).join("/")}`],
+        () => `最高符文等级：${formatInt(player.records.bestReality.glyphLevel)}`,
+        () => `太阳神等级：${Ra.pets.all.map(p => formatInt(p.level)).join("/")}`],
     },
     {
       // Imaginary Machines unlocked
       name: () => Ra.displayName,
       hasReached: () => MachineHandler.isIMUnlocked,
       mainResource: () =>
-        `${format(player.reality.realityMachines)} RM + ${format(player.reality.imaginaryMachines, 2)} iM`,
+        `${format(player.reality.realityMachines)} 现实机器 + ${format(player.reality.imaginaryMachines, 2)} 虚幻机器`,
       resourceList: [
-        () => `Best GL: ${formatInt(player.records.bestReality.glyphLevel)}`,
-        () => `Ra Levels: ${Ra.pets.all.map(p => formatInt(p.level)).join("/")}`
+        () => `最高符文等级：${formatInt(player.records.bestReality.glyphLevel)}`,
+        () => `太阳神等级：${Ra.pets.all.map(p => formatInt(p.level)).join("/")}`
       ],
     },
     {
       name: () => Laitela.displayName,
       hasReached: () => Laitela.isUnlocked,
       mainResource: () =>
-        `${format(player.reality.realityMachines)} RM + ${format(player.reality.imaginaryMachines, 2)} iM`,
+        `${format(player.reality.realityMachines)} 现实机器 + ${format(player.reality.imaginaryMachines, 2)} 虚幻机器`,
       resourceList: [
-        () => `Best GL: ${formatInt(player.records.bestReality.glyphLevel)}`,
-        () => quantify("Singularity", player.celestials.laitela.singularities, 2, 0, format)],
+        () => `最高符文等级：${formatInt(player.records.bestReality.glyphLevel)}`,
+        () => quantify("个奇点", player.celestials.laitela.singularities, 2, 0, format)],
     },
     {
       // We can't use celestial displayName here like the others because that will cause
       // the text scramble to get put on DRP
-      name: "Pelle",
+      name: "佩勒",
       hasReached: () => Pelle.isDoomed,
-      mainResource: () => quantify("Reality Shard", player.celestials.pelle.realityShards, 2),
-      resourceList: [() => quantify("Remnant", player.celestials.pelle.remnants, 2)],
+      mainResource: () => quantify("现实碎片", player.celestials.pelle.realityShards, 2),
+      resourceList: [() => quantify("遗物", player.celestials.pelle.remnants, 2)],
     },
     {
       name: "END",
       hasReached: () => GameEnd.endState >= END_STATE_MARKERS.GAME_END,
-      mainResource: () => "END Antimatter",
-      resourceList: [() => "Nothing remains."],
+      mainResource: () => "END 反物质",
+      resourceList: [() => "万物归寂。"],
     },
   ]
 };

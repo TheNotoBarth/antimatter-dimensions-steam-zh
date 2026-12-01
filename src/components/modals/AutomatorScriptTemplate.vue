@@ -124,14 +124,14 @@ export default {
     copyAndClose() {
       if (this.isBlock) {
         const newTemplateBlock = {
-          name: `Template: ${this.name}`,
+          name: `模板：${this.name}`,
           blocks: blockifyTextAutomator(this.templateScript.script).blocks
         };
         AutomatorData.blockTemplates.push(newTemplateBlock);
-        GameUI.notify.info("Custom template block created");
+        GameUI.notify.info("已创建自定义模板块");
       } else {
         copyToClipboard(this.templateScript.script);
-        GameUI.notify.info("Template copied to clipboard");
+        GameUI.notify.info("已将模板复制到剪贴板");
       }
       this.emitClose();
     }
@@ -142,15 +142,15 @@ export default {
 <template>
   <ModalWrapper class="c-automator-template-container">
     <template #header>
-      {{ name }} Template
+      {{ name }}模板
     </template>
     <div class="c-automator-template-description">
       {{ description }}
     </div>
     <div class="c-automator-template-inputs">
-      <b>Required Information:</b>
+      <b>所需信息：</b>
       <br>
-      Use a preset Study Tree:
+      使用预设时间研究树：
       <button
         v-for="(preset, presetNumber) in presets"
         :key="preset.name"
@@ -163,14 +163,14 @@ export default {
         class="o-primary-btn o-load-preset-button-margin"
         @click="loadCurrent"
       >
-        <i>Current Tree</i>
+        <i>当前研究树</i>
       </button>
       <div
         v-for="input in inputs"
         :key="input.name"
         class="c-automator-template-entry"
       >
-        {{ input.prompt }}:
+        {{ input.prompt }}：
         <span v-if="paramTypeObject(input.type).boolDisplay">
           <button
             class="o-primary-btn"
@@ -192,7 +192,7 @@ export default {
       </div>
     </div>
     <div class="c-automator-template-warnings">
-      <b>Possible things to consider:</b>
+      <b>注意事项：</b>
       <div v-if="validWarnings.length !== 0">
         <div
           v-for="warning in validWarnings"
@@ -203,7 +203,7 @@ export default {
         </div>
       </div>
       <div v-else>
-        (If something seems wrong with the template inputs, it will show up here)
+        （如果模板输入存在问题，将会显示在此处）
       </div>
       <br>
       <br>
@@ -213,13 +213,13 @@ export default {
       class="o-primary-btn"
       @click="copyAndClose"
     >
-      {{ isBlock ? "Create custom template block" : "Copy this template to your clipboard" }} and close this modal
+      {{ isBlock ? "创建自定义模板块" : "将此模板复制到剪贴板" }}并关闭窗口
     </button>
     <button
       v-else
       class="o-primary-btn o-primary-btn--disabled"
     >
-      Cannot generate template (You have {{ quantifyInt("invalid input", invalidInputCount) }})
+      无法生成模板（有 {{ quantifyInt("项无效输入", invalidInputCount) }}）
     </button>
   </ModalWrapper>
 </template>

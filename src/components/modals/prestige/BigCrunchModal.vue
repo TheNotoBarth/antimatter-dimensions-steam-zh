@@ -21,23 +21,22 @@ export default {
     },
     message() {
       const info = this.isFirstInfinity ? this.firstInfinityInfo : ``;
-      return `Upon Infinity, all Dimensions, Dimension Boosts, and Antimatter Galaxies are reset. ${info}`;
+      return `达成无限后，所有反物质维度、维度提升和反物质星系都会被重置。${info}`;
     },
     firstInfinityInfo() {
-      return `In return, you gain an Infinity Point (IP). This allows you to buy multiple upgrades that you can
-        find in the Infinity tab. You will also gain one Infinity, which is the stat shown in the Statistics tab.`;
+      return `作为回报，你将获得 1 点无限点数（IP），可用于购买“无限”标签页中的多项升级。
+        你还将获得 1 次无限，该数值会显示在“统计”标签页中。`;
     },
     ipGainInfo() {
-      return `You will gain ${quantify("Infinity", this.gainedInfinities, 2, 0)}
-        and ${quantify("Infinity Point", this.gainedInfinityPoints, 2, 0)}.`;
+      return `你将获得 ${quantify("次无限", this.gainedInfinities, 2, 0)}和 ${quantify("点无限点数", this.gainedInfinityPoints, 2, 0)}。`;
     },
     startingResources() {
       const gainedResources = [];
-      if (this.startingAM.gte(10)) gainedResources.push(`${quantify("Antimatter", this.startingAM, 2, 1)}`);
-      if (this.startingBoosts > 0) gainedResources.push(`${quantify("Dimension Boost", this.startingBoosts)}`);
-      if (this.willStartWithGalaxy) gainedResources.push(`${quantify("Galaxy", 1)}`);
+      if (this.startingAM.gte(10)) gainedResources.push(`${quantify("反物质", this.startingAM, 2, 1)}`);
+      if (this.startingBoosts > 0) gainedResources.push(`${quantify("次维度提升", this.startingBoosts)}`);
+      if (this.willStartWithGalaxy) gainedResources.push(`${quantify("个反物质星系", 1)}`);
 
-      return `You will start your next Infinity with ${makeEnumeration(gainedResources)}.`;
+      return `你在下一次无限开始时将拥有 ${makeEnumeration(gainedResources)}。`;
     }
   },
   methods: {
@@ -52,9 +51,7 @@ export default {
       bigCrunchResetRequest();
       EventHub.ui.offAll(this);
       if (this.isFirstInfinity) {
-        setTimeout(() => Modal.message.show(`This animation will occur after every manually-triggered Infinity. If
-          you would like to disable it, there is a setting to do so in the Options tab. This can be done for any
-          visual animation effect in the game after seeing it for the first time.`, {}, 3), 2000);
+        setTimeout(() => Modal.message.show(`每次手动触发无限时都会播放此动画。如果你想关闭它，可以在“设置”标签页中找到相应开关。游戏中的任何视觉动画在首次观看后都可以这样关闭。`, {}, 3), 2000);
       }
     }
   },
@@ -63,7 +60,7 @@ export default {
 
 <template>
   <ResetModal
-    header="You are about to Infinity"
+    header="你即将达成无限"
     :message="message"
     :gained-resources="ipGainInfo"
     :starting-resources="startingResources"

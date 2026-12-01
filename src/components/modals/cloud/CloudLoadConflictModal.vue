@@ -25,18 +25,18 @@ export default {
       const goodStyle = `style="color: var(--color-good)"`;
       const badStyle = `style="color: var(--color-bad)"`;
 
-      const suggestions = ["Loading this Cloud save "];
+      const suggestions = ["加载此云存档"];
       const cloudProg = this.conflict.cloud.compositeProgress, localProg = this.conflict.local.compositeProgress;
       const warnOverwrite = this.farther && Math.abs(cloudProg - localProg) > 0.15;
       suggestions.push(warnOverwrite
-        ? `<b ${badStyle}>would cause your local save to lose significant progress</b>`
-        : `<b ${goodStyle}>is probably safe</b>`);
+        ? `<b ${badStyle}>会导致你的本地存档丢失大量进度</b>`
+        : `<b ${goodStyle}>大概率是安全的</b>`);
       if (this.hasDifferentName) {
-        suggestions.push(`<br>${warnOverwrite ? "Additionally" : "However"}, the Cloud save
-          <b ${badStyle}>may be a save from a different device</b>.`);
+        suggestions.push(`<br>${warnOverwrite ? "此外" : "不过"}，该云存档
+          <b ${badStyle}>可能来自另一台设备</b>。`);
       }
       if (warnOverwrite || this.hasDifferentName) {
-        suggestions.push(`<br><b ${badStyle}>Are you sure you wish to overwrite your local save?</b>`);
+        suggestions.push(`<br><b ${badStyle}>你确定要用云存档覆盖你的本地存档吗？</b>`);
       }
       return suggestions.join("");
     }
@@ -58,21 +58,21 @@ export default {
     :confirm-fn="confirm"
   >
     <template #header>
-      Load Game from Cloud
+      从云端加载游戏
     </template>
     <span v-if="hasDifferentName">
-      Your Local and Cloud Saves have <b>different names</b>.
+      你的本地存档与云存档<b>名称不同</b>。
     </span>
     <span v-else-if="older">
-      Loading from the Cloud would <b>load a save with less playtime</b>.
+      从云端加载将会<b>载入一个游玩时间更短的存档</b>。
     </span>
     <span v-else-if="farther">
-      Loading from the Cloud would <b>cause you to lose progress</b>.
+      从云端加载将会<b>导致你丢失进度</b>。
     </span>
     <span v-else>
-      Your Local Save and Cloud Save <b>appear to have similar amounts of progress</b>.
+      你的本地存档与云存档<b>看起来进度相近</b>。
     </span>
-    Please select the save you want to load.
+    请选择你要加载的存档。
     <br>
     <br>
     <SaveInfoEntry
@@ -80,21 +80,21 @@ export default {
       :other-data="conflict.cloud"
       :save-id="conflict.saveId"
       :show-name="hasDifferentName"
-      save-type="Local Save"
+      save-type="本地存档"
     />
     <SaveInfoEntry
       :save-data="conflict.cloud"
       :other-data="conflict.local"
       :save-id="conflict.saveId"
       :show-name="hasDifferentName"
-      save-type="Cloud Save"
+      save-type="云存档"
     />
     <span v-html="suggestionText" />
     <template #cancel-text>
-      Keep Local Save
+      保留本地存档
     </template>
     <template #confirm-text>
-      Overwrite Local with Cloud Save
+      用云存档覆盖本地存档
     </template>
   </ModalWrapperChoice>
 </template>

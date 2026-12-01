@@ -17,836 +17,590 @@ export const h2p = {
    */
   tabs: [
     {
-      name: "This Modal",
+      name: "关于本指南",
       info: () => `
-Welcome to the How to Play!
+欢迎来到游戏指南！
 <br>
 <br>
-This modal (pop-up window) contains in-depth explanations and additional details for everything you will encounter
-as you progress through the game. As you unlock new features and mechanics, you will also gain access to additional
-pages here. If you ever feel lost or confused about how something in the game works, you may find a helpful
-explanation within the related entry in here. 
+这个弹窗包含你在游戏进程中将会遇到的所有机制的详细说明与补充资料。随着你解锁新的功能和玩法，这里也会同步开放更多条目。如果你对游戏中的某项机制感到困惑，通常都能在对应的条目中找到有用的解答。
 <br>
 <br>
-For now, opening the How to Play will always start you on this page. After you get your first Dimension Boost,
-opening this modal will instead place you on the How to Play entry most relevant to the game content on your currently
-visible tab and subtab, if such an entry exists.
+目前，每次打开游戏指南都会默认显示本页。当你完成第一次维度提升后，打开本弹窗将会自动跳转到与你当前所在标签页和子标签页最相关的指南条目（如果存在对应条目）。
 `,
       isUnlocked: () => true,
-      tags: ["h2p", "how", "to", "play", "modal"],
+      tags: ["指南", "游戏指南", "帮助", "说明", "弹窗", "关于", "h2p", "how", "to", "play", "modal"],
       tab: ""
     },
     {
-      name: "Your savefile",
+      name: "你的存档",
       info: () => `
-Your game's save data is stored on your computer's browser data if you are playing on a web browser, or in your Steam
-installation folder if you are playing on Steam. This means that clearing your browser's cache or cookies, or fully
-uninstalling the game from Steam will also delete your save file.
-Similarly, if you are playing in a private or incognito window, your save
-will not be there the next time you open up your browser. The saves are browser-specific as well, so for example
-if you play the game on Chrome, you will not find your save on Firefox. Lastly, any saves you have on the web version
-and the Steam version will also be completely independent from each other.
+如果你是在网页浏览器中游玩，游戏存档会保存在电脑的浏览器数据中；如果你是在 Steam 上游玩，存档则会保存在 Steam 的安装目录中。这意味着清理浏览器缓存或 Cookie，或是从 Steam 完全卸载游戏，都会一并删除你的存档文件。
+同样地，如果你在隐私模式或无痕窗口中游玩，下次打开浏览器时存档也不会保留。此外，存档按浏览器各自独立——例如你在 Chrome 上游玩的存档，在 Firefox 中是找不到的。最后，网页版与 Steam 版的存档也是完全相互独立的。
 <br>
 <br>
-You can transfer your save between places by using the export function, which will copy a <i>very</i> long string of
-random-looking characters into your clipboard. That text contains your save data, which you can load back into the
-game by pasting it into the text box on the import prompt. You need the entirety of the save text for importing to
-work properly, or else the game might not recognize the text as a valid save. Certain messaging applications may
-cut off part of the text if you are using one to transfer the save between devices.
+你可以使用“导出”功能在不同位置之间转移存档，这会将一串<i>非常</i>长、看似随机的字符复制到剪贴板中。这段文本包含了你的全部存档数据，只需将其粘贴到“导入”弹窗的文本框中即可重新加载进游戏。导入时必须完整复制整段存档文本，否则游戏可能无法识别为有效存档。某些聊天软件在跨设备传输文本时可能会截断部分内容，使用时请注意。
 <br>
 <br>
-A properly-formatted save string from the Reality update will start with
-<b>${GameSaveSerializer.startingString.savefile}</b> and end with <b>${GameSaveSerializer.endingString.savefile}</b>.
-If you are importing from a version of the game from before Reality was released, it will instead start with <b>eyJ</b>
-and end with <b>In19</b>, <b>fX0=</b>, or <b>fQ==</b>. If neither of these are the case, then part of your save is
-missing and it will fail to import. In addition to importing and exporting to your clipboard, you can also import
-and export from text files as well.
+现实更新后的有效存档字符串以
+<b>${GameSaveSerializer.startingString.savefile}</b> 开头，并以 <b>${GameSaveSerializer.endingString.savefile}</b> 结尾。
+如果你导入的是现实更新之前版本的存档，则会以 <b>eyJ</b> 开头，并以 <b>In19</b>、<b>fX0=</b> 或 <b>fQ==</b> 结尾。如果以上条件均不满足，说明存档内容有缺失，将会导致导入失败。除了通过剪贴板导入导出外，你也可以直接从文本文件导入或导出存档。
 <br>
-You can use the "Choose save" button to pick between three separate saves on your browser. These saves are, for most
-intents and purposes, completely separate from each other. Importing and exporting will only affect the current save
-slot. <b>The only exception is clearing your browser or Steam data, in which case all three saves will be reset.</b>
+你可以点击“选择存档”按钮，在三个独立的存档槽位之间切换。在绝大多数情况下，这三个存档完全互不干扰，导入和导出也只会影响当前所选的存档槽位。<b>唯一的例外是清理浏览器或 Steam 数据，这会导致三个存档全部被重置。</b>
 <br>
 <br>
-The game automatically saves periodically, by default once every ${formatInt(30)} seconds.
-Keep this in mind if you need to close the game - anything you
-do right before closing it might not be saved unless you wait for the autosave interval or manually save again. The
-length of the autosave interval is adjustable, and its timer can be seen in the bottom-left of the screen.
+游戏会定期自动保存，默认每 ${formatInt(30)} 秒保存一次。
+关闭游戏前请留意这一点——除非等待自动保存触发或手动再保存一次，否则临近关闭前所做的操作可能不会被保存。自动保存的时间间隔可在设置中调整，其计时器显示在屏幕左下角。
 <br>
 <br>
-Backups of your savefile are also saved after certain amounts of time online or offline, which you can examine and
-reload at any point by clicking the "Open Automatic Save Backup Menu" button. These backups may be useful if you wish
-to revert your save to what it looked like some time in the past, such as a few minutes ago or when you were last
-offline for a while.
+游戏还会在累计一定的在线或离线时间后自动生成存档备份，你可以随时点击“打开自动存档备份菜单”按钮来查看并恢复这些备份。如果你想将存档回退到几分钟前或上次较长时间离线时的状态，这些备份会非常有用。
 <br>
 <br>
-You can also connect a Google Account to the game, allowing you to save your progress online. This allows you to play
-with the same save on any device which is also logged into the same account. Cloud saving is only compatible with other
-saves on the web or Steam versions of the game; saves from the Android app of the game will not be automatically linked
-via Cloud saving. Saving and loading from the Cloud will
-automatically overwrite the other save unless the other save is either older or has noticeably more progression, in
-which case a modal will appear which asks you which save you want to keep.
+你也可以绑定 Google 账号，将游戏进度在线同步到云端，从而在任何登录同一账号的设备上继续游玩同一个存档。云存档仅支持在网页版与 Steam 版之间互通，Android 手机端的存档不会通过云存档自动同步。向云端保存或从云端读取时，通常会自动覆盖另一端存档；但如果另一端存档更旧或进度明显更高，则会弹出窗口询问你希望保留哪一份存档。
 <br>
 <br>
-You can completely reset your save at any point if desired by clicking the button, which brings up a prompt you need
-to fill out in order to make sure you intentionally wanted to reset. Going through with this reset will only clear
-your current save; the other save slots will be unaffected. <b>Resetting your game in this way is completely
-irreversible and gives you no permanent benefits, secret or otherwise.</b>
+如果你希望彻底重玩，可以随时点击重置按钮彻底清空当前存档；届时会弹出确认框，需要按提示输入内容以防误操作。此操作只会清空当前存档槽位，不会影响其他存档槽位。<b>以此方式重置游戏完全不可逆，也不会提供任何永久增益、隐藏奖励或其他好处。</b>
 `,
       isUnlocked: () => true,
-      tags: ["choose", "cloud", "google", "save", "import", "export", "reset"],
+      tags: ["存档", "选择存档", "云存档", "备份", "导入", "导出", "重置", "保存", "自动保存", "choose", "cloud", "google", "save", "import", "export", "reset"],
       tab: "options/saving"
     },
     {
-      name: "Customization",
+      name: "自定义设置",
       info: () => `
-The game has two different UI layouts - the Classic UI maintains the style of Antimatter Dimensions from before the
-Reality update, while the Modern UI is a redesign based on more modern dark theme styles. Additionally, there are
-various themes which can be applied to modify the appearance of everything in the game. There are a few secret themes
-which can be unlocked through importing certain phrases. Both UI layouts support all the different possible themes.
+游戏提供两套不同的界面布局——经典界面保留了现实更新前的《反物质维度》风格，而现代界面则采用更现代的深色主题设计。此外，还有多种主题可用于改变整个游戏的外观，其中部分隐藏主题可以通过导入特定短语来解锁。两套界面布局均支持所有主题。
 <br>
 <br>
-The notation used to display numbers in the game defaults to Mixed Scientific, but can be changed to one of numerous
-options in the drop-down menu. Many of these notations are intended as jokes and in some cases will format numbers
-in a way that causes text to spill over into other parts of the screen - this is not a bug. You can additionally
-configure what numbers look like when they are extremely large using the "Exponent Notation Options" menu,
-although this may result in some odd text appearances in some places.
+游戏中用于显示数值的记数法默认为混合科学记数法（Mixed Scientific），但你可以在下拉菜单中切换为其他多种记数法。其中不少记数法属于趣味彩蛋，某些情况下会导致数字文本溢出到界面的其他区域——这并非漏洞。你还可以打开“指数记数法选项”菜单，自定义超大数值的显示方式，不过这在某些界面下可能会造成略显奇怪的排版效果。
 <br>
 <br>
-Many events in the game trigger full-screen animations or pop-up modals which require you to confirm that you want to
-continue. Most of these animations and confirmations can be disabled on an individual basis through the options,
-although the ability to disable any given animation or confirmation will only appear after they have already shown up
-at least once.
+游戏中的许多事件会触发全屏动画或需要确认的弹窗。这些动画和确认弹窗大多可以在设置中逐项关闭，但某项动画或确认的关闭开关只会在它至少触发过一次之后才会出现。
 `,
       isUnlocked: () => true,
-      tags: ["UI", "update", "news", "theme", "notation", "comma", "exponent", "animation", "retry", "confirmation",
+      tags: ["界面", "自定义", "设置", "主题", "记数法", "新闻", "指数", "动画", "确认", "快捷键", "经典", "现代", "显示", "UI", "update", "news", "theme", "notation", "comma", "exponent", "animation", "retry", "confirmation",
         "offline", "hotkey", "classic", "modern"],
       tab: "options/visual"
     },
     {
-      name: "Offline Progress",
+      name: "离线进度",
       info: () => `
-Antimatter Dimensions has a catch-up mechanic which attempts to simulate the game's behavior if the game is closed for
-an extended period of time. The simulation behavior is only somewhat accurate, as the game is too mathematically
-complicated to be run at full accuracy in a reasonable amount of time. At the end of the simulation, the game will
-summarize how various relevant resources have changed while you were gone.
+《反物质维度》内置了一套离线追赶机制，当游戏关闭一段时间后重新打开时，会尝试模拟离线期间的游戏运行。由于游戏的数学机制过于复杂，无法在合理时间内以完全精度逐帧模拟，因此模拟结果只是近似准确。模拟结束后，游戏会汇总你在离开期间各项主要资源的变化情况。
 <br>
 <br>
-If the game is left open and becomes unfocused or otherwise suspended for an extended period of time, it will attempt
-to apply the missed time as offline progress when you return. This can be potentially unreliable, as different devices
-handle these situations differently. If this results in undesirable behavior, there is a toggle to turn this off in the
-options - in that case the game will try to apply all the missed time in a single tick.
+如果游戏窗口一直开着，但长时间处于后台失焦或系统挂起状态，在你返回时游戏同样会尝试将这段错失的时间按离线进度处理。不过由于不同设备的处理机制不同，这一行为有时可能不太可靠。如果这导致了你不想要的效果，可以在设置中关闭该开关——关闭后，游戏会尝试将错失的全部时间合并到单个刻（tick）中一次性结算。
 <br>
 <br>
-The game runs on a system where everything is updated once per tick - all Dimensions and resources do one unit of
-production, all autobuyers trigger once, all multipliers and values are changed accordingly, and all the displayed
-numbers are updated. By default there are ${formatInt(20)} ticks per second when the game is running, although this can
-be modified by changing the "Update rate" within the game Options.
-Your current settings will run the game at ${format(1000 / player.options.updateRate, 2, 1)} ticks per second on
-average, although lag and internal javascript behavior may cause individual ticks to vary by a few percent.
+游戏按“刻（tick）”运行更新：每一刻中，所有维度与资源执行一次产出、所有自动购买器触发一次、所有倍率与数值同步更新，并刷新界面上的所有数字。游戏正常运行时默认每秒执行 ${formatInt(20)} 刻，但你可以在“设置”中调整“更新频率”。
+以你当前的设置，游戏平均每秒运行 ${format(1000 / player.options.updateRate, 2, 1)} 刻，不过由于卡顿与 JavaScript 内部调度机制，单刻耗时可能会有百分之几的波动。
 <br>
 <br>
-When offline simulation is active, these ticks have an adjusted length in order to fill the amount of time you were
-away - for example having a setting for ${formatInt(1000)} offline ticks and closing the game for an hour will result in
-ticks which are ${format(3.6, 1, 1)} seconds long each. For most things in the game, this is not an issue because this
-will still result in approximately the same amount of resources after the simulation completes. A notable exception is
-autobuyers - in this situation autobuyers will effectively only trigger once every ${format(3.6, 1, 1)} seconds, which
-may have a strong impact depending on the part of the game.
+进行离线模拟时，每一刻的时间长度会被拉长以覆盖你的离线总时长——例如，若离线刻数设为 ${formatInt(1000)} 刻且离线了 1 小时，那么模拟中的每一刻将相当于 ${format(3.6, 1, 1)} 秒。对于游戏中的大多数机制而言这并无大碍，模拟结束后的资源总量仍然大致准确；但自动购买器是一个显著的例外——在这种情况下，自动购买器相当于每 ${format(3.6, 1, 1)} 秒才触发一次，在某些游戏阶段可能会产生较大影响。
 <br>
 <br>
 ${player.blackHole[0].unlocked
-    ? `<b>Offline Black Hole behavior:</b> Once the Black Hole has been unlocked, the offline progress simulation will
-      attempt to run the game in a way where each tick contains roughly the same amount of <i>game</i> time. This may
-      give the appearance of the Black Hole(s) being active for a much larger fraction of time than normal while
-      simulating, when in fact the game is running active periods more slowly and "skipping past" the inactive periods
-      because they contribute much less production per real time. This results in behavior which is generally in your
-      favor when compared to ticks with constant real time.
+    ? `<b>黑洞的离线行为：</b>解锁黑洞后，离线进度模拟会尽量让每一刻包含大致相同的<i>游戏时间</i>。这在模拟过程中可能看起来像是黑洞处于激活状态的时间占比远高于平时，但实际上是因为游戏在黑洞激活期间放慢了每刻步长，并“快速跳过”了未激活的时段——因为未激活时段单位现实时间的产出要低得多。相比固定现实时间步长的模拟，这种方式通常对你更加有利。
       <br>
       <br>`
     : ""
 }
-Offline tick count can be adjusted between ${formatInt(500)} and ${formatInt(DC.E6)} ticks. Smaller counts will result
-in faster but less accurate simulations, while larger counts will result in more accurate simulations which take longer
-to complete. There is a limit of one day of time per game tick, meaning there are some rare situations (such as not
-playing the game for more than a year) where you may not get all of the time you were away.
+离线模拟刻数可在 ${formatInt(500)} 到 ${formatInt(DC.E6)} 刻之间自由调节。刻数越少，模拟速度越快但精度越低；刻数越多，模拟结果越准确但耗时更长。每一模拟刻最多只能包含 1 天的时间，因此在极少数情况下（例如超过一年未打开游戏），你可能无法获得全部离线时间。
 <br>
 <br>
-Offline progress can be disabled entirely if desired, for example for diagnostic or timing purposes, or in order
-to do an "online only" playthrough of the game. Otherwise, offline progress is on by default from the very beginning
-of the game. Note that if offline progress is disabled, the statistic for total time played will also be paused while
-the game closed.
+如有需要（例如为了排查问题、精确计时或进行“纯在线”挑战），你可以完全关闭离线进度。除此之外，离线进度从游戏一开始即默认开启。请注意：如果关闭了离线进度，统计中的总游玩时间在游戏关闭期间也会停止累计。
 `,
       isUnlocked: () => true,
-      tags: ["offline", "away", "progress"],
+      tags: ["离线", "离线进度", "挂机", "模拟", "刻", "更新频率", "offline", "away", "progress"],
       tab: "options/gameplay"
     }, {
-      name: "Effect Stacking",
+      name: "效果叠加",
       info: () => `
-Most of the effects and upgrades in Antimatter Dimensions largely fall into three categories:
+《反物质维度》中的绝大多数效果与升级大致可分为三类：
 <br>
-- <b>Additive:</b> These effects are typically denoted with a + (or the word "increase") followed by a number,
-and add their value to some
-base amount. Multiple additive effects are summed up. These can also sometimes show up as subtractive effects which
-reduce resource costs.
+- <b>加法（Additive）：</b>这类效果通常用 +（或“增加”）加数字表示，会将数值累加到某个基础值上。多个加法效果彼此相加。有时也会以减法形式出现，用于降低资源消耗。
 <br>
-- <b>Multiplicative:</b> These effects are shown either by a × (or the word "multiply") followed by a number or,
-more rarely, as two numbers
-separated by a ➜. Different multiplicative sources always combine by multiplying, never by adding. In some situations,
-there may be negative effects or cost reductions that apply in this category as division.
+- <b>乘法（Multiplicative）：</b>这类效果通常用 ×（或“乘以”）加数字表示，偶尔也会以两个数字中间用 ➜ 连接的形式呈现。不同来源的乘法效果总是相乘叠加，而非相加。在某些情况下，负面效果或价格降低也会以除法形式归入此类。
 <br>
-- <b>Power</b>: These effects are much rarer and appear as ^ followed by a number. Multiple power effects apply
-sequentially, or equivalently by multiplying the values of the power effects together and applying the final value
-as a single power. In rare situations, negative effects may apply here in this category as powers which are less
-than ${formatInt(1)}.
+- <b>幂次（Power）：</b>这类效果较为罕见，以 ^ 加数字表示。多个幂次效果会依次生效，等价于将各幂次指数相乘后再作为单个幂次施加。在少数情况下，负面效果也可能以小于 ${formatInt(1)} 的指数出现在此类中。
 <br>
 <br>
-Unless otherwise noted when an upgrade or reward <i>replaces</i> an older value, all of these effects stack
-with each other. In the case of an upgrade replacing an older value with a newer value, the replacement occurs before
-any of the above effects are applied. To determine the final value of a set of effects, the effects from each category
-are individually combined, and then applied in the order of additive, multiplicative, then power effects.
+除非某项升级或奖励明确说明<i>替换</i>原有数值，否则上述所有效果都会相互叠加。若某项升级将旧数值替换为新数值，则替换发生在任何上述效果生效之前。计算一组效果的最终结果时，会先将同类效果各自合并，再依次按加法、乘法、幂次的顺序应用。
 <br>
 <br>
 ${PlayerProgress.realityUnlocked() || PlayerProgress.dilationUnlocked()
-    ? "Dilation and any Dilation-like effects apply <i>after</i> all of these other effects are stacked together."
+    ? "时间膨胀以及任何类膨胀效果都在上述所有效果叠加完成后<i>最后</i>生效。"
     : ""}
 <br>
 <br>
 ${PlayerProgress.realityUnlocked()
-    ? `Glyph Effects effectively have two stacking attributes; their internal way of stacking together and the way
-      they stack with all other game effects. These may not necessarily be the same - for example, the "Antimatter
-      Dimension Power" effect will stack <i>additively with itself</i>, but then the total effect will be added to
-      a base value of ${formatInt(1)} and then applied as a <i>power effect</i> to Antimatter Dimensions.`
+    ? `符文效果实际上包含两种叠加方式：符文同类效果之间的内部叠加方式，以及它们与游戏其他效果的叠加方式。两者不一定相同——例如，“反物质维度幂次”效果在多个符文之间是<i>加法叠加</i>的，随后总值会加上基础值 ${formatInt(1)}，再作为<i>幂次效果</i>作用于反物质维度。`
     : ""}
 `,
       isUnlocked: () => true,
-      tags: ["effect", "stack", "combine", "add", "reduce", "multiply", "divide", "power", "dilation", "glyph"],
+      tags: ["效果", "叠加", "加法", "乘法", "幂次", "除法", "时间膨胀", "符文", "计算", "effect", "stack", "combine", "add", "reduce", "multiply", "divide", "power", "dilation", "glyph"],
       tab: "options/gameplay"
     }, {
-      name: "Common Abbreviations",
+      name: "常见缩写",
       info: () => `
-Many resources within the game may appear in an abbreviated format as text in order to save space. This How to
-Play entry will update itself with additional entries for new resources as you encounter them for the first time.
+为了节省界面空间，游戏中的许多资源在文本中会以英文缩写形式显示。当你首次接触到新资源时，本指南条目会自动补充对应的缩写说明。
 <br>
-- <b>AM</b>: Antimatter<br>
-- <b>AD</b>: Antimatter Dimension<br>
-- <b>AG</b>: Antimatter Galaxy<br>
-${PlayerProgress.infinityUnlocked() ? "- <b>IP</b>: Infinity Point<br>" : ""}
-${PlayerProgress.infinityUnlocked() ? "- <b>NC</b>: Normal Challenge<br>" : ""}
-${PlayerProgress.infinityUnlocked() ? "- <b>IC</b>: Infinity Challenge<br>" : ""}
-${InfinityDimension(1).isUnlocked || PlayerProgress.eternityUnlocked() ? "- <b>ID</b>: Infinity Dimension<br>" : ""}
-${PlayerProgress.replicantiUnlocked() ? "- <b>RG</b>: Replicanti Galaxy<br>" : ""}
-${PlayerProgress.eternityUnlocked() ? "- <b>EP</b>: Eternity Point<br>" : ""}
-${PlayerProgress.eternityUnlocked() ? "- <b>TT</b>: Time Theorem<br>" : ""}
-${PlayerProgress.eternityUnlocked() ? "- <b>TD</b>: Time Dimension<br>" : ""}
-${PlayerProgress.eternityUnlocked() ? "- <b>EC</b>: Eternity Challenge<br>" : ""}
-${PlayerProgress.dilationUnlocked() ? "- <b>TP</b>: Tachyon Particle<br>" : ""}
-${PlayerProgress.dilationUnlocked() ? "- <b>DT</b>: Dilated Time<br>" : ""}
-${PlayerProgress.dilationUnlocked() ? "- <b>TG</b>: Tachyon Galaxy<br>" : ""}
-${PlayerProgress.realityUnlocked() ? "- <b>RM</b>: Reality Machine<br>" : ""}
-${PlayerProgress.realityUnlocked() ? "- <b>AP</b>: Automator Point<br>" : ""}
-${PlayerProgress.realityUnlocked() ? "- <b>BH</b>: Black Hole<br>" : ""}
-${MachineHandler.isIMUnlocked ? "- <b>iM</b>: Imaginary Machine<br>" : ""}
-${Laitela.isUnlocked ? "- <b>DM</b>: Dark Matter<br>" : ""}
-${Laitela.isUnlocked ? "- <b>DE</b>: Dark Energy<br>" : ""}
+- <b>AM</b>：反物质（Antimatter）<br>
+- <b>AD</b>：反物质维度（Antimatter Dimension）<br>
+- <b>AG</b>：反物质星系（Antimatter Galaxy）<br>
+${PlayerProgress.infinityUnlocked() ? "- <b>IP</b>：无限点数（Infinity Point）<br>" : ""}
+${PlayerProgress.infinityUnlocked() ? "- <b>NC</b>：普通挑战（Normal Challenge）<br>" : ""}
+${PlayerProgress.infinityUnlocked() ? "- <b>IC</b>：无限挑战（Infinity Challenge）<br>" : ""}
+${InfinityDimension(1).isUnlocked || PlayerProgress.eternityUnlocked() ? "- <b>ID</b>：无限维度（Infinity Dimension）<br>" : ""}
+${PlayerProgress.replicantiUnlocked() ? "- <b>RG</b>：复制器星系（Replicanti Galaxy）<br>" : ""}
+${PlayerProgress.eternityUnlocked() ? "- <b>EP</b>：永恒点数（Eternity Point）<br>" : ""}
+${PlayerProgress.eternityUnlocked() ? "- <b>TT</b>：时间之理（Time Theorem）<br>" : ""}
+${PlayerProgress.eternityUnlocked() ? "- <b>TD</b>：时间维度（Time Dimension）<br>" : ""}
+${PlayerProgress.eternityUnlocked() ? "- <b>EC</b>：永恒挑战（Eternity Challenge）<br>" : ""}
+${PlayerProgress.dilationUnlocked() ? "- <b>TP</b>：超光速粒子（Tachyon Particle）<br>" : ""}
+${PlayerProgress.dilationUnlocked() ? "- <b>DT</b>：膨胀时间（Dilated Time）<br>" : ""}
+${PlayerProgress.dilationUnlocked() ? "- <b>TG</b>：超光速粒子星系（Tachyon Galaxy）<br>" : ""}
+${PlayerProgress.realityUnlocked() ? "- <b>RM</b>：现实机器（Reality Machine）<br>" : ""}
+${PlayerProgress.realityUnlocked() ? "- <b>AP</b>：自动机点数（Automator Point）<br>" : ""}
+${PlayerProgress.realityUnlocked() ? "- <b>BH</b>：黑洞（Black Hole）<br>" : ""}
+${MachineHandler.isIMUnlocked ? "- <b>iM</b>：虚幻机器（Imaginary Machine）<br>" : ""}
+${Laitela.isUnlocked ? "- <b>DM</b>：暗物质（Dark Matter）<br>" : ""}
+${Laitela.isUnlocked ? "- <b>DE</b>：暗能量（Dark Energy）<br>" : ""}
 `,
       isUnlocked: () => true,
-      tags: ["abbreviation", "shorten", "am", "ad", "ag", "ip", "nc", "ic", "id", "rg", "ep", "tt", "td", "ec", "tp",
+      tags: ["缩写", "简称", "术语", "反物质", "无限点数", "永恒点数", "现实机器", "虚幻机器", "时间之理", "超光速粒子", "膨胀时间", "暗物质", "暗能量", "abbreviation", "shorten", "am", "ad", "ag", "ip", "nc", "ic", "id", "rg", "ep", "tt", "td", "ec", "tp",
         "dt", "tg", "rm", "ap", "bh", "im", "dm", "de"],
       tab: ""
     }, {
-      name: "Antimatter Dimensions",
+      name: "反物质维度",
       info: () => `
-Antimatter is a resource that is used throughout the entire game for purchasing various things as you progress. You
-start with ${formatInt(10)} antimatter when you first open the game, and you can
-spend it to buy the 1st Antimatter Dimension to start the game.
+反物质是贯穿整个游戏的核心资源，用于随着进度不断购买各种项目。首次打开游戏时，你拥有 ${formatInt(10)} 反物质，可以花费它购买第一反物质维度来正式开始游戏。
 <br>
 <br>
-Antimatter Dimensions are your production units in game. The 1st Antimatter Dimension produces your antimatter.
-Each consecutive Antimatter Dimension produces the previous one, allowing you to have steady growth.
-There are eight Antimatter Dimensions total.
+反物质维度是游戏中的生产单位。第一反物质维度生产反物质，之后的每一个反物质维度都会生产前一个维度，从而实现持续加速的增长。反物质维度共有八个。
 <br>
 <br>
-<b>Dimension Multiplier:</b> Beside the Dimension there is a multiplier (example: 1st Dimension ${formatX(1, 1, 1)}).
-The base production of each Dimension is multiplied by this number.
-This multiplier increases by ${formatX(2)} for every ${formatInt(10)} of that Dimension purchased.
-Each time this occurs, the price of the dimension will increase.
+<b>维度倍率：</b>每个维度名称旁都会显示一个倍率（例如：第一维度 ${formatX(1, 1, 1)}）。该维度的基础产量会乘以此数值。每购买 ${formatInt(10)} 个该维度，其倍率就会变为原来的 ${formatX(2)}，同时该维度的价格也会上涨。
 <br>
 <br>
-<b>Accumulated Dimension Quantity:</b> The next column is your current amount of that Dimension you own.
-This is a combination of how many you have purchased with antimatter,
-as well as produced from the higher Dimension.
+<b>维度累计数量：</b>下一列显示的是你当前拥有的该维度总数量，包括你用反物质直接购买的数量，以及由更高一阶维度生产出来的数量。
 <br>
 <br>
-<b>Purchased Dimensions Quantity:</b> Next to each accumulated quantity of owned Dimensions,
-the amount of that Dimension purchased toward the next multiplier upgrade is displayed in brackets.
-For example if you have (${formatInt(4)}) next to your accumulated dimension quantity,
-you will need ${formatInt(6)} more of that dimension for the next multiplier increase.
+<b>已购买维度数量：</b>在累计维度数量旁边的括号里，显示的是距离下一次倍率提升已购买该维度的数量。例如累计数量旁显示 (${formatInt(4)})，就表示你还需要再购买 ${formatInt(6)} 个该维度才能触发下一次倍率提升。
 <br>
 <br>
-<b>Dimension Growth Percent:</b> This number represents the amount of growth that each
-Dimension experiences per second. ${formatPercents(1)} means the dimension is doubling each second.
-This allows you to judge overall growth.
+<b>维度每秒增长率：</b>这个百分比表示该维度每秒的增长幅度。${formatPercents(1)} 表示该维度每秒翻倍，可用于直观评估整体增速。
 <br>
 <br>
-<b>Cost &amp; until ${formatInt(10)}:</b>
-You can buy a single quantity of each Dimension with antimatter when the cost button is highlighted.
-Alternatively, if the Until ${formatInt(10)} button is highlighted,
-you can buy whatever quantity gets you to that Dimension's next Dimension multiplier.
+<b>单个购买与购至 ${formatInt(10)} 个：</b>当价格按钮高亮时，你可以消耗反物质购买单个维度；当“购至 ${formatInt(10)} 个”按钮高亮时，你可以一次性买齐距离该维度下一次维度倍率提升所需的数量。
 <br>
 <br>
-<b>Max all:</b> Max all will buy until ${formatInt(10)} of the 1st Antimatter Dimension until it cannot anymore,
-then second, and so on until the 8th Antimatter Dimension, and then buy max Tickspeed Upgrades.
+<b>全部最大：</b>“全部最大”会先尽可能“购至 ${formatInt(10)} 个”地购买第一反物质维度，买不动后再买第二维度，以此类推直到第八反物质维度，最后再尽可能多地购买计数频率升级。
 <br>
 <br>
-<b>Dimension base prices:</b> ${Array.range(1, 8)
+<b>各维度基础价格：</b>${Array.range(1, 8)
     .map(tier => format(AntimatterDimension(tier)._baseCost, 2, 2))
-    .join(", ")}
+    .join("、")}
 <br>
-<b>Base per ${formatInt(10)} bought dimension price increases:</b> ${Array.range(1, 8)
+<b>每购满 ${formatInt(10)} 个的基础价格倍率：</b>${Array.range(1, 8)
   .map(tier => format(AntimatterDimension(tier)._baseCostMultiplier, 2, 2))
-  .join(", ")}
+  .join("、")}
 <br>
 <br>
-<b>Hotkeys: 1, 2, 3, 4, 5, 6, 7, 8</b> for buy until ${formatInt(10)} Xth Dimension
-(you can also hold down Shift while buying Dimensions, which will only buy
-${formatInt(1)} instead of ${formatInt(10)}), <b>M</b> for Max all
+<b>快捷键：1、2、3、4、5、6、7、8</b> 用于将对应阶数的维度“购至 ${formatInt(10)} 个”（购买维度时按住 Shift 键则每次仅购买 ${formatInt(1)} 个而非 ${formatInt(10)} 个）；<b>M</b> 为全部最大。
 `,
       isUnlocked: () => true,
-      tags: ["dims", "normal", "antimatter", "ad"],
+      tags: ["维度", "反物质维度", "反物质", "普通维度", "全部最大", "倍率", "dims", "normal", "antimatter", "ad"],
       tab: "dimensions/antimatter"
     }, {
-      name: "Tickspeed",
+      name: "计数频率",
       info: () => `
-Production in the game happens on each "tick", which initially occurs once per second. By buying Tickspeed Upgrades,
-you can make your Antimatter Dimensions produce faster, as if multiple ticks occur in each second.
+游戏中的生产会在每一个“刻（tick）”发生，初始为每秒 1 刻。通过购买计数频率升级，你可以让反物质维度以更高的速率生产，就仿佛每秒经过了多个刻。
 <br>
 <br>
-<b>Tickspeed:</b> This states how many game ticks are occurring every second. Fractional ticks are accounted for,
-boosting production as if part of a game tick has passed. Note that the actual tickspeed time is simulated and the
-game always runs calculations at the update rate you've chosen in the Options tab.
+<b>计数频率：</b>显示每秒发生的游戏刻数。不足一整刻的小数部分也会被准确计入，按比例提升产量。请注意，实际计数频率是通过模拟计算的，游戏底层始终按你在“设置”标签页中选择的更新频率执行运算。
 <br>
 <br>
-<b>Cost:</b> The cost of antimatter for multiplying ticks/sec by the displayed multiplier.
-(without any Galaxies, this is ${formatX(1.1245, 0, 3)} per purchase)
+<b>价格：</b>将每秒刻数乘以所显示倍率所需消耗的反物质。（在没有任何星系时，每次购买提供 ${formatX(1.1245, 0, 3)}）
 <br>
 <br>
-<b>Buy Max:</b> This will buy the maximum amount of Tickspeed Upgrades available
-with your current amount of antimatter.
+<b>购买最大：</b>用你当前拥有的反物质一次性购买尽可能多的计数频率升级。
 <br>
 <br>
-<b>Hotkeys: T</b> will purchase as many Tickspeed Upgrades as possible, or <b>Shift+T</b> to buy a single upgrade.
-<b>M</b> for Max all.
+<b>快捷键：T</b> 购买尽可能多的计数频率升级，<b>Shift+T</b> 仅购买单个升级；<b>M</b> 为全部最大。
 `,
       isUnlocked: () => Tickspeed.isUnlocked,
-      tags: ["dimension", "earlygame", "time"],
+      tags: ["计数频率", "频率", "速度", "维度", "前期", "时间", "dimension", "earlygame", "time"],
       tab: "dimensions/antimatter"
     }, {
-      name: "Dimension Boosts",
+      name: "维度提升",
       info: () => `
-<b>Dimension Boost:</b> This resets your antimatter and all of your Antimatter Dimensions, but unlocks another
-Antimatter Dimension for you to purchase and boosts your Dimension multipliers.
-The 1st Dimension Boost requires ${formatInt(20)} 4th Dimensions, the 2nd requires ${formatInt(20)} 5th Dimensions, etc.
-After unlocking all ${formatInt(8)} Dimensions,
-every additional boost will cost ${formatInt(15)} more 8th Dimensions than the previous Boost and will no longer
-unlock a Dimension, but will continue to increase your Dimension multipliers.
+<b>维度提升：</b>重置你的反物质与所有反物质维度，作为回报，解锁更高一阶的反物质维度并增强你的维度倍率。
+第一次维度提升需要 ${formatInt(20)} 个第四维度，第二次需要 ${formatInt(20)} 个第五维度，以此类推。
+解锁全部 ${formatInt(8)} 个维度后，之后每次维度提升都会比上一次多需要 ${formatInt(15)} 个第八维度，不再解锁新维度，但仍会继续提高你的维度倍率。
 <br>
 <br>
-You gain a ${formatX(2)} multiplier to the 1st Dimension for every Dimension Boost you have. Each higher
-Dimension will have the multiplier applied one less time as the previous, down to a minimum of ${formatInt(0)}.
-For example, with ${formatInt(3)} Boosts, the 1st Dimension will gain ${formatX(8)}, the 2nd Dimension ${formatX(4)},
-the 3rd Dimension ${formatX(2)}, and all other Dimensions are unaffected.
+你每拥有一次维度提升，第一维度都会获得一次 ${formatX(2)} 倍率。每升高一阶维度，获得该倍率的次数就会比前一阶少 1 次，最低为 ${formatInt(0)} 次。
+例如，拥有 ${formatInt(3)} 次维度提升时，第一维度获得 ${formatX(8)}，第二维度获得 ${formatX(4)}，第三维度获得 ${formatX(2)}，其余维度不受影响。
 <br>
 <br>
-<b>Hotkey: D</b> will try to purchase a Dimension Boost.
+<b>快捷键：D</b> 尝试执行一次维度提升。
 `,
       isUnlocked: () => true,
-      tags: ["dimboost", "reset", "earlygame"],
+      tags: ["维度提升", "维升", "维度", "重置", "前期", "dimboost", "reset", "earlygame"],
       tab: "dimensions/antimatter"
     }, {
-      name: "Antimatter Galaxies",
+      name: "反物质星系",
       info: () => `
-Purchasing an Antimatter Galaxy will reset your game back to the point where only ${formatInt(4)} Dimensions are
-available, but will increase the effect of your Tickspeed Upgrades by +${format(0.02, 0, 2)} for your first two
-Galaxies. As you get more Galaxies, the multiplier will continue becoming stronger and stronger.
+购买一个反物质星系会将游戏重置回仅有 ${formatInt(4)} 个维度可用的状态，但前两个星系会分别使你的计数频率升级效果提高 +${format(0.02, 0, 2)}。随着你获得更多星系，该倍率会变得越来越强大。
 <br>
 <br>
-Though it will have very little impact for the first few Tickspeed purchases,
-the increase is multiplicative and will not take long to be visible.
+虽然在仅购买几次计数频率升级时效果看起来微乎其微，但这项增益是累乘的，很快就会展现出惊人的威力。
 <br>
 <br>
-Your first Antimatter Galaxy requires ${formatInt(80)} Eighth Dimensions, and each additional Galaxy will cost
-another ${formatInt(60)} more.
+第一个反物质星系需要 ${formatInt(80)} 个第八维度，之后每多一个星系都会额外多需要 ${formatInt(60)} 个。
 <br>
-<b>Distant Galaxy scaling:</b> Above ${formatInt(100)} Antimatter Galaxies the cost increase between Galaxies will
-increase by ${formatInt(2)} per Galaxy, making the next Galaxy cost ${formatInt(62)} more, then ${formatInt(64)} more,
-etc.
+<b>遥远星系价格递增：</b>超过 ${formatInt(100)} 个反物质星系后，相邻星系之间的价格增幅每增加一个星系就会额外提高 ${formatInt(2)}，即下一个星系多需 ${formatInt(62)} 个，再下一个多需 ${formatInt(64)} 个，以此类推。
 <br>
-<b>Remote Galaxy scaling:</b> Above ${formatInt(Galaxy.remoteStart)} Antimatter Galaxies, the <i>total</i> cost
-increases by another ${formatPercents(0.002, 1)} per Galaxy, on top of Distant scaling.
+<b>极远星系价格递增：</b>超过 ${formatInt(Galaxy.remoteStart)} 个反物质星系后，在遥远星系递增的基础上，<i>总</i>价格每增加一个星系还会额外上涨 ${formatPercents(0.002, 1)}。
 <br>
 <br>
-<b>Hotkey: G</b> will try to purchase an Antimatter Galaxy.
+<b>快捷键：G</b> 尝试购买一个反物质星系。
 `,
       isUnlocked: () => true,
-      tags: ["8th", "reset", "galaxy", "earlygame"],
+      tags: ["星系", "反物质星系", "第八维度", "重置", "计数频率", "前期", "8th", "reset", "galaxy", "earlygame"],
       tab: "dimensions/antimatter"
     }, {
-      name: "Dimensional Sacrifice",
+      name: "维度献祭",
       info: () => `
-<b>You unlock Dimensional Sacrifice after your fifth Dimension Boost.</b>
+<b>完成第五次维度提升后，你将解锁维度献祭。</b>
 <br>
 <br>
-Sacrificing will immediately reset the owned quantity of all non-Eighth Dimensions to zero, without reducing the
-multiplier or the current cost. In return, it will multiply the Eighth Dimension Multiplier by the shown value.
-It will take time to get back to the production you previously had, but you will end up with a net increase.
+执行献祭会立即将所有非第八维度的拥有数量清零，但不会降低它们的倍率或当前价格。作为回报，第八维度的倍率将乘以显示的数值。虽然需要一点时间恢复之前的产量，但最终你会获得净收益的提升。
 <br>
 <br>
-The Dimensional Sacrifice multiplier scales with the number of 1st Dimensions you had at the time of sacrifice,
-and the scaling can be improved by completing certain Achievements and challenges. The multiplier is kept between
-sacrifices, meaning that sacrificing once at ${formatX(10)} and then once at ${formatX(4)} will be the same as
-${formatX(8)} then ${formatX(5)}; in both cases you will end up with a total sacrifice multiplier of ${formatX(40)}.
+维度献祭的倍率取决于献祭时你拥有的第一维度数量，并可通过完成特定成就和挑战来改善公式。献祭倍率会在多次献祭间保留叠加，也就是说先以 ${formatX(10)} 献祭一次、再以 ${formatX(4)} 献祭一次，与先 ${formatX(8)} 再 ${formatX(5)} 的结果完全相同——两种情况下你最终都会获得总计 ${formatX(40)} 的献祭倍率。
 <br>
 <br>
-<b>Hotkey: S</b> will try to sacrifice.
+<b>快捷键：S</b> 尝试执行维度献祭。
 `,
       isUnlocked: () => Sacrifice.isVisible,
-      tags: ["8th", "reset", "earlygame", "gods", "earlygame"],
+      tags: ["维度献祭", "献祭", "第八维度", "重置", "前期", "8th", "reset", "earlygame", "gods", "earlygame"],
       tab: "dimensions/antimatter"
     }, {
-      name: "Achievements",
+      name: "成就",
       info: () => `
-Each Achievement has requirements to unlock. Once unlocked, some Achievements give a reward.
-Requirements and rewards vary in difficulty and benefit significantly.
+每项成就都有各自的解锁条件，解锁后部分成就还会提供专属奖励。不同成就的难度与收益差异很大。
 <br>
 <br>
-In addition to any specific rewards for individual Achievements, you will receive a ${formatX(1.03, 2, 2)} multiplier
-to all Antimatter Dimensions. Each fully completed row also gives another ${formatX(1.25, 2, 2)}. The total multiplier
-effect from all Achievements together is shown above all the Achievement images.
+除了单项成就自身的奖励之外，每完成一项成就都会为所有反物质维度提供 ${formatX(1.03, 2, 2)} 倍率；每完整完成一整行成就，还会额外提供 ${formatX(1.25, 2, 2)} 倍率。所有成就合计提供的总倍率显示在成就图标区域的上方。
 <br>
 <br>
-Secret Achievements offer no gameplay benefits or advantages and are simply there for fun. Hovering over a Secret
-Achievement will give a hint on how to attain them.
+隐藏成就不会提供任何游戏内增益或优势，纯粹用于趣味探索。将鼠标悬停在隐藏成就上可以查看获取提示。
 `,
       isUnlocked: () => true,
-      tags: ["earlygame", "awards", "earlygame"],
+      tags: ["成就", "隐藏成就", "奖励", "前期", "earlygame", "awards", "earlygame"],
       tab: "achievements"
     }, {
-      name: "Infinity",
+      name: "无限",
       info: () => `
-Once you have too much antimatter for the world to handle (${formatInt(2)}<sup>${formatInt(1024)}</sup>
-or about ${formatPostBreak(Number.MAX_VALUE, 6)},
-sometimes called "Infinity"), you will be forced to do a “Big Crunch”. This will reset your antimatter, Antimatter
-Dimensions, Dimension Boosts, and your Antimatter Galaxies. Doing a Big Crunch is also sometimes referred to as
-"Infinitying".
+当你的反物质多到世界无法承受时（${formatInt(2)}<sup>${formatInt(1024)}</sup>，约 ${formatPostBreak(Number.MAX_VALUE, 6)}，常被称为“无限”），你将被迫执行一次“大坍缩”。这会重置你的反物质、反物质维度、维度提升和反物质星系。执行大坍缩有时也被称为“进行无限”。
 <br>
 <br>
-You will eventually be able to pass ${formatPostBreak(Number.MAX_VALUE, 6)}, but until then any larger numbers will
-display as ${format(Infinity)}.
+你最终将能够突破 ${formatPostBreak(Number.MAX_VALUE, 6)}，但在此之前，任何超过该上限的数字都会显示为 ${format(Infinity)}。
 <br>
 <br>
-Each Infinity completed will give an Infinity Point, which can be spent on upgrades in the new Infinity tab.
-You must purchase these upgrades from top to bottom. You will also gain one "Infinity", which is effectively
-the number of times you have crunched.
+每次完成无限都会获得 1 点无限点数（IP），可在新解锁的“无限”标签页中购买无限升级。这些升级必须按从上到下的顺序购买。你同时还会获得 1 次“无限次数”，即你执行大坍缩的累计次数。
 <br>
 <br>
-The "Multiply Infinity Points from all sources by ${formatInt(2)}" upgrade can be bought multiple times,
-but each purchase requires ${formatInt(10)} times as much IP.
-You must complete the Achievement "No DLC required" to start purchasing this particular upgrade.
+“所有来源的无限点数 ×${formatInt(2)}”升级可以重复购买，但每次购买所需的无限点数都会变为原来的 ${formatInt(10)} 倍。
+你需要先完成成就“无需 DLC”（No DLC required）才能开始购买这项升级。
 <br>
 <br>
-<b>Hotkey: C</b> will try to perform a Big Crunch.
+<b>快捷键：C</b> 尝试执行一次大坍缩。
 `,
       isUnlocked: () => PlayerProgress.infinityUnlocked(),
-      tags: ["crunch", "big", "upgrades", "ip", "reset", "prestige", "earlygame"],
+      tags: ["无限", "大坍缩", "无限点数", "无限升级", "重置", "转生", "前期", "crunch", "big", "upgrades", "ip", "reset", "prestige", "earlygame"],
       tab: "infinity/upgrades"
     }, {
-      name: "Normal Challenges",
+      name: "普通挑战",
       info: () => `
-Normal Challenges are unlocked after your first Infinity; they change in-game mechanics in different ways to create more
-difficult Infinity circumstances. To complete a challenge, you must reach ${formatPostBreak(Number.MAX_VALUE, 2)}
-antimatter again.
+首次无限后会解锁普通挑战；它们会以各种方式改变游戏机制，营造更严苛的无限条件。要完成一项挑战，你必须再次达到 ${formatPostBreak(Number.MAX_VALUE, 2)} 反物质。
 <br>
 <br>
-Each completed Normal Challenge will award an autobuyer or the ability to upgrade an existing autobuyer.
-You can run them multiple times (though only the first time grants a reward),
-and they can be exited at any time via the “Exit Challenge” button.
+每完成一项普通挑战都会奖励一个新的自动购买器，或解锁升级现有自动购买器的能力。
+你可以多次重复挑战（但只有首次完成会发放奖励），也可以随时点击“退出挑战”按钮中途退出。
 <br>
 <br>
-Your first Infinity is considered to be the first Normal Challenge, and is thus already completed when
-you unlock challenges.
+你的首次无限被视为第一个普通挑战，因此在解锁挑战时它已经是完成状态。
 <br>
 <br>
-The rightmost column of Infinity Upgrades does not work in challenges.
+无限升级最右侧一列在挑战中不会生效。
 `,
       isUnlocked: () => PlayerProgress.infinityUnlocked(),
-      tags: ["infinity", "autobuyer", "earlygame"],
+      tags: ["普通挑战", "挑战", "无限", "自动购买器", "前期", "infinity", "autobuyer", "earlygame"],
       tab: "challenges/normal"
     }, {
-      name: "Autobuyers",
+      name: "自动购买器",
       info: () => `
-Autobuyers allow you to automatically purchase dimensions, upgrades, or prestiges. All autobuyer
-controls are located under the "Autobuyers" subtab of the "Automation" tab, including any additional autobuyers
-unlocked later in the game.
+自动购买器可以帮你自动购买维度、升级或执行重置。所有自动购买器的控制面板都位于“自动化”标签页下的“自动购买器”子标签页中，包括游戏后期解锁的新自动购买器。
 <br>
 <br>
-Antimatter Dimension Autobuyers and the Tickspeed Upgrade Autobuyer can be unlocked based on your total antimatter,
-but most other autobuyers require upgrades to be purchased or challenges to be beaten.
+反物质维度自动购买器和计数频率升级自动购买器会根据你的反物质总量自动解锁，而大多数其他自动购买器则需要购买升级或完成挑战才能解锁。
 <br>
 <br>
-Most Autobuyers have similar attributes:
+大多数自动购买器具有以下共通属性：
 <br>
 <br>
-<b>Autobuyer Interval:</b> The cooldown period before the autobuyer attempts to make another purchase.
-Antimatter Dimension Autobuyers and the Tickspeed Upgrade Autobuyer require their respective challenges to be beaten
-before their interval can be upgraded.
+<b>自动购买器间隔：</b>自动购买器每次尝试购买之间的冷却时间。反物质维度自动购买器和计数频率升级自动购买器必须先完成对应的挑战，才能升级缩短它们的间隔。
 <br>
 <br>
-<b>Antimatter Dimension Autobuyer Bulk Buy:</b> Once the interval of an autobuyer reaches its minimum
-(at ${formatInt(100)} ms), all future upgrades will double the maximum amount the autobuyer can purchase per tick.
-This can be disabled.
+<b>反物质维度自动购买器批量购买：</b>当某个自动购买器的间隔降至最低（${formatInt(100)} 毫秒）后，后续每次升级都会使该自动购买器每刻最多可购买的数量翻倍。此功能可按需关闭。
 <br>
 <br>
-<b>Antimatter Dimension Autobuyer Buy Quantity:</b> Autobuyers for Dimensions can be set to buy a single Dimension,
-or until ${formatInt(10)}. Bulk buy is disabled when the autobuyer is set to singles.
+<b>反物质维度自动购买器购买模式：</b>维度自动购买器可以设置为“买单个”或“购至 ${formatInt(10)} 个”。设置为买单个时，批量购买会被禁用。
 <br>
 <br>
-<b>Tickspeed Autobuyer Buy Quantity:</b> The tickspeed autobuyer can be set to buy a single upgrade per activation
-or to buy the max possible once the Tickspeed Challenge (C9) has been beaten.
+<b>计数频率自动购买器购买模式：</b>完成计数频率挑战（C9）后，计数频率自动购买器可以在每次触发时“买单个”或“购买最大”之间切换。
 <br>
 <br>
-<b>Automatic Dimension Boost Customization:</b> With the Dimension Boost autobuyer you can set the max number of
-Boosts it will attempt to buy, a minimum number of Antimatter Galaxies before Dimension Boosts are
-always auto-purchased, and (when unlocked) the ability to buy an exact number of Dimension Boosts in bulk.
-If you reach your specified Galaxy threshold, the autobuyer will ignore your max Boost limit.
+<b>维度提升自动购买器自定义：</b>你可以为维度提升自动购买器设置最大提升次数上限、达到多少个反物质星系后始终自动提升，以及（解锁后）按指定数量批量购买维度提升。一旦达到设定的星系阈值，自动购买器将忽略最大提升次数上限。
 <br>
 <br>
-<b>Max Galaxies:</b> The highest amount of Galaxies the Galaxies autobuyer will buy.
+<b>最大星系数：</b>反物质星系自动购买器最多会自动购买的星系数量。
 <br>
 <br>
-<b>IP on crunch:</b> Once you Break Infinity, you can set how many IP you would like to wait for before crunching.
+<b>大坍缩目标 IP：</b>打破无限后，你可以设定等待达到多少无限点数后再自动执行大坍缩。
 <br>
 <br>
-<b>Sacrifice Autobuyer:</b> This autobuyer starts with a maxed interval, potentially triggering every tick.
+<b>维度献祭自动购买器：</b>该自动购买器初始即为最短间隔，每刻均可尝试触发。
 <br>
 <br>
-<b>Dynamic Amount:</b> Upgraded prestige autobuyers have a mode that triggers a prestige when a specified threshold
-is passed. Turning on "Dynamic Amount" will allow this threshold value to be automatically increased when unlocking
-certain upgrades or achievements which apply a multiplier to this value.
+<b>动态数值：</b>升级后的重置类自动购买器拥有“达到指定阈值时触发重置”的模式。开启“动态数值”后，当你解锁会倍增该资源获取量的特定升级或成就时，该阈值也会自动按比例提高。
 <br>
 <br>
-<b>Pause/Resume Autobuyers:</b> This button will pause or resume autobuyers which are turned on.
-It does not change individual autobuyer settings. Think of it like a master switch.
+<b>暂停/恢复自动购买器：</b>该按钮会统一暂停或恢复所有已开启的自动购买器，不会改变各个自动购买器自身的开关状态，相当于一个总开关。
 <br>
 <br>
-<b>Enable/Disable All Autobuyers:</b> This button will turn all of your autobuyers on or off individually.
+<b>启用/禁用所有自动购买器：</b>该按钮会逐一将所有自动购买器全部开启或关闭。
 <br>
 <br>
-<b>Hotkey: A</b> (for pausing/resuming autobuyers).
-Additionally, holding <b>Alt</b> when pressing a hotkey associated with an upgrade, dimension, or prestige will
-toggle the associated autobuyer.
+<b>快捷键：A</b>（暂停/恢复自动购买器）。
+此外，按住 <b>Alt</b> 键再按下某个升级、维度或重置对应的快捷键，即可切换该项对应自动购买器的开关。
 `,
       isUnlocked: () => true,
-      tags: ["infinity", "automation", "challenges", "rewards", "interval", "earlygame"],
+      tags: ["自动购买器", "自动化", "自动", "无限", "挑战", "奖励", "间隔", "前期", "infinity", "automation", "challenges", "rewards", "interval", "earlygame"],
       tab: "automation/autobuyers"
     }, {
-      name: "Break Infinity",
+      name: "打破无限",
       info: () => `
-Once you Break Infinity, you are no longer limited to ${formatPostBreak(Number.MAX_VALUE, 2)} antimatter and can start
-gaining more than ${formatInt(1)} IP per crunch depending on how much more antimatter you have when you crunch.
+打破无限后，你不再受限于 ${formatPostBreak(Number.MAX_VALUE, 2)} 反物质，并且每次大坍缩可以根据坍缩时拥有的反物质数量获得超过 ${formatInt(1)} 点无限点数。
 <br>
 <br>
-You now gain ~${format(1.78, 2, 2)} IP for crunching at ${formatPostBreak(Number.MAX_VALUE, 2)} antimatter. The IP you
-gain for crunching is multiplied by ${formatInt(10)} for every additional factor of
-${formatPostBreak(Number.MAX_VALUE, 2)} antimatter you gain (in a continuous manner). This is rounded down to the
-nearest integer <i>after</i> all multipliers are applied.
+现在在 ${formatPostBreak(Number.MAX_VALUE, 2)} 反物质时大坍缩可获得约 ${format(1.78, 2, 2)} IP。反物质每再多乘一个 ${formatPostBreak(Number.MAX_VALUE, 2)} 因子，大坍缩获得的 IP 就会连续乘以 ${formatInt(10)}。该数值会在应用完所有倍率<i>之后</i>向下取整为整数。
 <br>
 <br>
-The antimatter costs of all Dimensions begin to increase faster after they pass
-${formatPostBreak(Number.MAX_VALUE, 2)}. The cost <i>between</i> upgrades will increase by ${formatX(10)}
-<i>per upgrade</i> above ${formatPostBreak(Number.MAX_VALUE, 2)}, and a similar scaling happens to
-Tickspeed Upgrade costs as well.
+所有维度的反物质价格在超过 ${formatPostBreak(Number.MAX_VALUE, 2)} 后都会开始更快上涨。超过 ${formatPostBreak(Number.MAX_VALUE, 2)} 后，相邻购买之间的价格涨幅<i>每次购买</i>都会再乘以 ${formatX(10)}，计数频率升级的价格也会出现类似的加速递增。
 `,
       isUnlocked: () => Autobuyer.bigCrunch.hasMaxedInterval || PlayerProgress.eternityUnlocked(),
-      tags: ["limit", "crunch", "upgrades", "midgame"],
+      tags: ["打破无限", "突破", "上限", "大坍缩", "升级", "中期", "limit", "crunch", "upgrades", "midgame"],
       tab: "infinity/break"
     }, {
-      name: "Infinity Dimensions",
+      name: "无限维度",
       info: () => `
-<b>Unlocking Infinity Dimensions:</b> Infinity Dimensions are unlocked by reaching a certain amount of antimatter.
+<b>解锁无限维度：</b>达到特定数量的反物质即可解锁对应的无限维度。
 <br>
 <br>
-<b>Infinity Dimension Purchasing:</b> Infinity Dimensions are only purchasable in sets of ${formatInt(10)}, and cost
-Infinity Points. They give a permanent multiplier per purchase, similar to the other dimensions. The actual multiplier
-applied depends on which Infinity Dimension you purchase. <!-- Sorry Garnet :/ -->
+<b>购买无限维度：</b>无限维度只能以 ${formatInt(10)} 个为单位购买，并消耗无限点数。与其他维度类似，每次购买都会提供永久倍率；具体倍率取决于你购买的是哪一阶无限维度。<!-- Sorry Garnet :/ -->
 <br>
 <br>
-<b>Infinity Dimension Production:</b> Just like Antimatter Dimensions, each Infinity Dimension produces the
-next lower Infinity Dimension.
+<b>无限维度生产：</b>与反物质维度一样，每一阶无限维度都会生产低一阶的无限维度。
 <br>
 <br>
-Every crunch, your produced Infinity Dimensions are reset to the amount you purchased. While the production
-of Infinity Dimensions does not carry between crunches, all the multipliers you got from purchasing them do.
+每次大坍缩后，由更高阶产出的无限维度会重置回你实际购买的数量。虽然产出的数量不会跨大坍缩保留，但你购买它们所获得的所有倍率都会永久保留。
 <br>
 <br>
-<b>Infinity Dimension unlock thresholds (antimatter):</b> ${Array.range(1, 8)
+<b>无限维度解锁阈值（反物质）：</b>${Array.range(1, 8)
     .map(tier => formatPostBreak(InfinityDimension(tier)._unlockRequirement))
-    .join(", ")}
+    .join("、")}
 <br>
-<b>Infinity Dimension purchase multipliers:</b> ${Array.range(1, 8)
+<b>无限维度单次购买倍率：</b>${Array.range(1, 8)
     .map(tier => format(InfinityDimension(tier)._powerMultiplier))
-    .join(", ")}
+    .join("、")}
 <br>
-<b>Infinity Dimension base prices (IP):</b> ${Array.range(1, 8)
+<b>无限维度基础价格（IP）：</b>${Array.range(1, 8)
     .map(tier => format(InfinityDimension(tier)._baseCost))
-    .join(", ")}
+    .join("、")}
 <br>
-<b>Infinity Dimension price increases:</b> ${Array.range(1, 8)
+<b>无限维度价格增长倍率：</b>${Array.range(1, 8)
     .map(tier => format(InfinityDimension(tier)._costMultiplier))
-    .join(", ")}
+    .join("、")}
 <br>
 <br>
-Instead of antimatter, the 1st Infinity Dimension produces Infinity Power, which gives a multiplier applied
-to all Antimatter Dimensions equal to (power<sup>${formatInt(7)}</sup>). Infinity Dimensions are not
-affected by Tickspeed Upgrades.
+第一无限维度不生产反物质，而是生产“无限之力”，它会为所有反物质维度提供等于 (无限之力<sup>${formatInt(7)}</sup>) 的倍率。无限维度不受计数频率升级影响。
 `,
       isUnlocked: () => Autobuyer.bigCrunch.hasMaxedInterval || PlayerProgress.eternityUnlocked(),
-      tags: ["id", "power", "new", "dims", "unlock", "break", "midgame"],
+      tags: ["无限维度", "无限之力", "维度", "打破无限", "中期", "id", "power", "new", "dims", "unlock", "break", "midgame"],
       tab: "dimensions/infinity"
     }, {
-      name: "Infinity Challenges",
+      name: "无限挑战",
       // This one could use some work!
       info: () => `
-Infinity Challenges are like Normal Challenges, but they have higher end goals and are generally harder. Instead of
-only unlocking autobuyers, they give you boosts to your various forms of production in more unique ways. Similarly to
-Normal Challenges, the rightmost column of Infinity Upgrades are disabled within Infinity Challenges.
+无限挑战类似于普通挑战，但目标更高，整体难度也更大。它们不再仅仅解锁自动购买器，而是会以更加独特的方式全面增强你的各类生产。与普通挑战相同，无限升级最右侧一列在无限挑战中同样失效。
 <br>
 <br>
-Unlike the Normal Challenges, which are all unlocked at once, Infinity Challenges require you to reach a certain
-amount of antimatter before you can attempt them.
+与一次性全部解锁的普通挑战不同，无限挑战需要你先达到特定数量的反物质才能逐个解锁尝试。
 <br>
 <br>
-<b>Infinity Challenge unlock thresholds:</b> ${GameDatabase.challenges.infinity
-    .map(ic => formatPostBreak(ic.unlockAM)).join(", ")}
+<b>无限挑战解锁阈值：</b>${GameDatabase.challenges.infinity
+    .map(ic => formatPostBreak(ic.unlockAM)).join("、")}
 `,
       isUnlocked: () => Autobuyer.bigCrunch.hasMaxedInterval || PlayerProgress.eternityUnlocked(),
-      tags: ["rewards", "break", "ic", "midgame"],
+      tags: ["无限挑战", "挑战", "奖励", "打破无限", "中期", "rewards", "break", "ic", "midgame"],
       tab: "challenges/infinity"
     }, {
-      name: "Replicanti",
+      name: "复制器",
       info: () => `
-Replicanti are another resource you unlock at ${format(DC.E140)} IP. Rather
-than producing something else, Replicanti actually produces <i>itself</i> up to a maximum of
-${formatPostBreak(Number.MAX_VALUE, 2)}. Replicanti are produced at their own pace, unaffected by Tickspeed Upgrades.
-Each individual Replicanti has a certain chance (initially ${formatPercents(0.01)}) of producing another Replicanti
-every Replicanti tick (initially every second), and both of these can be upgraded by spending IP.
+复制器是在达到 ${format(DC.E140)} IP 时解锁的新资源。复制器并不生产其他东西，而是生产<i>它自己</i>，上限为 ${formatPostBreak(Number.MAX_VALUE, 2)}。复制器按自身的节拍增长，不受计数频率升级影响。每个复制器在每个复制间隔（初始为每秒一次）都有一定概率（初始为 ${formatPercents(0.01)}）复制出一个新的复制器，概率与间隔都可以消耗 IP 进行升级。
 <br>
 <br>
-If you have purchased a Replicanti Galaxy upgrade, then you can get a "free" Replicanti Galaxy in exchange for
-resetting your Replicanti count back to ${formatInt(1)}. This Galaxy is free in that it will act as if it was an
-Antimatter Galaxy, but it will not make your next Antimatter Galaxy more expensive. However, it will still reset the
-same things as an Antimatter Galaxy does.
+如果你购买了复制器星系上限升级，就可以将复制器数量重置回 ${formatInt(1)}，以换取一个“免费”的复制器星系。说它“免费”，是因为它的效果等同于反物质星系，却不会提高你下一个反物质星系的价格。不过，获取它仍然会触发与购买反物质星系相同的重置。
 <br>
 <br>
-<b>Hotkey: R</b> will try to purchase a Replicanti Galaxy.
+<b>快捷键：R</b> 尝试购买一个复制器星系。
 <br>
-Replicanti give a multiplier to all Infinity Dimensions, which will reach a maximum of
-${formatX(Math.pow(2, 20), 2, 2)} at ${formatPostBreak(Number.MAX_VALUE, 2)} Replicanti.
+复制器会为所有无限维度提供倍率，在复制器达到 ${formatPostBreak(Number.MAX_VALUE, 2)} 时达到上限 ${formatX(Math.pow(2, 20), 2, 2)}。
 <br>
 <br>
-<b>Chance upgrade cost:</b> Base ${format(DC.E150)} IP, cost increment ${formatX(DC.E15)} IP
+<b>复制概率升级价格：</b>基础 ${format(DC.E150)} IP，每次增长 ${formatX(DC.E15)} IP
 <br>
-<b>Interval upgrade cost:</b> Base ${format(DC.E140)} IP, cost increment ${formatX(DC.E10)} IP
+<b>复制间隔升级价格：</b>基础 ${format(DC.E140)} IP，每次增长 ${formatX(DC.E10)} IP
 <br>
-<b>Galaxy upgrade cost:</b> Base ${format(DC.E170)} IP, cost increment ${formatX(DC.E25)} IP and an additional
-${formatX(1e5)} IP per upgrade, scaling similarly to distant Antimatter Galaxies. Above ${formatInt(100)} Replicanti
-Galaxies, this ${formatX(1e5)} per upgrade changes to ${formatX(DC.E55)}. Above ${formatInt(1000)}, the scaling switches
-from quadratic to cubic, with the ${formatX(DC.E55)} multiplier itself increasing by ${formatX(DC.E5)} per upgrade.
+<b>复制器星系上限升级价格：</b>基础 ${format(DC.E170)} IP，每次增长 ${formatX(DC.E25)} IP，且每次升级的价格倍率还会额外乘以 ${formatX(1e5)} IP，递增方式类似于遥远反物质星系。超过 ${formatInt(100)} 个复制器星系后，这个每次额外增长的 ${formatX(1e5)} 会变为 ${formatX(DC.E55)}。超过 ${formatInt(1000)} 个后，价格增长会从二次变为三次，${formatX(DC.E55)} 本身每次升级还会再乘以 ${formatX(DC.E5)}。
 `,
       isUnlocked: () => Replicanti.areUnlocked || PlayerProgress.eternityUnlocked(),
-      tags: ["interval", "chance", "infinity", "galaxy", "galaxies", "midgame"],
+      tags: ["复制器", "复制器星系", "复制", "间隔", "概率", "无限", "星系", "中期", "interval", "chance", "infinity", "galaxy", "galaxies", "midgame"],
       tab: "infinity/replicanti"
     }, {
-      name: "Eternity",
+      name: "永恒",
       info: () => `
-Upon reaching ${formatPostBreak(Number.MAX_VALUE, 2)} IP, you can Eternity. Eternities will reset everything before this
-point except challenge times, Achievements, and anything under the General section of the Statistics tab. You will be
-able to access more content after your first Eternity.
+达到 ${formatPostBreak(Number.MAX_VALUE, 2)} IP 后，你可以执行永恒重置。永恒会重置此前几乎全部进度，但会保留挑战时间、成就以及“统计”标签页“常规”分类下的各项数据。完成首次永恒后，你将开启更多全新内容。
 <br>
 <br>
-You can pass ${formatPostBreak(Number.MAX_VALUE, 2)} IP without anything being forced upon you, unlike the first time
-you reached ${formatPostBreak(Number.MAX_VALUE, 2)} antimatter. You will receive more Eternity Points the more
-Infinity Points you had before going Eternal. You will also gain one "Eternity" for completing an Eternity.
+与首次达到 ${formatPostBreak(Number.MAX_VALUE, 2)} 反物质时不同，你的 IP 可以直接突破 ${formatPostBreak(Number.MAX_VALUE, 2)} 而不会被强制重置。执行永恒前拥有的无限点数越多，获得的永恒点数（EP）就越多。每次完成永恒，你还会获得 1 次“永恒次数”。
 <br>
 <br>
-Eternity Point gain scales similarly to Infinity Point gain, but scaling off of Infinity Points instead of antimatter.
-The base amount of EP gained at ${formatPostBreak(Number.MAX_VALUE, 2)} IP is ~${format(1.62, 2, 2)} EP, multiplied by
-${formatInt(5)} for every factor of ${formatPostBreak(Number.MAX_VALUE, 2)} more IP you have. This is always rounded
-down, which means that you will get ${formatInt(1)} EP at ${formatPostBreak(Number.MAX_VALUE, 2)} IP but will not reach
-${formatInt(2)} EP until ${formatPostBreak(DC.E349)}.
+永恒点数的获取公式与无限点数类似，只是改为根据无限点数而非反物质计算。在 ${formatPostBreak(Number.MAX_VALUE, 2)} IP 时可获得的基础永恒点数约为 ${format(1.62, 2, 2)} EP，IP 每再多乘一个 ${formatPostBreak(Number.MAX_VALUE, 2)} 因子，获得的 EP 就会乘以 ${formatInt(5)}。该数值总是向下取整，这意味着你在 ${formatPostBreak(Number.MAX_VALUE, 2)} IP 时可获得 ${formatInt(1)} EP，直到 ${formatPostBreak(DC.E349)} IP 才会达到 ${formatInt(2)} EP。
 <br>
 <br>
-<b>Hotkey: E</b> will try to perform an Eternity reset.
+<b>快捷键：E</b> 尝试执行一次永恒重置。
 `,
       isUnlocked: () => PlayerProgress.eternityUnlocked(),
-      tags: ["eternal", "ep", "reset", "prestige", "midgame"],
+      tags: ["永恒", "永恒点数", "重置", "转生", "中期", "eternal", "ep", "reset", "prestige", "midgame"],
       tab: "eternity/upgrades"
     }, {
-      name: "Eternity Milestones",
+      name: "永恒里程碑",
       info: () => `
-To make Eternities faster and more convenient, you will unlock various buffs as you get more "Eternity". These
-buffs will generally let you start with certain upgrades you would otherwise lose after Eternity, give you new
-autobuyers for better automation, or give you a way to passively gain resources offline at a reduced rate.
+为了让永恒流程更快捷顺手，随着你累计更多“永恒次数”，你将解锁各类增益效果。这些增益通常能让你在永恒开局即保留原本会重置的特定升级、解锁新的自动购买器以强化自动化，或让你在离线时按一定比例被动产出资源。
 <br>
 <br>
-Milestones which give you upgrades will automatically purchase and upgrade them to their maximum when first starting
-the Eternity, effectively letting you have them permanently.
+赠送升级的里程碑会在每次永恒开始时自动为你买满对应升级，相当于让你永久拥有它们。
 <br>
 <br>
-All of the new autobuyers will have toggles next to their respective manual buttons (for example, Infinity Dimension
-autobuyers can be found on the Infinity Dimension tab) in addition to their entries on the autobuyers tab.
-The improvements to the Dimension Boost, Antimatter Galaxy, and Big Crunch autobuyers update their
-already existing entries on the autobuyer tab.
+所有新解锁的自动购买器除了会出现在“自动购买器”标签页外，在各自对应的手动按钮旁也会提供独立开关（例如，无限维度自动购买器也可以直接在无限维度标签页中切换）。对维度提升、反物质星系和大坍缩自动购买器的增强，则会直接更新它们在自动购买器标签页中已有的条目。
 <br>
 <br>
-The passive generation milestones only work offline by design and may need certain autobuyer settings to work
-properly, as noted on the milestone page itself.
+被动产出的里程碑按设计仅在离线时生效，并且可能需要按里程碑页面上的说明配置特定自动购买器设置才能正常工作。
 `,
       isUnlocked: () => PlayerProgress.eternityUnlocked(),
-      tags: ["eternities", "rewards", "automation", "midgame"],
+      tags: ["永恒里程碑", "里程碑", "永恒", "永恒次数", "奖励", "自动化", "中期", "eternities", "rewards", "automation", "midgame"],
       tab: "eternity/milestones"
     }, {
-      name: "Time Dimensions",
+      name: "时间维度",
       info: () => `
-After your first Eternity, you unlock Time Dimensions. You buy them with Eternity Points and they produce Time Shards,
-which provide Tickspeed Upgrades. These Tickspeed Upgrades function like normal Tickspeed Upgrades but do not increase
-their cost. Time Dimensions, Time Shards, and the Tickspeed Upgrades they provide are kept on Infinity,
-but reset every Eternity.
+首次永恒后，你将解锁时间维度。你需要消耗永恒点数购买时间维度，它们生产“时间碎片”，而时间碎片会提供免费的计数频率升级。这些计数频率升级的效果与普通计数频率升级相同，但不会提高普通计数频率升级的价格。时间维度、时间碎片以及它们提供的计数频率升级都会在无限重置时保留，但每次永恒会重置。
 <br>
 <br>
-Similarly to the other dimensions, Second Time Dimensions produce 1st Time Dimensions and so on. Similarly to Infinity
-Dimensions, your production will be reset to the amount you purchased after every Eternity, but you will keep any
-upgrades to your multipliers you purchased.
+与其他维度类似，第二时间维度生产第一时间维度，以此类推；与无限维度类似，每次永恒后产出的数量会重置回你实际购买的数量，但你通过购买获得的倍率升级都会保留。
 <br>
 <br>
-Each purchase increases the multiplier of that specific Time Dimension by ${formatX(4)}. The cost multiplier between
-upgrades has a base value, but is increased by ${formatX(1.5, 1, 1)} at
-${format(TimeDimension(1)._costIncreaseThresholds[0], 2)} EP and ${formatX(2.2, 1, 1)} (of the base value) at
-${format(TimeDimension(1)._costIncreaseThresholds[1])} EP. These increases apply retroactively, causing the cost to
-jump when they reach those thresholds, and only apply to the first four dimensions. Beyond
-${format(TimeDimension(1)._costIncreaseThresholds[2])} EP each dimension purchase counts as four purchases for the
-purpose of cost increases, causing the price to rise much more steeply.
+每次购买都会使对应时间维度的倍率提高 ${formatX(4)}。每次升级的价格增长倍率为固定基础值，但到达 ${format(TimeDimension(1)._costIncreaseThresholds[0], 2)} EP 时该倍率会变为基础值的 ${formatX(1.5, 1, 1)}，到达 ${format(TimeDimension(1)._costIncreaseThresholds[1])} EP 时变为基础值的 ${formatX(2.2, 1, 1)}。这两次提高均会追溯生效（因此到达阈值时价格会发生跳涨），且仅作用于前四个时间维度。超过 ${format(TimeDimension(1)._costIncreaseThresholds[2])} EP 后，每次购买在计算涨价时会被视作购买了 4 次，导致价格陡然攀升。
 <br>
-<b>Time Dimension base prices (EP):</b> ${Array.range(1, 8)
+<b>时间维度基础价格（EP）：</b>${Array.range(1, 8)
     .map(tier => format(TimeDimension(tier)._baseCost))
-    .join(", ")}
+    .join("、")}
 <br>
-<b>Time Dimension base price increases:</b> ${Array.range(1, 8)
+<b>时间维度基础价格增长倍率：</b>${Array.range(1, 8)
     .map(tier => format(TimeDimension(tier)._costMultiplier))
-    .join(", ")}
+    .join("、")}
 <br>
 <br>
-Each threshold to gain another Tickspeed Upgrade is ${formatPercents(0.33)} more Time Shards than the previous,
-or ${formatPercents(0.25)} with the relevant Time Study. After ${formatInt(FreeTickspeed.softcap)} upgrades, the
-multiplier between each successive free Tickspeed Upgrade will gradually increase at a rate of ~${formatX(1.35, 0, 2)}
-per ${formatInt(50000)} upgrades (${formatX(1.000006, 0, 6)} per upgrade).
+每次获得新的免费计数频率升级所需的时间碎片阈值比前一次高 ${formatPercents(0.33)}，购买相关时间研究后可降至 ${formatPercents(0.25)}。超过 ${formatInt(FreeTickspeed.softcap)} 次升级后，相邻免费计数频率升级之间的阈值倍率会以每 ${formatInt(50000)} 次升级约 ${formatX(1.35, 0, 2)}（每次升级 ${formatX(1.000006, 0, 6)}）的速率逐步提高。
 `,
       isUnlocked: () => PlayerProgress.eternityUnlocked(),
-      tags: ["dims", "td", "shards", "eternity", "midgame"],
+      tags: ["时间维度", "时间碎片", "维度", "永恒", "计数频率", "中期", "dims", "td", "shards", "eternity", "midgame"],
       tab: "dimensions/time"
     }, {
-      name: "Time Studies",
+      name: "时间研究",
       info: () => `
-A Time Study is a powerful post-Eternity upgrade, which costs a new resource called Time Theorems. Time Studies can
-boost the production of anything you have seen so far in the game, or even change the way some formulas work.
+时间研究是永恒后解锁的强力升级，消耗一种名为“时间之理（TT）”的新资源。时间研究能够全面强化你迄今为止接触过的各种生产，甚至改变部分核心公式的运作方式。
 <br>
 <br>
-Time Theorems are a limited resource which costs more for each one you buy. They can be bought with antimatter,
-Infinity Points, or Eternity Points. Their cost increases by a set factor per purchase. Time Theorems do not
-reset on Eternity.
+时间之理是有限资源，每买一个价格都会上涨。你可以分别使用反物质、无限点数或永恒点数来购买时间之理，每次购买后价格都会按固定倍率提升。时间之理不会在永恒时重置。
 <br>
 <br>
-Studies are laid out in a tree-like fashion, where you must buy prerequisites before continuing. The only study you
-can buy at first is the very top one, and then from there you can purchase any study directly below it which you can
-afford. However, there are three exceptions:
+时间研究以树状结构排布，你必须先购买前置研究才能继续向下延伸。最初你只能购买最顶部的那一项研究，之后只要负担得起，就能购买任意与已购研究直接相连的下方研究。但有以下三个例外：
 <br>
-Where the lines between studies have a color, you can only choose one of the three paths at a time.
+在连线带有颜色的三岔分支处，同一时间只能选择三条路径中的一条。
 <br>
-When a study for an Eternity Challenge is in the way, you need to complete all challenges connected to it at least
-once in order to access the study. You do not need to have the challenge study purchased in order to access it.
+当路径上遇到永恒挑战研究时，你至少需要完成与其相连的所有挑战各一次，才能继续向下访问后续研究；你不需要处于已购买该挑战研究的状态也能访问下方研究。
 <br>
-Near the bottom, where all the edges join together again, you can only pick one study out of each pair.
+接近树底部、所有连线重新汇合之后，每对成对出现的研究中你只能二选一。
 <br>
 <br>
-You are able to hold down shift and then click on a Time Study to buy all studies until that point. This might not buy
-the studies you want if you shift-click a study in a position where you would have to choose between two or more
-different options which you cannot get together (see above), or you cannot afford all the studies needed to reach that
-point. Shift-click will buy studies greedily, getting as many as possible per row before moving farther downward.
+你可以按住 Shift 键点击某项时间研究，一次性买通到达该节点之前的全部前置研究。但如果路径上存在无法同时选择的分支（见上文），或者你的时间之理不足以买全前置研究，那么实际购入的研究可能与你预期不同。Shift 点击会按“贪心”策略，在继续向下之前尽量买满每一行。
 <br>
 <br>
-<b>Presets:</b> The buttons initially labeled 1 through 6 allow you to save your current set of studies into the slot,
-letting you quickly buy that particular set of studies again with a single click. You can hover over the button and
-use the tooltip to load/save a slot, or click to load and shift-click to save. These presets can be renamed, but you
-are not allowed to give multiple presets the same name.
+<b>预设：</b>初始标有 1 到 6 的按钮可以将你当前的时间研究方案保存到对应槽位，方便日后一键快速购买。将鼠标悬停在按钮上即可通过提示框读取或保存槽位，也可以直接左键点击读取、Shift+点击保存。这些预设可以重命名，但不能给多个预设起相同的名字。
 <br>
 <br>
-<b>Import Tree/Edit Preset:</b> When editing a preset or importing a Time Study Tree, the modal will display what
-Time Studies will be bought when it is loaded, along with any errors.
-For the split paths, you can use the name as a shorthand for the collection of studies.
-For instance, you can replace "71, 81, 91, 101" to represent fully purchasing the antimatter split with
-just "antimatter". Additionally, if a Time Study string has a valid Eternity Challenge, adding a "!" to the end of
-the string will make the game to try to immediately unlock and enter the Eternity Challenge when used.
+<b>导入研究树/编辑预设：</b>编辑预设或导入时间研究树时，弹窗会预览加载后将会购买哪些时间研究，并提示可能存在的错误。
+对于三岔分支，你可以直接用英文分支名作为整条分支研究的简写。例如，你可以直接用 "antimatter" 来代替 "71, 81, 91, 101"，代表完整购买反物质维度分支。此外，如果时间研究字符串中包含有效的永恒挑战编号，在字符串末尾加上 "!" 即可让游戏在导入时尝试立即解锁并进入该永恒挑战。
 <br>
 <br>
-<b>Preferences:</b> Clicking the gear icon will open up a dialog which lets you select "default" paths to pick in the
-three-way branches. Choosing a default will change the shift-click behavior mentioned above so that it will attempt
-to buy your preferred path and continue on instead of stopping completely at the tree splits. You can choose two paths
-for the Dimension split in this dialog if you have purchased the relevant Time Study.
+<b>偏好设置：</b>点击齿轮图标会打开设置窗口，允许你为三岔分支选择“默认”路径。设置默认路径后，上文提到的 Shift 点击会在分叉处自动尝试购买你的偏好路径并继续向下延伸，而不会在分支处停住。如果你购买了相关的时间研究，还可以在此窗口中为维度分支同时选择两条路径。
 <br>
 <br>
-<b>Respecs:</b> A respec allows you to reset the upgrades you have in the tree to retrieve all of the Time Theorems
-spent on them. It can be done for free, but only triggers on finishing an Eternity; you cannot respec Time Studies in
-the middle of an Eternity.
+<b>重置研究树（洗点）：</b>重置研究树可以清空当前已购买的时间研究并全额返还花费的时间之理。此操作完全免费，但仅在完成一次永恒时生效——你无法在永恒中途直接重置时间研究。
 <br>
 <br>
-<b>Costs for Time Theorems:</b>
+<b>时间之理价格：</b>
 <br>
-<b>Antimatter:</b> Initially ${format(DC.E20000)}, ${formatX(DC.E20000)} per Theorem
+<b>反物质：</b>初始 ${format(DC.E20000)}，每购 1 个 ${formatX(DC.E20000)}
 <br>
-<b>Infinity Points:</b> Initially ${formatInt(1)}, ${formatX(DC.E100)} per Theorem
+<b>无限点数：</b>初始 ${formatInt(1)}，每购 1 个 ${formatX(DC.E100)}
 <br>
-<b>Eternity Points:</b> Initially ${formatInt(1)}, ${formatX(2)} per Theorem
+<b>永恒点数：</b>初始 ${formatInt(1)}，每购 1 个 ${formatX(2)}
 `,
       isUnlocked: () => PlayerProgress.eternityUnlocked(),
-      tags: ["eternity", "ts", "theorems", "tree", "study", "midgame"],
+      tags: ["时间研究", "时间之理", "研究树", "洗点", "预设", "永恒", "中期", "eternity", "ts", "theorems", "tree", "study", "midgame"],
       tab: "eternity/studies"
     }, {
-      name: "Eternity Challenges",
+      name: "永恒挑战",
       info: () => `
-Eternity Challenges are another set of challenges which are unlocked by the Time Study Tree. They require a certain
-amount of Time Theorems and a secondary requirement which you must meet when you unlock the challenge.
+永恒挑战是通过时间研究树解锁的另一组挑战。解锁挑战需要消耗一定数量的时间之理，并在解锁时满足对应的附加要求。
 <br>
 <br>
-When you enter an Eternity Challenge, your goal becomes reaching a certain target IP. After completing the challenge,
-you do not need to have the Eternity Challenge's study unlocked for the reward to take effect. The rewards for these
-challenges are similar to Time Studies, but often even stronger and permanent since they do not require you to spend
-Time Theorems to have their effects.
+进入永恒挑战后，你的目标变为达到指定的无限点数（IP）。完成挑战后，无需保持该永恒挑战研究处于购买状态，其奖励依然生效。永恒挑战的奖励与时间研究类似，但往往更加强力，而且无需占用时间之理即可永久生效。
 <br>
 <br>
-You can only have one Eternity Challenge unlocked at a time.
+同一时间只能解锁一个永恒挑战。
 <br>
 <br>
-You can complete each Eternity Challenge up to five times. After each completion, the rewards grow stronger but the
-goal to the next completion also increases. Additionally, the secondary requirement to unlock the challenge again will
-also increase. The Time Theorem cost does not increase.
+每个永恒挑战最多可以完成五次。每次完成后，奖励都会增强，但下一次完成的目标也会提高，再次解锁所需的附加要求同样会提高；而所需的时间之理数量保持不变。
 <br>
 <br>
-Completing an Eternity Challenge's secondary requirements will remove them from the study requirement until you complete
-that particular Eternity Challenge, meaning you only need to complete the secondary requirement <i>once</i>.
-As a result, you can unlock an Eternity Challenge with one set of studies, and then respec into a different set of
-studies to beat the challenge. EC11 and EC12 are exceptions to this rule - the Dimension path restrictions remain even
-if you respec your time studies.
+达成某个永恒挑战的附加要求后，在该次永恒挑战完成之前，该研究的附加要求会被移除，也就是说你只需要达成一次附加要求。因此，你可以先用一套时间研究解锁永恒挑战，再洗点换用另一套研究去攻略挑战。EC11 和 EC12 是此规则的例外——即使你重置了时间研究，它们的维度分支限制依然有效。
 `,
       isUnlocked: () => PlayerProgress.eternityUnlocked(),
-      tags: ["ec", "study", "time", "rewards", "completions", "midgame"],
+      tags: ["永恒挑战", "挑战", "永恒", "研究", "时间", "奖励", "完成次数", "中期", "ec", "study", "time", "rewards", "completions", "midgame"],
       tab: "challenges/eternity"
     }, {
       name: "Time Dilation",

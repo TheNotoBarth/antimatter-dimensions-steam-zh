@@ -29,7 +29,7 @@ export default {
     },
     createRealityGlyph() {
       if (GameCache.glyphInventorySpace.value === 0) {
-        Modal.message.show("No available inventory space; Sacrifice some Glyphs to free up space.",
+        Modal.message.show("符文仓库没有可用空间；请先献祭一些符文以腾出空间。",
           { closeEvent: GAME_EVENT.GLYPHS_CHANGED });
         return;
       }
@@ -39,7 +39,7 @@ export default {
       this.emitClose();
     },
     formatGlyphEffect(effect) {
-      if (this.realityGlyphLevel < effect[0]) return `(Requires Glyph level ${formatInt(effect[0])})`;
+      if (this.realityGlyphLevel < effect[0]) return `（需要符文等级 ${formatInt(effect[0])}）`;
       const config = GlyphEffects[effect[1]];
       const value = config.effect(this.realityGlyphLevel, rarityToStrength(100));
       const effectTemplate = config.singleDesc;
@@ -52,20 +52,18 @@ export default {
 <template>
   <ModalWrapper>
     <template #header>
-      Reality Glyph Creation
+      创建现实符文
     </template>
     <div class="c-reality-glyph-creation">
       <div>
-        Create a level {{ formatInt(realityGlyphLevel) }} Reality Glyph.
-        Rarity will always be {{ formatPercents(1) }} and
-        level scales on your current Reality Resource amount (which is all consumed). All other Alchemy Resources will
-        be unaffected. Reality Glyphs have unique effects, some of which are only available with higher level Glyphs.
-        Reality Glyphs can also be sacrificed to increase all Memory Chunk gain. Like Effarig Glyphs,
-        you cannot equip more than one at the same time.
+        创建一个 {{ formatInt(realityGlyphLevel) }} 级的现实符文。
+        其稀有度恒为 {{ formatPercents(1) }}，等级取决于你当前的现实资源数量（将被全部消耗），其他所有炼金资源均不受影响。
+        现实符文拥有独特效果，其中部分效果仅在较高等级时解锁。
+        现实符文也可以被献祭以提升所有记忆碎片的获取量。与鹿颈长符文相同，你不能同时装备多个现实符文。
       </div>
       <div class="o-available-effects-container">
         <div class="o-available-effects">
-          Available Effects:
+          可用效果：
         </div>
         <div
           v-for="(effect, index) in possibleEffects"
@@ -78,19 +76,19 @@ export default {
         v-if="isDoomed"
         :enabled="false"
       >
-        You cannot create Reality Glyphs while Doomed
+        处于被毁灭的现实中时无法创建现实符文
       </PrimaryButton>
       <PrimaryButton
         v-else-if="realityGlyphLevel !== 0"
         @click="createRealityGlyph"
       >
-        Create a Reality Glyph!
+        创建现实符文！
       </PrimaryButton>
       <PrimaryButton
         v-else
         :enabled="false"
       >
-        Reality Glyph level must be higher than {{ formatInt(0) }}
+        现实符文等级必须高于 {{ formatInt(0) }}
       </PrimaryButton>
     </div>
   </ModalWrapper>

@@ -28,11 +28,11 @@ export default {
 <template>
   <ModalWrapper class="c-shop-modal">
     <template #header>
-      Support The Developer - coins
+      支持开发者 - STD 币
     </template>
     <span v-if="macPurchaser">
-      <button class="o-shop-button-button" @click="macConfirm()">Confirm Purchase to Receive STDs</button>
-      <br><span>(Required on Mac)</span><br>
+      <button class="o-shop-button-button" @click="macConfirm()">确认购买以领取 STD 币</button>
+      <br><span>（Mac 平台必需）</span><br>
     </span>
     <div class="l-modal-store-content">
       <img src="images/std_coin.png">

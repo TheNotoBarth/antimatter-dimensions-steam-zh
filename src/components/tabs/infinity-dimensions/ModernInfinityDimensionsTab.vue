@@ -49,7 +49,7 @@ export default {
         this.dimMultiplier.copyFrom(this.infinityPower.pow(this.conversionRate).max(1));
       }
       this.powerPerSecond.copyFrom(InfinityDimension(1).productionPerSecond);
-      this.incomeType = EternityChallenge(7).isRunning ? "Seventh Dimensions" : "Infinity Power";
+      this.incomeType = EternityChallenge(7).isRunning ? "第七反物质维度" : "无限之力";
       this.isEC8Running = EternityChallenge(8).isRunning;
       if (this.isEC8Running) {
         this.EC8PurchasesLeft = player.eterc8ids;
@@ -86,34 +86,32 @@ export default {
         class="o-primary-btn--subtab-option"
         @click="maxAll"
       >
-        Max all
+        全部最大
       </PrimaryButton>
       <PrimaryButton
         v-if="isAnyAutobuyerUnlocked && !isEC8Running"
         class="o-primary-btn--subtab-option"
         @click="toggleAllAutobuyers"
       >
-        Toggle all autobuyers
+        切换所有自动购买器
       </PrimaryButton>
     </div>
     <div>
       <p>
-        You have
+        你拥有
         <span class="c-infinity-dim-description__accent">{{ format(infinityPower, 2, 1) }}</span>
-        Infinity Power,
+        无限之力，
         <br>
         <span v-if="!isEC9Running">
-          increased by
+          经过
           <span class="c-infinity-dim-description__accent">{{ formatPow(conversionRate, 2, 3) }}</span>
+          次幂转化为对所有反物质维度的
         </span>
         <span v-else>
-          translated
+          由于永恒挑战 9，转化为对所有时间维度的
         </span>
-        to a
         <span class="c-infinity-dim-description__accent">{{ formatX(dimMultiplier, 2, 1) }}</span>
-        multiplier on all
-        <span v-if="!isEC9Running">Antimatter Dimensions.</span>
-        <span v-else>Time Dimensions due to Eternity Challenge 9.</span>
+        倍率。
       </p>
     </div>
     <div
@@ -129,25 +127,24 @@ export default {
         @click="buyTesseract"
       >
         <p>
-          Buy a Tesseract ({{ tesseractCountString }})
+          购买超立方体 ({{ tesseractCountString }})
         </p>
-        <p>Increase dimension caps by {{ format(nextDimCapIncrease, 2) }}</p>
-        <p><b>Costs: {{ format(tesseractCost) }} IP</b></p>
+        <p>使维度购买上限提高 {{ format(nextDimCapIncrease, 2) }}</p>
+        <p><b>价格：{{ format(tesseractCost) }} 无限点数</b></p>
       </button>
     </div>
     <div v-if="isEnslavedRunning">
-      All Infinity Dimensions are limited to a single purchase.
+      所有无限维度均仅限购买一次。
     </div>
     <div v-else>
-      All Infinity Dimensions except for the 8th are limited to a maximum of {{ format(totalDimCap, 2) }}
-      purchases each.
+      除第八无限维度外，所有无限维度各自最多可购买 {{ format(totalDimCap, 2) }} 次。
     </div>
-    <div>You are getting {{ format(powerPerSecond, 2, 0) }} {{ incomeType }} per second.</div>
+    <div>你每秒获得 {{ format(powerPerSecond, 2, 0) }} {{ incomeType }}。</div>
     <b
       v-if="isEC8Running"
       class="l-infinity-dim-tab__ec8-purchases"
     >
-      You have {{ quantifyInt("purchase", EC8PurchasesLeft) }} left within Eternity Challenge 8.
+      你在永恒挑战 8 中还剩余 {{ formatInt(EC8PurchasesLeft) }} 次购买机会。
     </b>
     <div class="l-dimensions-container">
       <InfinityDimensionRow
@@ -157,7 +154,7 @@ export default {
       />
     </div>
     <div v-if="showLockedDimCostNote">
-      Hold shift to see the Infinity Point cost for locked Infinity Dimensions.
+      按住 Shift 键可查看未解锁无限维度的无限点数价格。
     </div>
   </div>
 </template>

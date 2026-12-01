@@ -10,1124 +10,1049 @@ export const changelog = [
    */
   {
     date: [2026, 7, 17],
-    name: "Celebrate iOS Version Release",
+    name: "庆祝 iOS 版正式发布",
     info: `
-Celebrating the official iOS launch! It's finally time to perform a Big Crunch right in your pocket.
-A massive thank you to all the contributors who helped expand our dimensions to iOS! 
+欢庆 iOS 版正式上线！现在终于可以随时随地在口袋里触发大坍缩了。
+衷心感谢所有帮助我们将维度拓展至 iOS 平台的贡献者们！
 <br>
 <br>
-<b>Added things:</b><br>
+<b>新增内容：</b><br>
 <ul>
-<li>Added iOS Testers in the Credits</li>
-<li>Added a link to the iOS Version</li>
-<li>Added all AD Autobuyers' buy max/singles toggle button</li>
+<li>在制作人员名单中新增 iOS 版测试员</li>
+<li>新增前往 iOS 版的链接</li>
+<li>为所有反物质维度自动购买器新增“全部最大 / 单个购买”一键切换按钮</li>
 </ul>
 <br>
-<b>Text change:</b><br>
+<b>文本改动：</b><br>
 <ul>
-<li>Changed Android Developer to Mobile Developer in the Credits</li>
+<li>将制作人员名单中的“Android 开发者”更名为“移动端开发者”</li>
 </ul>
 <br>
 `
   },
   {
     date: [2024, 8, 12],
-    name: "Hi Ra",
+    name: "你好，太阳神",
     info: `
-<b>Added things:</b><br>
+<b>新增内容：</b><br>
 <ul>
-<li>Added a Spent TT as an Automator currency</li>
-<li>Added a cel 5 symbol to the celestial Glyph cosmetic set</li>
+<li>在自动机货币中新增“已花费的时间之理”</li>
+<li>在天神符文外观套装中新增天神 5 符号</li>
 </ul>
 <br>
-<b>Minor UI Changes:</b><br>
+<b>界面微调：</b><br>
 <ul>
-<li>Improved wording of BI upgrades</li>
-<li>Added rounded corners to some buttons</li>
-<li>Added an always use \uE010hole animation option</li>
-<li>Adjusted a cel 3 symbol size in the Glyph cosmetic</li>
-<li>ID and TD purchase buttons are now less often to shrink</li>
-<li>IC rewards are now always visible even if it was not completed yet</li>
-<li>Disabled Sacrifice button if you unlocked Achievement 118 and Sacrifice Autobuyer is enabled</li>
+<li>优化了打破无限升级的文案表述</li>
+<li>为部分按钮添加了圆角样式</li>
+<li>新增“始终使用 \uE010 洞动画”选项</li>
+<li>调整了符文外观中天神 3 符号的尺寸</li>
+<li>无限维度与时间维度的购买按钮现在更不易发生缩放收缩</li>
+<li>无限挑战奖励现在即使尚未完成也会始终显示</li>
+<li>若已解锁成就 118 且已开启维度献祭自动购买器，则会禁用手动献祭按钮</li>
 </ul>
 <br>
-<b>Bugfixes:</b><br>
+<b>错误修复：</b><br>
 <ul>
-<li>Fixed a BH pulse does not apply during offline progess</li>
-<li>Fixed a BH inversion is active while it is being disabled</li>
-<li>Fixed a BH inversion slider is visible while it is being disabled</li>
+<li>修复了黑洞脉冲在离线进度期间未生效的问题</li>
+<li>修复了黑洞反转在被禁用期间仍然生效的问题</li>
+<li>修复了黑洞反转滑块在被禁用期间仍然可见的问题</li>
 </ul>
 <br>
 `
   },
   {
     date: [2024, 5, 2],
-    name: "Celebrate Android Reality Update",
+    name: "庆祝 Android 版“现实”更新发布",
     info: `
-Congratulations for the release of Android Reality Update! In order to celebrate this big milestone, we implemented
-some changes mainly based on the player comments and feedback from the Android version.
+热烈祝贺 Android 版“现实”更新正式发布！为了庆祝这一重要里程碑，我们主要根据 Android 版玩家的评论与反馈实装了一系列改动。
 <br>
 <br>
-<b><i>Once again, thank you so much for playing Antimatter Dimensions!</i></b>
+<b><i>再次衷心感谢你游玩《反物质维度》！</i></b>
 <br>
 <br>
-<b>Major things:</b><br>
+<b>主要改动：</b><br>
 <ul>
-<li>Added newly joined Android testers in credits</li>
-<li>Added a new perk</li>
+<li>在制作人员名单中新增了新加入的 Android 测试员</li>
+<li>新增一项全新复兴</li>
 </ul>
 <br>
-<b>Additional QoL and information:</b><br>
+<b>更多体验优化与信息展示：</b><br>
 <ul>
-<li>Study Presets now carry over when you start over, and Companion Glyph will not leave you too</li>
-<li>Swapped cel2 and Perk shop unlocks</li>
-<li>TS131 now has an additional effect</li>
-<li>Enter key now works in autobuyer inputs to apply changes</li>
-<li>Reward of achievement 118 now improves Sacrifice autobuyer</li>
-<li>Glyph preset settings are now including/increased by default</li>
-<li>Glyph recycle now checks the Glyph effects with Glyph level set in Reality autobuyer</li>
-<li>Added a new cel7 upgrade mimicking EM40</li>
-<li>Added a show all tabs button in tab modify modal</li>
-<li>Added a display when Auto EC is disabled by requirement lock</li>
-<li>Added an option to swap symbol and border colors on Glyphs</li>
-<li>Added a functionality to change the visible resource on Modern UI</li>
-<li>Added a new modal for adjusting exponent notation formatting more flexibly</li>
-<li>Automator now ignores blackhole command while it is being disabled</li>
-<li>EM1000 requirement is now Eternity in 5 seconds or less</li>
-<li>Study tree will now automatically respec when exiting an EC</li>
-<li>Disabled a rebuyable TP upgrade in cel7, because it caused confusion to many players</li>
-<li>Rebalanced 3rd milestone of 5th bar due to the above upgrade deletion</li>
-<li>Various minor text changes</li>
+<li>重新开始游戏时，时间研究预设现在会被保留，同伴符文也不会离开你</li>
+<li>互换了天神 2 与复兴商店的解锁顺序</li>
+<li>时间研究 131 现在拥有一项额外效果</li>
+<li>现在可以在自动购买器输入框中按回车键应用更改</li>
+<li>成就 118 的奖励现在同时强化维度献祭自动购买器</li>
+<li>符文预设设置现在默认采用“包含 / 递增”模式</li>
+<li>符文回收现在会按现实自动购买器中设定的符文等级检查符文效果</li>
+<li>新增一项效仿 40 永恒里程碑的天神 7 升级</li>
+<li>在标签页自定义弹窗中新增“显示所有标签页”按钮</li>
+<li>自动永恒挑战因需求锁定而被禁用时新增状态显示</li>
+<li>新增选项，可互换符文的符号颜色与边框颜色</li>
+<li>新增功能，可在现代界面中切换顶部显示的资源</li>
+<li>新增弹窗，支持更灵活地调整指数记数法格式</li>
+<li>黑洞被禁用期间，自动机现在会忽略黑洞相关指令</li>
+<li>1000 永恒里程碑的要求现调整为在 5 秒或更短时间内完成永恒</li>
+<li>退出永恒挑战时，时间研究树现在会自动洗点</li>
+<li>移除了天神 7 中一项可重复购买的超光速粒子升级，因为该升级令许多玩家感到困惑</li>
+<li>因移除上述升级，重新平衡了第 5 条进度条的第 3 项里程碑</li>
+<li>若干细微文案调整</li>
 </ul>
 <br>
-<b>Minor UI Changes:</b><br>
+<b>界面微调：</b><br>
 <ul>
-<li>Adjusted perk layouts for new DAB perk</li>
-<li>Made Glyph sorting order consistent in showcase modal</li>
-<li>Added light and dark Glyph rarity colorblind palettes</li>
-<li>Adjusted various minor UI glitches</li>
+<li>为新的 DAB 复兴调整了复兴树布局</li>
+<li>统一了符文展示弹窗中的符文排序规则</li>
+<li>新增浅色与深色符文稀有度色盲友好配色方案</li>
+<li>修复了若干细微的界面显示异常</li>
 </ul>
 <br>
-<b>Bugfixes:</b><br>
+<b>错误修复：</b><br>
 <ul>
-<li>Fixed link to Synergism</li>
-<li>Fixed tooltip in TD tab</li>
-<li>Fixed offline progress bug</li>
-<li>Fixed Glyph Rarity color bug in popup</li>
-<li>Fixed automator pause command ticking wrongly</li>
-<li>Fixed a NaN display bug with certain autobuyer inputs</li>
-<li>Fixed some buggy behavior for saves without START perk</li>
-<li>Fixed TS192 gave console error while it is being disabled</li>
-<li>Fixed wording on cel7 dilation modal claiming that EP will not be gained</li>
-<li>Fixed ! not being parsed properly when used in study strings in automator scripts</li>
-<li>Fixed Max All TD button not behaving properly with an active Telemechanical Process lock</li>
-<li>Fixed Effarig Glyphs in presets were messed up bug because of the internal format change</li>
-<li>Fixed Glyph preset did not pick the highest level Glyphs while level:increased is selected</li>
-<li>Fixed remnant count not being properly reset when entering cel7 dilation with animation on</li>
-<li>Fixed EC TT cost being calculated incorrectly when using EC! functionality and tree respec simultaneously</li>
-<li>Fixed constant data not being properly carried over on full completion and migrated data on saves
-affected by this bug</li>
-<li>Removed duplicated achievement page text on Design theme</li>
-<li>Prevented offline progress from going above the 1e6 limit that the options menu has</li>
-<li>Fixed tpyo of the century</li>
+<li>修复了前往《Synergism》的链接</li>
+<li>修复了时间维度标签页中的悬浮提示</li>
+<li>修复了一项离线进度 Bug</li>
+<li>修复了弹窗中的符文稀有度颜色错误</li>
+<li>修复了自动机 pause 指令计时错误的问题</li>
+<li>修复了特定自动购买器输入会导致显示 NaN 的 Bug</li>
+<li>修复了未解锁 START 复兴的存档中出现的部分异常行为</li>
+<li>修复了时间研究 192 在被禁用时触发控制台报错的问题</li>
+<li>修复了天神 7 时间膨胀弹窗中声称“不会获得永恒点数”的错误文案</li>
+<li>修复了自动机脚本中时间研究串的“!”无法正确解析的问题</li>
+<li>修复了在激活“遥控机械进程”锁定时，“全部最大时间维度”按钮行为异常的问题</li>
+<li>修复了因内部格式变动导致预设中鹿颈长符文错乱的 Bug</li>
+<li>修复了选择“等级：递增”时符文预设未优先挑选最高等级符文的问题</li>
+<li>修复了开启动画时进入天神 7 时间膨胀后遗物数量未正确重置的问题</li>
+<li>修复了同时使用“EC!”功能与研究树洗点时，永恒挑战时间之理消耗计算错误的问题</li>
+<li>修复了完整通关后常量数据未正确继承的问题，并迁移了受此 Bug 影响的存档数据</li>
+<li>移除了设计主题下成就页面中重复出现的文本</li>
+<li>防止离线进度超过设置菜单中的 1e6 刻上限</li>
+<li>修复了世纪级错别宇</li>
 </ul>
 <br>
 `
   },
   {
     date: [2023, 7, 18],
-    name: "Final Official Patch",
+    name: "最终官方补丁",
     info: `
-All of the previous patches since "The Reality Update" have been with the goal of fixing commonly reported bugs and
-implementing highly suggested features. However, this patch is planned to be the final official patch. There may be
-a few minor patches from bugs/requests in response to this set of changes, but these will likely be fixed or added
-as they come in. We may try to add more beyond that, but this is no longer a guarantee and future changes will
-probably not have their own changelog entries.
+自“现实更新”以来，此前的每一次补丁都致力于修复常见反馈的 Bug 并实装高呼声功能。但本次补丁计划作为最终的官方补丁。针对本次改动，后续可能会根据反馈的 Bug 或建议发布少量小型补丁，届时将随收随修。我们未来或许还会尝试补充一些内容，但这不再作保证，今后的细微改动大概率也不会再单列更新日志。
 <br>
 <br>
-<b><i>At this point, the official version of the game is largely considered to be complete.
-Thank you so much for playing Antimatter Dimensions!</i></b>
+<b><i>至此，本作的官方版本已基本视为大功告成。
+非常感谢你游玩《反物质维度》！</i></b>
 <br>
 <br>
-<b>New things:</b><br>
+<b>新增内容：</b><br>
 <ul>
-<li>Time Study import strings now allow you to immediately enter an Eternity Challenge on importing if the
-string contains an EC and ends with a "!"</li>
-<li>Added hotkeys for Dilation and Glyph respec on Armageddon</li>
-<li>Shift-clicking the Reality button now forces the Glyph selection modal to show up regardless of your settings</li>
-<li>Added 3 more perk layouts (Square, horizontal grid, and distance from START)</li>
-<li>You can now toggle "upgrade locks" for some Reality and Imaginary upgrades, which will automatically prevent
-any manual or automatic actions that would fail their unlock condition</li>
-<li>Glyph Filter settings can now also be imported and exported as text</li>
-<li>You can now tell your filter to immediately Reality (once available, if your autobuyer is on) if none of the
-upcoming choices will be accepted by the filter</li>
-<li>Added Space Theorems (current and total) as an Automator currency</li>
-<li>Added the ability to disable offline time simulation when the game is suspended (due to being out of focus or
-from device hibernation)</li>
-<li>Added information related to save creation time on statistics tab</li>
-<li>The game will now periodically perform automatic local backups, similar to the Android version of the game</li>
+<li>时间研究导入串现支持快捷进入永恒挑战：只要导入串包含某项永恒挑战并以“!”结尾，导入时即可立即进入该永恒挑战</li>
+<li>为时间膨胀以及末日重置时的符文洗点新增了快捷键</li>
+<li>按住 Shift 点击“现实”按钮，现在会无视当前设置强制弹出符文选择窗口</li>
+<li>新增 3 种复兴树布局（方形、横向网格、按距 START 距离排列）</li>
+<li>现在可为部分现实升级与虚幻升级开启“升级锁定”，自动阻止任何会导致其解锁条件失败的手动或自动操作</li>
+<li>符文筛选设置现在也支持以文本形式导入与导出</li>
+<li>现在可以设置符文筛选器：若接下来的所有备选符文均不符合筛选条件，则在可进行现实且自动购买器开启时立即触发现实</li>
+<li>在自动机货币中新增空间定理（当前与总计）</li>
+<li>新增选项：当游戏因失去焦点或设备休眠而挂起时，可禁用离线时间模拟</li>
+<li>在统计标签页中新增与存档创建时间相关的信息</li>
+<li>游戏现在会定期执行自动本地备份，类似 Android 版的备份机制</li>
 </ul>
 <br>
-<b>Additional QoL and information:</b><br>
+<b>更多体验优化与信息展示：</b><br>
 <ul>
-<li>The tutorial at the start of the game now also emphasizes the How To Play</li>
-<li>Achievements with rewards now have an additional icon on their bottom-left corner</li>
-<li>Infinity and Eternity autobuyers now have status text on their settings boxes which indicate when they will next
-trigger a prestige when on "time" or "X highest" mode</li>
-<li>Eternity Challenges now stay visible on the EC tab as long as you have unlocked them at some point on that Reality,
-even if you unlock a different one afterwards without completing it first</li>
-<li>Resource catchup modal is now slightly more detailed during the first few Realities</li>
-<li>Upgrades affected by the EU2 perk now show more accurate cost text</li>
-<li>You can no longer accidentally Reality without selecting a Glyph; the confirm option will not appear unless one
-is selected. (Disabling the selection modal after unlocking sacrifice still lets the game choose randomly)</li>
-<li>Recent Prestiges for Reality now displays iM when appropriate</li>
-<li>Numerous How To Play entries have been updated or clarified to more accurately describe the game's features</li>
-<li>Added more display options for Recent Prestiges tab</li>
-<li>Many various minor text changes</li>
+<li>游戏开局的新手引导现在也会重点提示“游戏指南”</li>
+<li>附带奖励的成就现在会在左下角显示额外图标</li>
+<li>无限与永恒自动购买器的设置框中新增状态文本，在“时间”或“历史最高倍率”模式下指示下一次触发重置的时机</li>
+<li>只要你在本次现实中解锁过某项永恒挑战，即便之后在未完成它的情况下解锁了其他永恒挑战，它仍会持续显示在永恒挑战标签页中</li>
+<li>前几次现实期间，资源追赶弹窗的内容现在更加详尽</li>
+<li>受 EU2 复兴影响的升级现在会显示更准确的花费文本</li>
+<li>你不再会意外在未选择符文的情况下完成现实；在选中一个符文前不会出现确认选项（解锁符文献祭后若关闭选择弹窗，游戏仍会自动随机挑选）</li>
+<li>过往重置记录中的现实记录现在会在适当时机显示虚幻机器</li>
+<li>更新并厘清了大量游戏指南条目，以更准确地描述游戏机制</li>
+<li>为过往重置记录标签页新增了更多显示选项</li>
+<li>若干细微文案调整</li>
 </ul>
 <br>
-<b>Minor UI Changes:</b><br>
+<b>界面微调：</b><br>
 <ul>
-<li>Purchase count tooltips for Dimensions now pop out to the left side instead of above</li>
-<li>Changed Break Infinity tab symbol on Modern UI</li>
-<li>Time Study import modal now shows info an import image as a two-column layout to reduce the need to scroll</li>
-<li>Clarified interactions with TS31 and other upgrades</li>
-<li>Eternity Challenges now have a visual overlay to show how many completions they have</li>
-<li>The Reality reset modal now warns you more firmly if you can otherwise Reality for rewards instead</li>
-<li>Added an icon for recently unequipped Glyphs</li>
-<li>Added an "auto" Glyph BG color mode which matches black/white Glyph backgrounds to your current Theme</li>
-<li>Improved color contrast for different Glyph rarities and added decorative borders to Glyphs depending on their
-rarity and/or type</li>
-<li>Added a message modal to clarify why not all Glyphs could be unequipped in certain cases</li>
-<li>Effarig Glyphs now show their effects in "celestial order"</li>
-<li>All <i>inventory</i> Glyphs now also show reduced levels when global level nerfs are active</li>
-<li>Cursed Glyphs can now also be made on cel4's tab</li>
-<li>The glow for the Singularity milestone button can now be disabled</li>
+<li>维度的购买次数悬浮提示现在改为向左侧弹出，而非上方</li>
+<li>更改了现代界面中“打破无限”标签页的图标符号</li>
+<li>时间研究导入弹窗现改为双栏布局，同时展示信息与导入预览图，减少滚动操作</li>
+<li>阐明了时间研究 31 与其他升级之间的交互关系</li>
+<li>永恒挑战现在配有视觉进度覆层，直观显示已完成次数</li>
+<li>当你可以正常进行现实以获取奖励时，重置现实弹窗现在会给出更明确的警告</li>
+<li>为近期卸下的符文新增了标识图标</li>
+<li>新增“自动”符文背景色模式，可根据当前主题自动匹配黑/白符文背景</li>
+<li>优化了不同符文稀有度的色彩对比度，并根据稀有度与/或类型为符文添加了装饰边框</li>
+<li>新增提示弹窗，在特定情况下无法卸下全部符文时说明原因</li>
+<li>鹿颈长符文现在会按“天神顺序”显示其效果</li>
+<li>当全局符文等级削弱生效时，所有<i>库存</i>符文现在也会显示削弱后的等级</li>
+<li>诅咒符文现在也可以在天神 4 的标签页中制造</li>
+<li>奇点里程碑按钮的发光效果现在可以关闭</li>
 </ul>
 <br>
-<b>Bugfixes:</b><br>
+<b>错误修复：</b><br>
 <ul>
-<li>Fixed IP/EP rate display not updating properly when save slot is changed</li>
-<li>Prevented Time Study presets from having duplicate names</li>
-<li>Fixed Eternity button having incorrect styling below Infinite IP in dilation</li>
-<li>Fixed poor Glyph uniformity behavior without START perk</li>
-<li>Fixed some Glyph information being colored based on BG color instead of Theme color</li>
-<li>Disabled automator undo/redo from functioning on tabs other than the editor</li>
-<li>Fixed purchased music Glyphs getting turned into regular Glyphs when cosmetics are reset</li>
-<li>Made Glyph preset loading more forgiving and less likely to fail to load presets</li>
-<li>Fixed cel1 Reality RM record being incorrectly tracked in some cases</li>
-<li>Fixed Glyph filter sometimes not comparing to rarity properly</li>
-<li>Fixed cel7 Glyph slot not appearing/disappearing properly in certain cases</li>
-<li>Fixed misalignment in cel6 icon (credit to @mrkrutaman for the fix)</li>
-<li>Disabled IAP purchase for all Glyph Cosmetics when already purchased</li>
-<li>Fixed Hibernation offline time not giving real-time resources</li>
-<li>Hibernation offline simulation now properly uses offline time settings</li>
-<li>Added a few missing notifications for hotkey presses</li>
-<li>Made Standard notation format larger integers properly</li>
-<li>Removed news ticker with broken link</li>
-<li>Various more minor bugfixes</li>
+<li>修复了切换存档槽位时无限点数/永恒点数获取速率显示未正确更新的问题</li>
+<li>禁止为时间研究预设设置重复名称</li>
+<li>修复了在时间膨胀中无限点数低于无限阈值时，永恒按钮样式错误的问题</li>
+<li>修复了未解锁 START 复兴时符文均匀度机制表现异常的问题</li>
+<li>修复了部分符文信息误按背景色而非主题色着色的问题</li>
+<li>禁止自动机的撤销/重做操作在编辑器以外的标签页中生效</li>
+<li>修复了重置外观时已购买的音乐符文变成普通符文的问题</li>
+<li>提高了符文预设加载的容错性，降低加载失败的概率</li>
+<li>修复了某些情况下天神 1 的现实机器最高记录统计错误的问题</li>
+<li>修复了符文筛选器有时无法正确比较稀有度的问题</li>
+<li>修复了特定情况下天神 7 符文槽未正确显示/隐藏的问题</li>
+<li>修复了天神 6 图标的对齐偏移问题（感谢 @mrkrutaman 提供修复）</li>
+<li>已购买全部符文外观后，现在会禁用对应的内购购买项</li>
+<li>修复了休眠离线时间未发放实时资源的问题</li>
+<li>休眠离线模拟现在会正确遵循离线时间设置</li>
+<li>补全了若干缺失的快捷键触发通知</li>
+<li>使标准记数法能够正确格式化更大的整数</li>
+<li>移除了一条包含失效链接的新闻滚动条</li>
+<li>其他若干小型 Bug 修复</li>
 </ul>
 <br>
 `
   },
   {
     date: [2023, 5, 25],
-    name: "Multiplier Tab, Automator, and Major mechanics fixes",
+    name: "加成分解页、自动机与核心机制修复",
     info: `
-<b>Multiplier Tab:</b><br>
+<b>加成分解页：</b><br>
 <ul>
-<li>Added a tab for Replicanti speed multipliers</li>
-<li>Power effects can now also be shown as an equivalent-value multiplier</li>
-<li>AD tab now has special behavior within NC12</li>
-<li>Made general categories (ie. "Achievements" or "Time Studies") still openable even with single entries</li>
-<li>DT nerfs no longer apply to game speed within the multiplier tab</li>
-<li>Entries referring to individual upgrades are now worded more consistently</li>
-<li>Filled in a bunch of miscellaneous missing effects and fixed a few mislabeled effects</li>
+<li>新增“复制器速度加成”子页</li>
+<li>指数型效果现在也可以按等效倍率形式显示</li>
+<li>反物质维度标签页在普通挑战 12 中现在具有专属显示逻辑</li>
+<li>通用分类（如“成就”或“时间研究”）即便仅有一条明细，现在也依然可以展开</li>
+<li>加成分解页中的游戏速度不再计入膨胀时间削弱</li>
+<li>统一了指向单个升级的条目的文案表述</li>
+<li>补全了大量此前遗漏的杂项效果，并修正了数项标签有误的效果</li>
 </ul>
 <br>
 
-<b>Automator Features:</b><br>
+<b>自动机功能：</b><br>
 <ul>
-<li>Automator-related notifications in the top-right now have their own coloring</li>
-<li>Constants now stay in a consistent order when refreshing the page</li>
-<li>New scripts now have enforced unique names by default</li>
-<li>NOTIFY command now also supports single-quotes, as well as mixtures of single/double quotes</li>
-<li>Added buttons for deleting individual constants, and another button to delete all of them</li>
-<li>Added undo/redo functionality</li>
-<li>You can now import all your study presets into the automator as constants</li>
-<li>Added WAIT functionality for next BH1/BH2 activation</li>
-<li>Added STOP command to immediately halt script execution</li>
-<li>You can now use the highest filter score out of your available Glyph options as a variable for
-  comparisons</li>
+<li>右上角与自动机相关的通知现在拥有专属配色</li>
+<li>刷新页面后，常量的排列顺序现在会保持一致</li>
+<li>新建脚本现在默认强制使用唯一名称</li>
+<li>NOTIFY 指令现在同时支持单引号，以及单双引号混用</li>
+<li>新增用于删除单个常量的按钮，以及一键清空所有常量的按钮</li>
+<li>新增撤销/重做功能</li>
+<li>现在可以将全部时间研究预设一键导入自动机作为常量</li>
+<li>新增针对下一次黑洞 1 / 黑洞 2 激活的 WAIT 指令功能</li>
+<li>新增 STOP 指令，用于立即中止脚本执行</li>
+<li>现在可以将备选符文中的最高筛选评分作为变量用于条件比较</li>
 </ul>
 <br>
 
-<b>Automator Bugfixes:</b><br>
+<b>自动机错误修复：</b><br>
 <ul>
-<li>Block-to-text conversion should be less aggressive on deleting errored lines</li>
-<li>Fixed block editor wiping internal contents of all later blocks whenever block nesting changes</li>
-<li>Fixed a bug which sometimes caused the automator to attempt to run errored scripts and crash the game</li>
-<li>Fixed automator constants not being compared to built-in keywords correctly</li>
-<li>Fixed execution skipping the first line whenever scripts restart due to a REALITY command</li>
-<li>Fixed a few syntax coloring bugs in the Automator text editor</li>
-<li>Fixed a bug which caused the automator to prevent some resources from being reset after full completions</li>
+<li>积木模式转文本模式时不再过于激进地删除出错行</li>
+<li>修复了调整积木嵌套层级时，积木编辑器会清空后续所有积木内部内容的问题</li>
+<li>修复了自动机有时会尝试运行出错脚本并导致游戏崩溃的 Bug</li>
+<li>修复了自动机常量未能与内置关键字正确比对的问题</li>
+<li>修复了脚本因 REALITY 指令重启时跳过首行执行的问题</li>
+<li>修复了自动机文本编辑器中的数项语法高亮错误</li>
+<li>修复了完整通关后自动机阻止部分资源重置的 Bug</li>
 </ul>
 <br>
 
-<b>Game Mechanic fixes:</b><br>
+<b>游戏机制修复：</b><br>
 <ul>
-<li>Dark Energy no longer resets after Annihilation</li>
-<li>Dooming is now prevented if you have less than 5 empty inventory slots</li>
-<li>"Refine to cap, then sacrifice" mode now sacrifices when the related resource is still locked</li>
-<li>Secret achievement 46 is now properly awarded if the condition is met while offline</li>
-<li>Storing real time no longer prevents autobuyers from ticking</li>
-<li>Fixed bugged modal and game crash when attempting to exit a Celestial Reality from the Glyph tab</li>
-<li>IAP flag in speedruns is now updated more consistently</li>
-<li>Fixed Reality button sometimes showing an incorrect projected RM value due to amplification</li>
-<li>Fixed Black Holes getting stuck as permanently inactive in some cases</li>
-<li>Fixed negative Glyph counts not being properly updated when using Glyph undo</li>
-<li>Glyph purge modals now count identical Glyphs properly</li>
-<li>Fixed Glyph purge modals sometimes not appearing</li>
-<li>Fixed a poor interaction between the new Glyph RNG and negative seed values</li>
-<li>Fixed Glyph RNG seed not advancing after amplified realities</li>
+<li>湮灭后不再重置暗能量</li>
+<li>当符文库存空位少于 5 格时，现在会阻止毁灭现实</li>
+<li>在对应资源尚未解锁时，“精炼至上限后献祭”模式现在会直接执行献祭</li>
+<li>若离线期间满足隐藏成就 46 的条件，现在会正确授予该成就</li>
+<li>储存现实时间不再阻止自动购买器运行</li>
+<li>修复了在符文标签页尝试退出天神的现实时弹窗异常并导致游戏崩溃的问题</li>
+<li>速通模式中的内购标记现在会更一致地更新</li>
+<li>修复了受现实扩增影响时，现实按钮有时显示错误预计现实机器数量的问题</li>
+<li>修复了某些情况下黑洞卡死在永久非激活状态的问题</li>
+<li>修复了使用符文撤销功能时，负数符文计数未正确更新的问题</li>
+<li>批量清理符文弹窗现在会正确统计相同符文的数量</li>
+<li>修复了批量清理符文弹窗有时不弹出的问题</li>
+<li>修复了新版符文随机机制与负种子值之间交互不良的问题</li>
+<li>修复了扩增现实后符文随机种子未推进的问题</li>
 </ul>
 
-<br><b>Other changes:</b><br>
+<br><b>其他改动：</b><br>
 <ul>
-<li>Added confirmation option to hide Glyph purge modals which mass-sacrifice</li>
-<li>Improved UI behavior when importing saves in certain conditions</li>
-<li>Teresa's EU-start upgrade now applies retroactively</li>
-<li>Offline ticks are now limited to a minimum of 33ms instead of 50ms</li>
-<li>"Offline" progress due to device hibernation now gets simulated as if it were offline time
-  instead of being applied as a single large tick</li>
-<li>Offline/hibernation maximum time has been increased from 6 hours to 24 hours</li>
-<li>Text references to Teresa's Perk Shop have been more standardized</li>
-<li>Positioning for V's entries in navigation was adjusted to prevent text overlap</li>
-<li>AMOLED themes now have proper theming on credits scroll</li>
-<li>Fixed Achievement 142 not unlocking when unlocking the Black Hole</li>
-<li>Fixed Reality Glyph cosmetics not handling colors properly</li>
-<li>Exit Dilation modal no longer erroneously appears outside of Dilation</li>
-<li>A handful of more minor text and typo fixes</li>
+<li>新增确认选项，可隐藏执行批量献祭的符文清理弹窗</li>
+<li>优化了特定条件下导入存档时的界面表现</li>
+<li>特蕾莎的“开局自带永恒升级”升级现在会追溯生效</li>
+<li>离线刻的最小步长由 50ms 调整为 33ms</li>
+<li>因设备休眠产生的“离线”进度现在会按离线时间进行分刻模拟，而不再作为单个超大时间刻一次性结算</li>
+<li>离线/休眠最大可模拟时长由 6 小时提升至 24 小时</li>
+<li>进一步规范了指向特蕾莎复兴商店的文案表述</li>
+<li>调整了天神导航中薇相关条目的排版位置，防止文字重叠</li>
+<li>AMOLED 主题在制作人员滚动画面中现在拥有正确的主题配色</li>
+<li>修复了解锁黑洞时未解锁成就 142 的问题</li>
+<li>修复了现实符文外观未正确处理颜色的问题</li>
+<li>在未处于时间膨胀状态时，不再错误弹出退出时间膨胀弹窗</li>
+<li>若干其他细微文案与错别字修正</li>
 </ul>
 <br>
 `
   },
   {
     date: [2023, 4, 7],
-    name: "Speedrunner and Glyph RNG",
+    name: "速通模式与符文随机机制",
     info: `
-<b>Major Changes:</b><br>
+<b>主要改动：</b><br>
 <ul>
-<li><b>Glyph RNG for Realities 2-21 has been completely overhauled.</b> The new RNG now attempts to give
-you a much more even spread of effects during these Realities; for each group of 5 consecutive Realities,
-you will now see every Glyph type exactly 4 times and every individual effect will always appear <i>at least once</i>
-amongst those 4 choices.
+<li><b>彻底重做了第 2 至第 21 次现实期间的符文随机机制。</b>新算法会在这段阶段内为你提供更均衡的效果分布：每连续 5 次现实为一组，你将恰好见到每种符文类型各 4 次，且每项独立效果在这 4 次备选中必定<i>至少出现一次</i>。
 </li>
-<li>Two side effects of the above change: 2-effect glyphs are now a fair bit more common
-(about 30% more common for replication and dilation and 140% more common for the other three) and the Glyph options for
-your <i>current</i> Reality may have changed when first loading up this version of the game.</li>
-<li>Starting a speedrun save now properly carries over all the other stats which would have normally carried over after
-finishing the game</li>
-<li>Previous speedrun records are now also stored in the save and can now be compared on a newly-added subtab</li>
-<li>Glyph RNG seed can now be modified in-game during a speedrun, as long as you have not realitied yet</li>
-<li>Credits page was updated to include people recently brought on for testing the Reality update on Android</li>
-<li>The "Total Termination" upgrade now affects <i>all</i> Glyph types</li>
+<li>上述改动的两项连带影响：双效果符文现在更为常见（复制符文与时间膨胀符文约提高 30%，其余三种约提高 140%）；首次加载本版本时，你<i>当前</i>这次现实的备选符文可能会发生变化。</li>
+<li>开启速通存档时，现在会正确继承完整通关后本应继承的其余全部统计数据</li>
+<li>过往速通记录现在也会保存在存档中，并可在新增的子标签页中进行对比</li>
+<li>速通模式下，只要尚未进行过现实，现在可以在游戏内修改符文随机种子</li>
+<li>更新了制作人员名单，加入近期参与 Android 版“现实”更新测试的成员</li>
+<li>“彻底终结”升级现在作用于<i>全部</i>符文类型</li>
 </ul>
 <br>
 
-<b>New QoL/features:</b><br>
+<b>新增体验优化与功能：</b><br>
 <ul>
-<li>Real time (in stats) is now paused after gaining the final achievement</li>
-<li>Perk tree interactivity has been made generally more responsive</li>
-<li>Added two new default perk tree layouts (an Android-version grid and \uE010)</li>
-<li>Eternity autobuyer now only triggers at full completion count with ECB perk instead of immediately</li>
-<li>Added a button to reset all individual Glyph cosmetics</li>
-<li>Added a confirmation modal for exiting challenges using the header button</li>
-<li>Shift-clicking the icon on the Glyph filter now bumps it to the next <i>lower</i> threshold</li>
-<li>Glyph presets now have 2 additional slots (5 => 7)</li>
-<li>Added time estimates for reaching max Replicanti and Dilated Time this Reality</li>
-<li>Hovering over the dilation button now shows all time estimate tooltips at once</li>
-<li>Clicking already-bought dilation studies now moves you over to the appropriate related tab</li>
-<li>All progress-locked options now remain permanently modifiable after full game completions</li>
+<li>获得最终成就后，统计中的现实时间现在会自动暂停</li>
+<li>整体提升了复兴树的交互响应速度</li>
+<li>新增两套默认复兴树布局（Android 版网格布局与 \uE010 布局）</li>
+<li>拥有 ECB 复兴时，永恒自动购买器现在会在达到满完成次数时触发，而非立即触发</li>
+<li>新增一键重置所有单个符文外观的按钮</li>
+<li>为通过顶部横幅按钮退出挑战新增了确认弹窗</li>
+<li>按住 Shift 点击符文筛选器图标，现在会将其切换至下一个更<i>低</i>的阈值</li>
+<li>符文预设槽位新增 2 个（5 ➜ 7）</li>
+<li>新增本次现实达到复制器上限与膨胀时间上限的预计耗时</li>
+<li>鼠标悬停在时间膨胀按钮上时，现在会一次性显示全部时间预估提示</li>
+<li>点击已购买的时间膨胀解锁研究，现在会自动跳转至对应的相关标签页</li>
+<li>完整通关后，所有受进度锁定的选项都将永久保持可修改状态</li>
 </ul>
 <br>
 
-<b>Improved UI/Layout:</b><br>
+<b>界面与布局优化：</b><br>
 <ul>
-<li>Speedrun time formatting now has 3 hour digits and suppresses END formatting on some subtabs</li>
-<li>Improved autobuyer textbox contrast on some themes</li>
-<li>Reality header in stats tab now shows cel7-related stats as well</li>
-<li>Clarified how Relic Shard rarity boost and cursed Glyphs work</li>
-<li>Added %/sec to ID8 when relevant</li>
-<li>Added TT to offline progress entries</li>
-<li>Added BH cost scaling to its H2P entry</li>
-<li>Changed AD Dimension purchase buttons to be stylized like cel6 when Continuum is active</li>
-<li>Improved light/dark TS contrast between buyable and bought states</li>
-<li>Speedrun widget now takes up less screen space when collapsed</li>
-<li>Other various minor text fixes</li>
+<li>速通时间格式现支持 3 位小时数，并在部分子标签页中抑制 END 格式显示</li>
+<li>提升了部分主题下自动购买器输入框的对比度</li>
+<li>统计标签页中的现实汇总标题现在也会显示天神 7 相关数据</li>
+<li>进一步说明了遗迹碎片稀有度加成与诅咒符文的工作机制</li>
+<li>适当时机下为第八无限维度添加每秒百分比增长显示</li>
+<li>离线进度条目中新增时间之理显示</li>
+<li>在黑洞的游戏指南条目中补充了花费增长说明</li>
+<li>启用连续统时，反物质维度购买按钮现在会采用类似天神 6 的专属样式</li>
+<li>优化了浅色与深色主题下时间研究“可购买”与“已购买”状态的视觉对比度</li>
+<li>速通悬浮组件折叠后现在占用更少屏幕空间</li>
+<li>其他若干细微文案修正</li>
 </ul>
 <br>
 
-<b>Bugfixes:</b><br>
+<b>错误修复：</b><br>
 <ul>
-<li>Fixed buggy Glyph set names from reskinned Companion Glyphs</li>
-<li>Fixed broken external links in "About the game"</li>
-<li>Fixed AD autobuyer settings being unmodifiable in some cases</li>
-<li>Fixed some display bugs with fractional Infinity/Eternity count</li>
-<li>Recent prestige tab now properly accounts for amplification</li>
-<li>Fixed subtab switching when switching game saves</li>
-<li>Fixed Replicanti estimate not accounting for update rate correctly in some cases</li>
-<li>Fixed Transience of Information not calculating its RM requirement correctly</li>
-<li>Various more minor bugfixes</li>
+<li>修复了更换外观的同伴符文导致符文组合名称异常的问题</li>
+<li>修复了“关于游戏”中失效的外部链接</li>
+<li>修复了部分情况下反物质维度自动购买器设置无法修改的问题</li>
+<li>修复了无限/永恒次数为小数时的若干显示 Bug</li>
+<li>过往重置记录标签页现在会正确计入现实扩增效果</li>
+<li>修复了切换存档时的子标签页切换异常</li>
+<li>修复了部分情况下复制器预计耗时未正确计入更新频率的问题</li>
+<li>修复了“信息的瞬逝”未能正确计算其现实机器需求的问题</li>
+<li>其他若干小型 Bug 修复</li>
 </ul>
 `
   },
   {
     date: [2023, 2, 22],
-    name: "Visuals and Code prep",
+    name: "视觉优化与代码筹备",
     info: `
-<b>Big Changes:</b><br>
+<b>重大改动：</b><br>
 <ul>
-<li>Cloud saving now only saves one slot at a time and does so every 10 minutes instead of every 5.
-  <b>If you are using the Cloud, please back up your saves locally just in case. This was hard to thoroughly
-  test and we don't want you to lose your saves.</b></li>
-<li>Please update your theme to v10 for the best user experience (added a new secret theme)</li>
-<li>Blobs now have color in the font file</li>
-<li>Changed recent prestige page to be an organized table with more information</li>
-<li>Multiversal effect should no longer cause a UI softlock if the game processes too slowly</li>
-<li>Lots of changes on the backend and Github repository in preparation for making the game open-source</li>
+<li>云存档现在每次仅保存一个槽位，且同步间隔由每 5 分钟调整为每 10 分钟。
+  <b>如果你正在使用云存档，请务必在本地备份存档以防万一。此项改动较难彻底测试，我们不希望你丢失任何存档。</b></li>
+<li>请将你的主题更新至 v10 以获得最佳体验（新增了一套隐藏主题）</li>
+<li>字体文件中的 Blob 符号现在带有色彩</li>
+<li>将过往重置记录页面重做为信息更丰富、排版更有序的表格</li>
+<li>当游戏运行速度过慢时，“诸界奥义”效果不再导致界面卡死</li>
+<li>为游戏开源筹备进行了大量后端与 GitHub 仓库改动</li>
 </ul>
 <br>
 
-<b>New QoL/features:</b><br>
+<b>新增体验优化与功能：</b><br>
 <ul>
-<li>5xEP now always triggers before TD autobuyers</li>
-<li>Added time and relic shard modes for auto-reality</li>
-<li>Added tracking for total time across full game completions</li>
-<li>Changed some default player properties to make poor game behavior less likely</li>
-<li>Added an option to invert generated/total TT in study tab</li>
-<li>Expanded info for optimizing prestige for resource/time</li>
-<li>Added a new animation for inverted black holes</li>
+<li>5 倍永恒点数升级现在总会优先于时间维度自动购买器触发</li>
+<li>为自动现实新增“时间”和“遗迹碎片”模式</li>
+<li>新增跨完整通关周目的总耗时统计</li>
+<li>调整了部分默认玩家配置，降低出现异常游戏表现的概率</li>
+<li>在时间研究标签页中新增选项，可切换“已生成/总计”时间之理的显示反转</li>
+<li>扩充了关于按“资源/时间”优化重置收益的提示信息</li>
+<li>为反转黑洞新增了专属动画</li>
 </ul>
 <br>
 
-<b>Improved UI/Layout:</b><br>
+<b>界面与布局优化：</b><br>
 <ul>
-<li>Fixed option dropdown being blurry on some browsers</li>
-<li>Fixed some numbers being formatted with the wrong number of decimal places or not using notation</li>
-<li>Added text for unequippable glyphs in cel7</li>
-<li>Further clarified game/real time behavior in various places</li>
-<li>TS21 now shows its effect as a multiplier</li>
-<li>Increased contrast on reality upgrade buttons</li>
-<li>Made ACHNR perk behave more consistently</li>
-<li>Updated some entries in the credits</li>
-<li>Added max DT this reality</li>
-<li>Fixed a lot of things not being visually disabled in cel7</li>
-<li>Many more minor fixes</li>
+<li>修复了部分浏览器中选项下拉菜单显示模糊的问题</li>
+<li>修复了部分数字小数位数错误或未遵循当前记数法的问题</li>
+<li>为天神 7 中无法装备的符文添加了提示文本</li>
+<li>在多处进一步明确了游戏时间与现实时间的区别</li>
+<li>时间研究 21 现在会以倍率形式显示其效果</li>
+<li>提高了现实升级按钮的视觉对比度</li>
+<li>使 ACHNR 复兴的表现更加稳定一致</li>
+<li>更新了制作人员名单中的部分条目</li>
+<li>新增本次现实的最高膨胀时间显示</li>
+<li>修复了天神 7 中许多本应禁用但视觉上未呈禁用状态的元素</li>
+<li>更多细微修复</li>
 </ul>
 <br>
 
-<b>Bugfixes:</b><br>
+<b>错误修复：</b><br>
 <ul>
-</li><li>Fixed Modern sidebar resource rounding incorrectly
-</li><li>Fixed automator errors on post-completion new games
-</li><li>Fixed some news entry stats not being updated properly
-</li><li>Fixed news repeat buffer not working
-</li><li>Updated progress-locking conditions for some news messages
-</li><li>Fixed edge cases for secret achievements 12 and 42
-</li><li>Fixed cel5-3 memories having the wrong name in offline progress
-</li><li>Fixed Dilated runs not giving EP or being tracked in records
-</li><li>Fixed replicanti time being incorrect in cel7
-</li><li>Fixed hotkeys allowing autobuyers to be changed even when locked
-</li><li>Fixed Continuum H2P entry disappearing in cel7
+<li>修复了现代界面侧边栏资源四舍五入错误的问题</li>
+<li>修复了通关后开启新周目时自动机报错的问题</li>
+<li>修复了部分新闻条目统计数据未正确更新的问题</li>
+<li>修复了新闻防重复缓冲区未生效的问题</li>
+<li>更新了部分新闻消息的进度解锁条件</li>
+<li>修复了隐藏成就 12 与 42 的边界情况</li>
+<li>修复了离线进度中天神 5-3 记忆名称错误的问题</li>
+<li>修复了时间膨胀局未给予永恒点数或未计入统计记录的问题</li>
+<li>修复了天神 7 中复制器耗时显示错误的问题</li>
+<li>修复了快捷键在自动购买器被锁定时仍允许修改其设置的问题</li>
+<li>修复了天神 7 中连续统游戏指南条目消失的问题</li>
 </ul>
 `
   },
   {
     date: [2023, 1, 26],
-    name: "Timewall Reduction",
+    name: "削减时间墙",
     info: `
-<b>Balance Changes:</b><br>
+<b>平衡性调整：</b><br>
 <ul>
-<li>EC4 infinity requirement scales slower (50M => 25M per tier)</li>
-<li>EC11 goals have been reduced by e50 on all tiers</li>
-<li>Improved visibility for cel3 hints (progress is now always visible and accumulates 10x faster)</li>
-<li>Made BH auto-pulse always force charging at 99%, removed adjustability for charge rate</li>
-<li>Momentum grows 2.5x faster</li>
-<li>Reduced final singularity milestone (8e45 => 2.5e45)</li>
-<li>Speedruns now also start with achievements 35 and 76</li>
+<li>降低了永恒挑战 4 的无限次数要求增长幅度（每级 50M ➜ 25M）</li>
+<li>永恒挑战 11 所有层级的目标均下调了 e50</li>
+<li>提升了天神 3 提示的可见度（进度现在始终可见，且累积速度提升至 10 倍）</li>
+<li>黑洞自动脉冲现在始终在 99% 时强制充能，移除了充能速率调节项</li>
+<li>动量的增长速度提升至 2.5 倍</li>
+<li>下调了最终奇点里程碑要求（8e45 ➜ 2.5e45）</li>
+<li>速通模式现在开局还会自带成就 35 与 76</li>
 </ul>
 <br>
 
-<b>New Quality-of-Life:</b><br>
+<b>新增体验优化：</b><br>
 <ul>
-<li>Made TS tree import text persist between closing the modal</li>
-<li>Added "Respec and load" buttons/options for TS loading</li>
-<li>Added "Sort by Level" to glyph inventory</li>
-<li>Auto-EC now holds (but doesn't complete) the next one when paused</li>
+<li>关闭时间研究树导入弹窗后，已输入的导入文本现在会被保留</li>
+<li>为时间研究加载新增“洗点并加载”按钮与选项</li>
+<li>在符文库存中新增“按等级排序”功能</li>
+<li>暂停自动永恒挑战时，现在会保留（但不会自动完成）下一项待进行的永恒挑战</li>
 </ul>
 <br>
 
-<b>Bugfixes:</b><br>
+<b>错误修复：</b><br>
 <ul>
-<li>Modern-Metro themes now have the correct AD color</li>
-<li>Cloud save conflict option buttons now work properly</li>
-<li>"Buy 10" multiplier now always shows</li>
-<li>Crunch modal no longer shows up pre-break with hotkeys</li>
-<li>Next EC rewards now show "Next:" even when capped</li>
-<li>EC requirements no longer scale up after max completions</li>
-<li>Fixed Companion Glyph still counting as a glyph in some cases (LE, nav, achievements)</li>
-<li>Fixed black hole-related achievements not affecting displayed interval/duration</li>
-<li>Cel5 times now account for storing real time</li>
-<li>Cel6 text now updates properly after destabilization</li>
+<li>现代 Metro 主题现在拥有正确的反物质维度配色</li>
+<li>云存档冲突弹窗中的选择按钮现在可正常工作</li>
+<li>“购买 10 个”倍率现在会始终显示</li>
+<li>打破无限前使用快捷键不再弹出大坍缩确认框</li>
+<li>即便已达到上限，下一级永恒挑战奖励现在仍会显示“下一级：”</li>
+<li>永恒挑战达到最大完成次数后，其解锁要求不再继续上涨</li>
+<li>修复了部分情况下同伴符文仍被计入符文数量的问题（例如等级相关、天神导航、成就）</li>
+<li>修复了黑洞相关成就未影响所显示的间隔/持续时间的问题</li>
+<li>天神 5 的计时现在会正确计入储存的现实时间</li>
+<li>瓦解后天神 6 的文案现在会正确刷新</li>
 </ul>
 <br>
 
-<b>Minor Changes:</b><br>
+<b>细微改动：</b><br>
 <ul>
-<li>Improved Cloud conflict detection (eternities in early eternity and max DT in dilation)</li>
-<li>Added ability to hide Google info when Cloud saving</li>
-<li>Added "Common Abbreviations" to H2P</li>
-<li>Added max replicanti text</li>
-<li>Reduced IP/min and EP/min hiding thresholds on prestige buttons</li>
-<li>Added an outline for fully-completed EC studies</li>
-<li>Added cel3 icon to cosmetics</li>
-<li>Made paperclips less invisible</li>
-<li>Fixed more minor typos and made many minor wording improvements</li>
+<li>优化了云存档冲突检测（涵盖永恒前期永恒次数与时间膨胀期最高膨胀时间）</li>
+<li>新增云存档时隐藏 Google 账号信息的选项</li>
+<li>在游戏指南中新增“常见缩写”条目</li>
+<li>新增复制器上限显示文本</li>
+<li>降低了重置按钮上隐藏“无限点数/分钟”和“永恒点数/分钟”的阈值</li>
+<li>为已全部完成的永恒挑战研究节点添加了边框轮廓</li>
+<li>在符文外观中新增天神 3 图标</li>
+<li>让回形针不再那么隐形</li>
+<li>修复了更多细微错别字，并优化了多处文案表述</li>
 </ul>
 `
   },
   {
     date: [2023, 1, 9],
-    name: "The Companion Glyph doesn't want to hurt you",
+    name: "同伴符文并不想伤害你",
     info: `
-<b>Mechanic Changes:</b><br>
+<b>机制改动：</b><br>
 <ul>
-<li>Buffed Break Infinity passive infinity generation upgrade (Cap is now once per 100ms instead of
-  165ms and is reached at a fastest of 50ms instead of 33ms)</li>
-<li>Limited offline ticks to a minimum length of 50ms</li>
-<li>The Companion Glyph no longer counts as a Glyph for the purposes of Glyph-based requirements</li>
+<li>加强了打破无限中的被动无限次数生成升级（上限由每 165ms 一次提升为每 100ms 一次，且最快无限达 50ms 即可达到上限，原为 33ms）</li>
+<li>将离线刻的最小长度限制为 50ms</li>
+<li>同伴符文不再计入任何与符文数量/条件相关的要求</li>
 </ul>
 <br>
 
-<b>Bugfixes:</b><br>
+<b>错误修复：</b><br>
 <ul>
-<li>Fixed EM6 being disabled even if EM200/EM1000 are still locked</li>
-<li>Fixed EM200 applying when auto-eternity is in the wrong mode</li>
-<li>Made EU1 apply properly on-purchase</li>
-<li>Made EU2 always check before EP-based autobuyers trigger</li>
-<li>Fixed being able to enter cel7 while in another celestial reality</li>
-<li>Fixed autobuyers being unmodifiable in early cel7</li>
-<li>Fixed ECB using current IP instead of max IP</li>
-<li>Cleared New! notifications upon loading different saves</li>
-<li>Fixed IC5 erroneously applying C9 effect to tickspeed cost</li>
+<li>修复了 200 / 1000 永恒里程碑尚未解锁时，6 永恒里程碑就被错误禁用的问题</li>
+<li>修复了自动永恒处于错误模式时仍触发 200 永恒里程碑的问题</li>
+<li>使 EU1 在购买时立即正确生效</li>
+<li>使 EU2 始终在基于永恒点数的自动购买器触发前完成检查</li>
+<li>修复了身处其他天神现实时仍可进入天神 7 的问题</li>
+<li>修复了天神 7 前期无法修改自动购买器设置的问题</li>
+<li>修复了 ECB 误用当前无限点数而非最高无限点数的问题</li>
+<li>加载其他存档时现在会清除“新！”提示标记</li>
+<li>修复了无限挑战 5 错误将普通挑战 9 效果应用至计数频率花费的问题</li>
 </ul>
 <br>
 
-<b>Text Changes:</b><br>
+<b>文本改动：</b><br>
 <ul>
-<li>Added warning for lag in animated themes</li>
-<li>Fixed incorrect text on references to the IP formula</li>
-<li>Clarified ach156 only applying to generated TT</li>
-<li>Updated some slightly out-of-date How To Play entries</li>
-<li>Added additional info to Glyph Filter and Alchemy in H2P</li>
-<li>Reworded DT mult from replicanti glyph effect to not use very small numbers</li>
-<li>Improved Perk wording consistency</li>
-<li>Fixed a few spots with unformatted and/or unblinded numbers</li>
-<li>Fixed various punctuation inconsistencies</li>
-<li>Made Big Crunch autobuyer always show interval, even if below update rate</li>
-<li>Moved EC8 ID purchase count nearer to the top of the page</li>
-<li>Added "approximately" to replicanti timer at low amounts</li>
-<li>Made AG button text account for achievements which stop certain resources from being reset</li>
-<li>Added text in a few places for capped upgrades/effects</li>
-<li>Added news ticker suggestions up to Dec 26th, fixed some incorrect news tickers</li>
+<li>为带动画的主题添加了可能卡顿的提示警告</li>
+<li>修正了多处提及无限点数公式时的错误文本</li>
+<li>明确说明成就 156 仅作用于自动生成的时间之理</li>
+<li>更新了部分略微过时的游戏指南条目</li>
+<li>在游戏指南中补充了关于符文筛选与符文炼金的额外说明</li>
+<li>改写了复制符文提供的膨胀时间倍率文案，避免出现极小数值</li>
+<li>提升了复兴文案的一致性</li>
+<li>修复了数处数字未格式化及/或未作盲文处理的显示问题</li>
+<li>统一了多处标点符号用法</li>
+<li>使大坍缩自动购买器始终显示间隔时间，即便低于游戏更新频率</li>
+<li>将永恒挑战 8 的无限维度购买次数显示移至更靠近页面顶部的位置</li>
+<li>复制器数量较低时，在其倒计时中加入了“约”字</li>
+<li>反物质星系按钮文本现在会正确反映那些可防止特定资源重置的成就</li>
+<li>为多处已达上限的升级与效果补充了提示文本</li>
+<li>收录了截至 12 月 26 日的玩家新闻滚动条投稿，并修正了若干错误新闻</li>
 </ul>
 `
   },
   {
     date: [2022, 12, 21],
-    name: "First Post-release Patch",
+    name: "首个发布后补丁",
     info: `
-<b>Various Miscellaneous Changes:</b><br>
+<b>各项杂项改动：</b><br>
 <ul>
-<li>Fixed NC6 not actually spending lower dimensions when purchasing upgrades</li>
-<li>Changed matter scale text ("If every antimatter were...") to only change once per second</li>
-<li>Fixed some text overflow issues in IC3 and reality upgrades</li>
-<li>Reworded reality reminder text</li>
-<li>Fixed Alt-T hotkey not working before completing tickspeed challenge</li>
-<li>Fixed glyph tooltips not appearing in a certain secret theme</li>
-<li>Made clicking challenge header switch to the tab of the innermost challenge</li>
-<li>Changed EU1 perk to apply to all forms of eternity gain, not just manual ones</li>
-<li>Fixed some bugs related to achievement Bulked Up</li>
-<li>Fixed various typos</li>
-<li>Rolled back styling change for unpurchasable upgrades on dark themes</li>
-<li>Fixed ID/TD multiplier tabs disappearing within EC11</li>
-<li>Fixed a game crash when attempting to run empty or invalid automator scripts</li>
-<li>Fixed a few bugs in celestial content</li>
+<li>修复了普通挑战 6 购买升级时并未实际消耗低阶维度的问题</li>
+<li>将物质尺度趣味文本（“如果每个反物质相当于……”）调整为每秒仅刷新一次</li>
+<li>修复了无限挑战 3 与现实升级中的部分文本溢出问题</li>
+<li>改写了现实提醒文本</li>
+<li>修复了完成计数频率挑战前 Alt-T 快捷键无效的问题</li>
+<li>修复了某隐藏主题下符文悬浮提示不显示的问题</li>
+<li>点击顶部挑战状态栏时，现在会跳转至最内层挑战所在的标签页</li>
+<li>将 EU1 复兴改为作用于一切形式的永恒次数获取，不再局限于手动永恒</li>
+<li>修复了与成就“批量强化”相关的若干 Bug</li>
+<li>修复了多处错别字</li>
+<li>回滚了深色主题下不可购买升级的样式改动</li>
+<li>修复了永恒挑战 11 内无限维度/时间维度加成分解标签页消失的问题</li>
+<li>修复了尝试运行空自动机脚本或无效脚本时导致游戏崩溃的问题</li>
+<li>修复了天神内容中的数个 Bug</li>
 </ul>
 `
   },
   {
     date: [2022, 12, 17],
-    name: "The Reality Update",
+    name: "现实更新",
     info: `
-<b>MAJOR STUFF:</b><br>
+<b>重磅内容：</b><br>
 <ul>
-<li>The Reality prestige layer.</li>
-<li>Added Glyphs.</li>
-<li>Added Reality Upgrades.</li>
-<li>Added Perks.</li>
-<li>Added an Automator.</li>
-<li>Added a Black Hole.</li>
-<li>Added Celestials.</li>
-<li>Added a new Modern UI style. The Old UI style is still available as Classic UI.</li>
-<li>Added modals to replace browser alerts, confirmations, and prompts.</li>
-<li>Added a How to Play modal with much more detail compared to the old How to Play.</li>
-<li>Added 5 new rows of achievements.</li>
-<li>Added a Multiplier Breakdown subtab.</li>
-<li>Added more Nicolas Cage.</li>
-<li>Cloud saving is now available to everyone. This needs your Google account.</li>
-<li>Shop tab is now available to everyone.</li>
-<li>Redesigned overall UI styling.</li>
+<li>全新“现实”重置层级。</li>
+<li>新增符文系统。</li>
+<li>新增现实升级。</li>
+<li>新增复兴系统。</li>
+<li>新增自动机。</li>
+<li>新增黑洞。</li>
+<li>新增天神系统。</li>
+<li>新增“现代界面”风格，原有的旧界面仍作为“经典界面”保留。</li>
+<li>新增游戏内自定义弹窗，取代浏览器原生警告、确认与输入框。</li>
+<li>新增“游戏指南”弹窗，内容较旧版大幅充实。</li>
+<li>新增 5 行成就。</li>
+<li>新增“加成分解”子标签页。</li>
+<li>加入更多尼古拉斯·凯奇。</li>
+<li>云存档现面向所有玩家开放（需使用 Google 账号）。</li>
+<li>商店标签页现面向所有玩家开放。</li>
+<li>全面重设计了整体界面视觉样式。</li>
 <li>\uE010</li>
-<li>Rewrote the game UI using the Vue.js framework, significantly improving performance, stability,
-  and code maintainability.</li>
-<li>Added a speedrun mode.</li>
+<li>使用 Vue.js 框架重写了整个游戏界面，大幅提升性能、稳定性与代码可维护性。</li>
+<li>新增速通模式。</li>
 </ul>
 <br>
 
-Options and Accessibility:
+设置与辅助体验：
 <ul>
-<li>Added a content summary modal to help players remember older game mechanics after a long time away.</li>
-<li>Added more keyboard shortcuts.</li>
-<li>Added more confirmations. (can be turned off in options)</li>
-<li>Added animations for Eternity and Dilation. (can be turned off in options)</li>
-<li>Added more community news and new AI news. (generated by AI using data from suggestions by community)</li>
-<li>Added a tutorial glow effect and icon to some buttons when first starting the game.</li>
-<li>Added a dropdown menu for easier selection of themes and notations.</li>
-<li>Added secret number of secret themes, all of which are no longer case sentitive.</li>
-<li>Unlocked secret themes are now permanently available to select from the dropdown.</li>
-<li>Added more notations.</li>
-<li>Added options to import and export saves from files.</li>
-<li>Added a max all Infinity Dimensions button.</li>
-<li>Added a button to minimize TT shop.</li>
-<li>Added 3 more study tree save slots. (total of 6)</li>
-<li>Added a blob.</li>
-<li>Added the ability to edit existing study tree slots.</li>
-<li>Added a modal for automatic selection of study tree paths when shift-clicking.</li>
-<li>Added a line of text on the IC tab telling "All Infinity Challenges unlocked" when all ICs are unlocked.</li>
-<li>Added a line of text on the EC tab telling that how many ECs are unlocked.</li>
-<li>Added options for adjusting save frequency and displaying time since last save.</li>
-<li>Added the ability to name your save file.</li>
-<li>Entries in away progress can now be individually shown or hidden.</li>
-<li>Added the ability to hide tabs and subtabs.</li>
-<li>Added options for adjusting offline progress behavior.</li>
-<li>Added an option to automatically switch tabs on some events.</li>
-<li>Added options to adjust news ticker scroll speed and repetition.</li>
-<li>Added IDs for Challenges and Achievements. (can be turned off in options)</li>
-<li>Added more progress bar information. (EC goal, progress in Dilation until TP gain)</li>
-<li>Added an option to turn off dynamic amount in autobuyers.</li>
-<li>Added a display showing you what type of Infinity/Eternity/Reality you are in, such as Dilation or Challenges</li>
-<li>You can now press other hotkeys while holding down a hotkey without interrupting the held hotkey.</li>
-<li>Info displays are now visible by default. (can be turned off in options)</li>
-<li>Improved import save modal by adding resouce information and offline progress mode selection.</li>
-<li>Number input fields may now have input assistance depending on your browser. (such as up and down arrows
-  on the side)</li>
-<li>Resetting the game now requires inputting a specific phrase in order to prevent accidental resets.</li>
+<li>新增“内容回顾”弹窗，帮助久别重逢的玩家回忆此前解锁的游戏机制。</li>
+<li>新增更多键盘快捷键。</li>
+<li>新增更多确认提示（可在设置中关闭）。</li>
+<li>为永恒与时间膨胀新增专属动画（可在设置中关闭）。</li>
+<li>新增更多社区新闻与全新 AI 生成新闻（由 AI 基于社区投稿数据生成）。</li>
+<li>在初次开局时为部分按钮添加了新手引导高亮光效与图标。</li>
+<li>为外观主题与记数法新增下拉菜单，选择更加便捷。</li>
+<li>新增数量保密的隐藏主题，且所有隐藏主题名称不再区分大小写。</li>
+<li>已解锁的隐藏主题现在会永久保留在下拉列表中供随时切换。</li>
+<li>新增更多记数法。</li>
+<li>新增从文件导入与导出存档的选项。</li>
+<li>新增“全部最大无限维度”按钮。</li>
+<li>新增折叠时间之理商店的按钮。</li>
+<li>新增 3 个时间研究树预设槽位（总计 6 个）。</li>
+<li>新增一个 Blob。</li>
+<li>新增直接编辑已有时间研究树预设槽位的功能。</li>
+<li>新增按住 Shift 点击时间研究树节点时自动选择路径的弹窗。</li>
+<li>当全部无限挑战解锁后，无限挑战标签页会新增一行提示“所有无限挑战已解锁”。</li>
+<li>永恒挑战标签页新增一行文本，显示当前已解锁的永恒挑战数量。</li>
+<li>新增调整自动保存频率与显示距上次保存时间的选项。</li>
+<li>新增自定义存档名称的功能。</li>
+<li>离线进度中的各项条目现在可以单独显示或隐藏。</li>
+<li>新增自定义隐藏标签页与子标签页的功能。</li>
+<li>新增调整离线进度行为的选项。</li>
+<li>新增在特定事件发生时自动切换标签页的选项。</li>
+<li>新增调整新闻滚动条滚动速度与防重复间隔的选项。</li>
+<li>为挑战与成就新增编号显示（可在设置中关闭）。</li>
+<li>新增更多进度条信息（永恒挑战目标、时间膨胀中获取超光速粒子的进度）。</li>
+<li>新增关闭自动购买器动态数值的选项。</li>
+<li>新增顶部状态显示，标明当前正处于何种类型的无限/永恒/现实（如时间膨胀或挑战中）。</li>
+<li>按住某个快捷键的同时按下其他快捷键，现在不会打断当前按住的快捷键。</li>
+<li>信息提示现在默认开启（可在设置中关闭）。</li>
+<li>优化了导入存档弹窗，新增资源信息预览与离线进度模式选择。</li>
+<li>根据浏览器支持情况，数字输入框现可提供输入辅助（如侧边上下微调箭头）。</li>
+<li>重置游戏现在需要输入指定确认短语，以防误触清档。</li>
 </ul>
 <br>
 
-Wording and Layout Changes:
+文案与布局改动：
 <ul>
-<li>Changed "Dimension Shift" to "Dimension Boost".</li>
-<li>Changed "Infinitied stat" to "Infinities".</li>
-<li>Changed "free galaxy" to "Tachyon Galaxy".</li>
-<li>Tickspeed now displays as a X/sec rate instead of a very small fraction X/Y tick time.</li>
-<li>Changed various texts for better clarity.</li>
-<li>Moved Autobuyers subtab to a new Automation tab and added additional controls for other Autobuyers to the tab,
-  such as Infinity Dimension and Replicanti autobuyers.</li>
-<li>Added subsections in the Statistics subtab.</li>
-<li>Footer links have been moved to the new How to Play and About the Game modals.</li>
-<li>Changed some Achievement names and pictures.</li>
-<li>Changed some secret Achievement name and requirements.</li>
-<li>The cost of bought Infinity upgrades is now hidden.</li>
-<li>The "BREAK INFINITY" button is now visible (but locked) even before Automated Big Crunch interval is 0.1s.</li>
-<li>Improved text for post-break cost scaling upgrades.</li>
-<li>The exit Challenge button is now hidden when the player is not in a challenge.</li>
-<li>Eternity Challenges now show their current reward as well as the reward for the next completion.</li>
-<li>Having Eternities no longer prevents the Infinity animation from playing.</li>
-<li>Added colors to the Crunch/Eternity buttons when you have more than e50 of IP/EP; the color shows if you gain less
-  (red), around same (white), or more (green) IP/EP than you currently have.</li>
-<li>Moved study 33 to right side.</li>
-<li>Changed "Normal Dimensions" to "Antimatter Dimensions".</li>
-<li>Changed "Challenges" to "Normal Challenges".</li>
-<li>Fixed some tpyos.</li>
+<li>将“维度变换”更名为“维度提升”。</li>
+<li>将“已无限次数统计”更名为“无限次数”。</li>
+<li>将“免费星系”更名为“超光速粒子星系”。</li>
+<li>计数频率现在以“次/秒”速率显示，而非极小的分数形式“X/Y 刻时长”。</li>
+<li>改写了多处文本以提升清晰度。</li>
+<li>将自动购买器子标签页迁至全新的“自动化”标签页，并集中整合了其他自动购买器的控制项（如无限维度与复制器自动购买器）。</li>
+<li>在统计子标签页中新增了分类小节。</li>
+<li>页面底部的链接已移至全新的“游戏指南”与“关于游戏”弹窗中。</li>
+<li>更改了部分成就的名称与配图。</li>
+<li>更改了部分隐藏成就的名称与达成条件。</li>
+<li>已购买的无限升级现在会隐藏其花费。</li>
+<li>即便自动大坍缩间隔尚未降至 0.1 秒，“打破无限”按钮现在也会以锁定状态提前可见。</li>
+<li>优化了打破无限后花费增长类升级的文本说明。</li>
+<li>未处于挑战中时，“退出挑战”按钮现在会自动隐藏。</li>
+<li>永恒挑战现在会同时显示当前已获得的奖励以及下一次完成可获得的奖励。</li>
+<li>拥有永恒次数后，不再禁止播放无限动画。</li>
+<li>当你拥有超过 e50 的无限点数/永恒点数时，大坍缩/永恒按钮会根据本次重置收益变色：低于当前持有量呈红色、大致相当呈白色、高于当前持有量呈绿色。</li>
+<li>将时间研究 33 移至右侧。</li>
+<li>将“普通维度”更名为“反物质维度”。</li>
+<li>将“挑战”更名为“普通挑战”。</li>
+<li>修复了一些错别宇。</li>
 </ul>
 <br>
 
-New Upgrades and Improved Technical Behavior:
+新增升级与技术表现优化：
 <ul>
-<li>Autobuyers are now unlockable before Infinity with antimatter, but can only be upgraded after completing their
-  respective Challenges.</li>
-<li>Added a new Infinity upgrade for 1e3 IP that gives you 50% of your best IP/min without using Max All,
-  while offline.</li>
-<li>Added a new Eternity milestone that gives you 25% of your best EP/min while offline.</li>
-<li>Added another 2 new milestones that give you Infinities and Eternities while offline.</li>
-<li>The "Infinity Point generation based on fastest Infinity" upgrade now takes all IP multipliers into account.</li>
-<li>Tickspeed calculation is now dynamic, updating immediately instead of requiring an upgrade to be purchased.</li>
-<li>You can buy multiple RG at once if you have enough replicanti; you are no longer limited to one per game tick.</li>
-<li>Improved Time Dimension Max all behavior.</li>
-<li>Normal and Infinity Challenges now give rewards after Big Crunch.</li>
-<li>The Eternity autobuyer can now trigger when you have reached the EC goal, regardless of the settings.</li>
+<li>自动购买器现在可以在无限之前使用反物质解锁，但仍需完成对应挑战后方可升级。</li>
+<li>新增一项消耗 1e3 无限点数的无限升级：离线时以不使用“全部最大”时的历史最高每分钟无限点数的 50% 被动获取无限点数。</li>
+<li>新增一项永恒里程碑：离线时以历史最高每分钟永恒点数的 25% 被动获取永恒点数。</li>
+<li>新增另外 2 项永恒里程碑，允许在离线时被动获取无限次数与永恒次数。</li>
+<li>“基于最快无限生成无限点数”升级现在会计入所有无限点数倍率。</li>
+<li>计数频率现改为动态实时计算，无需再等购买升级后才刷新。</li>
+<li>只要复制器数量充足，现在可以一次性购买多个复制器星系，不再受限于每游戏刻仅能购买一个。</li>
+<li>优化了时间维度“全部最大”的购买逻辑。</li>
+<li>普通挑战与无限挑战现在会在大坍缩后立即发放奖励。</li>
+<li>当你达到永恒挑战目标时，永恒自动购买器现在可无视当前设置自动触发永恒。</li>
 </ul>
 <br>
 
-Balance Changes:
+平衡性调整：
 <ul>
-<li>NC10, 11, and 12 now unlock after 16 Infinities</li>
-<li>Each Achievement grants an additional 1.03x multiplier to Antimatter Dimensions.</li>
-<li>The Big Crunch Autobuyer's initial interval has been halved, requiring only half as much IP to max out, and
-  other autobuyers have drastically lowered initial intervals.</li>
-<li>The 500 IP Infinity upgrade now costs 300 IP.</li>
-<li>Nicolas Cage.</li>
-<li>The 20-eternities milestone was moved to 8-eternities.</li>
-<li>Increased cost scaling for Time Dimensions after 1e6000.</li>
-<li>TS 83 has been hard capped.</li>
-<li>EC10 reward for less than 5 completions has been nerfed (reward at 5 completions is the same).</li>
-<li>Lowered the Dilation unlock requirement from 13000 to 12900 total TT.</li>
-<li>TP gain amount in Dilation is now calculated based on the highest AM reached.</li>
-<li>Purchasing the study to unlock Dilation now requires a 23rd row study purchase.</li>
-<li>Changed the condition of IC1 (now it just applies Challenge restrictions, instead of running them).</li>
-<li>Changed the unlock conditions of IC2 (from 1e5000 to 1e10500) and IC6 (from 1e20000 to 1e22500).</li>
-<li>Changed the goal of IC1 (from 1e850 to 1e650).</li>
-<li>Changed the goal of IC5 (from 1e11111 to 1e16500).</li>
-<li>Added reward to "I forgot to nerf that" (5% mult to 1st AD).</li>
-<li>Added reward to "Is this safe?" (keep 1 RG on Infinity).</li>
-<li>Added reward to "Eternities are the new Infinity" (gain x2 more Eternities).</li>
-<li>Added reward to "This is what I have to do to get rid of you" (remove downside from TS 131 and 133).</li>
-<li>Changed reward of "That's FAST!" (from 1000 to 5000).</li>
-<li>Changed reward of "That's FASTER!" (from 2e5 to 5e5).</li>
-<li>Changed reward of "Forever isn't that long" (from 1e10 to 5e10).</li>
-<li>Changed reward of "Blink of an eye" (from 1e25 with dimension mult to 5e25).</li>
-<li>Changed reward of "That wasn't an eternity" (from 2e25 to 5e25).</li>
-<li>Changed requirement of "The Gods are pleased" (from x600 to x600 outside of NC8).</li>
-<li>Changed requirement of "Daredevil" (from 2 to 3).</li>
-<li>Changed requirement of "Blink of an eye" (from 200 ms to 250 ms).</li>
-<li>Changed requirement of "Game design is my passion (Hevipelle did nothing wrong)" (from 10 sec to 15 sec).</li>
-<li>Changed requirement of "MAXIMUM OVERDRIVE" (from 1e300 IP/min to 1e300 IP).</li>
-<li>Changed requirement of "Eternities are the new Infinity" (from 200 ms to 250 ms).</li>
-<li>Changed requirement of "Is this safe?" (from 30 minutes to 1 hour).</li>
-<li>Changed requirement of "Like feasting" (from 1e100 to 1e90).</li>
-<li>Changed requirement of "No ethical consumption" (from 5e9 to 2e9).</li>
-<li>Changed requirement of "When will it be enough?" (from 1e20000 to 1e18000).</li>
-<li>Changed requirement of "I never liked this infinity stuff anyway" (from 1e140000 to 1e200000).</li>
-<li>Changed requirement of "Unique snowflakes" (from 630 to 569).</li>
-<li>Changed requirement of "Now you're thinking with dilation!" (from 1e600 EP to 1e260000 AM).</li>
-<li>Changed requirement of "This is what I have to do to get rid of you" (from 1e20000 to 1e26000).</li>
-<li>Changed achievement 41 to "No DLC required", "buy 16 IU", "unlock 2 new IU".</li>
-<li>Changed position of "Zero deaths" (from 43 to 64).</li>
-<li>Changed position of "1 Million is a lot" (from 64 to 77).</li>
-<li>Changed position of "How the antitables have turned" (from 77 to 43).</li>
-<li>Swapped achievements 101 and 117.</li>
-<li>Swapped achievements 113 and 124.</li>
-<li>Lowered initial costs of post-break cost scaling upgrades (Tickspeed cost from 3e6 to 1e6,
-  Dimension cost from 1e8 to 1e7).</li>
-<li>NC7 was reworked to not have RNG.</li>
+<li>普通挑战 10、11、12 现在会在达成 16 次无限后解锁。</li>
+<li>每项成就额外提供 1.03 倍反物质维度倍率。</li>
+<li>大坍缩自动购买器的初始间隔减半，满级所需无限点数也减半；其余自动购买器的初始间隔同样大幅降低。</li>
+<li>原价 500 无限点数的无限升级现降价至 300 无限点数。</li>
+<li>尼古拉斯·凯奇。</li>
+<li>原 20 永恒里程碑提前至 8 永恒。</li>
+<li>提高了时间维度在 1e6000 之后的花费增长幅度。</li>
+<li>为时间研究 83 加入了硬上限。</li>
+<li>削弱了永恒挑战 10 在完成次数少于 5 次时的奖励（5 次完成时的满额奖励保持不变）。</li>
+<li>将时间膨胀的解锁要求由 13000 总时间之理下调至 12900。</li>
+<li>时间膨胀中获取的超光速粒子数量现在根据本次膨胀达到的最高反物质计算。</li>
+<li>购买解锁时间膨胀的研究现在需要先购买第 23 行的一项时间研究。</li>
+<li>调整了无限挑战 1 的规则（现在仅直接施加各挑战的限制条件，而不再实际运行它们）。</li>
+<li>调整了无限挑战 2（1e5000 ➜ 1e10500）与无限挑战 6（1e20000 ➜ 1e22500）的解锁条件。</li>
+<li>调整了无限挑战 1 的目标（1e850 ➜ 1e650）。</li>
+<li>调整了无限挑战 5 的目标（1e11111 ➜ 1e16500）。</li>
+<li>为成就“我忘了削弱那个”新增奖励（第一反物质维度获得 +5% 倍率）。</li>
+<li>为成就“这安全吗？”新增奖励（无限时保留 1 个复制器星系）。</li>
+<li>为成就“永恒是新的无限”新增奖励（获得的永恒次数翻倍）。</li>
+<li>为成就“我得怎样才能摆脱你”新增奖励（移除时间研究 131 与 133 的负面效果）。</li>
+<li>调整了成就“真快！”的奖励（1000 ➜ 5000）。</li>
+<li>调整了成就“更快！”的奖励（2e5 ➜ 5e5）。</li>
+<li>调整了成就“永远也没那么长”的奖励（1e10 ➜ 5e10）。</li>
+<li>调整了成就“转瞬之间”的奖励（由 1e25 附带维度倍率调整为 5e25）。</li>
+<li>调整了成就“那可不算永恒”的奖励（2e25 ➜ 5e25）。</li>
+<li>调整了成就“诸神欣喜”的达成条件（由 ×600 调整为在普通挑战 8 之外达到 ×600）。</li>
+<li>调整了成就“胆大妄为”的达成条件（2 ➜ 3）。</li>
+<li>调整了成就“转瞬之间”的达成条件（200 毫秒 ➜ 250 毫秒）。</li>
+<li>调整了成就“游戏设计是我的热情（Hevipelle 没做错任何事）”的达成条件（10 秒 ➜ 15 秒）。</li>
+<li>调整了成就“极致超载”的达成条件（1e300 无限点数/分钟 ➜ 1e300 无限点数）。</li>
+<li>调整了成就“永恒是新的无限”的达成条件（200 毫秒 ➜ 250 毫秒）。</li>
+<li>调整了成就“这安全吗？”的达成条件（30 分钟 ➜ 1 小时）。</li>
+<li>调整了成就“大快朵颐”的达成条件（1e100 ➜ 1e90）。</li>
+<li>调整了成就“绝无道德消费”的达成条件（5e9 ➜ 2e9）。</li>
+<li>调整了成就“什么时候才算够？”的达成条件（1e20000 ➜ 1e18000）。</li>
+<li>调整了成就“反正我本来就不喜欢无限这玩意”的达成条件（1e140000 ➜ 1e200000）。</li>
+<li>调整了成就“独一无二的雪花”的达成条件（630 ➜ 569）。</li>
+<li>调整了成就“现在你懂时间膨胀的门道了！”的达成条件（1e600 永恒点数 ➜ 1e260000 反物质）。</li>
+<li>调整了成就“我得怎样才能摆脱你”的达成条件（1e20000 ➜ 1e26000）。</li>
+<li>将成就 41 修改为“无需 DLC”，条件改为“购买 16 项无限升级”，奖励改为“解锁 2 项新的无限升级”。</li>
+<li>调整了成就“零死亡”的位置（43 ➜ 64）。</li>
+<li>调整了成就“一百万可不少”的位置（64 ➜ 77）。</li>
+<li>调整了成就“风水轮流反物质转”的位置（77 ➜ 43）。</li>
+<li>互换了成就 101 与 117 的位置。</li>
+<li>互换了成就 113 与 124 的位置。</li>
+<li>降低了打破无限后花费增长类升级的初始花费（计数频率花费 3e6 ➜ 1e6，维度花费 1e8 ➜ 1e7）。</li>
+<li>重做了普通挑战 7，移除了随机性。</li>
 </ul>
 <br>
 
-Removed features:
+移除的功能：
 <ul>
-<li>Infinity is now non-fixable.</li>
-<li>Removed autobuyer priority.</li>
-<li>Removed production graph subtab.</li>
-<li>Removed fungame.</li>
-<li>Removed savefixer.</li>
-<li>Removed some news.</li>
-<li>Removed floating text from purchasing Dimensions.</li>
-<li>Removed blob that caused game crash.</li>
+<li>无限不再可重新锁回（固定无限）。</li>
+<li>移除了自动购买器优先级设置。</li>
+<li>移除了产量折线图子标签页。</li>
+<li>移除了趣味小游戏（fungame）。</li>
+<li>移除了存档修复器（savefixer）。</li>
+<li>移除了部分新闻条目。</li>
+<li>移除了购买维度时的飘字效果。</li>
+<li>移除了会导致游戏崩溃的 Blob。</li>
 </ul>
 <br>
 
-Bugfixes:
+错误修复：
 <ul>
-<li>ID and replicanti autobuyer buttons are now hidden in EC8.</li>
-<li>Fixed next Sacrifice multiplier not properly displaying NC8's effect.</li>
-<li>Fixed a bug where IC5's cost increment was applied 2 times.</li>
-<li>Fixed a bug where inverted themes were broken.</li>
-<li>Fixed a bug where resetting the game unlocks a secret achievement.</li>
-<li>Fixed a bug where ECs are showing wrong goals after their 5th completion.</li>
-<li>Fixed a bug where non-antimatter galaxies weren't applying for tickspeed if your total galaxy count was less
-  than 3.</li>
-<li>Fixed a bug where you could produce more than infinite antimatter for 1 tick even if you had a fixed Infinity or
-  were in a challenge.</li>
-<li>Fixed a bug where formatted numbers on autobuyers wouldn't update properly when changing your notation.</li>
-<li>Fixed a bug where Infinity Dimensions would automatically purchase upon unlocking them in EC8 while autobuyers were
-  enabled.</li>
-<li>Fixed a bug where the replicanti upgrade autobuyers would incorrectly display as off upon load/import.</li>
-<li>Fixed a bug where the replicanti interval upgrade would say it would upgrade to a number below the max speed.</li>
-<li>Fixed a bug where your Infinity Dimension mult would show as 0x if you had 0 infinity power.</li>
-<li>Fixed a bug where you could complete EC4 with 1 more Infinity than was allowed, by using the autobuyer.</li>
-<li>Fixed a bug where all non-Dimension Autobuyers didn't respect notation on the cost to reduce their interval.</li>
-<li>Fixed a bug where the Achievement reward from "To infinity!" wasn't working.</li>
-<li>Fixed a bug where the Sacrifice confirmation would show if you pressed the hotkey even when
-  you can't Sacrifice.</li>
-<li>Fixed a bug where the game saved notification would appear twice when importing a save.</li>
-<li>Fixed a bug where the speed of the Tachyon Particle animation was affected your monitor's refresh rate. (if you have
-  a 60hz monitor, it will be the same speed as it was before)</li>
-<li>Fixed a bug where the Achievement unlock notification for unlocking "4.3333 minutes of Infinity" said
-  "Minute of Infinity".</li>
-<li>Fixed a bug where you could still Sacrifice after reaching Infinity.</li>
-<li>Fixed a bug where your free tickspeed upgrade count would display as a negative number shortly after purchasing your
-  first Time Dimension.</li>
-<li>Fixed a bug where you were unable to purchase Dimensions if you had exactly their cost and their cost was below
-  Infinity.</li>
-<li>Fixed a bug where the "X%" text on the progress bar was left aligned rather than centered.</li>
-<li>Fixed a bug where the Achievement image for "Blink of an eye" was a gif.</li>
-<li>Fixed a bug where the Achievement unlock condition of "Yo dawg, I heard you liked infinities" was not checked
-  correctly.</li>
-<li>Fixed a bug where the formula for the displayed multiplier on TS11 was incorrect.</li>
-<li>Fixed a bug where the Sacrifice and Dimension Boost Autobuyer would not honor Autobuyer interval.</li>
-<li>Fixed a bug where the Reality link was just a video of some guy dancing.</li>
-<li>Fixed a bunch of other bugs.</li>
+<li>永恒挑战 8 中现在会隐藏无限维度与复制器自动购买器按钮。</li>
+<li>修复了下一次维度献祭倍率未能正确显示普通挑战 8 效果的问题。</li>
+<li>修复了无限挑战 5 的花费递增被重复应用 2 次的 Bug。</li>
+<li>修复了反色主题显示损坏的 Bug。</li>
+<li>修复了重置游戏时会解锁某项隐藏成就的 Bug。</li>
+<li>修复了永恒挑战在完成第 5 次后显示错误目标的 Bug。</li>
+<li>修复了总星系数少于 3 个时，非反物质星系未作用于计数频率的 Bug。</li>
+<li>修复了在固定无限或挑战中，仍有 1 刻能够产出超过无限反物质的 Bug。</li>
+<li>修复了切换记数法时，自动购买器上已格式化的数字未正确刷新的 Bug。</li>
+<li>修复了在永恒挑战 8 中开启自动购买器时，解锁无限维度会立即自动购买的 Bug。</li>
+<li>修复了加载或导入存档时，复制器升级自动购买器错误显示为关闭的 Bug。</li>
+<li>修复了复制器间隔升级在达到最大速度时仍提示会升级至更低数值的 Bug。</li>
+<li>修复了无限之力为 0 时无限维度倍率显示为 0x 的 Bug。</li>
+<li>修复了借助自动购买器可以超出 1 次无限次数限制完成永恒挑战 4 的 Bug。</li>
+<li>修复了所有非维度自动购买器缩减间隔的花费未遵循当前记数法的 Bug。</li>
+<li>修复了成就“迈向无限！”奖励未生效的 Bug。</li>
+<li>修复了无法进行维度献祭时按快捷键仍弹出献祭确认框的 Bug。</li>
+<li>修复了导入存档时“游戏已保存”通知重复弹出两次的 Bug。</li>
+<li>修复了超光速粒子动画速度受显示器刷新率影响的 Bug（60Hz 显示器下的速度与此前一致）。</li>
+<li>修复了解锁成就“4.3333 分钟的无限”时，解锁通知误显示为“一分钟的无限”的 Bug。</li>
+<li>修复了达到无限后仍可进行维度献祭的 Bug。</li>
+<li>修复了刚购买第一个时间维度后，免费计数频率升级数量短暂显示为负数的 Bug。</li>
+<li>修复了反物质数量恰好等于花费且花费低于无限时无法购买维度的 Bug。</li>
+<li>修复了进度条上的“X%”文字左对齐而非居中的 Bug。</li>
+<li>修复了成就“转瞬之间”图标误用 GIF 动图的 Bug。</li>
+<li>修复了成就“老兄，听说你喜欢无限”的解锁条件检测有误的 Bug。</li>
+<li>修复了时间研究 11 所显示的倍率公式错误的问题。</li>
+<li>修复了维度献祭与维度提升自动购买器不遵循自动购买器间隔的 Bug。</li>
+<li>修复了“现实”链接只是一个某人在跳舞的视频的 Bug。</li>
+<li>修复了其他一大堆 Bug。</li>
+</ul>
 `
   },
   {
     date: [2018, 6, 17],
-    name: "This Update Sucks",
+    name: "这次更新烂透了",
     info: `
-<b>MAJOR STUFF:</b><br>
+<b>重磅内容：</b><br>
 <ul>
-<li>TIME DILATION</li>
-<li>3 ROWS OF SECRET ACHIEVEMENTS</li>
-<li>Added more Nicolas Cage.</li>
-<li>1 new row of achievements.</li>
-<li>Added 3 study tree save slots.</li>
-<li>Greatly improved performance. (up to 5x in certain cases, ~3x in almost all cases)</li>
-<li>Nerfed EC10 reward. ((infinities * EC10 completions * 0.000002+1) >
-(infinities ^ 0.9 * EC10 completions * 0.000002+1))</li>
-<li>Added even more Nicolas Cage.</li>
-<li>Time study 11 has been capped at 1e2500 and now displays its current multiplier.</li>
-<li>Time study 193 has been buffed, requires ~1012680 eternities to cap, rather than 1.5m, and is now capped at 1e13000
-instead of ~1.81e12900/1.5m eternities. (1.02^x) > (1.03^x)</li>
-<li>The second eternity upgrade has been buffed, and now soft caps at 100k, rather than 125k. The end result is very
-slightly higher. ((x/300)^log4(2x)) > ((x/200)^log4(2x))</li>
-<li>EC1 now requires 20k eternities per tier to unlock, down from 25k.</li>
-<li>TD cost scaling has been increased after costs of 1e1300. (this is in addition to the current increase)</li>
-<li>Added additional galaxy cost scaling after 800 galaxies.</li>
-<li>Added a button to buy the maximum amount of eternity point multipliers at once.</li>
-<li>Offline progress processes ~5x faster, and now simulates autobuyers. (please note that offline progress is still
-capped at 1000 ticks, with additional ticks increasing the production of said 1000 ticks)</li>
-<li>Added a new save file system that allows 3 different save files at once all with cloud save enabled, along with
-a new cloud save UI.</li>
-<li>Added an animation to visualize your multiplier gain when you purchase 10 of a dimension, dimension boost/shift,
-or sacrifice.</li>
-<li>Nicolas Cage.</li>
-<li>Added an animation to big crunches. This will only trigger if you haven't eternitied, have a fastest infinity time
-above 1 minute, and haven't broken infinity.</li>
-<li>Added a button in the options menu to disable individual animations.</li>
-<li>Added more news ticker entries</li>
+<li>时间膨胀</li>
+<li>3 行隐藏成就</li>
+<li>加入更多尼古拉斯·凯奇。</li>
+<li>新增 1 行成就。</li>
+<li>新增 3 个时间研究树存档槽位。</li>
+<li>性能大幅提升（特定场景最高提升 5 倍，绝大多数情况下约提升 3 倍）。</li>
+<li>削弱了永恒挑战 10 奖励（(无限次数 * EC10 完成次数 * 0.000002 + 1) ➜ (无限次数 ^ 0.9 * EC10 完成次数 * 0.000002 + 1)）。</li>
+<li>加入甚至更多的尼古拉斯·凯奇。</li>
+<li>时间研究 11 现设上限为 1e2500，并会显示其当前倍率。</li>
+<li>加强了时间研究 193：达到上限所需永恒次数由 150 万降至约 1012680 次，上限由约 1.81e12900 / 150 万永恒提升至 1e13000（1.02^x ➜ 1.03^x）。</li>
+<li>加强了第二项永恒升级，软上限由 12.5 万调整为 10 万，最终收益略高于此前（((x/300)^log4(2x)) ➜ ((x/200)^log4(2x))）。</li>
+<li>永恒挑战 1 每级解锁所需的永恒次数由 2.5 万下调至 2 万。</li>
+<li>提高了时间维度在花费超过 1e1300 后的花费增长幅度（叠加在现有增长之上）。</li>
+<li>在达到 800 个星系后新增了额外的星系花费增长。</li>
+<li>新增一键最大购买永恒点数倍率的按钮。</li>
+<li>离线进度处理速度提升约 5 倍，且现在会模拟自动购买器（注意：离线进度上限仍为 1000 刻，超出的刻数会按比例提高这 1000 刻的产出）。</li>
+<li>新增存档槽系统，可同时管理 3 个独立存档并全部支持云存档，同时配备全新云存档界面。</li>
+<li>新增倍率增长可视化动画，在购买 10 个维度、维度提升/变换或维度献祭时触发。</li>
+<li>尼古拉斯·凯奇。</li>
+<li>新增大坍缩动画：仅在尚未永恒、最快无限时间超过 1 分钟且未打破无限时触发。</li>
+<li>在设置菜单中新增可单独关闭各项动画的按钮。</li>
+<li>新增更多新闻滚动条内容。</li>
 </ul>
 <br>
-<b>Minor stuff:</b><br>
+<b>细微改动：</b><br>
 <ul>
-<li>Reduced the space between the secondary eternity tab buttons.</li>
-<li>The EC3 description now specifies that dimensional sacrifice is disabled.</li>
-<li>Autobuyer inputs now support commas and notation on exponents.</li>
-<li>When purchasing the EP or IP multipliers, autobuyer inputs will now always format the updated value above 1000.</li>
-<li>The size and placement of the auto IP multiplier and auto RG toggles have been adjusted to fit with the other auto
-toggles.</li>
-<li>Total time played now increases at a normal rate inside EC12.</li>
-<li>Fastest infinity time now updates normally inside EC12.</li>
-<li>The time theorem purchasing background is now 20 pixels wider.</li>
-<li>Changed the wording on time study 133 for clarity.</li>
-<li>Added various missing periods to achievements.</li>
-<li>Improved chart performance. (it's still pretty laggy if your settings are too high)</li>
-<li>You can now purchase study 201 while you have EC11/12 bought, but you cannot purchase another path.</li>
-<li>Purchasing study 131 no longer turns off your replicanti galaxy autobuyer, but instead displays it as disabled.</li>
-<li>You can now purchase another split using shift while you have study 201.</li>
-<li>You now purchase max galaxies manually by clicking or using the hotkey with more than 6 eternities.</li>
-<li>You can now purchase single dimension boosts and galaxies by holding shift while purchasing.</li>
-<li>ID8 will now display a rate of change after completing EC7 at least once.</li>
-<li>Added an oxford comma to formatted time values.</li>
-<li>Made the dimensional sacrifice button 40px wider to prevent the text overflowing.</li>
-<li>Made the all tab eternity and infinity point displays 30px wider to prevent the text overflowing.</li>
-<li>Moved the big crunch button up to prevent blocking the statistics and achievement tab buttons.</li>
-<li>Moved the eternity and infinity buttons inwards to prevent the HTML layout jumping around.</li>
-<li>Fixed the placement of certain footers.</li>
-<li>Fixed a typo where a news ticker said "Dimesional Sacrifice" instead of "Dimensional Sacrifice"</li>
-<li>Fixed a bug where TDs displayed a 2x multiplier per purchase when they actually gave a 4x multiplier.</li>
-<li>Fixed a bug where study 51 wouldn't respect notation.</li>
-<li>Fixed a bug where the infinity challenges tab would always show.</li>
-<li>Fixed a bug where the auto RG toggle would jiggle left and right 1 pixel in certain cases.</li>
-<li>Fixed a bug where the rate of change on the 7th dimension wouldn't take into account ID1 while in EC7.</li>
-<li>Fixed a bug where EC12 displayed 0.1 seconds after 5 completions, but actually required 0.0 seconds.</li>
-<li>Fixed a bug where tickspeed elements wouldn't hide correctly in certain cases.</li>
-<li>Fixed a bug where bought eternity challenge unlock studies would show as gray in the dark theme rather than a deep
-purple.</li>
-<li>Fixed a bug where dimensions 5-8 would hide upon eternity even with the 30 eternity milestone.</li>
-<li>Fixed a bug where popup colors weren't inverted in the inverted and inverted metro themes.</li>
-<li>Fixed a bug where the eternity point amount wouldn't show when you imported a save with eternity points into a save
-without them.</li>
-<li>Fixed a bug where locked eternity challenges didn't have a hover effect in the dark metro theme.</li>
-<li>Fixed a bug where popups weren't properly centered.</li>
-<li>Fixed a bug where ID autobuyers would purchase IDs upon unlock even while disabled.</li>
-<li>Fixed a bug where study tree branches drawn to row 22 were off-centered.</li>
-<li>Fixed a bug where EP/min and IP/min peaks wouldn't update properly upon import.</li>
-<li>Fixed a bug where infinity dimension autobuyers wouldn't hide properly upon import.</li>
-<li>Fixed a bug where the IP multiplier autobuyer wouldn't hide properly upon import.</li>
-<li>Fixed a bug where the option to change big crunch modes wouldn't hide properly upon import.</li>
-<li>Fixed a bug where the max buy galaxy interval setting wouldn't hide properly upon import.</li>
-<li>Fixed a bug where the RG autobuyer wouldn't hide properly upon import.</li>
-<li>Fixed a bug where the eternity confirmation option wouldn't hide properly upon import.</li>
-<li>Fixed a bug where the replicanti upgrade autobuyers wouldn't hide properly upon import.</li>
-<li>Fixed a bug where your update rate wouldn't update upon import.</li>
-<li>Fixed a bug where the chart line color wouldn't update properly upon import.</li>
-<li>Fixed a bug where achievement images were being cut off by 4 pixels on the right and bottom sides.</li>
-<li>Fixed a bug where "Yo dawg, I heard you liked infinities..." only required 1e300 times the previous infinity.</li>
-<li>Fixed a bug where the auto sacrifice interval would still display as 0.10 seconds even with the
-double autobuyer speed breaking infinity upgrade.</li>
-<li>Fixed a bug where certain time studies were 1 pixel too far to the left or right.</li>
-<li>Fixed a bug where studies 223 & 224 weren't taken into account when displaying antimatter galaxies as
-distant antimatter galaxies.</li>
-<li>Fixed a bug where study 227 would multiply your 4th time dimension production by 0
-if you had no sacrifice bonus.</li>
-<li>Fixed a bug where the game would say "You have 1 eternity points." rather than "You have 1 eternity point.".</li>
-<li>Fixed a bug where popups would remain open after changing tabs.</li>
-<li>Fixed a bug where you were able to select the achievement images by clicking and dragging over them.</li>
-<li>Fixed a bug where studies 233 and 234 had the wrong classes assigned to them on load.</li>
+<li>缩小了永恒次级标签页按钮之间的间距。</li>
+<li>永恒挑战 3 的描述现在明确注明禁用维度献祭。</li>
+<li>自动购买器输入框现支持逗号及科学记数法指数输入。</li>
+<li>购买永恒点数或无限点数倍率时，自动购买器输入框现在总会格式化超过 1000 的更新后数值。</li>
+<li>调整了自动无限点数倍率与自动复制器星系开关的尺寸和位置，使其与其他自动开关对齐。</li>
+<li>在永恒挑战 12 中，总游戏时间现在会按正常速度增长。</li>
+<li>在永恒挑战 12 中，最快无限时间现在会正常更新。</li>
+<li>时间之理购买区域的背景宽度增加了 20 像素。</li>
+<li>改写了时间研究 133 的文案以提升清晰度。</li>
+<li>为多条成就补全了缺失的句号。</li>
+<li>优化了折线图性能（如果设置过高仍然会比较卡）。</li>
+<li>购买永恒挑战 11/12 的情况下现在可以购买时间研究 201，但不能再选另一条分支。</li>
+<li>购买时间研究 131 不再关闭你的复制器星系自动购买器，而是将其显示为已禁用状态。</li>
+<li>拥有时间研究 201 时，现在可以按住 Shift 购买另一条分支。</li>
+<li>永恒次数超过 6 次时，手动点击或按快捷键购买星系现在会自动购买最大数量。</li>
+<li>现在可以在购买维度提升和星系时按住 Shift 来单次购买。</li>
+<li>至少完成 1 次永恒挑战 7 后，第八无限维度现在会显示变化速率。</li>
+<li>为格式化的时间文本补充了牛津逗号。</li>
+<li>将维度献祭按钮加宽了 40px，防止文字溢出。</li>
+<li>将各标签页顶部的永恒点数与无限点数显示区域加宽了 30px，防止文字溢出。</li>
+<li>上移了大坍缩按钮，避免遮挡统计与成就标签页按钮。</li>
+<li>将永恒与无限按钮向内收拢，防止页面排版来回跳动。</li>
+<li>修复了部分页脚的排版位置。</li>
+<li>修复了新闻滚动条中将“Dimensional Sacrifice”误拼为“Dimesional Sacrifice”的错别字。</li>
+<li>修复了时间维度每次购买显示为 2 倍倍率、实际却提供 4 倍倍率的 Bug。</li>
+<li>修复了时间研究 51 未遵循当前记数法的 Bug。</li>
+<li>修复了无限挑战标签页始终显示的 Bug。</li>
+<li>修复了某些情况下自动复制器星系开关会左右抖动 1 像素的 Bug。</li>
+<li>修复了在永恒挑战 7 中，第七维度的变化速率未计入第一无限维度的 Bug。</li>
+<li>修复了永恒挑战 12 完成 5 次后显示 0.1 秒、实际要求却是 0.0 秒的 Bug。</li>
+<li>修复了特定情况下计数频率相关元素未正确隐藏的 Bug。</li>
+<li>修复了深色主题下已购买的永恒挑战解锁研究显示为灰色而非深紫色的 Bug。</li>
+<li>修复了即使拥有 30 永恒里程碑，永恒时第 5–8 维度仍会隐藏的 Bug。</li>
+<li>修复了反色与反色 Metro 主题下弹窗颜色未反转的 Bug。</li>
+<li>修复了将带有永恒点数的存档导入不含永恒点数的存档时，永恒点数数量不显示的 Bug。</li>
+<li>修复了深色 Metro 主题下未解锁的永恒挑战缺少鼠标悬停效果的 Bug。</li>
+<li>修复了弹窗未正确居中的 Bug。</li>
+<li>修复了无限维度自动购买器在关闭状态下仍会在解锁时自动购买的 Bug。</li>
+<li>修复了连向第 22 行的时间研究树连线偏离中心的 Bug。</li>
+<li>修复了导入存档时每分钟永恒点数与每分钟无限点数峰值未正确更新的 Bug。</li>
+<li>修复了导入存档时无限维度自动购买器未正确隐藏的 Bug。</li>
+<li>修复了导入存档时无限点数倍率自动购买器未正确隐藏的 Bug。</li>
+<li>修复了导入存档时切换大坍缩模式的选项未正确隐藏的 Bug。</li>
+<li>修复了导入存档时最大购买星系间隔设置未正确隐藏的 Bug。</li>
+<li>修复了导入存档时复制器星系自动购买器未正确隐藏的 Bug。</li>
+<li>修复了导入存档时永恒确认选项未正确隐藏的 Bug。</li>
+<li>修复了导入存档时复制器升级自动购买器未正确隐藏的 Bug。</li>
+<li>修复了导入存档时更新频率未同步更新的 Bug。</li>
+<li>修复了导入存档时折线图线条颜色未同步更新的 Bug。</li>
+<li>修复了成就图标右侧与底部被裁切 4 像素的 Bug。</li>
+<li>修复了“老兄，听说你喜欢无限……”仅需上一次无限的 1e300 倍即可达成的 Bug。</li>
+<li>修复了拥有“双倍自动购买器速度”打破无限升级时，自动献祭间隔仍显示为 0.10 秒的 Bug。</li>
+<li>修复了部分时间研究节点左右偏移 1 像素的 Bug。</li>
+<li>修复了判断显示“遥远的反物质星系”时未计入时间研究 223 与 224 的 Bug。</li>
+<li>修复了没有任何献祭加成时，时间研究 227 会将第四时间维度产量乘以 0 的 Bug。</li>
+<li>修复了游戏英文文本误显示为“You have 1 eternity points.”而非单数形式的 Bug。</li>
+<li>修复了切换标签页后弹窗仍保持打开状态的 Bug。</li>
+<li>修复了可以通过点击拖拽选中成就图标的 Bug。</li>
+<li>修复了加载时时间研究 233 与 234 被分配错误样式类的 Bug。</li>
 </ul>
 `
   },
   {
     date: [2018, 4, 1],
-    name: "Fixed a Bug where there wasn't an Update",
+    name: "修复了“没有更新”的 Bug",
     info: `
-Huge thanks to Omsi for helping me a ton with this.<br><br>
-<b>MAJOR STUFF:</b><br>
+衷心感谢 Omsi 为本次更新提供了海量帮助。<br><br>
+<b>重磅内容：</b><br>
 <ul>
-<li>2 NEW ETERNITY CHALLENGES</li>
-<li>12 NEW TIME STUDIES</li>
-<li>Time study 132 has been buffed from a 30% bonus to a 40% bonus.</li>
-<li>Added an achievement bonus for "Popular music": "Replicanti galaxies divide your replicanti by 1.79e308 instead of
-resetting them to 1."</li>
-<li>Added an achievement bonus for "IT'S OVER 9000": "Sacrifice doesn't reset your dimensions."</li>
-<li>Added an achievement bonus for "Like feasting on a behind": "IP multiplier based on time spent this infinity."</li>
-<li>Added an achievement bonus for "What do I have to do to get rid of you": "Time dimensions are multiplied by
-the number of studies you have."</li>
-<li>Added "Infinity" notation.</li>
-<li>Added "Brackets" notation.</li>
-<li>Added an import/export system for the time study tree.</li>
-<li>Added an EP/min & peak EP/min display to the eternity button.</li>
-<li>Added an eternity hotkey.</li>
-<li>Added something to help you pick your theme.</li>
-<li>Added a few more IAPs.</li>
-<li>Reduced the cost of "Double IP gain from all sources" IAP from 50 ➜ 40</li>
+<li>新增 2 项永恒挑战</li>
+<li>新增 12 项时间研究</li>
+<li>时间研究 132 的加成由 30% 加强至 40%。</li>
+<li>为成就“流行音乐”新增奖励：“复制器星系改为将复制器除以 1.79e308，而非重置为 1。”</li>
+<li>为成就“战斗力超过 9000”新增奖励：“维度献祭不再重置你的维度。”</li>
+<li>为成就“大快朵颐”新增奖励：“基于本次无限耗时获得无限点数倍率。”</li>
+<li>为成就“我得怎样才能摆脱你”新增奖励：“时间维度产量乘以你拥有的时间研究数量。”</li>
+<li>新增“无限”记数法。</li>
+<li>新增“括号”记数法。</li>
+<li>新增时间研究树的导入/导出系统。</li>
+<li>在永恒按钮上新增当前每分钟永恒点数与峰值每分钟永恒点数显示。</li>
+<li>新增永恒快捷键。</li>
+<li>新增了一个帮你挑选主题的小东西。</li>
+<li>新增了几项内购项目。</li>
+<li>“所有来源获得的无限点数翻倍”内购价格由 50 ➜ 40。</li>
 </ul>
 <br>
-<b>Minor stuff:</b><br>
+<b>细微改动：</b><br>
 <ul>
-<li>Added an option to not plot drops in production on the chart. (It will instead copy the newest data point)</li>
-<li>Added displays for the current bonuses from time studies 71, 72, and 73.</li>
-<li>Built up speed for 6 hours to do it in 0.5x A presses.</li>
-<li>Changed study 72 to only work on the 4th infinity dimension, but doubled its power. (No effective change)</li>
-<li>Alchemy 120 (Vivification) scaling decreased.</li>
-<li>Fixed a bug where the buttons to purchase time studies wouldn't move in inverted themes on firefox.</li>
-<li>Fixed a bug. Antman, you're good to go.</li>
-<li>Fixed a bug that gave you the ability to set a custom name for your theme when using a secret theme.</li>
-<li>Fixed BLJ. Shoutout to SimpleFlips.</li>
-<li>Fixed a bug that caused purchasing the EP multiplier to require multiple clicks.</li>
-<li>Removed the ghost from the game. Was annoying.</li>
-<li>Fixed a bug that allowed you to earn "Long lasting relationship" in EC7.</li>
-<li>Monkeys no longer eat humans, as intended.</li>
-<li>Fixed a bug where the reward from EC7 could display -1.</li>
-<li>Increased the drop rate of collector's pendant items by 20%.</li>
-<li>Fixed a bug where the infinity requirement for EC4 could be less than 0.</li>
-<li>Transcension gives less Ancient Souls.</li>
-<li>Fixed a bug where the visual display for autobuyer bulk buy settings wouldn't update upon your first eternity.</li>
-<li>Fixed the rickroll. Now it's properly not working.</li>
-<li>Fixed a bug where the EP multiplier would break if its power exceeded 1.79e308.</li>
-<li>Leeroy Jenkins' Battlecry now doesn't trigger Patches.</li>
-<li>Fixed a bug where the confirmation for starting an infinity challenge would say you need to reach infinity.</li>
-<li>Cursors now do circles around the cookie.</li>
-<li>Fixed a bug where the offline progress popup would simply say "While you were away" if nothing happened.</li>
-<li>Traction has been slightly increased to reduce unwanted drifts.</li>
-<li>Fixed a bug that in rare cases would cause the offline progress popup to say you gained "NaNeInfinity" time shards
-or infinity power.</li>
-<li>Fixed a bug where the tickspeed visual display wouldn't update upon any form of reset.</li>
-<li>Bugged a fix where eternity was dumb.</li>
-<li>CS now makes notes go faster in mania.</li>
-<li>Fixed a bug where replicanti were hidden but still unlocked if you eternitied for the 50th time
-while they were locked.</li>
-<li>Dirt is now more abundant.</li>
-<li>Fixed a bug where the 1st dimension wasn't producing the 0th dimension.</li>
-<li>Fixed a bug where The Nameless Ones were too easy.</li>
-<li>Fixed a bug where in a specific case, 2 eternity challenges would appear as running at the same time.</li>
-<li>Increased TukkunFCG YC rewards by 15%.</li>
-<li>Added more space. SPAAAAAAACE</li>
-<li>Fixed a bug where the eternity challenges tab would hide after refreshing with less than 1e2000 antimatter.</li>
-<li>Fixed a bug where eternity challenges wouldn't update correctly upon import.</li>
-<li>Fixed a bug where dimension display values wouldn't update in certain cases.</li>
-<li>Portals are now not red.</li>
-<li>Fixed a bug where the ON/OFF text on the challenge confirmation option wasn't capitalized upon load.</li>
-<li>Reduced GRB's autokill threshold to 2500/2000 power/toughness.</li>
-<li>Fixed a typo where the eternity confirmation option said "Eternity confimation".</li>
-<li>Added bugs because Omsi wants more bugs to fix. Absolute legend, I'm telling you, the queen is legendary.</li>
-<li>Fixed a typo where the reward for "That's faster!" said you started with 20000 antimatter, rather than 200000.</li>
-<li>Added depression to your themes.</li>
-<li>Fixed inconsistencies with the standard notation naming convention.</li>
-<li>Tried to fix a bug where the game was bad but failed. The game is still bad.</li>
-<li>Changed the wording on EC4 to say "X or less" rather than "less than X".
-(It always worked this way, this is just a correction)</li>
-<li>Made donkeys less fast, so you can actually catch them now.</li>
-<li>Changed the wording on the EC2 reward to say "affects 1st Infinity Dimension" rather than
-"affects Infinity Dimensions". (It always worked this way, this is just a correction)</li>
-<li>Increased the base breeding speed of trimps by 10%.</li>
-<li>You can now click through the footer and progress bar to access buttons that they are overlapping.
-(This is for smaller screens)</li>
-<li>Made periods longer.</li>
-<li>Added loot boxes.</li>
-<li>Removed loot boxes.</li>
-<li>Added various missing periods to achievement descriptions.</li>
-<li>Added a missing period to time spent in this eternity.</li>
-Increased the price of creation count increases from 50 god power to 60.</li>
-<li>Added a missing space to the "Autobuyers work twice as fast." upgrade.</li>
-<li>Manually buying max dimension boosts no longer requires 10 eternities or more, and now only requires the bulk buy
-dimension boosts breaking infinity upgrade.</li>
-<li>Did a barrel roll.</li>
-<li>Added more useless patch notes</li>
+<li>新增选项，可在折线图上不绘制产量下跌（改为延续最新的数据点）。</li>
+<li>为时间研究 71、72、73 新增当前加成数值显示。</li>
+<li>蓄力加速了 6 小时，只为用 0.5 次 A 键完成操作。</li>
+<li>将时间研究 72 改为仅作用于第四无限维度，但效果翻倍（实际收益无变化）。</li>
+<li>降低了炼金术 120（活化）的成长曲线。</li>
+<li>修复了 Firefox 浏览器中反色主题下购买时间研究的按钮不会移动的 Bug。</li>
+<li>修复了一只虫子（Bug）。蚁人，你可以出发了。</li>
+<li>修复了使用隐藏主题时可以自定义主题名称的 Bug。</li>
+<li>修复了后跳加速（BLJ）。致敬 SimpleFlips。</li>
+<li>修复了购买永恒点数倍率需要连点多次的 Bug。</li>
+<li>移除了游戏里的幽灵，太烦人了。</li>
+<li>修复了可以在永恒挑战 7 中获得“天长地久”成就的 Bug。</li>
+<li>猴子不再吃人了，符合预期设计。</li>
+<li>修复了永恒挑战 7 的奖励可能显示为 -1 的 Bug。</li>
+<li>将收藏家吊坠物品的掉落率提高了 20%。</li>
+<li>修复了永恒挑战 4 的无限次数要求可能小于 0 的 Bug。</li>
+<li>超越（Transcension）现在给予更少的远古之魂。</li>
+<li>修复了首次永恒后自动购买器批量购买设置的界面显示未更新的 Bug。</li>
+<li>修复了瑞克摇彩蛋，现在它终于能正常地“无法播放”了。</li>
+<li>修复了永恒点数倍率幂次超过 1.79e308 时崩溃的 Bug。</li>
+<li>火车王里诺艾的战吼现在不会再触发海盗帕奇斯。</li>
+<li>修复了开启无限挑战的确认弹窗提示“需要先达到无限”的 Bug。</li>
+<li>鼠标指针现在会绕着饼干转圈圈了。</li>
+<li>修复了离线期间无事发生时，离线进度弹窗仅孤零零显示“在你离开期间”的 Bug。</li>
+<li>略微提高了轮胎抓地力，减少意外漂移。</li>
+<li>修复了极少数情况下离线进度弹窗显示获得了“NaNeInfinity”时间碎片或无限之力的 Bug。</li>
+<li>修复了任何形式的重置后计数频率显示未更新的 Bug。</li>
+<li>给“永恒太蠢了”的修复反向制造了一个 Bug。</li>
+<li>缩圈（CS）现在会让 mania 模式的音符下落更快。</li>
+<li>修复了复制器未解锁时完成第 50 次永恒会导致其虽已解锁却被隐藏的 Bug。</li>
+<li>泥土现在更加充沛了。</li>
+<li>修复了第一维度没有生产第零维度的 Bug。</li>
+<li>修复了无名氏过于简单的 Bug。</li>
+<li>修复了特定情况下 2 个永恒挑战同时显示为运行中的 Bug。</li>
+<li>将 TukkunFCG 的 YC 奖励提高了 15%。</li>
+<li>新增了更多太空。太——空——</li>
+<li>修复了反物质低于 1e2000 时刷新页面会导致永恒挑战标签页隐藏的 Bug。</li>
+<li>修复了导入存档时永恒挑战状态未正确更新的 Bug。</li>
+<li>修复了特定情况下维度显示数值未更新的 Bug。</li>
+<li>传送门现在不是红色的。</li>
+<li>修复了加载时挑战确认选项的 ON/OFF 文本未大写的 Bug。</li>
+<li>将 GRB 的自动击杀阈值降低至 2500/2000 力量/韧性。</li>
+<li>修复了永恒确认选项拼写错误（“Eternity confimation”）的错别字。</li>
+<li>故意加了些 Bug，因为 Omsi 还想修更多 Bug。绝对的传奇，我跟你们说，女王就是传奇。</li>
+<li>修复了“更快！”成就奖励描述写着开局获得 20000 反物质而非 200000 的笔误。</li>
+<li>往你的主题库里加入了抑郁。</li>
+<li>修复了标准记数法命名规范不一致的问题。</li>
+<li>尝试修复“这游戏很烂”的 Bug 但失败了，游戏还是很烂。</li>
+<li>将永恒挑战 4 的描述由“少于 X”修正为“X 或更少”（实际一直如此运行，此处仅作文本更正）。</li>
+<li>把驴子的速度调慢了，现在你总算能追上它们了。</li>
+<li>将永恒挑战 2 奖励描述由“作用于无限维度”修正为“作用于第一无限维度”（实际一直如此运行，此处仅作文本更正）。</li>
+<li>将 Trimps 的基础繁殖速度提高了 10%。</li>
+<li>现在可以穿透页脚与进度条点击被其遮挡的按钮（面向小屏设备优化）。</li>
+<li>把句号拉长了。</li>
+<li>新增了战利品箱。</li>
+<li>移除了战利品箱。</li>
+<li>为多条成就描述补全了缺失的句号。</li>
+<li>为本次永恒耗时补全了缺失的句号。</li>
+<li>将造物数量升级的价格由 50 神力提高至 60 神力。</li>
+<li>为“自动购买器运行速度翻倍。”升级补全了缺失的空格。</li>
+<li>手动最大购买维度提升不再要求达到 10 次永恒，现在仅需解锁“批量购买维度提升”打破无限升级即可。</li>
+<li>做了一个桶滚翻。</li>
+<li>新增了更多毫无用处的更新日志。</li>
 </ul>
 `
   },
   {
     date: [2018, 2, 1],
-    name: "Eternity Challenges",
+    name: "永恒挑战",
     info: `
 <ul>
-<li>NEW TIME STUDIES</li>
-<li>2 new achievement rows</li>
-<li>Made certain news messages only show if you have reached certain levels of progression</li>
-<li>Massively improved performance of calculating dimension costs thanks to SpectralFlame.
-(Cuts cpu usage by up to 2/3 in late-game)</li>
-<li>New news (get it?) ticker entries.</li>
-<li>Added a production chart.</li>
-<li>Added new statistics to replace the scale statistic after 1e100000 antimatter.</li>
-<li>Added a new milestone for 30 eternities: "Start with all normal dimensions available for purchase".</li>
-<li>Added an option to change the update rate of the game, ranging from 33ms to 200ms.
-(before this, it was locked at 50ms)</li>
-<li>The game now partially simulates offline progress, instead of estimating it.</li>
-<li>Added 3 new eternity upgrades.</li>
-<li>Added a reward to the "NEW DIMENSIONS???" achievement, "Your achievement bonus affects Infinity Dimensions."</li>
-<li>Buffed time study 111. (10 ^ (log10(antimatter) / 290- 0.75)) > (10 ^ (log10(antimatter) / 285- 0.75))</li>
-<li>Buffed time study 83. (1.0001^x) > (1.0004^x)</li>
-<li>Nerfed eternity upgrade 1. ((x+1)^3) > (x+1)</li>
-<li>Nerfed eternity upgrade 2. (x^log4(2x)) > ((x/300)^log4(2x) with harsher formula above 125,000)</li>
-<li>Fixed a bunch of bugs and changed a bunch of things. (more detail below)</li>
-<li>Added buy max buttons to Time Dimensions and Time Theorems.</li>
-<li>Added a hotkey for replicanti galaxies. (R)</li><br>
-<li>Nitty gritty:</li>
-<li>Greatly improved the performance of calculating bonus tickspeed from time dimensions.</li>
-<li>Replaced all references to soft resets with references to dimension boosts.</li>
-<li>Made achievements update on import/hardreset.</li>
-<li>Made the game take into account your infinity points gained on crunch for the purposes of
-eternity point gain when you eternity.</li>
-<li>The replicanti interval is now displayed after and reductions / increases.</li>
-<li>Added missing periods to various achievements.</li>
-<li>Made the bonus from time study 131 display next to max replicanti galaxies.</li>
-<li>Added time dimensions to the info scale.</li>
-<li>Changed the description of time study 31 to "Powers up bonuses that are based on your infinitied stat
-(to the power of 4)" from "Powers up existing upgrades based on infinitied stat (to the power of 4)".</li>
-<li>Changed the description of "MAXIMUM OVERDRIVE" to say "Big Crunch with X" instead of "Reach X".</li>
-<li>Added "with reduced effect" to the description of time study 71, 72, and 73.</li>
-<li>Changed the text on autobuy max dimension boosts to "Buy max dimboosts every X seconds:"
-from "Max dimboost interval:". (To achieve parity with the autobuy max galaxies text)</li>
-<li>Made the challenges button always show if you have more than 1 eternity.</li>
-<li>Fixed centering issues with infinity and eternity upgrades.</li>
-<li>Various minor changes to themes to improve consistency. (Too minute to list, even here)</li>
-<li>Made the eternity autobuyer number multiply by 5 when you buy the eternity point multiplier.</li>
-<li>Increased the requirement for "Is This Hell?". (5 > 6.66 seconds)</li>
-<li>Reduced the starting replicanti interval upgrade cost. (1e160 > 1e140)</li>
-<li>Galaxies are labeled "Distant Antimatter Galaxies" when the cost scaling starts. (At 100 galaxies)</li>
-<li>Dimensions no longer produce anything after reaching challenge goal, or after reaching infinity with fixed infinity.
-This is due to the c6 being abusable.</li>
-<li>Made the 7 and 25 eternity milestones work much faster.</li>
-<li>After unlocking bulk dimboosts, clicking dimension boost or pressing D will buy max dimension boosts.</li>
-<li>Moved fake news, don't you dare to sleep, spreading cancer, and one for each dimension to rows 2, 3, 4,
-and 7 respectively.</li>
-<li>Added a visual display of how many galaxies/dim boosts you have next to the cost.</li>
-<li>Added an explanation of hotkeys to the options page.</li>
-<li>Made shift+1-8 purchase singular dimensions and shift+T purchase a singular tickspeed upgrade.</li>
-<li>Reworked the display of the buy time theorem buttons.</li>
-<li>The milestones page now has 2 columns.</li>
-<li>Extended support for standard notation to e3e18, and letter/cancer notation (almost) infinitely.</li>
-<li>Added support for standard, letter and logrithm notation in autobuyer inputs.</li>
-<li>Added "in a challenge" to the description of "Zero Deaths".</li>
-<li>Made most large numbers in achievements be listed in your chosen notation.</li>
-<li>Nerfed "Gift From The Gods"'s achievement reward.</li>
-<li>Made purchasing time theorems with EP require at least 1 time dimension.</li>
-<li>First eternity now takes you to the time dimensions tab.</li>
-<li>Time dimension prices now have 2 decimal places.</li>
-<li>Reformatted the tick interval reduction text for very small numbers.</li>
-<li>The game now keeps track of when you automatically do an infinity, and you can passively gain IP based off the
-IP/min in that run if you go offline (but only if infinity isn't broken).</li>
-<li>Made time study 171 apply retroactively. This was causing an issue with production being much lower than expected
-when going into a long run on the same run as respeccing.</li>
-<li>Fixed a bug where max all wasn't giving achievements when buying dimensions.</li>
-<li>Fixed a bug where the game wouldn't show the default dimensions tab upon hard resetting.</li>
-<li>Fixed a bug where time dimensions were called "X Dimension" rather than "X Time Dimension".</li>
-<li>Fixed a bug where the replicanti galaxy button would show as locked if you had more than
-the listed max replicanti galaxies and study 131.</li>
-<li>Fixed a bug where the last ten eternities average said IP/X rather than EP/X.</li>
-<li>Fixed a bug where the big crunch autobuyer said "X times since last crunch" instead of "X times last crunch".</li>
-<li>Fixed a bug where the challenge records display wouldn't update upon import.</li>
-<li>Fixed a bug where hotkeys wouldn't work sometimes.</li>
-<li>Fixed a bug where secret theme names would display as "0" after refreshing.</li>
-<li>Fixed a bug where time studies would move around when your window size was too small.</li>
-<li>Fixed a bug where infinity dimensions would reset when clicking on a challenge and not entering while
-challenge confirmations were on.</li>
-<li>Fixed a bug where you always had the infinity challenge 1 reward.</li>
-<li>Fixed a bug where eternity milestone classes weren't set correctly upon import.</li>
-<li>Fixed a bug where the eternity autobuyer, sacrifice autobuyer, time dimension tab, and replicanti
-wasn't hiding correctly upon import.</li>
-<li>Fixed a bug where buy max dim boosts was able to buy 1 too many boosts.</li>
-<li>Fixed a bug where the study tree would be off-centered if the game windows wasn't wide enough.</li>
-<li>Fixed a bug where you could buy factions of dimension boosts with dimension boost bulk buy.</li>
-<li>Fixed a bug where your autobuy max dimension boost interval would set itself to itself
-if you eternitied while changing it.</li>
-<li>Fixed a bug where secondary statistic tabs weren't hiding upon import.</li>
-<li>Fixed a bug where replicanti galaxies wouldn't give a bonus if you had less than 3 galaxies.</li>
-<li>Fixed a bug where the dimension boost autobuyer would ignore dimension boost costs until they costed 8th dimensions.
-</li>
-<li>Fixed a bug where the future shop multipliers were displayed before the x rather than after.</li>
-<li>Fixed a bug where the challenge confirmation button's off and on were lowercase.</li>
-<li>Fixed a bug where the static infinity point display would disappear after eternity.</li>
+<li>全新时间研究</li>
+<li>新增 2 行成就</li>
+<li>使部分新闻消息仅在达到对应游戏进度后才会出现</li>
+<li>大幅优化了维度花费的计算性能，感谢 SpectralFlame（后期最多可降低 2/3 的 CPU 占用）</li>
+<li>全新的新闻（“新”闻，懂了吗？）滚动条条目。</li>
+<li>新增产量折线图。</li>
+<li>在达到 1e100000 反物质后，新增了用于替代尺度统计的新统计项。</li>
+<li>新增 30 永恒里程碑：“开局即可购买所有普通维度”。</li>
+<li>新增调整游戏更新频率的选项，范围 33ms 至 200ms（此前锁定为 50ms）。</li>
+<li>游戏现在会对离线进度进行部分模拟，而不再仅作粗略估算。</li>
+<li>新增 3 项永恒升级。</li>
+<li>为“新维度？？？”成就新增奖励：“你的成就加成同时作用于无限维度。”</li>
+<li>加强了时间研究 111（10 ^ (log10(反物质) / 290 - 0.75) ➜ 10 ^ (log10(反物质) / 285 - 0.75)）。</li>
+<li>加强了时间研究 83（1.0001^x ➜ 1.0004^x）。</li>
+<li>削弱了永恒升级 1（(x+1)^3 ➜ (x+1)）。</li>
+<li>削弱了永恒升级 2（x^log4(2x) ➜ (x/300)^log4(2x)，且超过 125,000 后公式更为严格）。</li>
+<li>修复了一大堆 Bug 并改动了许多细节（详见下方）。</li>
+<li>为时间维度与时间之理新增“购买最大”按钮。</li>
+<li>为复制器星系新增快捷键（R）。</li><br>
+<li>细节变动：</li>
+<li>大幅优化了时间维度提供免费计数频率升级的计算性能。</li>
+<li>将所有对“软重置”的称呼统一替换为“维度提升”。</li>
+<li>导入存档或硬重置时现在会同步更新成就状态。</li>
+<li>进行永恒时，现在会将当前大坍缩可获得的无限点数一并计入永恒点数收益。</li>
+<li>复制器间隔现在会直接显示经过增减修正后的最终数值。</li>
+<li>为多条成就补全了缺失的句号。</li>
+<li>将时间研究 131 的加成直接显示在最大复制器星系数量旁。</li>
+<li>在信息尺度统计中加入了时间维度。</li>
+<li>将时间研究 31 的描述由“强化基于已无限次数的现有升级（4 次方）”修改为“强化基于已无限次数的各项加成（4 次方）”。</li>
+<li>将“极致超载”成就描述由“达到 X”修改为“携 X 进行大坍缩”。</li>
+<li>在时间研究 71、72、73 的描述中补充了“但效果减弱”。</li>
+<li>将自动购买最大维度提升的文本由“最大维度提升间隔：”修改为“每隔 X 秒购买最大维度提升：”（与自动购买最大星系文本保持一致）。</li>
+<li>永恒次数超过 1 次时，挑战按钮现在会始终显示。</li>
+<li>修复了无限升级与永恒升级的居中排版问题。</li>
+<li>对各主题进行了若干细微调整以提升视觉一致性（细碎到连这里都列不完）。</li>
+<li>购买永恒点数倍率时，永恒自动购买器设定值现在会自动乘以 5。</li>
+<li>提高了“这里是地狱吗？”的要求（5 秒 ➜ 6.66 秒）。</li>
+<li>降低了复制器间隔升级的初始花费（1e160 ➜ 1e140）。</li>
+<li>当星系花费开始额外增长时（100 个星系起），星系将标注为“遥远的反物质星系”。</li>
+<li>达到挑战目标或在固定无限状态下达到无限后，各维度不再继续产出（防止普通挑战 6 被钻空子刷取）。</li>
+<li>大幅加快了 7 永恒与 25 永恒里程碑的运行速度。</li>
+<li>解锁批量维度提升后，点击维度提升按钮或按 D 键将直接购买最大数量。</li>
+<li>将“假新闻”、“你敢睡觉试试”、“散播癌症”和“每个维度各来一个”分别移至第 2、3、4、7 行。</li>
+<li>在花费旁新增当前已拥有的星系/维度提升数量显示。</li>
+<li>在设置页面新增快捷键说明。</li>
+<li>按住 Shift+1~8 可购买单个维度，按住 Shift+T 可购买单次计数频率升级。</li>
+<li>重做了购买时间之理按钮的界面展示。</li>
+<li>里程碑页面现改为双列布局。</li>
+<li>将标准记数法的支持上限扩展至 e3e18，并将字母/癌症记数法扩展至（近乎）无限。</li>
+<li>自动购买器输入框现支持标准、字母与对数记数法。</li>
+<li>在“零死亡”成就描述中补充了“在挑战中”。</li>
+<li>成就描述中的大部分大数字现在会遵循你所选的记数法显示。</li>
+<li>削弱了“诸神的馈赠”成就奖励。</li>
+<li>使用永恒点数购买时间之理现在要求至少拥有 1 个时间维度。</li>
+<li>首次永恒后现在会自动跳转至时间维度标签页。</li>
+<li>时间维度价格现在保留 2 位小数。</li>
+<li>优化了极小数值下计数频率间隔缩减文本的显示格式。</li>
+<li>游戏现在会记录自动无限的时机，离线时可根据该局的每分钟无限点数被动获取无限点数（仅限未打破无限时）。</li>
+<li>使时间研究 171 追溯生效，修复了洗点后的同一局长时间推进时产量远低于预期的问题。</li>
+<li>修复了“全部最大”购买维度时未触发成就解锁的 Bug。</li>
+<li>修复了硬重置后游戏未自动切回默认维度标签页的 Bug。</li>
+<li>修复了时间维度被误称为“第 X 维度”而非“第 X 时间维度”的 Bug。</li>
+<li>修复了拥有时间研究 131 且复制器星系超过所列上限时，复制器星系按钮显示为锁定的 Bug。</li>
+<li>修复了近十次永恒平均值误显示为 IP/X 而非 EP/X 的 Bug。</li>
+<li>修复了大坍缩自动购买器文本误写为“距上次坍缩 X 倍”而非“上次坍缩的 X 倍”的 Bug。</li>
+<li>修复了导入存档时挑战记录显示未更新的 Bug。</li>
+<li>修复了快捷键有时失效的 Bug。</li>
+<li>修复了刷新后隐藏主题名称显示为“0”的 Bug。</li>
+<li>修复了窗口尺寸过小时时间研究节点四处错位的 Bug。</li>
+<li>修复了开启挑战确认时，点击挑战但选择取消进入仍会重置无限维度的 Bug。</li>
+<li>修复了始终错误享有无限挑战 1 奖励的 Bug。</li>
+<li>修复了导入存档时永恒里程碑样式类未正确设置的 Bug。</li>
+<li>修复了导入存档时永恒自动购买器、献祭自动购买器、时间维度标签页及复制器未正确隐藏的 Bug。</li>
+<li>修复了购买最大维度提升时会多买 1 次的 Bug。</li>
+<li>修复了游戏窗口不够宽时时间研究树偏离中心的 Bug。</li>
+<li>修复了批量购买维度提升时可以买出小数个维度提升的 Bug。</li>
+<li>修复了修改自动购买最大维度提升间隔期间触发永恒会导致该间隔异常覆写的 Bug。</li>
+<li>修复了导入存档时次级统计标签页未正确隐藏的 Bug。</li>
+<li>修复了总星系少于 3 个时复制器星系不提供加成的 Bug。</li>
+<li>修复了维度提升自动购买器在花费达到第八维度前无视维度提升花费的 Bug。</li>
+<li>修复了未来商店倍率显示在“x”之前而非之后的 Bug。</li>
+<li>修复了挑战确认按钮的 on/off 文本为小写的 Bug。</li>
+<li>修复了永恒后静态无限点数显示消失的 Bug。</li>
 </ul>`
   },
   {
     date: [2017, 12, 1],
-    name: "\"Eternity\" update",
+    name: "“永恒”更新",
     info: `
 <ul>
-<li>Time studies tree with free respec</li>
-<li>Eternity Milestones with tons of automation</li>
-<li>Eternity upgrades</li>
-<li>TIME DIMENSIONS</li>
-<li>REPLICANTIS</li>
-<li>More themes made by Omsi</li>
-<li>Disable hotkeys option</li>
-<li>Current IP/min post-break</li>
-<li>Infinity Challenge times</li>
-<li>Past 10 eternities</li>
-<li>Lowered IP multiplier cost by 1 Order of magnitude.</li>
-<li>3 more rows of achievements</li>
-<li>Infinity challenge reward nerfs (1st: 1.5x ➜ 1.3x; 3rd: lowered; 4th: mult^1.1 ➜ mult^1.05)</li>
-<li>More news ticker entries</li>
-<li>Immensely improved performance thanks to break_infinity.js made by Patashu, it replaces decimal.js</li>
-<li>Added LZString for cloud saving purposes.</li>
-<li>Achievement refractoring to reduce save string size made by StrangeTim.</li>
-<li>Commas between exponents option for numbers higher than e100000</li>
-<li>Added logarithm notation</li>
-<li>Made letter and cancer notation last longer.
+<li>可免费洗点的时间研究树</li>
+<li>附带海量自动化功能的永恒里程碑</li>
+<li>永恒升级</li>
+<li>时间维度</li>
+<li>复制器</li>
+<li>由 Omsi 制作的更多外观主题</li>
+<li>禁用快捷键选项</li>
+<li>打破无限后的当前每分钟无限点数显示</li>
+<li>无限挑战耗时记录</li>
+<li>最近 10 次永恒记录</li>
+<li>无限点数倍率升级花费下调 1 个数量级。</li>
+<li>新增 3 行成就</li>
+<li>削弱部分无限挑战奖励（IC1：1.5x ➜ 1.3x；IC3：下调；IC4：倍率^1.1 ➜ 倍率^1.05）</li>
+<li>新增更多新闻滚动条内容</li>
+<li>性能迎来飞跃式提升：感谢 Patashu 开发的 break_infinity.js，取代了原有的 decimal.js</li>
+<li>引入 LZString 以支持云存档压缩。</li>
+<li>重构了成就数据结构以缩减存档字符串长度，感谢 StrangeTim。</li>
+<li>新增选项，可为高于 e100000 的数字指数添加千位分隔逗号</li>
+<li>新增对数记数法</li>
+<li>延长了字母记数法与癌症记数法的适用范围。</li>
 </ul>
 `
   },
@@ -1135,69 +1060,65 @@ if you eternitied while changing it.</li>
     date: [2017, 10, 10],
     info: `
 <ul>
-<li>Complete refactoring for all upgrade UI.</li>
-<li>Minor Upgrade Changes. (Capping some upgrades)</li>
-<li>Kred shop- 3 paid Upgrades- More upgrades (and upgrade improvements) coming in the future.</li>
-<li>8 new Achievements- Achievement Rewards have also been added.</li>
-<li>Infinity Challenges- additional challenges to do going from Inf Dim 2 to current end game and beyond.</li>
-<li>Main Screen UI updates- IP points are now visible everywhere.</li>
-<li>Hotkeys- C for Big Crunch, M for Max All, S for Dimensional Sacrifice, D for Dimension Shift/Boost,
-G for Antimatter Galaxy, Numbers 1-8 for Buy 10 (D1-8), A for Toggle Autobuyers.</li>
-<li>Bug Fixes- At least 2, including a percentage buff.</li>
+<li>全面重构所有升级界面。</li>
+<li>细微升级调整（为部分升级设定上限）。</li>
+<li>Kred 商店——首批推出 3 项付费升级，未来将持续新增更多升级与强化。</li>
+<li>新增 8 项成就，同时实装成就奖励系统。</li>
+<li>无限挑战——涵盖从第二无限维度至当前终局及更远阶段的全新挑战。</li>
+<li>主界面更新——无限点数现于所有页面可见。</li>
+<li>快捷键——C 键大坍缩、M 键全部最大、S 键维度献祭、D 键维度变换/提升、G 键反物质星系、数字键 1–8 购买 10 个对应维度（D1–8）、A 键切换自动购买器。</li>
+<li>错误修复——至少修复了 2 个 Bug，包含一项百分比加成增强。</li>
 </ul>`
   },
   {
     date: [2017, 9, 25],
     info: `
 <ul>
-<li>NEW DIMENSIONS?</li>
-<li>Super Secret Post-Infinity Dimensions added. Get more antimatter to find out!</li>
-<li>Post-break double galaxy upgrade nerfed. It now gives 50% more.</li>
-<li>Four new post-break upgrades added.</li>
-<li>Scaling of the dimension cost multiplier increased.</li>
-<li>Eight new achievements added.</li>
-<li>Cloud saving maybe added.</li>
-<li>Refunded Dimension cost increase multiplier and changed the cost.</li>
+<li>新维度？</li>
+<li>新增超级神秘的无限后维度。积累更多反物质去一探究竟吧！</li>
+<li>削弱了打破无限后的双倍星系升级，现改为额外提升 50%。</li>
+<li>新增四项打破无限后的升级。</li>
+<li>提高了维度花费倍率的增长幅度。</li>
+<li>新增八项成就。</li>
+<li>或许加入了云存档功能。</li>
+<li>退还了维度花费增长倍率升级并调整了其花费。</li>
 </ul>`
   },
   {
     date: [2017, 9, 19],
-    name: "Breaking Infinity",
+    name: "打破无限",
     info: `
 <ul>
-<li>Post infinity content added (Breaking infinity), requires big crunch speed to be maxed.</li>
-<li>New upgrade tree pre-breaking, included one upgrade that be taken multiple times to
-increase infinity point gains.</li>
-<li>Eight late game post-breaking upgrades.</li>
-<li>Eight new achievements.</li>
-<li>Reworked autobuyer prices and times, full refund for all points spent on them.</li>
-<li>Autobuyers now can be upgraded beyond 0.1 seconds, and they also now 'wait' after their interval has passed,
-instantly buying once they are able to.</li>
-<li>Automatic DimBoosts, Galaxies, and Big Crunches now have an input box.</li>
-<li>Unique achievement rewards for multiple achievements.</li>
-<li>Zero galaxies now gives 11% tickspeed.</li>
-<li>Galaxies past two give diminishing returns, Faster than a Potato made easier to compensate.</li>
-<li>Game now updates 20 times a second with increased performance, max autobuyer speed is not impacted.</li>
-<li>Autobuyer settings are now saved in between sessions.</li>
-<li>Monitor scaling issues mainly fixed.</li>
-<li>Priority should be working properly.</li>
-<li>Big crunch button is now less obtrusive.</li>
-<li>Your screen no longer defaults to the dimensions tab when you reach infinity
-(if you have broken infinity or if your fastest time to reach infinity is less than one minute).</li>
-<li>More statistics have been added such as record challenge times and last ten infinities.</li>
-<li>Times below one minute are now kept at two decimal points of precision.</li>
-<li>Percentage increase per second for dimensions 1-8 are now kept to two decimal points of precision.</li>
-<li>The reset button works better now.</li>
+<li>新增无限后内容（打破无限），需先将大坍缩自动购买器速度升至满级。</li>
+<li>新增打破无限前的升级树，包含一项可重复购买以提升无限点数收益的升级。</li>
+<li>新增八项后期打破无限升级。</li>
+<li>新增八项成就。</li>
+<li>重做了自动购买器价格与间隔时间，全额退还此前投入的全部点数。</li>
+<li>自动购买器现可突破 0.1 秒限制继续升级，并在间隔结束后进入“待命”状态，一旦条件满足即刻购买。</li>
+<li>自动维度提升、自动星系与自动大坍缩现均配有数值输入框。</li>
+<li>为多项成就新增独特成就奖励。</li>
+<li>拥有 0 个星系时现在提供 11% 计数频率加成。</li>
+<li>超过两个星系后收益递减，同时下调了“比土豆还快”成就的难度作为补偿。</li>
+<li>游戏现以每秒 20 次的频率更新且性能更高，自动购买器最高速度不受影响。</li>
+<li>自动购买器设置现在会在不同会话间保留。</li>
+<li>基本修复了显示器缩放异常问题。</li>
+<li>优先级设置现在应能正常工作。</li>
+<li>大坍缩按钮现在不再那么碍眼。</li>
+<li>达到无限时不再默认切回维度标签页（若你已打破无限，或最快无限时间短于 1 分钟）。</li>
+<li>新增更多统计项，如挑战最快记录与最近十次无限记录。</li>
+<li>低于一分钟的耗时现在保留两位小数精度。</li>
+<li>第 1–8 维度的每秒百分比增长现在保留两位小数精度。</li>
+<li>重置按钮现在更好用了。</li>
 </ul>`
   },
   {
     date: [2017, 9, 7],
-    name: "Challenges",
+    name: "挑战",
     info: `
 <ul>
-<li>Added 12 challenges.</li>
-<li>Added 8 new achievements.</li>
-<li>Added autobuyers.</li>
+<li>新增 12 项挑战。</li>
+<li>新增 8 项成就。</li>
+<li>新增自动购买器。</li>
 </ul>`
   },
   {
@@ -1206,27 +1127,26 @@ instantly buying once they are able to.</li>
     date: [2017, 8, 30],
     info: `
 <ul>
-<li>Added news on top of the page.</li>
-<li>Added a multiplier for completing a row of achievements.</li>
-<li>New letter notation option.</li>
-<li>Nerfed galaxies from +3% to +2%.</li>
-<li>Added 8 new achievements.</li>
-<li>Added Dimensional Sacrifice, appears at 5th dimension shift/boost.</li>
-<li>More notations!</li>
-<li>Bar until infinity at the bottom.</li>
-<li>Some UI changes.</li>
+<li>在页面顶部新增新闻滚动条。</li>
+<li>新增完成整行成就时的倍率加成。</li>
+<li>新增字母记数法选项。</li>
+<li>削弱了星系加成（+3% ➜ +2%）。</li>
+<li>新增 8 项成就。</li>
+<li>新增维度献祭，于第 5 次维度变换/提升时解锁。</li>
+<li>新增更多记数法！</li>
+<li>在页面底部新增通往无限的进度条。</li>
+<li>若干界面改动。</li>
 </ul>`
   },
   {
     date: [2017, 8, 24],
-    name: "Infinity",
+    name: "无限",
     info: `
 <ul>
-<li>Now when you get to 1.7e308 antimatter, you reach infinity, and you can reset again at infinity,
-gaining infinity points.</li>
-<li>You can use infinity points for upgrades.</li>
-<li>The game also now runs 6 hours while it is closed.</li>
-<li>In addition there are some graphic updates.</li>
+<li>现在当你达到 1.7e308 反物质时即可抵达无限，并可在无限处再次重置以获取无限点数。</li>
+<li>你可以使用无限点数购买升级。</li>
+<li>游戏在关闭后现在最多也可离线运行 6 小时。</li>
+<li>此外还包含若干画面与视觉更新。</li>
 </ul>`
   },
   // These were originally spread throughout 3/5 to 7/5.
@@ -1235,14 +1155,14 @@ gaining infinity points.</li>
     date: [2017, 5, 7],
     info: `
 <ul>
-<li>Added this changelog, fixed money displaying problem. Added a title to the HTML.</li>
-<li>The game now works offtab.</li>
-<li>Fixed the bug with costs showing for example 1000 SxTg.</li>
-<li>Visual update! And statistics.</li>
-<li>Added export and import options.</li>
-<li>Added save button although game saves every 10 seconds.</li>
-<li>Slightly smaller text and added a max all button.</li>
-<li>Saves should now FINALLY work properly.</li>
+<li>新增本更新日志，修复了货币显示问题，并为 HTML 页面添加了标题。</li>
+<li>游戏现在支持在后台标签页中持续运行。</li>
+<li>修复了花费误显示为例如“1000 SxTg”的 Bug。</li>
+<li>视觉界面更新！并新增统计页面。</li>
+<li>新增导出与导入存档选项。</li>
+<li>新增手动保存按钮（尽管游戏每 10 秒就会自动保存一次）。</li>
+<li>略微缩小了字号，并新增“全部最大”按钮。</li>
+<li>存档系统现在总算能正常工作了。</li>
 </ul>`
   }
 ];

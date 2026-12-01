@@ -12,11 +12,11 @@ export const normalChallenges = [
     isQuickResettable: false,
     description() {
       return PlayerProgress.eternityUnlocked()
-        ? "reach Infinity for the first time outside of a challenge."
-        : "reach Infinity for the first time.";
+        ? "在挑战外首次达成无限。"
+        : "首次达成无限。";
     },
-    name: "1st Antimatter Dimension Autobuyer",
-    reward: "Upgradeable 1st Antimatter Dimension Autobuyer",
+    name: "第一反物质维度自动购买器",
+    reward: "可升级的第一反物质维度自动购买器",
     lockedAt: DC.D0,
   },
   {
@@ -24,10 +24,10 @@ export const normalChallenges = [
     legacyId: 2,
     isQuickResettable: false,
     description:
-      () => "buying Antimatter Dimensions or Tickspeed upgrades halts production of all Antimatter Dimensions. " +
-      `Production gradually returns to normal over ${formatInt(3)} minutes.`,
-    name: "2nd Antimatter Dimension Autobuyer",
-    reward: "Upgradeable 2nd Antimatter Dimension Autobuyer",
+      () => "购买反物质维度或计数频率升级将暂停所有反物质维度的生产。" +
+      `产量将在 ${formatInt(3)} 分钟内逐渐恢复正常。`,
+    name: "第二反物质维度自动购买器",
+    reward: "可升级的第二反物质维度自动购买器",
     lockedAt: DC.D0,
   },
   {
@@ -35,20 +35,20 @@ export const normalChallenges = [
     legacyId: 3,
     isQuickResettable: false,
     description:
-      `the 1st Antimatter Dimension is heavily weakened, but gets an uncapped exponentially increasing multiplier.
-        This multiplier resets after Dimension Boosts and Antimatter Galaxies.`,
-    name: "3rd Antimatter Dimension",
-    reward: "Upgradeable 3rd Antimatter Dimension Autobuyer",
+      `第一反物质维度被大幅削弱，但会获得一个无上限的指数级增长加成。
+        该加成会在维度提升和反物质星系后重置。`,
+    name: "第三反物质维度",
+    reward: "可升级的第三反物质维度自动购买器",
     lockedAt: DC.D0,
   },
   {
     id: 4,
     legacyId: 8,
     isQuickResettable: false,
-    description: "buying an Antimatter Dimension automatically erases all lower tier Antimatter Dimensions, " +
-      "like a sacrifice without the boost.",
-    name: "4th Antimatter Dimension Autobuyer",
-    reward: "Upgradeable 4th Antimatter Dimension Autobuyer",
+    description: "购买反物质维度会自动清除所有低阶反物质维度，" +
+      "如同没有加成的维度献祭。",
+    name: "第四反物质维度自动购买器",
+    reward: "可升级的第四反物质维度自动购买器",
     lockedAt: DC.D0,
   },
   {
@@ -56,19 +56,19 @@ export const normalChallenges = [
     legacyId: 6,
     isQuickResettable: false,
     description:
-      () => `the Tickspeed purchase multiplier starts at ${formatX(1.080, 0, 3)} instead of ${formatX(1.1245, 0, 3)}.`,
-    name: "5th Antimatter Dimension Autobuyer",
-    reward: "Upgradeable 5th Antimatter Dimension Autobuyer",
+      () => `计数频率购买加成初始为 ${formatX(1.080, 0, 3)} 而非 ${formatX(1.1245, 0, 3)}。`,
+    name: "第五反物质维度自动购买器",
+    reward: "可升级的第五反物质维度自动购买器",
     lockedAt: DC.D0,
   },
   {
     id: 6,
     legacyId: 10,
     isQuickResettable: false,
-    description: () => `upgrading each Antimatter Dimension costs the Antimatter Dimension ${formatInt(2)} tiers ` +
-      "below it instead of antimatter. Antimatter Dimension prices are modified.",
-    name: "6th Antimatter Dimension Autobuyer",
-    reward: "Upgradeable 6th Antimatter Dimension Autobuyer",
+    description: () => `升级每个反物质维度需要消耗比其低 ${formatInt(2)} 阶的反物质维度而非反物质。` +
+      "反物质维度价格已调整。",
+    name: "第六反物质维度自动购买器",
+    reward: "可升级的第六反物质维度自动购买器",
     lockedAt: DC.D0,
   },
   {
@@ -76,61 +76,60 @@ export const normalChallenges = [
     legacyId: 9,
     isQuickResettable: false,
     description: () =>
-      `the multiplier from buying ${formatInt(10)} Antimatter Dimensions is reduced to ${formatX(1)}. This increases by
-        ${formatX(0.2, 1, 1)} per Dimension Boost, to a maximum of ${formatX(2)}, and is unaffected by any upgrades.`,
-    name: "7th Antimatter Dimension Autobuyer",
-    reward: "Upgradeable 7th Antimatter Dimension Autobuyer",
+      `购买 ${formatInt(10)} 个反物质维度的加成降低为 ${formatX(1)}。每次维度提升使该加成增加 ` +
+        `${formatX(0.2, 1, 1)}，最高达到 ${formatX(2)}，且不受任何升级影响。`,
+    name: "第七反物质维度自动购买器",
+    reward: "可升级的第七反物质维度自动购买器",
     lockedAt: DC.D0,
   },
   {
     id: 8,
     legacyId: 11,
     isQuickResettable: false,
-    description: `Dimension Boosts provide no multiplier and Antimatter Galaxies cannot be bought. Dimensional
-      Sacrifice resets antimatter and all Antimatter Dimensions, but also gives a significantly stronger multiplier.`,
-    name: "8th Antimatter Dimension Autobuyer",
-    reward: "Upgradeable 8th Antimatter Dimension Autobuyer",
+    description: `维度提升不提供加成，且无法购买反物质星系。维度献祭会重置反物质和所有反物质维度，` +
+      `但同时也会提供显著更强的加成。`,
+    name: "第八反物质维度自动购买器",
+    reward: "可升级的第八反物质维度自动购买器",
     lockedAt: DC.D0,
   },
   {
     id: 9,
     legacyId: 5,
     isQuickResettable: true,
-    description: () => `whenever you buy Tickspeed upgrades or ${formatInt(10)} of an Antimatter Dimension, ` +
-      "everything else of equal cost will increase to its next cost step.",
-    name: "Tickspeed Autobuyer",
-    reward: "Upgradeable Tickspeed Autobuyer",
+    description: () => `每当你购买计数频率升级或 ${formatInt(10)} 个反物质维度时，` +
+      "所有相同价格的其他项目都会提升到下一个价格档位。",
+    name: "计数频率自动购买器",
+    reward: "可升级的计数频率自动购买器",
     lockedAt: DC.D0,
   },
   {
     id: 10,
     legacyId: 4,
     isQuickResettable: false,
-    description: () => `there are only ${formatInt(6)} Antimatter Dimensions. Dimension Boost ` +
-      "and Antimatter Galaxy costs are modified.",
-    name: "Automated Dimension Boosts",
-    reward: "Dimension Boosts Autobuyer",
+    description: () => `只存在 ${formatInt(6)} 个反物质维度。维度提升` +
+      "和反物质星系的价格已调整。",
+    name: "自动化维度提升",
+    reward: "维度提升自动购买器",
     lockedAt: DC.D16,
   },
   {
     id: 11,
     legacyId: 12,
     isQuickResettable: true,
-    description: () => `there is normal matter which rises once you have at least ${formatInt(1)} 2nd Antimatter ` +
-      "Dimension. If it exceeds your antimatter, it will Dimension Boost without giving the bonus.",
-    name: "Automated Antimatter Galaxies",
-    reward: "Antimatter Galaxies Autobuyer",
+    description: () => `当你拥有至少 ${formatInt(1)} 个第二反物质维度时，普通物质会开始增长。` +
+      "如果它超过你的反物质，将触发一次不提供加成的维度提升。",
+    name: "自动化反物质星系",
+    reward: "反物质星系自动购买器",
     lockedAt: DC.D16,
   },
   {
     id: 12,
     legacyId: 7,
     isQuickResettable: false,
-    description: () => `each Antimatter Dimension produces the Dimension ${formatInt(2)} tiers below it
-      instead of ${formatInt(1)}. Both 1st and 2nd Dimensions produce antimatter.
-      The 2nd, 4th, and 6th Dimensions are made stronger to compensate.`,
-    name: "Automated Big Crunches",
-    reward: "Big Crunches Autobuyer",
+    description: () => `每个反物质维度生产比其低 ${formatInt(2)} 阶的维度而非 ${formatInt(1)} 阶。` +
+      `第一和第二反物质维度均生产反物质。第二、第四和第六反物质维度获得强化以作补偿。`,
+    name: "自动化大坍缩",
+    reward: "大坍缩自动购买器",
     lockedAt: DC.D16,
   }
 ];

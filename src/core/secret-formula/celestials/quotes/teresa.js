@@ -2,30 +2,30 @@ export const teresaQuotes = {
   initial: {
     id: 0,
     lines: [
-      "We have been observing you.",
-      "You have shown promise with your bending of Reality.",
-      "We are the Celestials, and we want you to join us.",
-      "My name is Teresa, the Celestial Of Reality.",
-      "Prove your worth.",
+      "我们一直在注视着你。",
+      "你对现实的扭曲展现出了非凡的潜质。",
+      "我们是天神，我们愿邀你加入我们的行列。",
+      "吾名特蕾莎，现实之神。",
+      "证明你的价值吧。",
     ]
   },
   unlockReality: {
     id: 1,
     lines: [
-      "I will let you inside my Reality, mortal. Do not get crushed by it."
+      "我准许你踏入我的现实，凡人。别被它碾得粉碎。"
     ]
   },
   completeReality: {
     id: 2,
     lines: [
-      "Why are you still here... you were supposed to fail."
+      "你为何还站在这里……你本该败亡的。"
     ]
   },
   effarig: {
     id: 3,
     lines: [
-      "You are still no match for us.",
-      "I hope the others succeed where I have failed."
+      "你依然不是我们的对手。",
+      "愿其他天神能做成我未能做成之事。"
     ]
   }
 };

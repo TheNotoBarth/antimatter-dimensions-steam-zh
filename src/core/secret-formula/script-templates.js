@@ -37,15 +37,15 @@ export const automatorTemplates = {
     },
     {
       name: "boolean",
-      boolDisplay: [true, false],
+      boolDisplay: ["是", "否"],
     },
     {
       name: "nowait",
-      boolDisplay: ["Continue onward", "Keep buying Studies"],
+      boolDisplay: ["继续执行", "持续购买时间研究"],
     },
     {
       name: "mode",
-      boolDisplay: ["X times highest", "Seconds since last"],
+      boolDisplay: ["最高值的 X 倍", "距上次的秒数"],
       map: x => (x ? "mult" : "time"),
     },
   ],
@@ -67,130 +67,117 @@ export const automatorTemplates = {
   scripts: [
     {
       name: "Climb EP",
-      description: `This script performs repeated Eternities, attempting to re-purchase a Time Study Tree every
-        Eternity. Autobuyer settings must be supplied for the Infinity and Eternity Autobuyers. The script will
-        repeat until a final Eternity Point value is reached.`,
+      description: "此脚本会反复执行永恒，并在每次永恒时尝试重新购买指定的时间研究树。" +
+        "需要为自动无限与自动永恒提供自动购买器设置。脚本将循环运行，直至达到目标永恒点数。",
       inputs: [
-        { name: "treeStudies", type: "tree", prompt: "Or directly enter your time studies" },
-        { name: "treeNowait", type: "nowait", prompt: "Missing Study behavior" },
-        { name: "finalEP", type: "decimal", prompt: "Target EP" },
-        { name: "autoInfMode", type: "mode", prompt: "Infinity Autobuyer Mode" },
-        { name: "autoInfValue", type: "decimal", prompt: "Infinity Autobuyer Threshold" },
-        { name: "autoEterMode", type: "mode", prompt: "Eternity Autobuyer Mode" },
-        { name: "autoEterValue", type: "decimal", prompt: "Eternity Autobuyer Threshold" },
+        { name: "treeStudies", type: "tree", prompt: "或直接输入你的时间研究树" },
+        { name: "treeNowait", type: "nowait", prompt: "缺少时间研究时的行为" },
+        { name: "finalEP", type: "decimal", prompt: "目标永恒点数" },
+        { name: "autoInfMode", type: "mode", prompt: "无限自动购买器模式" },
+        { name: "autoInfValue", type: "decimal", prompt: "无限自动购买器阈值" },
+        { name: "autoEterMode", type: "mode", prompt: "永恒自动购买器模式" },
+        { name: "autoEterValue", type: "decimal", prompt: "永恒自动购买器阈值" },
       ],
       warnings: () => {
         const list = [];
         if (!RealityUpgrade(10).isBought) {
-          list.push(`This script will be unable to properly set Autobuyer modes without at least ${formatInt(100)}
-            Eternities. Consider getting Reality Upgrade "${RealityUpgrade(10).name}" before using this at the start
-            of a Reality.`);
+          list.push(`在永恒次数不足 ${formatInt(100)} 次时，此脚本无法正确设置自动购买器模式。` +
+            `建议先购买现实升级“${RealityUpgrade(10).name}”，再于现实初期使用此模板。`);
         }
         // Telemechanical Process (TD/5xEP autobuyers)
         if (!RealityUpgrade(13).isBought) {
-          list.push(`This template may perform poorly without Reality Upgrade "${RealityUpgrade(13).name}"`);
+          list.push(`未购买现实升级“${RealityUpgrade(13).name}”时，此模板的效率可能较低`);
         }
         if (!Perk.ttBuySingle.isBought) {
-          list.push(`This template may perform poorly without Perk "${Perk.ttBuySingle.label}" unless you can generate
-            Time Theorems without purchsing them`);
+          list.push(`除非你能不靠购买就自动生成时间之理，否则未购买复兴“${Perk.ttBuySingle.label}”时，此模板的效率可能较低`);
         }
         return list;
       },
     },
     {
       name: "Grind Eternities",
-      description: `This script performs repeated fast Eternities after buying a specified Time Study Tree.
-        Auto-Infinity will be set to "Times Highest" with a specified number of crunches and Auto-Eternity will
-        trigger as soon as possible. The script will repeat until a final Eternity count is reached.`,
+      description: "此脚本会在购买指定的时间研究树后反复执行快速永恒。" +
+        "自动无限会被设为“最高值的 X 倍”并按指定的大坍缩次数触发，自动永恒则会尽快触发。脚本将循环运行，直至达到目标永恒次数。",
       inputs: [
-        { name: "treeStudies", type: "tree", prompt: "Or directly enter your time studies" },
-        { name: "treeNowait", type: "nowait", prompt: "Missing Study behavior" },
-        { name: "crunchesPerEternity", type: "integer", prompt: "Crunches per Eternity" },
-        { name: "eternities", type: "decimal", prompt: "Target Eternity Count" },
+        { name: "treeStudies", type: "tree", prompt: "或直接输入你的时间研究树" },
+        { name: "treeNowait", type: "nowait", prompt: "缺少时间研究时的行为" },
+        { name: "crunchesPerEternity", type: "integer", prompt: "每次永恒的大坍缩次数" },
+        { name: "eternities", type: "decimal", prompt: "目标永恒次数" },
       ],
       warnings: () => {
         const list = [];
         // Eternal flow (eternity generation)
         if (RealityUpgrade(14).isBought) {
-          list.push(`You probably do not need to use this due to Reality Upgrade "${RealityUpgrade(14).name}"`);
+          list.push(`你已购买现实升级“${RealityUpgrade(14).name}”，可能不再需要使用此模板`);
         }
         return list;
       },
     },
     {
       name: "Grind Infinities",
-      description: `This script buys a specified Time Study Tree and then configures your Autobuyers for gaining
-        Infinities. It will repeat until a final Infinity count is reached; the count can be for Banked Infinities,
-        in which case it will get all Infinities before performing a single Eternity.`,
+      description: "此脚本会购买指定的时间研究树，然后配置自动购买器以刷取无限次数。" +
+        "脚本将循环运行直至达到目标无限次数；目标也可以设为储备无限次数，此时脚本会先刷满所需的无限次数，再执行一次永恒。",
       inputs: [
-        { name: "treeStudies", type: "tree", prompt: "Or directly enter your time studies" },
-        { name: "treeNowait", type: "nowait", prompt: "Missing Study behavior" },
-        { name: "infinities", type: "decimal", prompt: "Target Infinity Count" },
-        { name: "isBanked", type: "boolean", prompt: "Use Banked for Target?" },
+        { name: "treeStudies", type: "tree", prompt: "或直接输入你的时间研究树" },
+        { name: "treeNowait", type: "nowait", prompt: "缺少时间研究时的行为" },
+        { name: "infinities", type: "decimal", prompt: "目标无限次数" },
+        { name: "isBanked", type: "boolean", prompt: "目标使用储备无限次数？" },
       ],
       warnings: () => {
         const list = [];
         if (!Perk.achievementGroup5.isBought) {
-          list.push(`You will not start this Reality with Achievement "${Achievement(131).name}" - grinding
-            Infinities may be less useful than expected since they cannot be Banked until later`);
+          list.push(`你在本次现实开始时不会拥有成就“${Achievement(131).name}”——在后期能储备无限次数之前，刷取无限次数的收益可能不如预期`);
         }
         // Boundless flow (infinity generation)
         if (RealityUpgrade(11).isBought) {
-          list.push(`You probably do not need to use this due to Reality Upgrade "${RealityUpgrade(11).name}"`);
+          list.push(`你已购买现实升级“${RealityUpgrade(11).name}”，可能不再需要使用此模板`);
         }
         return list;
       },
     },
     {
       name: "Complete Eternity Challenge",
-      description: `This script buys a specified Time Study Tree and then unlocks a specified Eternity Challenge.
-        Then it will set your Infinity Autobuyer to your specified settings and enter the Eternity Challenge.
-        Finally, it will wait until at least the desired number of completions before triggering an Eternity to
-        complete the Challenge.`,
+      description: "此脚本会购买指定的时间研究树，然后解锁指定的永恒挑战。" +
+        "接着会将无限自动购买器配置为你指定的设置，并进入该永恒挑战。" +
+        "最后会等待直至达到目标完成次数，再触发一次永恒以完成挑战。",
       inputs: [
-        { name: "treeStudies", type: "tree", prompt: "Or directly enter your time studies" },
-        { name: "treeNowait", type: "nowait", prompt: "Missing Study behavior" },
-        { name: "ec", type: "integer", prompt: "Eternity Challenge ID" },
-        { name: "completions", type: "integer", prompt: "Target Completion Count" },
-        { name: "autoInfMode", type: "mode", prompt: "Infinity Autobuyer Mode" },
-        { name: "autoInfValue", type: "decimal", prompt: "Infinity Autobuyer Threshold" },
+        { name: "treeStudies", type: "tree", prompt: "或直接输入你的时间研究树" },
+        { name: "treeNowait", type: "nowait", prompt: "缺少时间研究时的行为" },
+        { name: "ec", type: "integer", prompt: "永恒挑战编号" },
+        { name: "completions", type: "integer", prompt: "目标完成次数" },
+        { name: "autoInfMode", type: "mode", prompt: "无限自动购买器模式" },
+        { name: "autoInfValue", type: "decimal", prompt: "无限自动购买器阈值" },
       ],
       warnings: () => {
         const list = [];
         if (!Perk.studyECRequirement.isBought) {
-          list.push(`Eternity Challenges may not be reliably unlockable due to secondary resource requirements, consider
-            unlocking Perk "${Perk.studyECRequirement.label}" before using this template`);
+          list.push(`由于存在次级资源解锁条件，永恒挑战可能无法稳定解锁；建议先解锁复兴“${Perk.studyECRequirement.label}”再使用此模板`);
         }
         if (!Perk.studyECBulk.isBought) {
-          list.push(`Using this template without bulk completions of Eternity Challenges may lead to long scripts which
-            are slower and difficult to modify. If you use this template, consider returning to simplify your scripts
-            after unlocking Perk "${Perk.studyECBulk.label}"`);
+          list.push(`在未解锁批量完成永恒挑战的情况下使用此模板，可能导致脚本冗长、效率偏低且难以修改。若使用此模板，建议在解锁复兴“${Perk.studyECBulk.label}”后回来简化脚本`);
         }
         return list;
       },
     },
     {
       name: "Unlock Dilation",
-      description: `This script performs repeated Eternities, attempting to re-purchase a Time Study Tree every
-        Eternity. Settings must be supplied for the Eternity Autobuyer; your Infinity Autobuyer will be
-        turned off. The script loops until you have the total Time Theorem requirement to unlock Dilation, and then
-        it will unlock Dilation once it does.`,
+      description: "此脚本会反复执行永恒，并在每次永恒时尝试重新购买指定的时间研究树。" +
+        "需要为永恒自动购买器提供设置；你的无限自动购买器将被关闭。脚本会一直循环，直至总时间之理达到解锁时间膨胀的要求，随后立即解锁时间膨胀。",
       inputs: [
-        { name: "treeStudies", type: "tree", prompt: "Or directly enter your time studies" },
-        { name: "treeNowait", type: "nowait", prompt: "Missing Study behavior" },
-        { name: "finalEP", type: "decimal", prompt: "Target EP" },
-        { name: "autoEterMode", type: "mode", prompt: "Eternity Autobuyer Mode" },
-        { name: "autoEterValue", type: "decimal", prompt: "Eternity Autobuyer Threshold" },
+        { name: "treeStudies", type: "tree", prompt: "或直接输入你的时间研究树" },
+        { name: "treeNowait", type: "nowait", prompt: "缺少时间研究时的行为" },
+        { name: "finalEP", type: "decimal", prompt: "目标永恒点数" },
+        { name: "autoEterMode", type: "mode", prompt: "永恒自动购买器模式" },
+        { name: "autoEterValue", type: "decimal", prompt: "永恒自动购买器阈值" },
       ],
       warnings: () => {
         const list = [];
         // Telemechanical Process (TD/5xEP autobuyers)
         if (!RealityUpgrade(13).isBought) {
-          list.push(`This template may perform poorly without Reality Upgrade "${RealityUpgrade(13).name}"`);
+          list.push(`未购买现实升级“${RealityUpgrade(13).name}”时，此模板的效率可能较低`);
         }
         if (!Perk.ttBuySingle.isBought) {
-          list.push(`This template may perform poorly without Perk "${Perk.ttBuySingle.label}" unless you can generate
-            Time Theorems without purchsing them`);
+          list.push(`除非你能不靠购买就自动生成时间之理，否则未购买复兴“${Perk.ttBuySingle.label}”时，此模板的效率可能较低`);
         }
         return list;
       },

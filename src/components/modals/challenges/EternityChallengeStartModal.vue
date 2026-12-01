@@ -20,29 +20,27 @@ export default {
       return this.challenge.isFullyCompleted;
     },
     message() {
-      return `You will Eternity (if possible) and start a new Eternity within the Challenge, with all the
-        Challenge-specific restrictions and modifiers active.
-        To complete the Challenge${this.challengeIsCompleted ? "" : " and gain its reward"},
-        you must reach the Challenge goal of
-        ${format(this.challenge.currentGoal)} Infinity Points. You can complete Eternity Challenges up to
-        ${formatInt(5)} times, with increasing goals and bonuses.`;
+      return `你将执行一次永恒（如果可行），并在该挑战中开启一次新的永恒，同时启用所有该挑战专属的限制与修正效果。
+        要完成此挑战${this.challengeIsCompleted ? "" : "并获得其奖励"}，
+        你必须达到 ${format(this.challenge.currentGoal)} 无限点数的挑战目标。
+        每个永恒挑战最多可完成 ${formatInt(5)} 次，目标与加成会随完成次数逐步提高。`;
     },
     entranceLabel() {
-      return `You are about to enter Eternity Challenge ${this.id}`;
+      return `你即将进入永恒挑战 ${this.id}`;
     },
     reward() {
       let rewardDescription = this.challenge._config.reward.description;
       if (typeof rewardDescription === "function") {
         rewardDescription = rewardDescription();
       }
-      return `The reward for completing this challenge is: ${rewardDescription}`;
+      return `完成此挑战的奖励为：${rewardDescription}`;
     },
     condition() {
       let conditionOfChallenge = this.challenge._config.description;
       if (typeof conditionOfChallenge === "function") {
         conditionOfChallenge = conditionOfChallenge();
       }
-      return `Inside this Eternity Challenge, ${conditionOfChallenge}`;
+      return `在此永恒挑战中：${conditionOfChallenge}`;
     }
   },
   created() {
@@ -79,7 +77,7 @@ export default {
       {{ reward }}
     </div>
     <template #confirm-text>
-      Begin
+      开始
     </template>
   </ModalWrapperChoice>
 </template>

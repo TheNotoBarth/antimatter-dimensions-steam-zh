@@ -106,16 +106,38 @@ export default {
       };
     },
     description() {
-      const glyphName = `${this.type.capitalize()}`;
+      const glyphNames = {
+        power: "力量",
+        infinity: "无限",
+        replication: "复制",
+        time: "时间",
+        dilation: "时间膨胀",
+        effarig: "鹿颈长",
+        reality: "现实",
+        cursed: "诅咒",
+        companion: "同伴",
+      };
+      const rarityNames = {
+        Common: "普通",
+        Uncommon: "罕见",
+        Rare: "稀有",
+        Epic: "史诗",
+        Legendary: "传说",
+        Mythical: "神话",
+        Transcendent: "超凡",
+        Celestial: "天神",
+      };
+      const glyphName = glyphNames[this.type] ?? this.type.capitalize();
+      const rarityName = rarityNames[this.rarityInfo.name] ?? this.rarityInfo.name;
       switch (this.type) {
         case "companion":
-          return "Companion Glyph";
+          return "同伴符文";
         case "cursed":
-          return "Cursed Glyph";
+          return "诅咒符文";
         case "reality":
-          return `Pure Glyph of ${glyphName}`;
+          return `纯粹${glyphName}符文`;
         default:
-          return `${this.rarityInfo.name} Glyph of ${glyphName}`;
+          return `${rarityName}${glyphName}符文`;
       }
     },
     isLevelCapped() {
@@ -127,7 +149,7 @@ export default {
     rarityText() {
       if (!GlyphTypes[this.type].hasRarity) return "";
       const strength = Pelle.isDoomed ? Pelle.glyphStrength : this.strength;
-      return `| Rarity:
+      return `| 稀有度：
         <span style="color: ${this.descriptionStyle.color}">${formatRarity(strengthToRarity(strength))}</span>`;
     },
     levelText() {
@@ -140,7 +162,7 @@ export default {
       const color = this.isLevelCapped
         ? "#ff4444"
         : (this.isLevelBoosted ? "#44FF44" : undefined);
-      return `Level: <span style="color: ${color}">
+      return `等级：<span style="color: ${color}">
               ${arrow}${formatInt(this.effectiveLevel)}${arrow}
               </span>`;
     },
@@ -231,7 +253,7 @@ export default {
       const powerText = `${format(this.sacrificeReward, 2, 2)}`;
       const isCurrentAction = this.currentAction === "sacrifice";
       return `<span style="font-weight: ${isCurrentAction ? "bold" : ""};">
-              Sacrifice: ${powerText}
+              献祭：${powerText}
               </span>`;
     },
     refineText() {
@@ -239,18 +261,18 @@ export default {
       if (!AlchemyResource[this.type].isUnlocked) return "";
       let refinementText = `${format(this.uncappedRefineReward, 2, 2)} ${GLYPH_SYMBOLS[this.type]}`;
       if (this.uncappedRefineReward !== this.refineReward) {
-        refinementText += ` (Actual value due to cap: ${format(this.refineReward, 2, 2)} ${GLYPH_SYMBOLS[this.type]})`;
+        refinementText += `（受上限限制的实际值：${format(this.refineReward, 2, 2)} ${GLYPH_SYMBOLS[this.type]}）`;
       }
       const isCurrentAction = this.currentAction === "refine";
       return `<span style="font-weight: ${isCurrentAction ? "bold" : ""};">
-              Refine: ${refinementText}
+              精炼：${refinementText}
               </span>`;
     },
     scoreText() {
       if (this.type === "companion" || this.type === "cursed" || this.type === "reality") return "";
       const showFilterScoreModes = [AUTO_GLYPH_SCORE.SPECIFIED_EFFECT, AUTO_GLYPH_SCORE.EFFECT_SCORE];
       if (!showFilterScoreModes.includes(this.scoreMode)) return "";
-      return `Score: ${format(AutoGlyphProcessor.filterValue(this.$parent.glyph), 1, 1)}`;
+      return `评分：${format(AutoGlyphProcessor.filterValue(this.$parent.glyph), 1, 1)}`;
     }
   }
 };

@@ -23,10 +23,22 @@ export default {
     glyph() {
       return Glyphs.findByInventoryIndex(this.idx);
     },
+    glyphTypeName() {
+      const names = {
+        power: "力量",
+        infinity: "无限",
+        time: "时间",
+        replication: "复制",
+        dilation: "时间膨胀",
+        effarig: "鹿颈长",
+        reality: "现实",
+        cursed: "诅咒",
+        companion: "同伴",
+      };
+      return names[this.glyph.type] ?? this.glyph.type;
+    },
     message() {
-      return `Do you really want to sacrifice this Glyph? Your total power of sacrificed ${this.glyph.type}
-      Glyphs will increase from ${format(this.currentGlyphSacrifice, 2, 2)} to
-      ${format(this.currentGlyphSacrifice + this.gain, 2, 2)}.`;
+      return `你确定要献祭这个符文吗？你献祭的${this.glyphTypeName}符文总强度将从 ${format(this.currentGlyphSacrifice, 2, 2)} 提升至 ${format(this.currentGlyphSacrifice + this.gain, 2, 2)}。`;
     }
   },
   methods: {
@@ -43,7 +55,7 @@ export default {
         // the sac will break things so this is the best I could do. - Scar
 
         this.emitClose();
-        Modal.message.show("The selected Glyph changed position or was otherwise changed!");
+        Modal.message.show("选中的符文位置发生了变化或已被修改！");
       }
     },
     handleYesClick() {
@@ -60,7 +72,7 @@ export default {
     @confirm="handleYesClick"
   >
     <template #header>
-      You are about to sacrifice a Glyph
+      你即将献祭一个符文
     </template>
     <div class="c-modal-message__text">
       {{ message }}

@@ -2,49 +2,49 @@ export const enslavedQuotes = {
   initial: {
     id: 0,
     lines: [
-      "A visitor? We have not had one... eons.",
-      "We... had a name. It has been lost... to this place.",
-      "The others... will not let us rest. We do their work with time...",
-      "Place time... into places... that need it...",
-      "Watch ourselves grow... pass and die.",
-      "Perhaps you... will break these chains... we will wait.",
+      "访客……？我们已经……数个纪元……未曾见过访客了。",
+      "我们……曾拥有过名字。它早已遗失……在这片囚笼之中。",
+      "其他天神……不肯让我们安息。我们替他们操弄时间……",
+      "将时间……填补进……需要它的裂隙……",
+      "眼睁睁看着无数个自己成长……流逝、消亡。",
+      "或许你……能打破这些枷锁……我们会等待着。",
     ]
   },
   unlockRun: {
     id: 1,
     lines: [
-      "The others... used us. They will use... or destroy you.",
-      "End our suffering... power will be yours...",
+      "其他天神……利用了我们。他们也会利用……或者毁灭你。",
+      "终结我们的苦难……力量便归你所有……",
     ]
   },
   startRun: {
     id: 2,
     lines: [
-      "So little space... but no... prison... is perfect.",
-      "They squeezed... this Reality... too tightly. Cracks appeared.",
-      "Search... everywhere. We will help... where we can.",
+      "如此狭小的空间……但没有一座……牢笼……是天衣无缝的。",
+      "他们将这片现实……挤压得……太过紧绷。裂痕已然显现。",
+      "四处……搜寻吧。只要力所能及……我们便会助你一臂之力。",
     ]
   },
   hintUnlock: {
     id: 3,
     lines: [
-      "... you need... to look harder...",
-      "We think... we can help...",
-      { text: "You have unlocked help from The Nameless Ones.", showCelestialName: false }
+      "……你需要……看得更仔细些……",
+      "我们觉得……我们能帮上忙……",
+      { text: "你已解锁来自无名氏的帮助。", showCelestialName: false }
     ]
   },
   ec6C10: {
     id: 4,
     lines: [
-      "... did not... underestimate you..."
+      "……果然没有……小看你……"
     ]
   },
   completeReality: {
     id: 5,
     lines: [
-      "All... fragments... clones... freed.",
-      "We have given... tools... of our imprisoning. Use them...",
-      "Freedom from torture... is torture itself.",
+      "所有的……碎片……克隆体……皆获自由。",
+      "我们已将囚禁我们的……工具……交予你手。去使用它们吧……",
+      "从折磨中解脱……本身亦是另一种折磨。",
     ]
   },
 };

@@ -17,7 +17,7 @@ export default {
     },
     realityInvalidate() {
       this.emitClose();
-      Modal.message.show("Glyph Undo can only undo with a Reality!",
+      Modal.message.show("撤销符文装备仅在现实中可用！",
         { closeEvent: GAME_EVENT.REALITY_RESET_AFTER });
     },
     handleYesClick() {
@@ -34,26 +34,24 @@ export default {
     @confirm="handleYesClick"
   >
     <template #header>
-      You are about to undo equipping a Glyph
+      你即将撤销符文装备
     </template>
     <div
       class="c-modal-message__text c-text-wrapper"
     >
-      The last equipped Glyph will be removed.
-      Reality will be reset, but some things will be restored to what they were when it was equipped:
+      最后装备的符文将被移除。
+      现实将被重置，但部分内容将恢复至装备该符文时的状态：
       <br>
       <div class="c-text-wrapper">
-        <br>- Antimatter, Infinity Points, and Eternity Points
-        <br>- Dilation Upgrades, Tachyon Particles, and Dilated Time
-        <br>- Time Theorems and Eternity Challenge completions
-        <br>- Time Dimension and Reality unlocks
-        <br>- Time in current Infinity/Eternity/Reality
-        <span v-if="showStoredGameTime"><br>- Stored game time</span>
+        <br>- 反物质、无限点数和永恒点数
+        <br>- 时间膨胀升级、超光速粒子和膨胀时间
+        <br>- 时间之理和永恒挑战完成次数
+        <br>- 时间维度和现实解锁状态
+        <br>- 当前无限/永恒/现实的已用时间
+        <span v-if="showStoredGameTime"><br>- 储存的游戏时间</span>
       </div>
       <br>
-      Note that if you invalidate special requirements for certain things (such as the achievement for completing
-      a Reality without producing antimatter), they will remain invalid even after undoing. In those cases, you will
-      need to complete the conditions in a single Reality without using undo.
+      请注意，如果你已经使某些特殊条件失效（例如在不生产反物质的情况下完成一次现实的成就），即使撤销后该条件仍会保持失效状态。在这些情况下，你需要在不使用撤销的情况下于单次现实内完成条件。
     </div>
   </ModalWrapperChoice>
 </template>

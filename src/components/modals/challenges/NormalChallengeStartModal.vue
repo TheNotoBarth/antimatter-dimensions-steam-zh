@@ -20,24 +20,23 @@ export default {
       return this.challenge.isCompleted;
     },
     message() {
-      return `You will Big Crunch (if possible) and start a new Infinity within the Challenge with all the
-        Challenge-specific restrictions and modifiers active.
-        To complete the Challenge${this.challengeIsCompleted ? "" : " and gain its reward"},
-        you must reach Infinity again.
-        You do not start with any Dimension Boosts or Galaxies, regardless of upgrades.`;
+      return `你将执行一次大坍缩（如果可行），并在该挑战中开启一次新的无限，同时启用所有该挑战专属的限制与修正效果。
+        要完成此挑战${this.challengeIsCompleted ? "" : "并获得其奖励"}，
+        你必须再次达到无限。
+        无论你拥有哪些升级，挑战开始时都不会保留任何维度提升或反物质星系。`;
     },
     entranceLabel() {
-      return `You are about to enter Challenge ${this.id}`;
+      return `你即将进入普通挑战 ${this.id}`;
     },
     reward() {
-      return `The reward for completing this challenge is: ${this.challenge._config.reward}`;
+      return `完成此挑战的奖励为：${this.challenge._config.reward}`;
     },
     condition() {
       let conditionOfChallenge = this.challenge._config.description;
       if (typeof conditionOfChallenge === "function") {
         conditionOfChallenge = conditionOfChallenge();
       }
-      return `Inside this Challenge, ${conditionOfChallenge}`;
+      return `在此挑战中：${conditionOfChallenge}`;
     }
   },
   created() {
@@ -73,7 +72,7 @@ export default {
       {{ reward }}
     </div>
     <template #confirm-text>
-      Begin
+      开始
     </template>
   </ModalWrapperChoice>
 </template>

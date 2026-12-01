@@ -20,20 +20,20 @@ export default {
   },
   computed: {
     resourceStr() {
-      const states = ["Singularity Count", "Condense Count", "Manual Time", "Auto Time"];
+      const states = ["奇点数量", "凝聚次数", "手动时间", "自动时间"];
       return states[this.resourceVal];
     },
     sortStr() {
-      const states = ["Singularities needed", "Current Completions", "Progress to full completion",
-        "Final Singularities", "Most Recent"];
+      const states = ["所需奇点数", "当前完成次数", "完全完成进度",
+        "最终奇点数", "最近完成"];
       return states[this.sortVal];
     },
     completedStr() {
-      const states = ["First", "Last", "Don't move"];
+      const states = ["置顶", "置底", "保持原位"];
       return states[this.completedVal];
     },
     orderStr() {
-      const states = ["Ascending", "Descending"];
+      const states = ["升序", "降序"];
       return states[this.orderVal];
     },
   },
@@ -107,7 +107,7 @@ export default {
 <template>
   <ModalWrapper>
     <template #header>
-      Singularity Milestones
+      奇点里程碑
     </template>
     <div
       class="c-modal__confirmation-toggle"
@@ -120,7 +120,7 @@ export default {
         />
       </div>
       <span class="c-modal__confirmation-toggle__text">
-        Make button glow when new milestones have been reached
+        达成新里程碑时使按钮发光提示
       </span>
     </div>
     <div class="l-singularity-milestone-modal-container-outer">
@@ -137,7 +137,7 @@ export default {
         class="c-singularity-milestone-modal-sort-button"
         @click="cycleButton(0)"
       >
-        To Milestone:
+        距里程碑：
         <br>
         {{ resourceStr }}
       </button>
@@ -145,7 +145,7 @@ export default {
         class="c-singularity-milestone-modal-sort-button"
         @click="cycleButton(1)"
       >
-        Sort by:
+        排序依据：
         <br>
         {{ sortStr }}
       </button>
@@ -153,7 +153,7 @@ export default {
         class="c-singularity-milestone-modal-sort-button"
         @click="cycleButton(2)"
       >
-        Completed Milestones:
+        已完成里程碑：
         <br>
         {{ completedStr }}
       </button>
@@ -161,7 +161,7 @@ export default {
         class="c-singularity-milestone-modal-sort-button"
         @click="cycleButton(3)"
       >
-        Sort Order:
+        排序顺序：
         <br>
         {{ orderStr }}
       </button>

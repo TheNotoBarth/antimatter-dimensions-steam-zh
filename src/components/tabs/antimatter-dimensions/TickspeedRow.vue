@@ -27,22 +27,21 @@ export default {
       };
     },
     multiplierDisplay() {
-      if (InfinityChallenge(3).isRunning) return `Multiply all Antimatter Dimensions by
-        ${formatX(1.05 + this.galaxyCount * 0.005, 3, 3)}`;
+      if (InfinityChallenge(3).isRunning) return `使所有反物质维度获得 ${formatX(1.05 + this.galaxyCount * 0.005, 3, 3)} 倍率`;
       const tickmult = this.mult;
-      return `${formatX(tickmult.reciprocal(), 2, 3)} faster / upgrade.`;
+      return `每次升级速度 ${formatX(tickmult.reciprocal(), 2, 3)}`;
     },
     tickspeedDisplay() {
-      return `Tickspeed: ${format(this.tickspeed, 2, 3)} / sec`;
+      return `计数频率：${format(this.tickspeed, 2, 3)} / 秒`;
     },
     continuumString() {
       return formatFloat(this.continuumValue, 2);
     },
     upgradeCount() {
       const purchased = this.purchasedTickspeed;
-      if (!this.freeTickspeed) return quantifyInt("Purchased Upgrade", purchased);
-      if (purchased === 0 || this.isContinuumActive) return `${formatInt(this.freeTickspeed)} Free Upgrades`;
-      return `${formatInt(purchased)} Purchased + ${formatInt(this.freeTickspeed)} Free`;
+      if (!this.freeTickspeed) return `已购买 ${formatInt(purchased)} 次升级`;
+      if (purchased === 0 || this.isContinuumActive) return `${formatInt(this.freeTickspeed)} 次免费升级`;
+      return `${formatInt(purchased)} 次已购买 + ${formatInt(this.freeTickspeed)} 次免费`;
     }
   },
   methods: {
@@ -85,13 +84,13 @@ export default {
         onclick="buyTickSpeed()"
       >
         <span v-if="isContinuumActive">
-          Tickspeed Continuum: {{ continuumString }}
+          计数频率连续统：{{ continuumString }}
         </span>
         <span v-else-if="isEC9">
-          Tickspeed Unpurchasable (EC 9)
+          无法购买计数频率（永恒挑战 9）
         </span>
         <span v-else>
-          Tickspeed Cost: {{ format(cost) }}
+          计数频率价格：{{ format(cost) }}
         </span>
         <div
           v-if="hasTutorial"
@@ -104,7 +103,7 @@ export default {
         :class="{ 'o-primary-btn--disabled': !isAffordable && !isContinuumActive }"
         onclick="buyMaxTickSpeed()"
       >
-        Buy Max
+        购买最大
       </button>
     </div>
     <div

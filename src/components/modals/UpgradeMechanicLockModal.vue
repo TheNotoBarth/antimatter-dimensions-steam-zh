@@ -23,7 +23,7 @@ export default {
   },
   computed: {
     upgradeStr() {
-      return this.isImaginary ? "Imaginary Upgrade" : "Reality Upgrade";
+      return this.isImaginary ? "虚幻升级" : "现实升级";
     },
     lockEvent() {
       return this.specialLockText ?? this.upgrade.lockEvent;
@@ -42,26 +42,25 @@ export default {
     @confirm="disableLock"
   >
     <template #header>
-      {{ upgradeStr }} Condition Lock
+      {{ upgradeStr }}条件锁定
     </template>
     <div class="c-modal-message__text">
-      Are you sure you wish to {{ lockEvent }}? Doing this right now will cause you to
+      你确定要{{ lockEvent }}吗？现在执行此操作将会导致你
       <span class="l-emphasis">
-        fail the requirement for the {{ upgradeStr }} "{{ upgrade.name }}"
+        无法满足{{ upgradeStr }}“{{ upgrade.name }}”的解锁条件
       </span>
       <span :ach-tooltip="upgrade.requirement">
         <i class="fas fa-question-circle" />
       </span>
       <br>
       <br>
-      Selecting "Cancel" will close this modal with no effect, while selecting "Disable Lock" will disable the
-      requirement check for this upgrade and prevent this message from reappearing unless you turn it back on.
+      选择“取消”将直接关闭此弹窗且不产生任何影响；选择“禁用锁定”将关闭该升级的条件检查，并阻止此提示再次出现，除非你重新开启它。
       <br>
       <br>
-      Neither of these options will perform the action you just attempted, so you will need to try again.
+      这两个选项都不会执行你刚才尝试的操作，因此你需要重新操作一次。
     </div>
     <template #confirm-text>
-      Disable Lock
+      禁用锁定
     </template>
   </ModalWrapperChoice>
 </template>

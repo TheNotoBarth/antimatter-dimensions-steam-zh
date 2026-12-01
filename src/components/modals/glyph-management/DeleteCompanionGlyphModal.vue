@@ -14,12 +14,11 @@ export default {
   computed: {
     message() {
       switch (this.messageIndex) {
-        case 0: return "Are you sure you want to get rid of your Companion Glyph?";
-        case 1: return "You will not receive any cake.";
-        case 2: return "This is permanent! You will not get another Companion Glyph!";
-        case 3: return `You deleted your faithful Companion Glyph more quickly than any
-                        other test subject on record. Congratulations.`;
-        default: return "Invalid message index";
+        case 0: return "你确定要丢弃你的同伴符文吗？";
+        case 1: return "你不会得到任何蛋糕。";
+        case 2: return "这是永久性的！你不会再获得另一个同伴符文！";
+        case 3: return `你比记录中任何其他受试者都更快地销毁了你忠实的同伴符文。恭喜你。`;
+        default: return "无效的消息索引";
       }
     }
   },
@@ -66,13 +65,13 @@ export default {
         class="o-primary-btn--width-medium c-modal-message__okay-btn"
         @click="handleLeftButtonClick"
       >
-        {{ messageIndex < 2 ? "Delete" : "Cancel" }}
+        {{ messageIndex < 2 ? "删除" : "取消" }}
       </PrimaryButton>
       <PrimaryButton
         class="o-primary-btn--width-medium c-modal-message__okay-btn"
         @click="handleRightButtonClick"
       >
-        {{ messageIndex >= 2 ? "Delete" : "Cancel" }}
+        {{ messageIndex >= 2 ? "删除" : "取消" }}
       </PrimaryButton>
     </div>
     <div v-else>
@@ -80,7 +79,7 @@ export default {
         class="o-primary-btn--width-medium c-modal-message__okay-btn"
         @click="handleNoClick"
       >
-        Thank you
+        谢谢
       </PrimaryButton>
     </div>
   </div>

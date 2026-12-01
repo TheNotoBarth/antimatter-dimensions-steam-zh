@@ -12,50 +12,50 @@ export default {
     nerfs() {
       return [
         // Numerical nerfs and disabled boosts
-        "Anything unlocked through a Pelle upgrade cannot be unlocked normally",
-        "All pre-Doomed IP and EP multipliers are disabled",
-        "IP generation based on fastest infinity speed is disabled",
-        "All pre-Doomed Replicanti speed multipliers are disabled",
-        `Replicanti slows down more drastically above ${format(Number.MAX_VALUE, 2)}`,
-        "Most Eternity Challenges are harder",
-        `All Galaxies are only ${formatPercents(0.5)} as effective`,
-        `Antimatter Dimension multiplier is divided by ${formatInt(10)}`,
-        "Achievement multiplier and many achievement rewards are disabled",
-        "All Infinity and Eternity multipliers and generation are disabled",
-        "Black Holes are disabled",
-        `Reality Upgrade "Temporal Transcendence" is disabled`,
+        "任何通过佩勒升级解锁的内容都无法通过常规途径解锁",
+        "所有被毁灭前的无限点数和永恒点数倍率均已禁用",
+        "基于最快无限速度的无限点数生成已禁用",
+        "所有被毁灭前的复制器速度倍率均已禁用",
+        `复制器在超过 ${format(Number.MAX_VALUE, 2)} 后减速更加剧烈`,
+        "大多数永恒挑战难度增加",
+        `所有星系的效果仅为原来的 ${formatPercents(0.5)}`,
+        `反物质维度倍率除以 ${formatInt(10)}`,
+        "成就倍率及许多成就奖励均已禁用",
+        "所有无限次数和永恒次数的倍率与生成均已禁用",
+        "黑洞已禁用",
+        `现实升级“时间超越”已禁用`,
 
         // Initial QoL and automation
-        "All rewards which increase your starting resources except Achievement 21 are disabled",
-        "All rewards which prevent resources from being reset are disabled",
-        "Perk rewards which reduce unlock costs have been disabled, excluding the ECR group",
-        "Automatic Infinity and Eternity Challenges are disabled",
-        "All Dimension and pre-Infinity Autobuyers are disabled until reacquired through Pelle",
-        "The Time Theorem Autobuyer is disabled",
-        "All Automation related to Time Dilation or later is disabled",
+        "除成就 21 外，所有增加初始资源的奖励均已禁用",
+        "所有防止资源被重置的奖励均已禁用",
+        "所有降低解锁花费的复兴奖励均已禁用（ECR 组除外）",
+        "自动完成无限挑战和永恒挑战已禁用",
+        "所有维度和无限前自动购买器均已禁用，直到通过佩勒重新获取",
+        "时间之理自动购买器已禁用",
+        "所有与时间膨胀及之后阶段相关的自动化均已禁用",
 
         // Time studies + Dilation
-        "Eternity Upgrade to Time Dimensions based on days played is based on this Armageddon time",
-        `All pre-Doomed Dilated Time multipliers are disabled except the ${formatX(2)} buyable`,
-        "All Tachyon Particle multipliers are disabled",
-        "All pre-Doomed Time Theorem generation effects are disabled except the Dilation upgrade",
+        "基于游玩天数提升时间维度的永恒升级改为基于本次末日的时间",
+        `除 ${formatX(2)} 可重复购买升级外，所有被毁灭前的膨胀时间倍率均已禁用`,
+        "所有超光速粒子倍率均已禁用",
+        "除时间膨胀升级外，所有被毁灭前的时间之理生成效果均已禁用",
 
         // Glyphs
-        "Glyph equipping is disabled until reacquired",
-        `Glyph levels are lowered and rarity is set to ${formatPercents(0)}`,
-        "Effects from Glyph Sacrifice, Alteration, and Alchemy are all disabled",
+        "符文装备已禁用，直到重新获取",
+        `符文等级降低，且稀有度固定为 ${formatPercents(0)}`,
+        "符文献祭、符文改造和符文炼金的效果均已禁用",
 
         // Celestial features
-        "You cannot enter any other Celestial Realities",
-        "Music Glyphs cannot be bought",
-        "All rewards from Effarig are disabled",
-        "All features related to storing time are disabled",
-        "All rewards from V are disabled",
-        `The Teresa Level ${formatInt(1)} effect from Ra is disabled`,
-        "Infinity Upgrades cannot be charged",
-        "Triad Studies and Space Theorems are disabled",
-        "Imaginary Upgrades are disabled excluding those relating to DMD's and Celestial unlocks",
-        "Continuum and Singularity rewards are disabled"
+        "你无法进入任何其他天神的现实",
+        "无法购买音乐符文",
+        "鹿颈长的所有奖励均已禁用",
+        "所有与储存时间相关的功能均已禁用",
+        "薇的所有奖励均已禁用",
+        `太阳神中特蕾莎 ${formatInt(1)} 级的效果已禁用`,
+        "无限升级无法充能",
+        "三元研究和空间定理已禁用",
+        "除与暗物质维度和天神解锁相关的以外，所有虚幻升级均已禁用",
+        "连续统和奇点奖励均已禁用"
       ];
     }
   }
@@ -65,7 +65,7 @@ export default {
 <template>
   <ModalWrapper>
     <template #header>
-      List of disabled and nerfed effects in Doomed
+      被毁灭的现实中被禁用与削弱的效果列表
     </template>
     <div class="pelle-effects-container">
       <p
@@ -79,7 +79,7 @@ export default {
       class="o-primary-btn--width-medium c-modal-message__okay-btn c-modal__confirm-btn"
       @click="emitClose"
     >
-      Okay
+      确定
     </PrimaryButton>
   </ModalWrapper>
 </template>

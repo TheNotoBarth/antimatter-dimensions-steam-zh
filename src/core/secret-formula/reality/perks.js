@@ -35,8 +35,8 @@ export const perks = {
     label: "START",
     family: PERK_FAMILY.REALITY,
     get description() {
-      return `Remove the achievement requirement from the Reality Study
-      and allow you to choose from ${formatInt(4)} different Glyphs on Reality.`;
+      return `移除现实研究的成就需求，
+      并允许你在现实时从 ${formatInt(4)} 个不同的符文中任选其一。`;
     },
     effect: 4,
     layoutPosList: [76596, 80200, 80600, 80200, 80188, 67769],
@@ -46,7 +46,7 @@ export const perks = {
     label: "SAM",
     family: PERK_FAMILY.ANTIMATTER,
     get description() {
-      return `Start every reset with ${format(5e130)} antimatter.`;
+      return `每次重置开始时拥有 ${format(5e130)} 反物质。`;
     },
     bumpCurrency: () => Currency.antimatter.bumpTo(5e130),
     effect: 5e130,
@@ -57,7 +57,7 @@ export const perks = {
     label: "SIP1",
     family: PERK_FAMILY.INFINITY,
     get description() {
-      return `Start every Eternity and Reality with ${format(5e15)} Infinity Points.`;
+      return `每次永恒和现实开始时拥有 ${format(5e15)} 无限点数。`;
     },
     bumpCurrency: () => Currency.infinityPoints.bumpTo(5e15),
     effect: 5e15,
@@ -68,7 +68,7 @@ export const perks = {
     label: "SIP2",
     family: PERK_FAMILY.INFINITY,
     get description() {
-      return `Start every Eternity and Reality with ${format(5e130)} Infinity Points.`;
+      return `每次永恒和现实开始时拥有 ${format(5e130)} 无限点数。`;
     },
     bumpCurrency: () => Currency.infinityPoints.bumpTo(5e130),
     effect: 5e130,
@@ -79,12 +79,12 @@ export const perks = {
     label: "SEP1",
     family: PERK_FAMILY.ETERNITY,
     get description() {
-      return `Start every Reality with ${formatInt(10)} Eternity Points.`;
+      return `每次现实开始时拥有 ${formatInt(10)} 永恒点数。`;
     },
     bumpCurrency: () => Currency.eternityPoints.bumpTo(10),
     effect: 10,
     automatorPoints: 5,
-    shortDescription: () => `Start with ${formatInt(10)} EP`,
+    shortDescription: () => `开局拥有 ${formatInt(10)} EP`,
     layoutPosList: [88915, 80999, 79398, 80598, 82197, 103734],
   },
   startEP2: {
@@ -92,7 +92,7 @@ export const perks = {
     label: "SEP2",
     family: PERK_FAMILY.ETERNITY,
     get description() {
-      return `Start every Reality with ${format(5000)} Eternity Points.`;
+      return `每次现实开始时拥有 ${format(5000)} 永恒点数。`;
     },
     bumpCurrency: () => Currency.eternityPoints.bumpTo(5000),
     effect: 5000,
@@ -103,12 +103,12 @@ export const perks = {
     label: "SEP3",
     family: PERK_FAMILY.ETERNITY,
     get description() {
-      return `Start every Reality with ${format(5e9)} Eternity Points.`;
+      return `每次现实开始时拥有 ${format(5e9)} 永恒点数。`;
     },
     bumpCurrency: () => Currency.eternityPoints.bumpTo(5e9),
     effect: 5e9,
     automatorPoints: 10,
-    shortDescription: () => `Start with ${format(5e9)} EP`,
+    shortDescription: () => `开局拥有 ${format(5e9)} EP`,
     layoutPosList: [96459, 81798, 78997, 80596, 82203, 106224],
   },
   startTP: {
@@ -116,19 +116,19 @@ export const perks = {
     label: "STP",
     family: PERK_FAMILY.DILATION,
     get description() {
-      return `After unlocking Dilation, gain ${formatInt(10)} Tachyon Particles.`;
+      return `解锁时间膨胀后，获得 ${formatInt(10)} 个超光速粒子。`;
     },
     effect: () => (Enslaved.isRunning ? 1 : 10),
     automatorPoints: 5,
-    shortDescription: () => `Start with ${formatInt(10)} TP`,
+    shortDescription: () => `开局拥有 ${formatInt(10)} TP`,
     layoutPosList: [102120, 81399, 79399, 80197, 81800, 109376],
   },
   antimatterNoReset: {
     id: 30,
     label: "ANR",
     family: PERK_FAMILY.ANTIMATTER,
-    description: `Dimension Boosts and Antimatter Galaxies no longer reset
-      Antimatter, Antimatter Dimensions, Tickspeed, or Dimensional Sacrifice.`,
+    description: `维度提升和反物质星系不再重置
+      反物质、反物质维度、计数频率或维度献祭。`,
     layoutPosList: [85343, 81000, 79799, 80199, 82194, 92553],
   },
   studyPassive: {
@@ -136,9 +136,9 @@ export const perks = {
     label: "PASS",
     family: PERK_FAMILY.ETERNITY,
     get description() {
-      return `Improve Time Study 122 to ${formatX(50)} Eternity Points and
-        Time Study 142 to ${formatX(DC.E50)} Infinity Points.
-        ${Pelle.isDoomed ? "" : `In addition, Time Study 132 also makes Replicanti ${format(3)} times faster.`}`;
+      return `将时间研究 122 强化至 ${formatX(50)} 永恒点数，
+        将时间研究 142 强化至 ${formatX(DC.E50)} 无限点数。
+        ${Pelle.isDoomed ? "" : `此外，时间研究 132 还会使复制器速度提升至 ${format(3)} 倍。`}`;
     },
     layoutPosList: [67054, 79400, 80999, 80202, 78594, 52589],
   },
@@ -146,7 +146,7 @@ export const perks = {
     id: 40,
     label: "EU1",
     family: PERK_FAMILY.ETERNITY,
-    description: `Automatically unlock the first row of Eternity Upgrades for free once you have Eternities.`,
+    description: `只要拥有永恒次数，便会自动免费解锁第一行永恒升级。`,
     layoutPosList: [89407, 80601, 80201, 79800, 80591, 73007],
   },
   autounlockEU2: {
@@ -154,8 +154,8 @@ export const perks = {
     label: "EU2",
     family: PERK_FAMILY.ETERNITY,
     get description() {
-      return `The second row of Eternity Upgrades is automatically purchased
-        at ${formatX(1e10)} times less than their original price.`;
+      return `第二行永恒升级会以低于原价 ${formatX(1e10)} 的价格
+        自动购买。`;
     },
     layoutPosList: [103008, 81001, 80202, 79400, 80594, 81867],
   },
@@ -163,32 +163,32 @@ export const perks = {
     id: 42,
     label: "DU1",
     family: PERK_FAMILY.DILATION,
-    description: "After unlocking Dilation, automatically unlock the second row of Dilation Upgrades for free.",
+    description: "解锁时间膨胀后，自动免费解锁第二行时间膨胀升级。",
     layoutPosList: [119833, 81801, 79403, 79398, 80200, 97510],
   },
   autounlockDilation2: {
     id: 43,
     label: "DU2",
     family: PERK_FAMILY.DILATION,
-    description: "After unlocking Dilation, automatically unlock the third row of Dilation Upgrades for free.",
+    description: "解锁时间膨胀后，自动免费解锁第三行时间膨胀升级。",
     layoutPosList: [124260, 82201, 79003, 79397, 80203, 85513],
   },
   autounlockDilation3: {
     id: 44,
     label: "ATT",
     family: PERK_FAMILY.DILATION,
-    description: "Automatically purchase the passive Time Theorem generation Dilation Upgrade once you can afford it.",
+    description: "负担得起时自动购买被动生成时间之理的时间膨胀升级。",
     automatorPoints: 5,
-    shortDescription: () => "Auto-purchase TT generation",
+    shortDescription: () => "自动购买 TT 生成",
     layoutPosList: [124289, 82601, 79002, 79396, 80206, 72282],
   },
   autounlockTD: {
     id: 45,
     label: "ATD",
     family: PERK_FAMILY.DILATION,
-    description: "Auto-unlock Time Dimensions 5-8 once you can afford them.",
+    description: "负担得起时自动解锁第 5～8 时间维度。",
     automatorPoints: 5,
-    shortDescription: () => "Auto-unlock TD 5-8",
+    shortDescription: () => "自动解锁 TD 5–8",
     layoutPosList: [127117, 82600, 79001, 79796, 80209, 61869],
   },
   autounlockReality: {
@@ -196,63 +196,63 @@ export const perks = {
     label: "REAL",
     family: PERK_FAMILY.REALITY,
     get description() {
-      return `Auto-unlocks Reality once you have ${format(DC.E4000)} Eternity Points
-        and have unlocked Time Dimension 8.`;
+      return `当你拥有 ${format(DC.E4000)} 永恒点数
+        并已解锁第八时间维度时，自动解锁现实。`;
     },
     automatorPoints: 10,
-    shortDescription: () => "Auto-unlock Reality",
+    shortDescription: () => "自动解锁现实",
     layoutPosList: [124343, 83000, 79000, 79795, 80212, 71046],
   },
   bypassIDAntimatter: {
     id: 51,
     label: "IDR",
     family: PERK_FAMILY.INFINITY,
-    description: "Infinity Dimensions no longer have antimatter requirements.",
+    description: "无限维度不再有反物质需求。",
     layoutPosList: [51317, 80998, 79397, 80997, 82600, 104489],
   },
   bypassTGReset: {
     id: 52,
     label: "TGR",
     family: PERK_FAMILY.DILATION,
-    description: "The 2nd rebuyable Dilation Upgrade no longer resets your Dilated Time.",
+    description: "第二项可重复购买的时间膨胀升级不再重置你的膨胀时间。",
     layoutPosList: [116568, 81800, 79801, 79798, 81400, 112677],
   },
   bypassECDilation: {
     id: 53,
     label: "DILR",
     family: PERK_FAMILY.DILATION,
-    description: "Remove the Eternity Challenge 11, Eternity Challenge 12, and total Time Theorem " +
-      "requirements from Time Dilation unlock.",
+    description: "移除解锁时间膨胀所需的永恒挑战 11、永恒挑战 12 " +
+      "以及累计时间之理需求。",
     automatorPoints: 5,
-    shortDescription: () => `Unlocking Dilation only requires TT`,
+    shortDescription: () => `解锁膨胀仅需 TT`,
     layoutPosList: [129011, 81802, 80203, 80198, 80600, 109116],
   },
   bypassEC1Lock: {
     id: 54,
     label: "EC1R",
     family: PERK_FAMILY.ETERNITY,
-    description: "Remove the Eternity Challenge 1 requirement from Time Study 181.",
+    description: "移除时间研究 181 的永恒挑战 1 需求。",
     layoutPosList: [64284, 79000, 81399, 80603, 78597, 44167],
   },
   bypassEC2Lock: {
     id: 55,
     label: "EC2R",
     family: PERK_FAMILY.ETERNITY,
-    description: "Remove the Eternity Challenge 2 requirement from Time Study 181.",
+    description: "移除时间研究 181 的永恒挑战 2 需求。",
     layoutPosList: [55463, 78999, 80998, 80602, 78197, 48944],
   },
   bypassEC3Lock: {
     id: 56,
     label: "EC3R",
     family: PERK_FAMILY.ETERNITY,
-    description: "Remove the Eternity Challenge 3 requirement from Time Study 181.",
+    description: "移除时间研究 181 的永恒挑战 3 需求。",
     layoutPosList: [75475, 79001, 81400, 80203, 78997, 47822],
   },
   bypassEC5Lock: {
     id: 57,
     label: "EC5R",
     family: PERK_FAMILY.ETERNITY,
-    description: "Remove the Eternity Challenge 5 requirement from Time Study 62.",
+    description: "移除时间研究 62 的永恒挑战 5 需求。",
     layoutPosList: [70626, 79800, 81000, 80201, 78591, 62607],
   },
   autocompleteEC1: {
@@ -260,13 +260,13 @@ export const perks = {
     label: "PEC1",
     family: PERK_FAMILY.AUTOMATION,
     get description() {
-      return `Auto-complete one Eternity Challenge every ${formatInt(60)} minutes (real-time).
-              ECs will be completed sequentially, requiring all previous
-              ECs to be fully completed before progressing to the next EC.`;
+      return `每 ${formatInt(60)} 分钟（现实时间）自动完成一次永恒挑战。
+              永恒挑战将按顺序完成，必须先完全完成前置
+              永恒挑战才能推进至下一个。`;
     },
     effect: 60,
     automatorPoints: 5,
-    shortDescription: () => `Auto-complete ECs every ${formatInt(60)} minutes`,
+    shortDescription: () => `每 ${formatInt(60)} 分钟自动完成 EC`,
     layoutPosList: [90660, 79402, 81002, 79803, 79397, 46664],
   },
   autocompleteEC2: {
@@ -274,8 +274,8 @@ export const perks = {
     label: "PEC2",
     family: PERK_FAMILY.AUTOMATION,
     get description() {
-      return `Auto-complete one Eternity Challenge every ${formatInt(40)} minutes (real-time).
-        (${formatInt(20)} minute decrease)`;
+      return `每 ${formatInt(40)} 分钟（现实时间）自动完成一次永恒挑战。
+        （减少 ${formatInt(20)} 分钟）`;
     },
     effect: 40,
     layoutPosList: [95485, 79002, 81402, 79804, 79400, 53486],
@@ -285,19 +285,19 @@ export const perks = {
     label: "PEC3",
     family: PERK_FAMILY.AUTOMATION,
     get description() {
-      return `Auto-complete one Eternity Challenge every ${formatInt(20)} minutes (real-time).
-        (${formatInt(20)} minute decrease)`;
+      return `每 ${formatInt(20)} 分钟（现实时间）自动完成一次永恒挑战。
+        （减少 ${formatInt(20)} 分钟）`;
     },
     effect: 20,
     automatorPoints: 10,
-    shortDescription: () => `Auto-complete ECs every ${formatInt(20)} minutes`,
+    shortDescription: () => `每 ${formatInt(20)} 分钟自动完成 EC`,
     layoutPosList: [96311, 78602, 81401, 80204, 79403, 61903],
   },
   studyActiveEP: {
     id: 70,
     label: "ACT",
     family: PERK_FAMILY.ETERNITY,
-    description: "Active path multipliers are always maximized.",
+    description: "活跃路线的倍率始终保持最大值。",
     layoutPosList: [56633, 79399, 80599, 80601, 78194, 58565],
   },
   studyIdleEP: {
@@ -305,7 +305,7 @@ export const perks = {
     label: "IDL",
     family: PERK_FAMILY.ETERNITY,
     get description() {
-      return `Idle path multipliers start as if you have spent ${formatInt(15)} minutes in this Infinity/Eternity.`;
+      return `挂机路线的倍率起始时即视为已在本次无限/永恒中经过了 ${formatInt(15)} 分钟。`;
     },
     effect: 15,
     layoutPosList: [80248, 79401, 81001, 79802, 78994, 56239],
@@ -314,9 +314,9 @@ export const perks = {
     id: 72,
     label: "ECR",
     family: PERK_FAMILY.ETERNITY,
-    description: "Remove non-Time Theorem requirements for unlocking Eternity Challenges.",
+    description: "移除解锁永恒挑战所需的非时间之理条件。",
     automatorPoints: 10,
-    shortDescription: () => "Remove EC secondary requirements",
+    shortDescription: () => "移除 EC 附加条件",
     layoutPosList: [62714, 78600, 81398, 80604, 78600, 40599],
   },
   studyECBulk: {
@@ -324,10 +324,10 @@ export const perks = {
     label: "ECB",
     family: PERK_FAMILY.ETERNITY,
     description:
-      `You can complete multiple tiers of Eternity Challenges at once if
-      you reach the goal for a higher completion of that challenge.`,
+      `如果达到更高完成次数的目标，
+      你可以一次性完成多层永恒挑战。`,
     automatorPoints: 15,
-    shortDescription: () => "Bulk EC Completion",
+    shortDescription: () => "批量完成 EC",
     layoutPosList: [62741, 78200, 81397, 81004, 78603, 41435],
   },
   retroactiveTP1: {
@@ -335,8 +335,8 @@ export const perks = {
     label: "TP1",
     family: PERK_FAMILY.DILATION,
     get description() {
-      return `When buying the 3rd rebuyable Dilation Upgrade,
-        multiply your current Tachyon Particle amount by ${formatFloat(1.5, 1)}.`;
+      return `购买第三项可重复购买的时间膨胀升级时，
+        将你当前的超光速粒子数量乘以 ${formatFloat(1.5, 1)}。`;
     },
     effect: 1.5,
     layoutPosList: [111739, 81799, 79800, 79797, 81403, 115434],
@@ -346,8 +346,8 @@ export const perks = {
     label: "TP2",
     family: PERK_FAMILY.DILATION,
     get description() {
-      return `When buying the 3rd rebuyable Dilation Upgrade,
-        multiply your current Tachyon Particle amount by ${formatInt(2)}.`;
+      return `购买第三项可重复购买的时间膨胀升级时，
+        将你当前的超光速粒子数量乘以 ${formatInt(2)}。`;
     },
     effect: 2,
     layoutPosList: [103757, 82199, 79401, 80196, 81406, 117382],
@@ -357,8 +357,8 @@ export const perks = {
     label: "TP3",
     family: PERK_FAMILY.DILATION,
     get description() {
-      return `When buying the 3rd rebuyable Dilation Upgrade,
-        multiply your current Tachyon Particle amount by ${formatFloat(2.5, 1)}.`;
+      return `购买第三项可重复购买的时间膨胀升级时，
+        将你当前的超光速粒子数量乘以 ${formatFloat(2.5, 1)}。`;
     },
     effect: 2.5,
     layoutPosList: [96175, 82599, 79400, 80195, 81409, 116540],
@@ -368,21 +368,21 @@ export const perks = {
     label: "TP4",
     family: PERK_FAMILY.DILATION,
     get description() {
-      return `When buying the 3rd rebuyable Dilation Upgrade,
-        multiply your current Tachyon Particle amount by ${formatInt(3)}.`;
+      return `购买第三项可重复购买的时间膨胀升级时，
+        将你当前的超光速粒子数量乘以 ${formatInt(3)}。`;
     },
     effect: 3,
     automatorPoints: 10,
-    shortDescription: () => `${formatX(3)} TP upgrade applies retroactively`,
+    shortDescription: () => `${formatX(3)} TP 升级追溯生效`,
     layoutPosList: [86984, 82598, 78999, 80595, 81412, 114103],
   },
   autobuyerDilation: {
     id: 100,
     label: "DAU",
     family: PERK_FAMILY.AUTOMATION,
-    description: "Unlock autobuyers for the repeatable Dilation Upgrades.",
+    description: "解锁可重复购买的时间膨胀升级的自动购买器。",
     automatorPoints: 5,
-    shortDescription: () => "Dilation Upgrade Autobuyers",
+    shortDescription: () => "时间膨胀升级自动购买器",
     layoutPosList: [117401, 81401, 79802, 79799, 80597, 96672],
   },
   autobuyerFasterID: {
@@ -390,11 +390,11 @@ export const perks = {
     label: "IDAS",
     family: PERK_FAMILY.AUTOMATION,
     get description() {
-      return `Infinity Dimension autobuyers work ${formatX(3)} faster.`;
+      return `无限维度自动购买器的工作速度提升 ${formatX(3)}。`;
     },
     effect: 1 / 3,
     automatorPoints: 5,
-    shortDescription: () => "Faster ID Autobuyers",
+    shortDescription: () => "更快的 ID 自动购买器",
     layoutPosList: [74095, 80199, 80198, 81000, 82997, 77720],
   },
   autobuyerFasterReplicanti: {
@@ -402,11 +402,11 @@ export const perks = {
     label: "REPAS",
     family: PERK_FAMILY.AUTOMATION,
     get description() {
-      return `Replicanti autobuyers work ${formatX(3)} faster.`;
+      return `复制器自动购买器的工作速度提升 ${formatX(3)}。`;
     },
     effect: 1 / 3,
     automatorPoints: 5,
-    shortDescription: () => "Faster Replicanti Autobuyers",
+    shortDescription: () => "更快的复制器自动购买器",
     layoutPosList: [57685, 80198, 80197, 80999, 83000, 79297],
   },
   autobuyerFasterDilation: {
@@ -414,20 +414,20 @@ export const perks = {
     label: "DAS",
     family: PERK_FAMILY.AUTOMATION,
     get description() {
-      return `Dilation Upgrade autobuyers work ${formatX(3)} faster.`;
+      return `时间膨胀升级自动购买器的工作速度提升 ${formatX(3)}。`;
     },
     effect: 1 / 3,
     automatorPoints: 5,
-    shortDescription: () => "Faster Dilation Autobuyers",
+    shortDescription: () => "更快的膨胀自动购买器",
     layoutPosList: [113895, 82602, 79402, 79395, 80609, 72715],
   },
   ttBuySingle: {
     id: 104,
     label: "TTS",
     family: PERK_FAMILY.AUTOMATION,
-    description: "Unlock a Time Theorem Autobuyer which buys single Time Theorems every tick.",
+    description: "解锁时间之理自动购买器，每刻购买单个时间之理。",
     automatorPoints: 5,
-    shortDescription: () => "Single TT Autobuyer",
+    shortDescription: () => "单次 TT 自动购买器",
     layoutPosList: [44631, 79398, 80598, 81001, 77797, 57325],
   },
   ttFree: {
@@ -435,7 +435,7 @@ export const perks = {
     label: "TTF",
     family: PERK_FAMILY.AUTOMATION,
     get description() {
-      return `Purchasing Time Theorems no longer spends your Antimatter, Infinity Points, or Eternity Points.`;
+      return `购买时间之理不再消耗你的反物质、无限点数或永恒点数。`;
     },
     layoutPosList: [33840, 78998, 80597, 81002, 77800, 67309],
   },
@@ -444,10 +444,10 @@ export const perks = {
     label: "TTM",
     family: PERK_FAMILY.AUTOMATION,
     get description() {
-      return `Upgrade the Time Theorem Autobuyer to buy max Time Theorems.`;
+      return `升级时间之理自动购买器，使其购买最大数量的时间之理。`;
     },
     automatorPoints: 10,
-    shortDescription: () => "Max TT Autobuyer",
+    shortDescription: () => "最大 TT 自动购买器",
     layoutPosList: [25055, 78598, 80997, 81003, 77803, 65739],
   },
   dilationAutobuyerBulk: {
@@ -455,11 +455,11 @@ export const perks = {
     label: "DAB",
     family: PERK_FAMILY.AUTOMATION,
     get description() {
-      return `Dilation Upgrade autobuyers buy three times as many Dilation Upgrades at once.`;
+      return `时间膨胀升级自动购买器单次可购买三倍数量的时间膨胀升级。`;
     },
     effect: 3,
     automatorPoints: 5,
-    shortDescription: () => "Dilation Autobuyer bulk",
+    shortDescription: () => "时间膨胀批量自动购买",
     layoutPosList: [127384, 81400, 79803, 79399, 81000, 103048],
   },
   achievementGroup1: {
@@ -467,12 +467,12 @@ export const perks = {
     label: "ACH1",
     family: PERK_FAMILY.ACHIEVEMENT,
     get description() {
-      return `Reduce the Achievement timer to ${formatInt(20)} minutes per
-        Achievement (${formatInt(10)} minute decrease).`;
+      return `将自动成就计时器缩短至每 ${formatInt(20)} 分钟
+        获得一个成就（减少 ${formatInt(10)} 分钟）。`;
     },
     effect: 10,
     automatorPoints: 5,
-    shortDescription: () => `Faster Achievements: every ${formatInt(20)} minutes`,
+    shortDescription: () => `更快成就：每 ${formatInt(20)} 分钟`,
     layoutPosList: [65386, 80201, 80601, 79801, 79791, 81371],
   },
   achievementGroup2: {
@@ -480,8 +480,8 @@ export const perks = {
     label: "ACH2",
     family: PERK_FAMILY.ACHIEVEMENT,
     get description() {
-      return `Reduce the Achievement timer to ${formatInt(12)} minutes per
-        Achievement (${formatInt(8)} minute decrease).`;
+      return `将自动成就计时器缩短至每 ${formatInt(12)} 分钟
+        获得一个成就（减少 ${formatInt(8)} 分钟）。`;
     },
     effect: 8,
     layoutPosList: [54976, 80202, 80602, 79401, 79794, 93780],
@@ -491,8 +491,8 @@ export const perks = {
     label: "ACH3",
     family: PERK_FAMILY.ACHIEVEMENT,
     get description() {
-      return `Reduce the Achievement timer to ${formatInt(6)} minutes per
-        Achievement (${formatInt(6)} minute decrease).`;
+      return `将自动成就计时器缩短至每 ${formatInt(6)} 分钟
+        获得一个成就（减少 ${formatInt(6)} 分钟）。`;
     },
     effect: 6,
     layoutPosList: [44168, 80602, 80603, 79402, 79797, 83005],
@@ -502,8 +502,8 @@ export const perks = {
     label: "ACH4",
     family: PERK_FAMILY.ACHIEVEMENT,
     get description() {
-      return `Reduce the Achievement timer to ${formatInt(2)} minutes per
-        Achievement (${formatInt(4)} minute decrease).`;
+      return `将自动成就计时器缩短至每 ${formatInt(2)} 分钟
+        获得一个成就（减少 ${formatInt(4)} 分钟）。`;
     },
     effect: 4,
     layoutPosList: [33760, 81002, 81003, 79403, 79800, 95422],
@@ -513,11 +513,11 @@ export const perks = {
     label: "ACHNR",
     family: PERK_FAMILY.ACHIEVEMENT,
     get description() {
-      return `Immediately unlock the first ${formatInt(13)} rows of Achievements
-        and Reality no longer resets them.`;
+      return `立即解锁前 ${formatInt(13)} 行成就，
+        且现实不再重置它们。`;
     },
     automatorPoints: 10,
-    shortDescription: () => "Keep Achievements on Reality",
+    shortDescription: () => "现实时保留成就",
     layoutPosList: [23353, 81402, 81403, 79404, 79803, 84639],
   }
 };

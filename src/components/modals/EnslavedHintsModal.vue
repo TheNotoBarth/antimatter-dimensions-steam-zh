@@ -21,10 +21,10 @@ export default {
   },
   computed: {
     hintCost() {
-      return `${quantify("year", TimeSpan.fromMilliseconds(this.nextHintCost).totalYears, 2)}`;
+      return `${quantify("年", TimeSpan.fromMilliseconds(this.nextHintCost).totalYears, 2)}`;
     },
     formattedStored() {
-      return `${quantify("year", TimeSpan.fromMilliseconds(this.currentStored).totalYears, 2)}`;
+      return `${quantify("年", TimeSpan.fromMilliseconds(this.currentStored).totalYears, 2)}`;
     },
     hasProgress(id) {
       return this.progressEntries.some(entry => entry.id === id);
@@ -94,11 +94,11 @@ export default {
 <template>
   <ModalWrapper>
     <template #header>
-      Cracks in The Nameless Ones' Reality
+      无名氏的现实中的裂隙
     </template>
     <div class="c-enslaved-hint-modal c-modal--short">
       <div>
-        This Reality seems to be resisting your efforts to complete it. So far you have done the following:
+        这个现实似乎在抗拒你完成它的努力。到目前为止，你已完成以下进展：
       </div>
       <br>
       <div
@@ -108,11 +108,11 @@ export default {
         <div v-if="!entry[0]">
           <span v-if="entry[1].hasHint && !entry[1].hasProgress">
             <i class="c-icon-wrapper fas fa-question-circle" />
-            <b>You have not figured out what this hint means yet.</b>
+            <b>你尚未弄明白这条提示的含义。</b>
           </span>
           <span v-else>
             <i class="c-icon-wrapper fa-solid fa-house-crack" />
-            <b>You have exposed a crack in the Reality:</b>
+            <b>你已揭示了该现实中的一道裂隙：</b>
           </span>
           <br>
           - {{ entry[1].hintInfo }}
@@ -120,21 +120,19 @@ export default {
           - {{ entry[1].hasProgress ? entry[1].completedInfo : "?????" }}
         </div>
         <div v-else>
-          <i class="fa-solid fa-shapes" /> <b>Glyph hint:</b>
+          <i class="fa-solid fa-shapes" /> <b>符文提示：</b>
           <br>
           {{ entry[1] }}
         </div>
         <br>
       </div>
       <div v-if="realityHintsLeft + glyphHintsLeft > 0">
-        You can spend some time looking for some more cracks in the Reality, but every hint you spend Stored Time on
-        will increase the Stored Time needed for the next by a factor of {{ formatInt(3) }}. This cost bump will
-        gradually go away over {{ formatInt(24) }} hours and figuring out what the hint means will immediately
-        divide the cost by {{ formatInt(2) }}. The cost can't be reduced below {{ format(1e40) }} years.
+        你可以花费一些时间来寻找这个现实中的更多裂隙，但每消耗储存的游戏时间获取一条提示，下一条提示所需的储存时间都会变为原来的 {{ formatInt(3) }} 倍。
+        这种价格上涨会在 {{ formatInt(24) }} 小时内逐渐消退，而弄明白提示的含义会立刻使价格除以 {{ formatInt(2) }}。价格不会低于 {{ format(1e40) }} 年。
         <br><br>
-        The next hint will cost {{ hintCost }} of Stored Time. You currently have {{ formattedStored }}.
+        下一条提示需要消耗 {{ hintCost }} 储存的游戏时间。你当前拥有 {{ formattedStored }}。
         <span v-if="currentStored < nextHintCost">
-          You will reach this if you charge your Black Hole for {{ timeEstimate }}.
+          如果为黑洞充能 {{ timeEstimate }}，你将达到此需求。
         </span>
         <br><br>
         <PrimaryButton
@@ -142,7 +140,7 @@ export default {
           class="l-enslaved-hint-button"
           @click="giveRealityHint(realityHintsLeft)"
         >
-          Get a hint about the Reality itself ({{ formatInt(realityHintsLeft) }} left)
+          获取关于该现实本身的提示（剩余 {{ formatInt(realityHintsLeft) }} 条）
         </PrimaryButton>
         <br>
         <PrimaryButton
@@ -150,11 +148,11 @@ export default {
           class="l-enslaved-hint-button"
           @click="giveGlyphHint(glyphHintsLeft)"
         >
-          Get a hint on what Glyphs to use ({{ formatInt(glyphHintsLeft) }} left)
+          获取关于应使用何种符文的提示（剩余 {{ formatInt(glyphHintsLeft) }} 条）
         </PrimaryButton>
       </div>
       <div v-else>
-        <b>There are no more hints left!</b>
+        <b>已没有更多提示了！</b>
       </div>
     </div>
   </ModalWrapper>

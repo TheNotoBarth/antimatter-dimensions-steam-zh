@@ -195,72 +195,72 @@ const EP_BUTTON_DISPLAY_TYPE = {
   >
     <!-- Cannot Eternity -->
     <template v-if="type === -1">
-      Reach {{ format(eternityGoal, 2, 2) }}
+      需要达到 {{ format(eternityGoal, 2, 2) }}
       <br>
-      Infinity Points
+      无限点数
     </template>
 
     <!-- First time -->
     <template v-else-if="type === 0">
-      Other times await... I need to become Eternal
+      其他时间在等待着……我需要步入永恒
     </template>
 
     <!-- Normal -->
     <template v-else-if="type === 1">
-      Eternity for
+      永恒以获得
       <span :style="amountStyle">{{ format(gainedEP, 2) }}</span>
       <span v-if="showEPRate"> EP</span>
-      <span v-else> Eternity {{ pluralize("Point", gainedEP) }}</span>
+      <span v-else> 永恒点数</span>
       <br>
       <template v-if="showEPRate">
-        Current: {{ format(currentEPRate, 2, 2) }} EP/min
+        当前：{{ format(currentEPRate, 2, 2) }} EP/分
         <br>
-        Peak: {{ format(peakEPRate, 2, 2) }} EP/min
+        峰值：{{ format(peakEPRate, 2, 2) }} EP/分
         <br>
-        at {{ format(peakEPRateVal, 2, 2) }} EP
+        于 {{ format(peakEPRateVal, 2, 2) }} EP
       </template>
     </template>
 
     <!-- Challenge -->
     <template v-else-if="type === 2 || (type === 6 && !canEternity)">
-      Other challenges await... I need to become Eternal
+      其他挑战在等待着……我需要步入永恒
     </template>
 
     <!-- Dilation -->
     <template v-else-if="type === 3">
-      Eternity for <span :style="tachyonAmountStyle">{{ format(gainedTachyons, 2, 1) }}</span>
-      {{ pluralize("Tachyon Particle", gainedTachyons) }}
+      永恒以获得 <span :style="tachyonAmountStyle">{{ format(gainedTachyons, 2, 1) }}</span>
+      超光速粒子
     </template>
 
     <!-- New content available -->
     <template v-else-if="type === 4 || type === 5">
       <template v-if="type === 4">
-        Eternity for <span :style="amountStyle">{{ format(gainedEP, 2, 2) }}</span> EP
+        永恒以获得 <span :style="amountStyle">{{ format(gainedEP, 2, 2) }}</span> EP
       </template>
       <template v-else>
-        Eternity for <span :style="tachyonAmountStyle">{{ format(gainedTachyons, 2, 1) }}</span> TP
+        永恒以获得 <span :style="tachyonAmountStyle">{{ format(gainedTachyons, 2, 1) }}</span> TP
       </template>
       <br>
-      You should explore a bit and look at new content before clicking me!
+      点击我之前，先去探索一下新内容吧！
     </template>
 
     <!-- Challenge with multiple completions -->
     <template v-else-if="type === 6">
-      Other challenges await...
+      其他挑战在等待着……
       <template v-if="fullyCompleted">
         <br>
-        (This challenge is already fully completed)
+        （此挑战已全部完成）
       </template>
       <template v-else>
         <br>
-        {{ quantifyInt("completion", gainedCompletions) }} on Eternity
+        永恒时完成 {{ formatInt(gainedCompletions) }} 次
         <template v-if="failedRestriction">
           <br>
           {{ failedRestriction }}
         </template>
         <template v-else-if="hasMoreCompletions">
           <br>
-          Next goal at {{ format(nextGoalAt) }} IP
+          下次目标：{{ format(nextGoalAt) }} IP
         </template>
       </template>
     </template>

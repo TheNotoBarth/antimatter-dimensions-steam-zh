@@ -22,7 +22,7 @@ export default {
   },
   computed: {
     backupSlots: () => AutoBackupSlots,
-    deleteText: () => (STEAM ? "fully uninstalling the game" : "clearing your browser cookies"),
+    deleteText: () => (STEAM ? "完全卸载游戏" : "清除浏览器 Cookie"),
   },
   watch: {
     ignoreOffline(newValue) {
@@ -60,13 +60,12 @@ export default {
 <template>
   <ModalWrapper>
     <template #header>
-      Automatic Backup Saves
+      自动备份存档
     </template>
     <div class="c-info c-modal--short">
-      The game makes automatic backups based on time you have spent online or offline.
-      Timers for online backups only run when the game is open, and offline backups only save to the slot
-      with the longest applicable timer.
-      Additionally, your current save is saved into the last slot any time a backup from here is loaded.
+      游戏会根据你的在线或离线时长自动创建备份。
+      在线备份的计时器仅在游戏打开时运行；离线备份只会保存到符合条件且计时周期最长的槽位中。
+      此外，每次从此处加载备份时，你当前的存档都会被自动保存到最后一个槽位中。
       <div
         class="c-modal__confirmation-toggle"
         @click="toggleOffline"
@@ -78,7 +77,7 @@ export default {
           />
         </div>
         <span class="c-modal__confirmation-toggle__text">
-          Load with offline progress disabled
+          加载时禁用离线进度
         </span>
       </div>
       <div class="c-entry-container">
@@ -89,15 +88,14 @@ export default {
           :slot-data="slot"
         />
       </div>
-      These backups are still stored in the same place as your game save and can still be lost if you do anything
-      external to the game which would delete your save itself, such as {{ deleteText }}. You can import/export
-      all backups at once as files, using these buttons:
+      这些备份仍与你的游戏存档存储在同一位置，如果你在游戏外部执行了会删除存档的操作（例如{{ deleteText }}），它们仍可能会丢失。
+      你可以使用以下按钮将所有备份一次性导入或导出为文件：
       <div class="c-backup-file-ops">
         <PrimaryButton
           class="o-btn-file-ops"
           onclick="GameStorage.exportBackupsAsFile()"
         >
-          Export as file
+          导出为文件
         </PrimaryButton>
         <PrimaryButton class="o-btn-file-ops">
           <input
@@ -106,10 +104,10 @@ export default {
             accept=".txt"
             @change="importAsFile"
           >
-          <label for="file">Import from file</label>
+          <label for="file">从文件导入</label>
         </PrimaryButton>
       </div>
-      Each of your three save slots has its own separate set of backups.
+      你的三个存档槽各自拥有独立的一套自动备份。
     </div>
   </ModalWrapper>
 </template>

@@ -76,48 +76,43 @@ export default {
 <template>
   <ModalWrapper>
     <template #header>
-      Modifying Glyph RNG Seed
+      修改符文随机种子
     </template>
     <div>
-      All Glyph options beyond the first Reality for an entire playthrough are randomly determined from the very
-      beginning, based on the value of an initial seed number. The role of this seed is that it chooses a single,
-      <i>particular</i> set of Glyph options for your playthrough. If you or anyone else chooses the same seed
-      in a different run, you will get the same options for Glyphs.
+      整个流程中除首次现实以外的所有符文选项，都在游戏一开始由初始种子数值随机决定。该种子的作用是为你的本次流程选定一套<i>特定</i>的符文选项。如果你或其他人在另一次流程中选择了相同的种子，你们将获得完全相同的符文选项。
       <br>
       <br>
-      You can switch between these three options any point before you generate your first Glyph.
+      在生成你的第一个符文之前，你可以随时在这三个选项之间切换。
       <br>
-      Current Setting: <b>{{ seedText }}</b>
+      当前设置：<b>{{ seedText }}</b>
       <br>
       <br>
       <PrimaryButton
         :class="buttonClass(choiceEnum.FIXED)"
         @click="setMode(choiceEnum.FIXED)"
       >
-        Official Preset Seed
+        官方固定种子
       </PrimaryButton>
       <br>
-      This is the default option which chooses the seed <b>{{ officialSeed }}</b>. Anyone who
-      chooses to not modify the seed at all will get these Glyph options.
+      这是默认选项，将使用种子 <b>{{ officialSeed }}</b>。所有未修改种子的玩家都会获得这套符文选项。
       <br>
       <br>
       <PrimaryButton
         :class="buttonClass(choiceEnum.RANDOM)"
         @click="setMode(choiceEnum.RANDOM)"
       >
-        Randomized Seed
+        随机种子
       </PrimaryButton>
       <br>
-      This selects a completely randomized seed value, producing Glyph options which are very likely to be
-      different from anyone else's playthrough unless they intentionally choose the same value.
+      此选项会选择一个完全随机的种子数值，生成的符文选项极有可能与其他人的流程不同，除非对方特意输入了相同的数值。
       <br>
       <br>
       <PrimaryButton
-        v-tooltip="seedValue === 0 ? 'Input seed cannot be zero!' : ''"
+        v-tooltip="seedValue === 0 ? '输入的种子不能为零！' : ''"
         :class="buttonClass(choiceEnum.PLAYER)"
         @click="setMode(choiceEnum.PLAYER, seedValue)"
       >
-        Player-selected Seed:
+        自定义种子：
       </PrimaryButton>
       <input
         ref="inputSeed"
@@ -127,17 +122,16 @@ export default {
         @input="handleSeedInput()"
       >
       <br>
-      This option sets your seed to the value you type into the text box.
+      此选项会将你的种子设为你输入文本框中的数值。
       <br>
       <span v-if="seedValue !== 0">
-        Your current input will be {{ convertedInput ? "converted to" : "used as" }} the number <b>{{ seedValue }}</b>.
+        你当前的输入将{{ convertedInput ? "转换为" : "作为" }}数值 <b>{{ seedValue }}</b> 使用。
       </span>
       <span v-else>
-        Your current input {{ convertedInput ? "converts to" : "is equal to" }} <b>0</b>;
-        the seed will default to Official Preset.
+        你当前的输入{{ convertedInput ? "转换为" : "等于" }} <b>0</b>；种子将默认使用官方固定种子。
       </span>
       <br>
-      For technical reasons, this value must be must be non-zero to be accepted.
+      出于技术原因，该数值必须为非零值才会被接受。
     </div>
   </ModalWrapper>
 </template>

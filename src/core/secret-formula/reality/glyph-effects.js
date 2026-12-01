@@ -33,9 +33,9 @@ export const glyphEffects = {
     bitmaskIndex: 0,
     isGenerated: true,
     glyphTypes: ["time"],
-    singleDesc: "Time Dimension power +{value}",
-    totalDesc: "Time Dimension multipliers ^{value}",
-    shortDesc: "TD power +{value}",
+    singleDesc: "时间维度指数 +{value}",
+    totalDesc: "时间维度倍率 ^{value}",
+    shortDesc: "TD 指数 +{value}",
     effect: (level, strength) => 1.01 + Math.pow(level, 0.32) * Math.pow(strength, 0.45) / 75,
     formatEffect: x => format(x, 3, 3),
     formatSingleEffect: x => format(x - 1, 3, 3),
@@ -47,10 +47,10 @@ export const glyphEffects = {
     bitmaskIndex: 1,
     isGenerated: true,
     glyphTypes: ["time"],
-    singleDesc: "Multiply game speed by {value}",
-    totalDesc: "Game runs ×{value} faster",
-    genericDesc: "Game speed multiplier",
-    shortDesc: "Game speed ×{value}",
+    singleDesc: "游戏速度乘以 {value}",
+    totalDesc: "游戏运行速度 ×{value}",
+    genericDesc: "游戏速度倍率",
+    shortDesc: "游戏速度 ×{value}",
     effect: (level, strength) => (GlyphAlteration.isEmpowered("time")
       ? 1 + Math.pow(level, 0.35)
       : 1 + Math.pow(level, 0.3) * Math.pow(strength, 0.65) / 20),
@@ -65,10 +65,10 @@ export const glyphEffects = {
     bitmaskIndex: 2,
     isGenerated: true,
     glyphTypes: ["time"],
-    singleDesc: "Multiply Eternity gain by {value}",
-    totalDesc: "Eternity gain ×{value}",
-    genericDesc: "Eternity gain multiplier",
-    shortDesc: "Eternities ×{value}",
+    singleDesc: "永恒次数获取乘以 {value}",
+    totalDesc: "永恒次数获取 ×{value}",
+    genericDesc: "永恒次数获取倍率",
+    shortDesc: "永恒次数 ×{value}",
     effect: (level, strength) => Math.pow((strength + 3) * level, 0.9) *
       Math.pow(3, GlyphAlteration.sacrificeBoost("time")),
     formatEffect: x => format(x, 2, 2),
@@ -82,16 +82,16 @@ export const glyphEffects = {
     isGenerated: true,
     glyphTypes: ["time"],
     singleDesc: () => (GlyphAlteration.isAdded("time")
-      ? "Eternity Point gain \n×{value} [and ^]{value2}"
-      : "Multiply Eternity Point gain by {value}"),
+      ? "永恒点数获取\n×{value} [且 ^]{value2}"
+      : "永恒点数获取乘以 {value}"),
     totalDesc: () => (GlyphAlteration.isAdded("time")
-      ? "Eternity Point gain ×{value} and ^{value2}"
-      : "Eternity Point gain ×{value}"),
+      ? "永恒点数获取 ×{value} 且 ^{value2}"
+      : "永恒点数获取 ×{value}"),
     genericDesc: () => (GlyphAlteration.isAdded("time")
-      ? "Eternity Point gain multiplier and power"
-      : "Eternity Point gain multiplier"),
+      ? "永恒点数获取倍率与指数"
+      : "永恒点数获取倍率"),
     shortDesc: () => (GlyphAlteration.isAdded("time")
-      ? "EP ×{value} and ^{value2}"
+      ? "EP ×{value} 且 ^{value2}"
       : "EP ×{value}"),
     effect: (level, strength) => Math.pow(level * strength, 3) * 100,
     formatEffect: x => format(x, 2, 3),
@@ -106,8 +106,8 @@ export const glyphEffects = {
     bitmaskIndex: 4,
     isGenerated: true,
     glyphTypes: ["dilation"],
-    singleDesc: "Multiply Dilated Time gain by {value}",
-    totalDesc: "Dilated Time gain ×{value}",
+    singleDesc: "膨胀时间获取乘以 {value}",
+    totalDesc: "膨胀时间获取 ×{value}",
     shortDesc: "DT ×{value}",
     effect: (level, strength) => (GlyphAlteration.isEmpowered("dilation")
       ? DC.D1_005.pow(level).times(15)
@@ -122,9 +122,9 @@ export const glyphEffects = {
     bitmaskIndex: 5,
     isGenerated: true,
     glyphTypes: ["dilation"],
-    singleDesc: "Tachyon Galaxy threshold multiplier ×{value}",
-    genericDesc: "Tachyon Galaxy cost multiplier",
-    shortDesc: "TG threshold ×{value}",
+    singleDesc: "超光速粒子星系阈值倍率 ×{value}",
+    genericDesc: "超光速粒子星系价格倍率",
+    shortDesc: "TG 阈值 ×{value}",
     effect: (level, strength) => 1 - Math.pow(level, 0.17) * Math.pow(strength, 0.35) / 100 -
       GlyphAlteration.sacrificeBoost("dilation") / 50,
     formatEffect: x => format(x, 3, 3),
@@ -145,17 +145,17 @@ export const glyphEffects = {
     isGenerated: true,
     glyphTypes: ["dilation"],
     singleDesc: () => (GlyphAlteration.isAdded("dilation")
-      ? "Generates {value} Time Theorems/hour \n[and multiplies Time Theorem \ngeneration by] {value2}"
-      : "Generates {value} Time Theorems per hour"),
+      ? "每小时生成 {value} 时间之理\n[且时间之理生成速度 ×]{value2}"
+      : "每小时生成 {value} 时间之理"),
     totalDesc: () => (GlyphAlteration.isAdded("dilation")
-      ? "Generating {value} Time Theorems/hour and Time Theorem generation ×{value2}"
-      : "Generating {value} Time Theorems per hour"),
+      ? "每小时生成 {value} 时间之理且时间之理生成速度 ×{value2}"
+      : "每小时生成 {value} 时间之理"),
     genericDesc: () => (GlyphAlteration.isAdded("dilation")
-      ? "Time Theorem generation and multiplier"
-      : "Time Theorem generation"),
+      ? "时间之理生成与倍率"
+      : "时间之理生成"),
     shortDesc: () => (GlyphAlteration.isAdded("dilation")
-      ? "{value} TT/hr and TTgen ×{value2}"
-      : "{value} TT/hr"),
+      ? "{value} TT/时 且 TT 生成 ×{value2}"
+      : "{value} TT/时"),
     effect: (level, strength) => Math.pow(level * strength, 0.5) / 10000,
     /** @type {function(number): string} */
     formatEffect: x => format(3600 * x, 2, 2),
@@ -170,10 +170,10 @@ export const glyphEffects = {
     bitmaskIndex: 7,
     isGenerated: true,
     glyphTypes: ["dilation"],
-    singleDesc: "Antimatter Dimension power +{value} while Dilated",
-    totalDesc: "Antimatter Dimension multipliers ^{value} while Dilated",
-    genericDesc: "Antimatter Dimensions ^x while Dilated",
-    shortDesc: "Dilated AD power +{value}",
+    singleDesc: "时间膨胀时反物质维度指数 +{value}",
+    totalDesc: "时间膨胀时反物质维度倍率 ^{value}",
+    genericDesc: "时间膨胀时反物质维度 ^x",
+    shortDesc: "膨胀时 AD 指数 +{value}",
     effect: (level, strength) => 1.1 + Math.pow(level, 0.7) * Math.pow(strength, 0.7) / 25,
     formatEffect: x => format(x, 2, 2),
     formatSingleEffect: x => format(x - 1, 2, 2),
@@ -185,10 +185,10 @@ export const glyphEffects = {
     bitmaskIndex: 8,
     isGenerated: true,
     glyphTypes: ["replication"],
-    singleDesc: "Multiply Replication speed by {value}",
-    totalDesc: "Replication speed ×{value}",
-    genericDesc: "Replication speed multiplier",
-    shortDesc: "Replication speed ×{value}",
+    singleDesc: "复制速度乘以 {value}",
+    totalDesc: "复制速度 ×{value}",
+    genericDesc: "复制速度倍率",
+    shortDesc: "复制速度 ×{value}",
     effect: (level, strength) => (GlyphAlteration.isEmpowered("replication")
       ? DC.D1_007.pow(level).times(10)
       : Decimal.times(level, strength).times(3)),
@@ -202,9 +202,9 @@ export const glyphEffects = {
     bitmaskIndex: 9,
     isGenerated: true,
     glyphTypes: ["replication"],
-    singleDesc: "Replicanti multiplier power +{value}",
-    totalDesc: "Replicanti multiplier ^{value}",
-    shortDesc: "Replicanti mult. power +{value}",
+    singleDesc: "复制器倍率指数 +{value}",
+    totalDesc: "复制器倍率 ^{value}",
+    shortDesc: "复制器倍率指数 +{value}",
     effect: (level, strength) => 1.1 + Math.pow(level, 0.5) * strength / 25 +
       GlyphAlteration.sacrificeBoost("replication") * 3,
     formatEffect: x => format(x, 2, 2),
@@ -220,17 +220,17 @@ export const glyphEffects = {
     isGenerated: true,
     glyphTypes: ["replication"],
     singleDesc: () => (GlyphAlteration.isAdded("replication")
-      ? `Multiply Dilated Time \n[and Replicanti speed] by \n+{value} per ${format(DC.E10000)} replicanti`
-      : `Multiply Dilated Time gain by \n+{value} per ${format(DC.E10000)} replicanti`),
+      ? `每拥有 ${format(DC.E10000)} 复制器，膨胀时间\n[与复制器速度]倍率 +{value}`
+      : `每拥有 ${format(DC.E10000)} 复制器，\n膨胀时间获取倍率 +{value}`),
     totalDesc: () => (GlyphAlteration.isAdded("replication")
-      ? `Multiply Dilated Time and Replication speed by +{value} per ${format(DC.E10000)} replicanti`
-      : `Multiply Dilated Time gain by +{value} per ${format(DC.E10000)} replicanti`),
+      ? `每拥有 ${format(DC.E10000)} 复制器，膨胀时间与复制速度倍率 +{value}`
+      : `每拥有 ${format(DC.E10000)} 复制器，膨胀时间获取倍率 +{value}`),
     genericDesc: () => (GlyphAlteration.isAdded("replication")
-      ? "Dilated Time+Replicanti mult from replicanti"
-      : "Dilated Time gain multiplier from replicanti"),
+      ? "来自复制器的膨胀时间+复制器倍率"
+      : "来自复制器的膨胀时间获取倍率"),
     shortDesc: () => (GlyphAlteration.isAdded("replication")
-      ? `×DT and repl. by +{value} per ${format(DC.E10000)} replicanti`
-      : `×DT by +{value} per ${format(DC.E10000)} replicanti`),
+      ? `每 ${format(DC.E10000)} 复制器使 DT 与复制倍率 +{value}`
+      : `每 ${format(DC.E10000)} 复制器使 DT 倍率 +{value}`),
     effect: (level, strength) => 0.0003 * Math.pow(level, 0.3) * Math.pow(strength, 0.65),
     formatEffect: x => format(10000 * x, 2, 2),
     formatSingleEffect: x => format(10000 * x, 2, 2),
@@ -253,12 +253,10 @@ export const glyphEffects = {
     bitmaskIndex: 11,
     isGenerated: true,
     glyphTypes: ["replication"],
-    singleDesc: () => `Replicanti factor for Glyph level:\n ^${format(0.4, 1, 1)}
-      ➜ ^(${format(0.4, 1, 1)} + {value})`,
-    totalDesc: () => `Replicanti factor for Glyph level: ^${format(0.4, 1, 1)}
-      ➜ ^(${format(0.4, 1, 1)} + {value})`,
-    genericDesc: "Replicanti factor for Glyph level",
-    shortDesc: "Replicanti pow. for level +{value}",
+    singleDesc: () => `符文等级的复制器因数：\n^${format(0.4, 1, 1)} ➜ ^(${format(0.4, 1, 1)} + {value})`,
+    totalDesc: () => `符文等级的复制器因数：^${format(0.4, 1, 1)} ➜ ^(${format(0.4, 1, 1)} + {value})`,
+    genericDesc: "符文等级的复制器因数",
+    shortDesc: "符文等级复制器指数 +{value}",
     effect: (level, strength) => Math.pow(Math.pow(level, 0.25) * Math.pow(strength, 0.4), 0.5) / 50,
     formatEffect: x => format(x, 3, 3),
     combine: effects => {
@@ -275,9 +273,9 @@ export const glyphEffects = {
     bitmaskIndex: 12,
     isGenerated: true,
     glyphTypes: ["infinity"],
-    singleDesc: "Infinity Dimension power +{value}",
-    totalDesc: "Infinity Dimension multipliers ^{value}",
-    shortDesc: "ID power +{value}",
+    singleDesc: "无限维度指数 +{value}",
+    totalDesc: "无限维度倍率 ^{value}",
+    shortDesc: "ID 指数 +{value}",
     effect: (level, strength) => 1.007 + Math.pow(level, 0.21) * Math.pow(strength, 0.4) / 75 +
       GlyphAlteration.sacrificeBoost("infinity") / 50,
     formatEffect: x => format(x, 3, 3),
@@ -292,12 +290,10 @@ export const glyphEffects = {
     bitmaskIndex: 13,
     isGenerated: true,
     glyphTypes: ["infinity"],
-    singleDesc: () => `Infinity Power conversion rate: \n^${formatInt(7)}
-      ➜ ^(${formatInt(7)} + {value})`,
-    totalDesc: () => `Infinity Power conversion rate: ^${formatInt(7)}
-      ➜ ^(${formatInt(7)} + {value})`,
-    genericDesc: "Infinity Power conversion rate",
-    shortDesc: "Infinity Power conversion +{value}",
+    singleDesc: () => `无限之力转换率：\n^${formatInt(7)} ➜ ^(${formatInt(7)} + {value})`,
+    totalDesc: () => `无限之力转换率：^${formatInt(7)} ➜ ^(${formatInt(7)} + {value})`,
+    genericDesc: "无限之力转换率",
+    shortDesc: "无限之力转换率 +{value}",
     effect: (level, strength) => Math.pow(level, 0.2) * Math.pow(strength, 0.4) * 0.04,
     formatEffect: x => format(x, 2, 2),
     combine: GlyphCombiner.add,
@@ -309,16 +305,16 @@ export const glyphEffects = {
     isGenerated: true,
     glyphTypes: ["infinity"],
     singleDesc: () => (GlyphAlteration.isAdded("infinity")
-      ? "Infinity Point gain \n×{value} [and ^]{value2}"
-      : "Multiply Infinity Point gain by {value}"),
+      ? "无限点数获取\n×{value} [且 ^]{value2}"
+      : "无限点数获取乘以 {value}"),
     totalDesc: () => (GlyphAlteration.isAdded("infinity")
-      ? "Infinity Point gain ×{value} and ^{value2}"
-      : "Infinity Point gain ×{value}"),
+      ? "无限点数获取 ×{value} 且 ^{value2}"
+      : "无限点数获取 ×{value}"),
     genericDesc: () => (GlyphAlteration.isAdded("infinity")
-      ? "Infinity Point gain multiplier and power"
-      : "Infinity Point gain multiplier"),
+      ? "无限点数获取倍率与指数"
+      : "无限点数获取倍率"),
     shortDesc: () => (GlyphAlteration.isAdded("infinity")
-      ? "IP ×{value} and ^{value2}"
+      ? "IP ×{value} 且 ^{value2}"
       : "IP ×{value}"),
     effect: (level, strength) => Math.pow(level * (strength + 1), 6) * 10000,
     formatEffect: x => format(x, 2, 3),
@@ -335,10 +331,10 @@ export const glyphEffects = {
     bitmaskIndex: 15,
     isGenerated: true,
     glyphTypes: ["infinity"],
-    singleDesc: "Multiply Infinity gain by {value}",
-    totalDesc: "Infinity gain ×{value}",
-    genericDesc: "Infinity gain multiplier",
-    shortDesc: "Infinities ×{value}",
+    singleDesc: "无限次数获取乘以 {value}",
+    totalDesc: "无限次数获取 ×{value}",
+    genericDesc: "无限次数获取倍率",
+    shortDesc: "无限次数 ×{value}",
     effect: (level, strength) => (GlyphAlteration.isEmpowered("infinity")
       ? DC.D1_02.pow(level)
       : Decimal.pow(level * strength, 1.5).times(2)),
@@ -353,17 +349,17 @@ export const glyphEffects = {
     isGenerated: true,
     glyphTypes: ["power"],
     singleDesc: () => (GlyphAlteration.isAdded("power")
-      ? "Antimatter Dimension power +{value}\n[and Antimatter Galaxy cost ×]{value2}"
-      : "Antimatter Dimension power +{value}"),
+      ? "反物质维度指数 +{value}\n[且反物质星系价格 ×]{value2}"
+      : "反物质维度指数 +{value}"),
     totalDesc: () => (GlyphAlteration.isAdded("power")
-      ? "Antimatter Dimension multipliers ^{value} and Antimatter Galaxy cost ×{value2}"
-      : "Antimatter Dimension multipliers ^{value}"),
+      ? "反物质维度倍率 ^{value} 且反物质星系价格 ×{value2}"
+      : "反物质维度倍率 ^{value}"),
     genericDesc: () => (GlyphAlteration.isAdded("power")
-      ? "Antimatter Dimensions multipliers ^x and Antimatter Galaxy cost multiplier"
-      : "Antimatter Dimension multipliers ^x"),
+      ? "反物质维度倍率 ^x 与反物质星系价格倍率"
+      : "反物质维度倍率 ^x"),
     shortDesc: () => (GlyphAlteration.isAdded("power")
-      ? "AD power +{value} and AG cost ×{value2}"
-      : "AD power +{value}"),
+      ? "AD 指数 +{value} 且星系价格 ×{value2}"
+      : "AD 指数 +{value}"),
     effect: (level, strength) => 1.015 + Math.pow(level, 0.2) * Math.pow(strength, 0.4) / 75,
     formatEffect: x => format(x, 3, 3),
     formatSingleEffect: x => format(x - 1, 3, 3),
@@ -379,7 +375,7 @@ export const glyphEffects = {
     bitmaskIndex: 17,
     isGenerated: true,
     glyphTypes: ["power"],
-    singleDesc: "Antimatter Dimension multipliers ×{value}",
+    singleDesc: "反物质维度倍率 ×{value}",
     shortDesc: "AD ×{value}",
     effect: (level, strength) => (GlyphAlteration.isEmpowered("power")
       ? DC.D11111.pow(level * 220)
@@ -395,9 +391,9 @@ export const glyphEffects = {
     bitmaskIndex: 18,
     isGenerated: true,
     glyphTypes: ["power"],
-    singleDesc: "Dimension Boost multiplier ×{value}",
-    genericDesc: "Dimension Boost multiplier",
-    shortDesc: "Dimboost mult. ×{value}",
+    singleDesc: "维度提升倍率 ×{value}",
+    genericDesc: "维度提升倍率",
+    shortDesc: "维升倍率 ×{value}",
     effect: (level, strength) => Math.pow(level * strength, 0.5) *
       Math.pow(1 + GlyphAlteration.sacrificeBoost("power"), 3),
     formatEffect: x => format(x, 2, 2),
@@ -411,10 +407,10 @@ export const glyphEffects = {
     bitmaskIndex: 19,
     isGenerated: true,
     glyphTypes: ["power"],
-    singleDesc: () => `Increase the bonus from buying ${formatInt(10)} Antimatter Dimensions by {value}`,
-    totalDesc: () => `Multiplier from "Buy ${formatInt(10)}" ×{value}`,
-    genericDesc: () => `"Buy ${formatInt(10)}" bonus increase`,
-    shortDesc: () => `AD "Buy ${formatInt(10)}" mult. ×{value}`,
+    singleDesc: () => `购买 ${formatInt(10)} 个反物质维度的加成提升 {value} 倍`,
+    totalDesc: () => `“购买 ${formatInt(10)} 个”倍率 ×{value}`,
+    genericDesc: () => `“购买 ${formatInt(10)} 个”加成提升`,
+    shortDesc: () => `AD“购买 ${formatInt(10)} 个”倍率 ×{value}`,
     effect: (level, strength) => 1 + level * strength / 12,
     formatEffect: x => format(x, 2, 2),
     combine: GlyphCombiner.addExponents,
@@ -425,8 +421,8 @@ export const glyphEffects = {
     bitmaskIndex: 20,
     isGenerated: true,
     glyphTypes: ["effarig"],
-    singleDesc: "Reality Machine multiplier ×{value}",
-    genericDesc: "Reality Machine multiplier",
+    singleDesc: "现实机器倍率 ×{value}",
+    genericDesc: "现实机器倍率",
     shortDesc: "RM ×{value}",
     effect: (level, strength) => (GlyphAlteration.isEmpowered("effarig")
       ? Math.pow(level, 1.5)
@@ -441,9 +437,9 @@ export const glyphEffects = {
     bitmaskIndex: 21,
     isGenerated: true,
     glyphTypes: ["effarig"],
-    singleDesc: "Glyph Instability starting level +{value}",
-    genericDesc: "Glyph Instability delay",
-    shortDesc: "Instability delay +{value}",
+    singleDesc: "符文不稳定性起始等级 +{value}",
+    genericDesc: "符文不稳定性推迟",
+    shortDesc: "不稳定性推迟 +{value}",
     effect: (level, strength) => Math.floor(10 * Math.pow(level * strength, 0.5)),
     formatEffect: x => formatInt(x),
     combine: GlyphCombiner.add,
@@ -453,10 +449,10 @@ export const glyphEffects = {
     bitmaskIndex: 22,
     isGenerated: true,
     glyphTypes: ["effarig"],
-    singleDesc: "Game speed power +{value}",
-    totalDesc: "Game speed ^{value}",
-    genericDesc: "Game speed ^x",
-    shortDesc: "Game speed power +{value}",
+    singleDesc: "游戏速度指数 +{value}",
+    totalDesc: "游戏速度 ^{value}",
+    genericDesc: "游戏速度 ^x",
+    shortDesc: "游戏速度指数 +{value}",
     effect: (level, strength) => 1 + Math.pow(level, 0.25) * Math.pow(strength, 0.4) / 75,
     formatEffect: x => format(x, 3, 3),
     formatSingleEffect: x => format(x - 1, 3, 3),
@@ -467,10 +463,10 @@ export const glyphEffects = {
     bitmaskIndex: 23,
     isGenerated: true,
     glyphTypes: ["effarig"],
-    singleDesc: "Achievement multiplier power +{value}",
-    totalDesc: "Achievement multiplier ^{value}",
-    genericDesc: "Achievement multiplier ^x",
-    shortDesc: "Achievement mult. power +{value}",
+    singleDesc: "成就倍率指数 +{value}",
+    totalDesc: "成就倍率 ^{value}",
+    genericDesc: "成就倍率 ^x",
+    shortDesc: "成就倍率指数 +{value}",
     effect: (level, strength) => 1 + Math.pow(level, 0.4) * Math.pow(strength, 0.6) / 60 +
       GlyphAlteration.sacrificeBoost("effarig") / 10,
     formatEffect: x => format(x, 3, 3),
@@ -485,17 +481,17 @@ export const glyphEffects = {
     isGenerated: true,
     glyphTypes: ["effarig"],
     singleDesc: () => (GlyphAlteration.isAdded("effarig")
-      ? `"Buy ${formatInt(10)}" multiplier ^{value} [and\nDimension Boost multiplier ^]{value2}`
-      : `Bonus from buying ${formatInt(10)} Dimensions ^{value}`),
+      ? `“购买 ${formatInt(10)} 个”倍率 ^{value}\n[且维度提升倍率 ^]{value2}`
+      : `购买 ${formatInt(10)} 个维度的加成 ^{value}`),
     totalDesc: () => (GlyphAlteration.isAdded("effarig")
-      ? `Multiplier from "Buy ${formatInt(10)}" ^{value} and Dimension Boost multiplier ^{value2}`
-      : `Multiplier from "Buy ${formatInt(10)}" ^{value}`),
+      ? `“购买 ${formatInt(10)} 个”倍率 ^{value} 且维度提升倍率 ^{value2}`
+      : `“购买 ${formatInt(10)} 个”倍率 ^{value}`),
     genericDesc: () => (GlyphAlteration.isAdded("effarig")
-      ? `"Buy ${formatInt(10)}" and Dimension Boost multipliers ^x`
-      : `"Buy ${formatInt(10)}" multiplier ^x`),
+      ? `“购买 ${formatInt(10)} 个”与维度提升倍率 ^x`
+      : `“购买 ${formatInt(10)} 个”倍率 ^x`),
     shortDesc: () => (GlyphAlteration.isAdded("effarig")
-      ? `Buy ${formatInt(10)} mult. ^{value}, Dimboost mult. ^{value2}`
-      : `Buy ${formatInt(10)} mult. ^{value}`),
+      ? `买 ${formatInt(10)} 倍率 ^{value}，维升倍率 ^{value2}`
+      : `买 ${formatInt(10)} 倍率 ^{value}`),
     effect: (level, strength) => 1 + 2 * Math.pow(level, 0.25) * Math.pow(strength, 0.4),
     formatEffect: x => format(x, 2, 2),
     combine: GlyphCombiner.multiply,
@@ -509,10 +505,10 @@ export const glyphEffects = {
     bitmaskIndex: 25,
     isGenerated: true,
     glyphTypes: ["effarig"],
-    singleDesc: "All Dimension power +{value}",
-    totalDesc: "All Dimension multipliers ^{value}",
-    genericDesc: "All Dimension multipliers ^x",
-    shortDesc: "All Dimension power +{value}",
+    singleDesc: "所有维度指数 +{value}",
+    totalDesc: "所有维度倍率 ^{value}",
+    genericDesc: "所有维度倍率 ^x",
+    shortDesc: "所有维度指数 +{value}",
     effect: (level, strength) => 1 + Math.pow(level, 0.25) * Math.pow(strength, 0.4) / 500,
     formatEffect: x => format(x, 3, 3),
     formatSingleEffect: x => format(x - 1, 3, 3),
@@ -523,9 +519,9 @@ export const glyphEffects = {
     bitmaskIndex: 26,
     isGenerated: true,
     glyphTypes: ["effarig"],
-    singleDesc: () => `Antimatter production:\n${formatInt(10)}^x ➜ ${formatInt(10)}^(x^{value})`,
-    genericDesc: "Antimatter production exponent power",
-    shortDesc: "AM production exponent ^{value}",
+    singleDesc: () => `反物质产量：\n${formatInt(10)}^x ➜ ${formatInt(10)}^(x^{value})`,
+    genericDesc: "反物质产量指数的幂次",
+    shortDesc: "反物质产量指数 ^{value}",
     effect: (level, strength) => 1 + Math.pow(level, 0.25) * Math.pow(strength, 0.4) / 5000,
     formatEffect: x => format(x, 4, 4),
     combine: GlyphCombiner.multiply,
@@ -536,10 +532,10 @@ export const glyphEffects = {
     isGenerated: true,
     // This gets explicitly added to time glyphs elsewhere (once unlocked)
     glyphTypes: [],
-    singleDesc: "Time Shard power +{value}",
-    totalDesc: "Time Shard gain ^{value}",
-    genericDesc: "Time Shards ^x",
-    shortDesc: "Time Shard power +{value}",
+    singleDesc: "时间碎片指数 +{value}",
+    totalDesc: "时间碎片获取 ^{value}",
+    genericDesc: "时间碎片 ^x",
+    shortDesc: "时间碎片指数 +{value}",
     effect: (level, strength) => 1 + (strength / 3.5) * Math.pow(level, 0.35) / 400,
     formatEffect: x => format(x, 3, 3),
     formatSingleEffect: x => format(x - 1, 3, 3),
@@ -551,9 +547,9 @@ export const glyphEffects = {
     bitmaskIndex: 0,
     isGenerated: false,
     glyphTypes: ["cursed"],
-    singleDesc: `All Galaxies are {value} weaker`,
-    totalDesc: "All Galaxy strength -{value}",
-    shortDesc: "Galaxy Strength -{value}",
+    singleDesc: `所有星系效果减弱 {value}`,
+    totalDesc: "所有星系强度 -{value}",
+    shortDesc: "星系强度 -{value}",
     // Multiplies by 0.768 per glyph
     effect: level => Math.pow(level, -0.03),
     formatEffect: x => formatPercents(1 - x, 2),
@@ -564,8 +560,8 @@ export const glyphEffects = {
     bitmaskIndex: 1,
     isGenerated: false,
     glyphTypes: ["cursed"],
-    singleDesc: "All Dimension multipliers ^{value}",
-    shortDesc: "All Dimensions ^{value}",
+    singleDesc: "所有维度倍率 ^{value}",
+    shortDesc: "所有维度 ^{value}",
     // Multiplies by 0.734 per glyph
     effect: level => Math.pow(level, -0.035),
     formatEffect: x => format(x, 3, 3),
@@ -576,9 +572,9 @@ export const glyphEffects = {
     bitmaskIndex: 2,
     isGenerated: false,
     glyphTypes: ["cursed"],
-    singleDesc: "The threshold for Tickspeed Upgrades from Time Dimensions is multiplied by ×{value}",
-    totalDesc: "The threshold for Tickspeed Upgrades from Time Dimensions is increased by ×{value}",
-    shortDesc: "TD Tickspeed threshold ×{value}",
+    singleDesc: "来自时间维度的计数频率升级阈值乘以 ×{value}",
+    totalDesc: "来自时间维度的计数频率升级阈值增加 ×{value}",
+    shortDesc: "TD 计数频率阈值 ×{value}",
     // Additive 3.82 per glyph
     effect: level => Math.clampMin(Math.log10(level), 1),
     formatEffect: x => format(x, 3, 3),
@@ -589,8 +585,8 @@ export const glyphEffects = {
     bitmaskIndex: 3,
     isGenerated: false,
     glyphTypes: ["cursed"],
-    singleDesc: "Divide Eternity Point gain by {value}",
-    totalDesc: "Eternity Point gain / {value}",
+    singleDesc: "永恒点数获取除以 {value}",
+    totalDesc: "永恒点数获取 / {value}",
     shortDesc: "EP / {value}",
     // Divides e666.6 per glyph
     effect: level => Decimal.pow10(-level / 10),
@@ -602,9 +598,9 @@ export const glyphEffects = {
     bitmaskIndex: 4,
     isGenerated: false,
     glyphTypes: ["reality"],
-    singleDesc: "Increase the effective level of equipped basic Glyphs by {value}",
-    totalDesc: "Equipped basic Glyph level +{value}",
-    shortDesc: "Basic Glyph Level +{value}",
+    singleDesc: "已装备的基础符文有效等级提升 {value}",
+    totalDesc: "已装备的基础符文等级 +{value}",
+    shortDesc: "基础符文等级 +{value}",
     effect: level => Math.floor(Math.sqrt(level * 90)),
     formatEffect: x => formatInt(x),
     combine: GlyphCombiner.add,
@@ -614,9 +610,9 @@ export const glyphEffects = {
     bitmaskIndex: 5,
     isGenerated: false,
     glyphTypes: ["reality"],
-    singleDesc: "All Galaxies are {value} stronger",
-    totalDesc: "All Galaxy strength +{value}",
-    shortDesc: "Galaxy Strength +{value}",
+    singleDesc: "所有星系效果增强 {value}",
+    totalDesc: "所有星系强度 +{value}",
+    shortDesc: "星系强度 +{value}",
     effect: level => 1 + Math.pow(level / 100000, 0.5),
     formatEffect: x => formatPercents(x - 1, 2),
     combine: GlyphCombiner.multiply,
@@ -626,9 +622,9 @@ export const glyphEffects = {
     bitmaskIndex: 6,
     isGenerated: false,
     glyphTypes: ["reality"],
-    singleDesc: "Multiplier from Reality Upgrade Amplifiers ^{value}",
-    totalDesc: "Reality Upgrade Amplifier multiplier ^{value}",
-    shortDesc: "Amplifier Multiplier ^{value}",
+    singleDesc: "现实升级增幅器倍率 ^{value}",
+    totalDesc: "现实升级增幅器倍率 ^{value}",
+    shortDesc: "增幅器倍率 ^{value}",
     effect: level => 1 + level / 125000,
     formatEffect: x => format(x, 3, 3),
     combine: GlyphCombiner.addExponents,
@@ -638,12 +634,10 @@ export const glyphEffects = {
     bitmaskIndex: 7,
     isGenerated: false,
     glyphTypes: ["reality"],
-    singleDesc: () => `Dilated Time factor for Glyph level: \n^${format(1.3, 1, 1)}
-      ➜ ^(${format(1.3, 1, 1)} + {value})`,
-    totalDesc: () => `Dilated Time factor for Glyph level: ^${format(1.3, 1, 1)}
-      ➜ ^(${format(1.3, 1, 1)} + {value})`,
-    genericDesc: "Dilated Time factor for Glyph level",
-    shortDesc: "DT pow. for level +{value}",
+    singleDesc: () => `符文等级的膨胀时间因数：\n^${format(1.3, 1, 1)} ➜ ^(${format(1.3, 1, 1)} + {value})`,
+    totalDesc: () => `符文等级的膨胀时间因数：^${format(1.3, 1, 1)} ➜ ^(${format(1.3, 1, 1)} + {value})`,
+    genericDesc: "符文等级的膨胀时间因数",
+    shortDesc: "符文等级膨胀时间指数 +{value}",
     // You can only get this effect on level 25000 reality glyphs anyway, might as well make it look nice
     effect: () => 0.1,
     formatEffect: x => format(x, 2, 2),
@@ -654,10 +648,10 @@ export const glyphEffects = {
     bitmaskIndex: 8,
     isGenerated: false,
     glyphTypes: ["companion"],
-    singleDesc: "It does nothing but sit there and cutely smile at you, whisper into your dreams politely, " +
-      "and plot the demise of all who stand against you. This one-of-a-kind Glyph will never leave you.",
-    totalDesc: "+{value} happiness",
-    shortDesc: "Doesn't want to hurt you",
+    singleDesc: "它什么也不做，只是静静坐在那里冲你可爱地微笑，礼貌地在你的梦境中轻声低语，" +
+      "并暗中谋划着所有阻挡你之人的覆灭。这枚独一无二的符文永远不会离开你。",
+    totalDesc: "+{value} 幸福感",
+    shortDesc: "它不想伤害你",
     effect: () => {
       if (Enslaved.isRunning) return 0;
       const cursedCount = Glyphs.active.countWhere(g => g?.type === "cursed");
@@ -673,9 +667,9 @@ export const glyphEffects = {
     bitmaskIndex: 9,
     isGenerated: false,
     glyphTypes: ["companion"],
-    singleDesc: "Thanks for your dedication for the game! You reached {value} Eternity Points on your first Reality.",
-    shortDesc: "It loves you very, very much",
-    totalDesc: () => ((Enslaved.isRunning || Glyphs.active.countWhere(g => g?.type === "cursed")) ? "Help me" : "Yay!"),
+    singleDesc: "感谢你对这款游戏的热爱与投入！你在首次现实时达到了 {value} 永恒点数。",
+    shortDesc: "它非常、非常爱你",
+    totalDesc: () => ((Enslaved.isRunning || Glyphs.active.countWhere(g => g?.type === "cursed")) ? "救救我" : "耶！"),
     // The EP value for this is entirely encoded in rarity, but level needs to be present to
     // make sure the proper parameter is being used. The actual glyph level shouldn't do anything.
     // eslint-disable-next-line no-unused-vars

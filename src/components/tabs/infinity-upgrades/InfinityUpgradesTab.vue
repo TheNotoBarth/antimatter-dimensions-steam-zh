@@ -127,20 +127,20 @@ export default {
         :class="disChargeClassObject"
         @click="disCharge = !disCharge"
       >
-        Respec Charged Infinity Upgrades on next Reality
+        在下次现实时重置已充能的无限升级
       </PrimaryButton>
     </div>
     <div v-if="chargeUnlocked">
-      You have charged {{ formatInt(chargesUsed) }}/{{ formatInt(totalCharges) }} Infinity Upgrades.
-      Charged Infinity Upgrades have their effect altered.
+      你已为 {{ formatInt(chargesUsed) }}/{{ formatInt(totalCharges) }} 项无限升级充能。
+      已充能的无限升级会改变其效果。
       <br>
-      Hold shift to show Charged Infinity Upgrades. You can freely respec your choices on Reality.
+      按住 Shift 键可查看已充能的无限升级。你可以在现实时免费重置你的选择。
     </div>
     <div v-if="isUseless">
-      You cannot Charge Infinity Upgrades while Doomed.
+      在被毁灭的现实中无法为无限升级充能。
     </div>
     <br>
-    Within each column, the upgrades must be purchased from top to bottom.
+    每一列中的升级必须从上到下依次购买。
     <br>
     <div class="l-infinity-upgrade-grid l-infinity-upgrades-tab__grid">
       <div
@@ -171,10 +171,9 @@ export default {
       />
     </div>
     <div v-if="eternityUnlocked && bottomRowUnlocked">
-      The Infinity Point multiplier becomes more expensive
+      无限点数倍率的价格在超过 {{ formatPostBreak(ipMultSoftCap) }} 无限点数后会加速增长，
       <br>
-      above {{ formatPostBreak(ipMultSoftCap) }} Infinity Points, and cannot be purchased past
-      {{ formatPostBreak(ipMultHardCap) }} Infinity Points.
+      且在超过 {{ formatPostBreak(ipMultHardCap) }} 无限点数后无法继续购买。
     </div>
   </div>
 </template>

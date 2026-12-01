@@ -17,22 +17,16 @@ export default {
       return this.harsh ? 1 : 5;
     },
     extraMessage() {
-      if (this.glyphsDeleted === 0) return `This will Purge no Glyphs.`;
-      if (this.glyphsDeleted === this.glyphsTotal) return `This will Purge all your Glyphs.`;
-      return `${this.harsh ? `Harsh Purging` : `Purging`} will delete
-        ${formatInt(this.glyphsDeleted)}/${formatInt(this.glyphsTotal)}
-      of your Glyphs.`;
+      if (this.glyphsDeleted === 0) return `此操作不会清理任何符文。`;
+      if (this.glyphsDeleted === this.glyphsTotal) return `此操作将清理你的全部符文。`;
+      return `${this.harsh ? `强力清理` : `清理`}将移除你的 ${formatInt(this.glyphsDeleted)}/${formatInt(this.glyphsTotal)} 个符文。`;
     },
     explanation() {
-      if (this.harsh) return `Harsh Purging deletes Glyphs that are strictly worse than any other Glyph in your
-        inventory. For example, if a Glyph has all the same effects as another Glyph, but the values
-        of ALL of the effects are worse, then it will be deleted.`;
-      return `Purging deletes Glyphs that are strictly worse than other Glyphs, while keeping enough to equip a full
-        set with those effects. This behaves like Harsh Purge, except that regular Purge will not delete any given
-        Glyph unless it finds five Glyphs which are better (instead of only one).`;
+      if (this.harsh) return `强力清理会移除仓库中严格弱于其他任意一个符文的符文。例如，如果某个符文与另一个符文拥有完全相同的效果，但所有效果的数值都更差，则该符文会被移除。`;
+      return `清理会移除严格弱于其他符文的符文，同时保留足够凑齐一整套相同效果组合的数量。其规则与强力清理相同，区别在于常规清理只有在找到至少五个更强的符文（而非仅一个）时，才会移除该符文。`;
     },
     topLabel() {
-      return `You are about to ${this.harsh ? `Harsh Purge` : `Purge`} your Glyphs`;
+      return `你即将${this.harsh ? `强力清理` : `清理`}你的符文`;
     },
 
     // These two don't need to be reactive since the modal force-closes itself whenever glyphs change
@@ -60,8 +54,7 @@ export default {
       {{ topLabel }}
     </template>
     <div class="c-modal-message__text">
-      This could delete Glyphs in your inventory that are good enough that you might want to use them
-      later. Purging will Purge Glyphs based on your Purge mode. Are you sure you want to do this?
+      此操作可能会移除仓库中足够优秀、你之后可能还想使用的符文。清理操作将根据你的清理模式处理符文。你确定要执行此操作吗？
       <br>
       <br>
       {{ explanation }}
