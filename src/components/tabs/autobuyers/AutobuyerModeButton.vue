@@ -15,8 +15,8 @@ export default {
   computed: {
     modeDisplay() {
       switch (this.mode) {
-        case AUTOBUYER_MODE.BUY_SINGLE: return "单个购买";
-        case AUTOBUYER_MODE.BUY_10: return "最大购买";
+        case AUTOBUYER_MODE.BUY_SINGLE: return "逐个购买";
+        case AUTOBUYER_MODE.BUY_10: return "批量买满";
       }
       throw "Unknown Dimension Autobuyer mode";
     }

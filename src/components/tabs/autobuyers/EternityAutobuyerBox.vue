@@ -51,7 +51,7 @@ export default {
     modeProps(mode) {
       switch (mode) {
         case AUTO_ETERNITY_MODE.AMOUNT: return {
-          title: "获得 X 永恒点数时进行永恒",
+          title: "永恒收益达到 X 点时触发",
           input: {
             property: "amount",
             type: "decimal"
@@ -65,7 +65,7 @@ export default {
           },
         };
         case AUTO_ETERNITY_MODE.X_HIGHEST: return {
-          title: "最高永恒点数的 X 倍：",
+          title: "最高永恒点数收益的 X 倍",
           input: {
             property: "xHighest",
             type: "decimal"
@@ -94,7 +94,7 @@ export default {
       >
         <template #header>
           <div class="o-primary-btn c-autobuyer-box__mode-select c-autobuyer-box__mode-select-header">
-            ▼ 当前设置：▼
+            ▼ 当前设置 ▼
             <br>
             {{ modeName(mode) }}
           </div>

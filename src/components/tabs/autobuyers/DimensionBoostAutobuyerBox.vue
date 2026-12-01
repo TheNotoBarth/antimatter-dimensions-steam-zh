@@ -107,12 +107,12 @@ export default {
           class="o-clickable"
         >
         <span v-if="isBuyMaxUnlocked">
-          仅进行维度提升来解锁新维度，<br>
-          直到 X 星系：
+          达到 X 个星系前，<br>
+          仅为解锁新维度而执行维度提升：
         </span>
         <span v-else>
-          始终执行维度提升所需的星系数<br>
-          （达到后忽略上限）：
+          达到该星系数后，<br>
+          进行维度提升时忽略次数上限：
         </span>
       </label>
       <AutobuyerInput

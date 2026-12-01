@@ -18,8 +18,8 @@ export default {
     autobuyer: () => Autobuyer.tickspeed,
     modeDisplay() {
       switch (this.mode) {
-        case AUTOBUYER_MODE.BUY_SINGLE: return "单个购买";
-        case AUTOBUYER_MODE.BUY_MAX: return "最大购买";
+        case AUTOBUYER_MODE.BUY_SINGLE: return "逐次购买";
+        case AUTOBUYER_MODE.BUY_MAX: return "购买至上限";
       }
       throw "Unknown tickspeed autobuyer mode";
     }

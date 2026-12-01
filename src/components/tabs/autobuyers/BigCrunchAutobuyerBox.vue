@@ -57,7 +57,7 @@ export default {
     modeProps(mode) {
       switch (mode) {
         case AUTO_CRUNCH_MODE.AMOUNT: return {
-          title: "无限点数达到 X 时大坍缩",
+          title: "大坍缩收益达到 X 点时触发",
           input: {
             property: "amount",
             type: "decimal"
@@ -71,7 +71,7 @@ export default {
           },
         };
         case AUTO_CRUNCH_MODE.X_HIGHEST: return {
-          title: "最高无限点数的 X 倍",
+          title: "最高无限点数收益的 X 倍",
           input: {
             property: "xHighest",
             type: "decimal"

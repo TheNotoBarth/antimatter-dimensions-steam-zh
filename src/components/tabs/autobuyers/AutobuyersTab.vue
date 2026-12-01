@@ -69,7 +69,7 @@ export default {
     <AutobuyerToggles />
     <OpenModalHotkeysButton />
     <div v-if="hasSeenGamespeedAlteringEffects">
-      自动购买器间隔与时间相关设置始终采用 <b>现实时间</b> 计算，因此
+      自动购买器的触发间隔及其他时间设置均采用 <b>现实时间</b> 计算，因此
       <br>
       不受任何可能改变游戏运行速度的因素影响。
       <br>
@@ -80,7 +80,7 @@ export default {
     </div>
     <b>未显示批量上限的自动购买器可无限批量购买。</b>
     <b>
-      反物质维度自动购买器的批量操作升级需在触发间隔低于 {{ formatInt(100) }} 毫秒时解锁。
+      当触发间隔低于 {{ formatInt(100) }} 毫秒时，可升级反物质维度自动购买器的批量上限。
     </b>
     <b v-if="hasInstant">间隔标为「立即」的自动购买器每个游戏刻（{{ gameTickLength }}）都会触发。</b>
     <RealityAutobuyerBox class="c-reality-pos" />

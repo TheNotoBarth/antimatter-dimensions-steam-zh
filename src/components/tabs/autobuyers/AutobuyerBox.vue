@@ -96,10 +96,10 @@ export default {
         case AUTO_ETERNITY_MODE.TIME:
           return this.nextTime > 0
             ? `将在 ${TimeSpan.fromSeconds(this.nextTime).toStringShort()} 后触发`
-            : "即时触发";
+            : "满足条件后立即触发";
         case AUTO_ETERNITY_MODE.X_HIGHEST:
         default:
-          return `将在 ${format(this.nextValue, 2)} ${this.autobuyer.name === "Infinity" ? "IP" : "EP"} 时触发`;
+          return `将在 ${format(this.nextValue, 2)} ${this.autobuyer.name === "Infinity" ? "无限点数" : "永恒点数"} 时触发`;
       }
     }
   },

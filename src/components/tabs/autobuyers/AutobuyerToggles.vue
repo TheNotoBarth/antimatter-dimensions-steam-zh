@@ -73,7 +73,7 @@ export default {
       class="o-primary-btn--subtab-option"
       @click="toggleAntimatterSingles()"
     >
-      反物质维度自动购买器改为{{ antimatterAutobuyersBuyMax ? "单个购买" : "每次买十个" }}
+      反物质维度自动购买器改为{{ antimatterAutobuyersBuyMax ? "逐个购买" : "批量买满" }}
     </PrimaryButton>
     <span v-if="isDoomed">
       <PrimaryButton

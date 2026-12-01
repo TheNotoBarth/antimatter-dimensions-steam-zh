@@ -21,10 +21,10 @@ export default {
   computed: {
     bulkDisplay() {
       if (this.hasMaxedBulk) {
-        return `批量购买 ${formatX(this.bulk, 2, 0)}（已达上限）`;
+        return `批量上限 ${formatX(this.bulk, 2, 0)}（已满级）`;
       }
       const newBulk = Math.min(this.bulk * 2, this.autobuyer.bulkCap);
-      return `${formatX(this.bulk, 2, 0)} ➜ ${formatX(newBulk, 2, 0)} 批量购买`;
+      return `批量上限 ${formatX(this.bulk, 2, 0)} ➜ ${formatX(newBulk, 2, 0)}`;
     },
     classObject() {
       return {

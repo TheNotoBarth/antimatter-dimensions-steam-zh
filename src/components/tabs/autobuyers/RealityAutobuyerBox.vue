@@ -56,7 +56,7 @@ export default {
         case AUTO_REALITY_MODE.GLYPH: return "符文等级";
         case AUTO_REALITY_MODE.EITHER: return "现实机器或符文等级";
         case AUTO_REALITY_MODE.BOTH: return "现实机器和符文等级";
-        case AUTO_REALITY_MODE.TIME: return "现实时间";
+        case AUTO_REALITY_MODE.TIME: return "现实时间（秒）";
         case AUTO_REALITY_MODE.RELIC_SHARD: return "遗迹碎片";
       }
       throw new Error("Unknown Auto Reality mode");
@@ -94,7 +94,7 @@ export default {
         目标时间（秒）：
       </div>
       <div v-else>
-        现实机器：
+        目标现实机器：
       </div>
       <AutobuyerInput
         :autobuyer="autobuyer"
@@ -115,7 +115,7 @@ export default {
         :property="(hasAlternateInputs && hasRelicMode) ? 'shard' : 'glyph'"
       />
       <div v-if="isOverCap">
-        自动购买器将在符文等级上限为 {{ formatInt(levelCap) }} 时触发。
+        符文达到等级上限 {{ formatInt(levelCap) }} 时，自动购买器就会触发。
       </div>
     </template>
   </AutobuyerBox>
