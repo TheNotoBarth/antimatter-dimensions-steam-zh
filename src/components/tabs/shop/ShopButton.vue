@@ -81,16 +81,16 @@ export default {
           v-if="allSetsUnlocked"
           class="o-shop-button-multiplier"
         >
-          已解锁所有符文皮肤！
+          已解锁所有符文外观套装！
         </div>
         <div v-else>
           <button
             class="o-shop-button-button"
             @click="openSelectionModal"
           >
-            选择符文皮肤
+            选择符文外观套装
           </button>
-          已选皮肤：{{ chosenSet }}
+          已选外观套装：{{ chosenSet }}
         </div>
       </div>
       <div
@@ -98,7 +98,7 @@ export default {
         class="o-shop-button-multiplier"
       >
         <div v-if="allSetsUnlocked">
-          已解锁所有符文皮肤！
+          已解锁所有符文外观套装！
         </div>
         <div v-else>
           将解锁 {{ quantify("套", lockedCount) }}
@@ -119,7 +119,7 @@ export default {
       v-if="!purchase.isUnlocked()"
       class="o-shop-button-locked-text"
     >
-      这将影响尚未解锁的功能（{{ purchase.lockText }}）
+      此商品作用于尚未解锁的功能（{{ purchase.lockText }}）
     </div>
   </div>
 </template>

@@ -46,7 +46,7 @@ export default {
   <div class="l-challenges-tab">
     <ChallengeTabHeader />
     <div>
-      如果启用自动大坍缩，不论采用何种设置，当反物质数量接近挑战目标时，它会尽全力强制进行一次大坍缩。
+      只要启用了自动大坍缩，反物质一达到无限挑战的目标就会立即大坍缩，无论阈值如何设置。
     </div>
     <div>{{ nextAtDisplay }}</div>
     <ChallengeGrid

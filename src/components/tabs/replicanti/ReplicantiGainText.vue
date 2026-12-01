@@ -36,10 +36,10 @@ export default {
         const timeToThousand = coeff.times(nextMilestone.divide(replicantiAmount).pow(postScale).minus(1));
         // The calculation seems to choke and return zero if the time is too large, probably because of rounding issues
         const timeEstimateText = timeToThousand.eq(0)
-          ? "一段极其长的时间"
+          ? "很长时间"
           : `${TimeSpan.fromSeconds(timeToThousand.toNumber())}`;
-        this.remainingTimeText = `你每秒获得 ${formatX(gainFactorPerSecond, 2, 1)} 复制器` +
-          ` (${timeEstimateText} 后达到 ${format(nextMilestone)})`;
+        this.remainingTimeText = `复制器数量每秒乘以 ${formatX(gainFactorPerSecond, 2, 1)}` +
+          `（${timeEstimateText} 后达到 ${format(nextMilestone)}）`;
       } else {
         this.remainingTimeText = "";
       }

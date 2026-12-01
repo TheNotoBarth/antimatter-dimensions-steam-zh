@@ -38,7 +38,7 @@ export default {
       return `C${this.challenge.id}`;
     },
     overrideLabel() {
-      return this.isBroken ? "已打破" : "";
+      return this.isBroken ? "已突破" : "";
     },
   },
   methods: {

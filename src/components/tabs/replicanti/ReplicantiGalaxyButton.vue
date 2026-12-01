@@ -70,7 +70,7 @@ export default {
       class="o-primary-btn--replicanti-galaxy"
       @click="handleClick"
     >
-      {{ resetActionDisplay }}以获得一个复制器星系
+      {{ resetActionDisplay }}，获得一个复制器星系
       <br>
       {{ galaxyCountDisplay }}
     </PrimaryButton>

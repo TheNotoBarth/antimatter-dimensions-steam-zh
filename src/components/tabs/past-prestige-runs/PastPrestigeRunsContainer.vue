@@ -82,7 +82,7 @@ export default {
       this.hasIM = MachineHandler.currentIMCap > 0;
 
       // We have 4 different "useful" stat pairings we could display, but this ends up being pretty boilerplatey
-      const names = [this.points, `${this.points}收益速率`, `${this.plural}次数`, `${this.plural}次数增长速率`];
+      const names = [this.points, `${this.points}获取速度`, `${this.plural}次数`, `${this.plural}次数获取速度`];
       switch (this.resourceType) {
         case RECENT_PRESTIGE_RESOURCE.ABSOLUTE_GAIN:
           this.selectedResources = [0, 2];
@@ -260,7 +260,7 @@ export default {
           class="c-empty-row"
         >
           <i v-if="index === 10">
-            没有任何 {{ plural }} 时无法计算平均值。
+            没有{{ plural }}记录，无法计算平均值。
           </i>
           <i v-else>
             你尚未进行过 {{ formatInt(index + 1) }} 次{{ plural }}。

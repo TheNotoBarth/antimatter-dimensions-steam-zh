@@ -102,7 +102,7 @@ export default {
       if (!player.speedrun.isActive) return null;
       if (this.achievementTime === undefined) return "尚未达成";
       return this.achievementTime === 0
-        ? "在开始速通时选定"
+        ? "速通开始时已获得"
         : `${TimeSpan.fromMilliseconds(this.achievementTime).toStringShort()} 后获得`;
     }
   },

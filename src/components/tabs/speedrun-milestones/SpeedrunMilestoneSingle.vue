@@ -29,7 +29,7 @@ export default {
     },
     timeDisplay() {
       return this.time
-        ? `完成于 ${TimeSpan.fromMilliseconds(this.time).toStringShort(true, true)}`
+        ? `达成用时 ${TimeSpan.fromMilliseconds(this.time).toStringShort(true, true)}`
         : "未完成";
     },
     classObject() {

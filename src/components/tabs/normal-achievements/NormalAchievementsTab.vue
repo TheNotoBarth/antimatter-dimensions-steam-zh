@@ -134,13 +134,13 @@ export default {
       <PrimaryToggleButton
         v-model="hideCompletedRows"
         class="o-primary-btn--subtab-option"
-        label="隐藏成就中全部解锁的行："
+        label="隐藏已完成的成就行："
       />
       <PrimaryToggleButton
         v-if="showAutoAchieve"
         v-model="isAutoAchieveActive"
         class="o-primary-btn--subtab-option"
-        label="自动成就："
+        label="自动恢复成就："
       />
     </div>
     <div class="c-achievements-tab__header c-achievements-tab__header--multipliers">
@@ -160,13 +160,13 @@ export default {
       class="c-achievements-tab__header"
     >
       <div v-if="achCountdown > 0">
-        自动获得下一个缺失成就还需 {{ timeDisplayNoDecimals(achCountdown) }}<span v-if="!isAutoAchieveActive"> 开启自动获得成就后，</span>当自动获得成就的功能开启后，按从左到右、从上到下的顺序，立刻获得下一个被重置的成就。
+        <span v-if="!isAutoAchieveActive">开启自动恢复后，</span>再过 {{ timeDisplayNoDecimals(achCountdown) }} 将自动恢复下一个成就。恢复顺序为从左到右、从上到下。
       </div>
       <div v-else-if="missingAchievements !== 0">
-        开启自动成就后，立即按从左到右、从上到下的顺序获得下一个尚未完成的成就。
+        开启自动恢复后，将立即恢复下一个成就。恢复顺序为从左到右、从上到下。
       </div>
       <div v-if="totalCountdown > 0">
-        如果自动成就已开启，你将在{{ timeDisplayNoDecimals(totalCountdown) }}后重新获得所有剩余成就 <span v-if="isAutoAchieveActive">自动获得成就保持开启</span><span v-else>开启自动成就</span>.
+        <span v-if="isAutoAchieveActive">保持自动恢复开启，</span><span v-else>开启自动恢复后，</span>再过 {{ timeDisplayNoDecimals(totalCountdown) }} 将恢复所有剩余成就。
       </div>
       <br>
     </div>

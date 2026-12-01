@@ -85,7 +85,7 @@ function positionNumToVector(num) {
 // Specification for different starting layouts
 export const PerkLayouts = [
   {
-    buttonText: "默认",
+    buttonText: "默认布局（无交叉）",
     position: config => positionNumToVector(config.layoutPosList[0]),
   },
   {
@@ -115,7 +115,7 @@ export const PerkLayouts = [
     straightEdges: true,
   },
   {
-    buttonText: "距起点的距离",
+    buttonText: "按与 START 的距离",
     position: config => globalScale(positionNumToVector(config.layoutPosList[4]), 17.5),
     centerOffset: new Vector(0, 0),
     forcePhysics: false,

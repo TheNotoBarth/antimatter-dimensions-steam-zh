@@ -137,7 +137,7 @@ export default {
         <PrimaryToggleButton
           v-model="headerTextColored"
           class="o-primary-btn--option l-options-grid__button"
-          label="按重置收益的相对大小为文字着色："
+          label="按重置收益的相对增幅显示文字颜色："
         />
         <ExpandingControlBox
           v-if="$viewModel.newUI"

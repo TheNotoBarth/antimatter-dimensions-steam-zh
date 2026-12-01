@@ -23,7 +23,7 @@ export default {
     stdAttr() {
       return {
         icon: `fas fa-coins o-icon ${this.prevRunInfo.usedSTD ? "l-icon-on" : "l-icon-off"}`,
-        text: this.prevRunInfo.usedSTD ? "使用了STD升级" : "未使用STD",
+        text: this.prevRunInfo.usedSTD ? "使用了 STD 升级" : "未使用 STD 升级",
       };
     },
     offlineAttr() {
@@ -35,7 +35,7 @@ export default {
       else symbol = "fa-power-off";
       return {
         icon: `fas o-icon ${symbol}`,
-        text: `${offlineFrac === 0 ? "No" : formatPercents(offlineFrac, 1)}离线时间`,
+        text: offlineFrac === 0 ? "无离线时间" : `离线时间占比 ${formatPercents(offlineFrac, 1)}`,
       };
     },
     seedAttr() {
@@ -89,7 +89,7 @@ export default {
       :class="attr.icon"
     />
     <span>起始于：{{ startDate }}</span>
-    <span>最终时间：{{ finalTime }}</span>
+    <span>最终用时：{{ finalTime }}</span>
   </div>
   <div
     v-else

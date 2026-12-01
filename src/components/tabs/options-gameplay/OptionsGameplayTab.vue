@@ -122,7 +122,7 @@ export default {
         <PrimaryToggleButton
           v-model="automaticTabSwitching"
           class="o-primary-btn--option l-options-grid__button l-toggle-button"
-          label="在某些事件时切换标签页（例如进入挑战）："
+          label="在进入挑战等事件发生时自动切换标签页："
         />
       </div>
       <div class="l-options-grid__row">
@@ -132,7 +132,7 @@ export default {
           label="离线进度："
         />
         <div class="o-primary-btn o-primary-btn--option o-primary-btn--slider l-options-grid__button">
-          <b>离线时间间隔：{{ formatInt(offlineTicks) }}</b>
+          <b>离线模拟游戏刻数：{{ formatInt(offlineTicks) }}</b>
           <SliderComponent
             class="o-primary-btn--slider__slider"
             v-bind="sliderPropsOfflineTicks"
@@ -151,7 +151,7 @@ export default {
           v-if="automatorUnlocked"
           class="o-primary-btn o-primary-btn--option o-primary-btn--slider l-options-grid__button"
         >
-          <b>自动机日志上限：{{ formatInt(parseInt(automatorLogSize)) }}</b>
+          <b>自动机日志条数上限：{{ formatInt(parseInt(automatorLogSize)) }}</b>
           <SliderComponent
             class="o-primary-btn--slider__slider"
             v-bind="sliderPropsAutomatorLogSize"

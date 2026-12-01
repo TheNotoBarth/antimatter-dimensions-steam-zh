@@ -128,16 +128,16 @@ export default {
     <br>
     <div class="c-legend">
       <div class="c-legend-cell">
-        <span class="o-box l-milestone-none" /> 本轮未达到
+        <span class="o-box l-milestone-none" /> 本次速通未达成
       </div>
       <div class="c-legend-cell">
-        <span class="o-box l-milestone-slow" /> 慢于对比
+        <span class="o-box l-milestone-slow" /> 慢于对照记录
       </div>
       <div class="c-legend-cell">
-        <span class="o-box l-milestone-fast" /> 快于对比
+        <span class="o-box l-milestone-fast" /> 快于对照记录
       </div>
       <div class="c-legend-cell">
-        <span class="o-box l-milestone-fastest" /> 快于最佳
+        <span class="o-box l-milestone-fastest" /> 快于最佳记录
       </div>
     </div>
     <div class="l-speedrun-milestone-tab">

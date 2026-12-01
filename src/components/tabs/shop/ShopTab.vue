@@ -43,7 +43,7 @@ export default {
     },
     respecText() {
       if (!this.loggedIn) return "尚未登录！";
-      if (!this.canRespec) return "当前无法重置！（购买 STD，或等待距上次重置满 3 天）";
+      if (!this.canRespec) return "当前无法重置商店购买。购买 STD 币，或等到距离上次重置满 3 天。";
       return null;
     },
     hiddenName() {
@@ -97,10 +97,10 @@ export default {
 <template>
   <div class="tab shop">
     <div class="c-shop-disclaimer">
-      声明：这些商品并非推进游戏所必需，仅用于支持开发者。游戏平衡不依赖任何微交易。
+      声明：这些商品并非推进游戏所必需，仅用于支持开发者。游戏按零付费体验设计。
     </div>
     <div>
-      注意：由于法律原因，Android、Steam 与网页版本的商店购买相互独立，无法转移。
+      注意：由于法律原因，安卓版、Steam 版与网页版的购买记录各自独立，无法跨平台转移。
     </div>
     <div class="c-subtab-option-container">
       <PrimaryButton

@@ -19,7 +19,7 @@ export default {
           showExtra: [() => true, () => TeresaUnlocks.effarig.canBeApplied],
           formatExtra: [x => formatInt(x), x => format(x, 2)],
           allowRate: [false, true],
-          rateString: ["", "遗迹碎片获得率"],
+          rateString: ["", "遗迹碎片获取速度"],
         },
         eternity: {
           name: "Eternity",
@@ -49,7 +49,7 @@ export default {
         case RECENT_PRESTIGE_RESOURCE.ABSOLUTE_GAIN:
           return "总收益";
         case RECENT_PRESTIGE_RESOURCE.RATE:
-          return "收益速率";
+          return "获取速度";
         case RECENT_PRESTIGE_RESOURCE.CURRENCY:
           return "重置所得资源";
         case RECENT_PRESTIGE_RESOURCE.PRESTIGE_COUNT:

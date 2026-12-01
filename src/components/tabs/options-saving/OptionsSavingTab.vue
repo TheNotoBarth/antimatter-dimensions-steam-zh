@@ -35,7 +35,7 @@ export default {
   },
   computed: {
     modalTooltip() {
-      return `当检测到你可能不希望覆盖云存档的情况时，若此选项开启，游戏将显示包含详细信息的弹窗。`;
+      return `开启后，发现覆盖云存档可能引发冲突时，游戏会弹窗说明。`;
     },
     overwriteTooltip() {
       if (this.showCloudModal) return "已开启冲突弹窗时，此项设置不会生效。";
@@ -191,7 +191,7 @@ export default {
           :class="{ 'o-pelle-disabled-pointer': creditsClosed }"
           onclick="Modal.backupWindows.show()"
         >
-          打开自动备份存档菜单
+          打开存档自动备份菜单
         </OptionsButton>
         <SaveFileName />
       </div>
@@ -254,7 +254,7 @@ export default {
         <PrimaryToggleButton
           v-if="loggedIn"
           v-model="hideGoogleName"
-          v-tooltip="'为保护隐私，这会在界面中隐藏你的 Google 账户名称。存档的保存与读取不受影响。'"
+          v-tooltip="'为保护隐私，这会在界面中隐藏你的 Google 账号名称。存档的保存与读取不受影响。'"
           class="o-primary-btn--option l-options-grid__button"
           :class="{ 'o-pelle-disabled-pointer': creditsClosed }"
           label="隐藏 Google 账号名称："
@@ -280,7 +280,7 @@ export default {
           v-model="syncSaveIntervals"
           class="o-primary-btn--option l-options-grid__button"
           :class="{ 'o-pelle-disabled-pointer': creditsClosed }"
-          label="云存档前强制先进行本地存档："
+          label="上传到云端前先保存到本地："
         />
       </div>
       <div
@@ -291,7 +291,7 @@ export default {
           v-model="cloudEnabled"
           class="o-primary-btn--option l-options-grid__button"
           :class="{ 'o-pelle-disabled-pointer': creditsClosed }"
-          label="自动云存档/读档："
+          label="自动上传和读取云存档："
         />
         <PrimaryToggleButton
           v-model="showCloudModal"
@@ -305,7 +305,7 @@ export default {
           v-tooltip="overwriteTooltip"
           class="o-primary-btn--option l-options-grid__button"
           :class="{ 'o-pelle-disabled-pointer': creditsClosed }"
-          label="存在冲突时仍强制云存档："
+          label="有冲突时仍强制覆盖云存档："
         />
       </div>
     </div>

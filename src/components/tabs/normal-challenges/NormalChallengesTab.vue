@@ -22,10 +22,10 @@ export default {
   <div class="l-challenges-tab">
     <ChallengeTabHeader />
     <div>
-      一些普通挑战需要完成要求才能进入。
+      部分普通挑战需先满足进入条件。
     </div>
     <div>
-      如果启用自动大坍缩，不论采用何种设置，当反物质数量接近挑战目标时，它会尽全力强制进行一次大坍缩。
+      若启用了自动大坍缩，反物质达到无限后就会尽快触发大坍缩。
     </div>
     <ChallengeGrid
       v-slot="{ challenge }"

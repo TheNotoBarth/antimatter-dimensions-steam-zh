@@ -8,7 +8,7 @@ export default {
   },
   computed: {
     upgrades: () => RealityUpgrades.all,
-    costScalingTooltip: () => `现实机器超过 ${format(1e30)} 台时，价格增长加快。超过 ${format(Decimal.NUMBER_MAX_VALUE, 1)} 台时，价格增长会进一步加快。`,
+    costScalingTooltip: () => `升级价格超过 ${format(1e30)} 台现实机器后，涨价速度加快。超过 ${format(Decimal.NUMBER_MAX_VALUE, 1)} 台时，涨得更快。`,
     possibleTooltip: () => `棋盘格表示本次现实已无法解锁该升级，条纹表示仍有机会解锁。`,
     lockTooltip: () => `条件尚未失败且升级尚未解锁时才可使用。`,
   },
@@ -43,7 +43,7 @@ export default {
         <i class="fas fa-question-circle" />
       </span>
       <br>
-      每完成一排已购买的升级，你的符文等级都会提高{{ formatInt(1) }}。
+      每买满一行升级，符文等级提高 {{ formatInt(1) }} 级。
     </div>
     <div
       v-for="row in 5"

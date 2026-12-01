@@ -70,9 +70,9 @@ export default {
 
 <template>
   <div class="c-perk-tab__header">
-    你拥有 <span class="c-perk-tab__perk-points">{{ format(pp, 2) }}</span> {{ pluralize("复兴点数", pp) }}.
+    你拥有 <span class="c-perk-tab__perk-points">{{ format(pp, 2) }}</span> 复兴点数。
     <br>
-    复兴树的选择是永久性的，不能重置。
+    复兴节点一旦购买，就无法退款重选。
     <br>
     菱形的复兴节点也会提供自动机点数。
     <br>
@@ -94,13 +94,13 @@ export default {
         class="o-primary-btn"
         @click="centerTree"
       >
-        基于 START 居中复兴树
+        将 START 节点移到视图中央
       </PrimaryButton>
       <PrimaryButton
         class="o-primary-btn"
         @click="straightenEdges"
       >
-        矫直边缘
+        拉直连线
       </PrimaryButton>
     </div>
   </div>

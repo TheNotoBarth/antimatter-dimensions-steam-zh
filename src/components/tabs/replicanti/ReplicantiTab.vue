@@ -65,10 +65,10 @@ export default {
           // Checking isCapped() prevents text overflow when formatted as "__ ➜ __"
           return TimeSpan.fromMilliseconds(intervalNum).toStringShort(false);
         }
-        if (actualInterval.lt(0.01)) return `< ${format(0.01, 2, 2)}毫秒`;
+        if (actualInterval.lt(0.01)) return `< ${format(0.01, 2, 2)} 毫秒`;
         if (actualInterval.gt(1000))
           return `${format(actualInterval.div(1000), 2, 2)}s`;
-        return `${format(actualInterval, 2, 2)}毫秒`;
+        return `${format(actualInterval, 2, 2)} 毫秒`;
       }
       return new ReplicantiUpgradeButtonSetup(
         upgrade,
@@ -198,18 +198,18 @@ export default {
         v-if="isDoomed"
         class="modified-cap"
       >
-        由于第二个 {{ scrambledText }} 里程碑，已移除复制器上限。
+        第二项 {{ scrambledText }} 里程碑已移除复制器上限。
       </div>
       <div
         v-else-if="hasRaisedCap"
         class="modified-cap"
       >
-        完成鹿颈长的无限将给予你以下奖励：
+        完成鹿颈长的无限后，已获得以下奖励：
         <br>
-        在没有时间研究192的情况下，你的复制器上限已提升至 {{ format(replicantiCap, 2) }}
-({{ capMultText }})
+        未购买时间研究 192 时，复制器上限已提升至 {{ format(replicantiCap, 2) }}
+        （{{ capMultText }}）
         <br>
-        {{ quantifyInt("个额外的复制器星系", effarigInfinityBonusRG) }}（下一个复制器星系将在 {{ format(nextEffarigRGThreshold, 2) }} 上限时获得）
+        {{ quantifyInt("个额外的复制器星系", effarigInfinityBonusRG) }}（复制器上限达到 {{ format(nextEffarigRGThreshold, 2) }} 时获得下一个）
       </div>
       <p class="c-replicanti-description">
         你拥有
@@ -222,7 +222,7 @@ export default {
         v-if="hasMaxText"
         class="c-replicanti-description"
       >
-        此次现实中最大的复制器数量是
+        本次现实的最高复制器数量为
         <span
           v-tooltip="toMaxTooltip"
           class="max-accent"
@@ -238,10 +238,9 @@ export default {
         <ReplicantiUpgradeButton :setup="maxGalaxySetup" />
       </div>
       <div>
-        复制器星系上限升级可以反复购买，但价格会
+        复制器星系上限升级可反复购买。
         <br>
-        会在超过 {{ formatInt(distantRG) }} 复制器星系时大幅增加，
-超过 {{ formatInt(remoteRG) }} 复制器星系后会更加剧烈。
+        上限超过 {{ formatInt(distantRG) }} 个后，涨价速度加快。超过 {{ formatInt(remoteRG) }} 个后，涨得更快。
       </div>
       <br><br>
       <ReplicantiGainText />

@@ -69,14 +69,14 @@ export default {
 <template>
   <div :class="classObject">
     <span class="l-milestone-title">{{ milestone.name }}</span>
-    <span :style="timeStyle(currTime)">当前速通：{{ timeString(currTime) }}</span>
+    <span :style="timeStyle(currTime)">本次速通：{{ timeString(currTime) }}</span>
     <span
       v-if="refTime"
       :style="timeStyle(refTime)"
     >
       第 {{ runIndices[0] }} 次速通：{{ timeString(refTime, true) }}
     </span>
-    <span :style="timeStyle(bestTime)">最佳（{{ runIndices[1] }})）：{{ timeString(bestTime, true) }}</span>
+    <span :style="timeStyle(bestTime)">最佳记录（第 {{ runIndices[1] }} 次）：{{ timeString(bestTime, true) }}</span>
   </div>
 </template>
 
