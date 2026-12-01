@@ -53,8 +53,8 @@ export default {
       return Enslaved.storedTimeInsideEnslaved(this.storedBlackHole);
     },
     realityTitle() {
-      if (this.isRunning) return "You are inside The Nameless Ones' Reality";
-      return "Start The Nameless Ones' Reality";
+      if (this.isRunning) return "你正处于无名氏的现实之中";
+      return "开始无名氏的现实";
     },
     runButtonClassObject() {
       return {
@@ -68,9 +68,9 @@ export default {
       return GameDatabase.celestials.descriptions[2].effects().split("\n");
     },
     realTimeButtonText() {
-      if (!this.offlineEnabled) return "Offline Progress is disabled";
-      if (this.autoStoreReal) return "Offline time stored";
-      return "Offline time used for production";
+      if (!this.offlineEnabled) return "离线进度已禁用";
+      if (this.autoStoreReal) return "已储存的离线时间";
+      return "用于生产的离线时间";
     },
     // Use this here since Nameless has a fairly non-standard character, and SFCs don't support using \uf0c1
     enslavedSymbol: () => Enslaved.symbol,
@@ -210,7 +210,7 @@ export default {
       <PrimaryToggleButton
         v-model="autoRelease"
         class="o-primary-btn--subtab-option"
-        label="Pulse Black Hole:"
+        label="脉冲黑洞："
       />
     </div>
     <div class="l-enslaved-celestial-tab--inner">
@@ -224,7 +224,7 @@ export default {
               {{ realityTitle }}
             </div>
             <div v-if="completed">
-              <b>(Completed)</b>
+              <b>（已完成）</b>
             </div>
             <div
               :class="runButtonClassObject"
@@ -247,8 +247,7 @@ export default {
             >
               {{ line }}
             </div>
-            <b>Reward: Unlock Tesseracts, which let you increase Infinity Dimension caps
-              (see Infinity Dimension tab)</b>
+            <b>奖励：解锁超立方体，可提升无限维度的数量上限。（详见无限维度页面）</b>
           </div>
         </div>
       </div>
@@ -258,13 +257,11 @@ export default {
           class="o-primary-btn"
           onclick="Modal.enslavedHints.show()"
         >
-          Examine the Reality more closely...
+          仔细检查现实…
         </PrimaryButton>
         <div class="l-enslaved-top-container">
           <div class="l-enslaved-top-container__half">
-            While charging, game speed multipliers are {{ hasAutoRelease ? "decreased" : "disabled" }},
-            and the lost speed is converted into stored game time. Discharging the Black Hole allows you to skip
-            forward in time. Stored game time is also used to unlock certain upgrades.
+            充能时，游戏速度倍率会{{ hasAutoRelease ? "降低" : "停用" }}，损失的速度会转化为储存的游戏时间。黑洞放能可让游戏快进。储存的游戏时间还可用于解锁部分升级。
             <button
               :class="storeGameTimeClass"
               @click="toggleStoreBlackHole"
@@ -276,23 +273,21 @@ export default {
                 {{ timeDisplayShort(storedBlackHole) }}
               </div>
               <div>
-                {{ isStoringBlackHole ? "Charging Black Hole": "Charge Black Hole" }}
+                {{ isStoringBlackHole ? "正在充能黑洞": "充能黑洞" }}
               </div>
             </button>
             <button
               :class="dischargeClass"
               @click="useStored"
             >
-              <span>Discharge Black Hole</span>
+              <span>黑洞放能</span>
               <p v-if="isRunning">
-                {{ timeDisplayShort(nerfedBlackHoleTime) }} in this Reality
+                当前现实中 {{ timeDisplayShort(nerfedBlackHoleTime) }}
               </p>
             </button>
           </div>
           <div class="l-enslaved-top-container__half">
-            Storing real time completely halts all production, setting game speed to {{ formatInt(0) }}.
-            You can use stored real time to "amplify" a Reality, simulating repeated runs of it.
-            Amplified Realities give all the rewards that normal Realities do.
+            储存现实时间时，游戏速度设置为 {{ formatInt(0) }}，完全停止所有的生产。你可以使用储存的现实时间来“扩增”一个现实，模拟其反复运行。现实扩增后，获得在这些现实中能获得的所有奖励。
             <button
               :class="[storeRealTimeClass,
                        {'l-fixed-setting': hasReachedCurrentCap}]"
@@ -302,7 +297,7 @@ export default {
                 {{ timeDisplayShort(storedReal) }}
               </div>
               <div>
-                {{ isStoringReal ? "Storing real time": "Store real time" }}
+                {{ isStoringReal ? "正在存储现实时间": "存储现实时间" }}
               </div>
             </button>
             <button
@@ -315,10 +310,10 @@ export default {
               {{ realTimeButtonText }}
             </button>
             <div>
-              Efficiency: {{ storedRealEfficiencyDesc }}
+              效率：{{ storedRealEfficiencyDesc }}
             </div>
             <div>
-              Maximum stored real time: {{ storedRealCapDesc }}
+              现实时间的最大储存量：{{ storedRealCapDesc }}
             </div>
           </div>
         </div>
@@ -334,10 +329,10 @@ export default {
           >
             {{ unlock.description() }}
             <div v-if="!hasUnlock(unlock)">
-              Costs: {{ timeDisplayShort(unlock.price) }}
+              价格：{{ timeDisplayShort(unlock.price) }}
             </div>
             <span v-if="isStoringBlackHole && !hasUnlock(unlock) && timeUntilBuy(unlock.price) > 0">
-              Time to obtain: {{ timeDisplayShort(timeUntilBuy(unlock.price)) }}
+              获得所需时间：{{ timeDisplayShort(timeUntilBuy(unlock.price)) }}
             </span>
           </button>
         </div>

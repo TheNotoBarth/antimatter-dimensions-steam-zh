@@ -22,12 +22,11 @@ export default {
   computed: {
     infoTooltip() {
       return this.isLaitela
-        ? "The physics of this Reality do not allow Black Hole Inversion"
-        : "Black Hole must be paused to activate Inversion";
+        ? "当前现实的机制无法反转黑洞"
+        : "黑洞必须处于暂停状态才能反转";
     },
     reqLockText() {
-      return `Inversion strength cannot be modified due to Lock for
-        "${ImaginaryUpgrade(24).name}"`;
+      return `由于“${ImaginaryUpgrade(24).name}”的锁定，反转强度不能被修改。`;
     }
   },
   methods: {
@@ -68,8 +67,7 @@ export default {
       class="l-black-hole-sliders"
     >
       <b>
-        Inverted Black Hole divides game speed by {{ format(negativeBHDivisor, 2, 2) }}.
-        (Currently {{ isInverted ? "active" : "inactive" }}<span
+        反转黑洞会将游戏速度除以 {{ format(negativeBHDivisor, 2, 2) }}。（当前 {{ isInverted ? "激活" : "未激活" }}<span
           v-if="negativeSlider !== 0 && !isInverted"
           :ach-tooltip="infoTooltip"
         >
@@ -89,8 +87,7 @@ export default {
         {{ reqLockText }}
       </div>
       <br>
-      Inverting the Black Hole only affects its own speedup, no other upgrades or effects, although
-      it will also indirectly affect the Effarig Game speed power effect.
+      反转黑洞仅影响其自身的加速效果，不影响其他升级或效果，但会间接作用于鹿颈长的游戏速度指数的效果。
     </div>
   </div>
 </template>

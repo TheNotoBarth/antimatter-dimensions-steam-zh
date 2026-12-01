@@ -19,8 +19,8 @@ export default {
   },
   computed: {
     completionTime() {
-      if (this.tierNotCompleted) return "Not completed at this tier";
-      return `Fastest Completion: ${TimeSpan.fromSeconds(this.realityTime).toStringShort()}`;
+      if (this.tierNotCompleted) return "尚未完成本层级";
+      return `最佳完成时间：${TimeSpan.fromSeconds(this.realityTime).toStringShort()}`;
     },
     runEffects() {
       return GameDatabase.celestials.descriptions[5].effects().split("\n");
@@ -65,7 +65,7 @@ export default {
 <template>
   <button :class="classObject()">
     <span :class="{ 'o-pelle-disabled': isDoomed }">
-      <b>Start Lai'tela's Reality</b>
+      <b>开始莱特拉的现实</b>
     </span>
     <div
       :class="runButtonClassObject()"
@@ -73,19 +73,19 @@ export default {
     />
     <div v-if="realityReward > 1">
       <b>
-        All Dark Matter multipliers are {{ formatX(realityReward, 2, 2) }} higher.
+        所有暗物质的生产倍率提高至 {{ formatX(realityReward, 2, 2) }}。
       </b>
       <span v-if="maxDimTier > 0">
         <br><br>
         {{ completionTime }}
         <br>
         <span v-if="maxDimTier <= 7">
-          <b>Highest active dimension: {{ formatInt(maxDimTier) }}</b>
+          <b>可用的最高维度：{{ formatInt(maxDimTier) }}</b>
         </span>
         <br><br>
-        Glyph Set:
+        符文配置：
         <GlyphSetPreview
-          text="Fastest Destabilization Glyph Set"
+          text="最快瓦解记录的符文组合"
           :text-hidden="true"
           :force-name-color="false"
           :glyphs="bestSet"
@@ -94,10 +94,10 @@ export default {
       <span v-else>
         <br>
         <b>
-          You also gain an additional {{ formatX(8) }} Dark Energy.
+          暗能量额外 {{ formatX(8) }}
         </b>
         <br><br>
-        Lai'tela's Reality has been fully destabilized and cannot have its reward further improved.
+        莱特拉的现实已完全瓦解，奖励已达到上限。
       </span>
       <br>
     </div>
