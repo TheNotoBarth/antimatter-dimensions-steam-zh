@@ -91,22 +91,21 @@ export default {
         class="o-primary-btn--subtab-option"
         @click="maxAll"
       >
-        最大化暗物质维度
+        买满所有暗物质维度
       </PrimaryButton>
     </div>
     <div class="o-laitela-matter-amount">
       你拥有
       <span :style="styleObject">{{ format(darkMatter, 2) }}</span>
-      暗物质<span v-if="isDMCapped"> （已达到上限）</span>.
+      暗物质<span v-if="isDMCapped">（已达到上限）</span>。
       <span v-if="!isDMCapped">（{{ format(darkMatterGain, 2, 2) }}/秒）</span>
     </div>
     <div class="o-laitela-matter-amount">
       你最多获得过
-      <span :style="styleObject">{{ format(maxDarkMatter, 2) }}</span><span v-if="!isDoomed">暗物质，
-提供 {{ formatPercents(matterExtraPurchasePercentage, 2) }} 连续统加成。</span>.
+      <span :style="styleObject">{{ format(maxDarkMatter, 2) }}</span> 暗物质<span v-if="!isDoomed">，使连续统对应的购买量提高 {{ formatPercents(matterExtraPurchasePercentage, 2) }}</span>。
     </div>
     <div class="o-laitela-matter-amount">
-      暗物质维度不受存储现实时间的影响。
+      储存现实时间时，暗物质维度不受影响。
     </div>
     <h2
       v-if="!singularitiesUnlocked"

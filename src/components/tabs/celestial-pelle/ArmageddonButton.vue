@@ -52,7 +52,7 @@ export default {
     :class="buttonClassObject"
     @click="manualArmageddon"
   >
-    <span v-if="isHeader">你无法逃离已被毁灭的现实！<br></span>
+    <span v-if="isHeader">你无法逃离被毁灭的现实！<br></span>
     <span class="c-remnant-gain-display">
       末日后获得
       <span class="c-remnant-gain">{{ remnants }}</span>

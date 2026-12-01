@@ -37,7 +37,7 @@ export default {
       return this.rift.id === 3;
     },
     infoTooltip() {
-      return `第二个裂痕的复制器要求基于你曾填充的总量，包括为填充此裂痕而消耗的任何数量。`;
+      return `第二道裂痕所需的复制器数量取决于累计填充量，包括后来被消耗以填充当前裂痕的那部分。`;
     }
   },
   methods: {

@@ -44,10 +44,10 @@ export default {
   <h3 v-if="isUnlocked">
     {{ description }} 状态：
     <template v-if="isPermanent">
-      永久启动
+      永久激活
     </template>
     <template v-else-if="isActive">
-      启动（剩余 {{ nextChange }}）
+      已激活（剩余 {{ nextChange }}）
     </template>
     <template v-else-if="id === 2 && isCharged">
       已充能（与黑洞 1 同时激活，剩余 {{ nextChange }}）

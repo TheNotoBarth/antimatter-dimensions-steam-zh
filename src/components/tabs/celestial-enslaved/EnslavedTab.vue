@@ -257,7 +257,7 @@ export default {
           class="o-primary-btn"
           onclick="Modal.enslavedHints.show()"
         >
-          仔细检查现实…
+          仔细查看这个现实……
         </PrimaryButton>
         <div class="l-enslaved-top-container">
           <div class="l-enslaved-top-container__half">
@@ -273,7 +273,7 @@ export default {
                 {{ timeDisplayShort(storedBlackHole) }}
               </div>
               <div>
-                {{ isStoringBlackHole ? "正在充能黑洞": "充能黑洞" }}
+                {{ isStoringBlackHole ? "正在为黑洞充能" : "为黑洞充能" }}
               </div>
             </button>
             <button
@@ -287,7 +287,7 @@ export default {
             </button>
           </div>
           <div class="l-enslaved-top-container__half">
-            储存现实时间时，游戏速度设置为 {{ formatInt(0) }}，完全停止所有的生产。你可以使用储存的现实时间来“扩增”一个现实，模拟其反复运行。现实扩增后，获得在这些现实中能获得的所有奖励。
+            储存现实时间时，游戏速度降到 {{ formatInt(0) }}，所有生产暂停。用储存的现实时间扩增现实，可以模拟多次相同的现实，并获得每次现实的正常奖励。
             <button
               :class="[storeRealTimeClass,
                        {'l-fixed-setting': hasReachedCurrentCap}]"
@@ -297,7 +297,7 @@ export default {
                 {{ timeDisplayShort(storedReal) }}
               </div>
               <div>
-                {{ isStoringReal ? "正在存储现实时间": "存储现实时间" }}
+                {{ isStoringReal ? "正在储存现实时间": "储存现实时间" }}
               </div>
             </button>
             <button
@@ -313,7 +313,7 @@ export default {
               效率：{{ storedRealEfficiencyDesc }}
             </div>
             <div>
-              现实时间的最大储存量：{{ storedRealCapDesc }}
+              现实时间储存上限：{{ storedRealCapDesc }}
             </div>
           </div>
         </div>

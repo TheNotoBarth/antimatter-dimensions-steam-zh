@@ -40,9 +40,9 @@ export default {
     :style="style"
   >
     <h2>
-      重置整个游戏，保留自动机脚本、研究预设、隐藏主题、隐藏成就、选项设置和同伴符文。
+      重置整个游戏，保留自动机脚本、时间研究预设、秘密主题、秘密成就、设置和同伴符文。
     </h2>
-    <h3>你可以使用右上角的按钮，查看此时的游戏。</h3>
+    <h3>点击右上角的按钮，可查看当前游戏进度。</h3>
     <div class="c-new-game-button-container">
       <button
         class="c-new-game-button"
@@ -53,20 +53,20 @@ export default {
     </div>
     <br>
     <h3 v-if="hasMoreCosmetics">
-      通关游戏之后，你可以选择一组符文皮肤。当你再次进行现实之后，你可以用已解锁的符文皮肤，自由地改变符文的外观。符文皮肤不会为游戏提供加成。
+      通关后，你可以任选一套符文外观。下次解锁现实时，就能自由更换已解锁的外观。这些外观只有装饰作用。
       <br>
       <button
         class="c-new-game-button"
         @click="openSelectionModal"
       >
-        选择一组符文皮肤
+        选择一套符文外观
       </button>
       <br>
       <br>
-      选中的皮肤：{{ selectedSetName }}
+      已选外观套装：{{ selectedSetName }}
     </h3>
     <h3 v-else>
-      你已解锁所有符文皮肤！
+      你已解锁所有符文外观套装！
     </h3>
     <br>
     <h3>

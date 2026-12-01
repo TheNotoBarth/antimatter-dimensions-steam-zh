@@ -123,7 +123,7 @@ export default {
                 v-else
                 class="c-big-text"
               >
-                除去所有的 {{ capRiftName }}…
+                正在献祭{{ capRiftName }}……
               </span>
             </div>
             <div

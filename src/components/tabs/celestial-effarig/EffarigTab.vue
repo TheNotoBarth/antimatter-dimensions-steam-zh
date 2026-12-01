@@ -106,9 +106,9 @@ export default {
             即将获得的符文稀有度 +{{ formatPercents(shardRarityBoost, 2) }}
           </span>
           <span v-else>
-            每个新符文的稀有度都会被提升
+            每枚新符文的稀有度都会随机提升，
             <br>
-            ，随机幅度介于 +{{ formatPercents(0) }} 到 +{{ formatPercents(shardRarityBoost, 2) }} 之间。
+            幅度介于 +{{ formatPercents(0) }} 到 +{{ formatPercents(shardRarityBoost, 2) }} 之间。
           </span>
           <span v-if="shardPower > 1">
             <br>
@@ -126,11 +126,11 @@ export default {
         </div>
         <div class="c-effarig-relic-description">
           <br>
-          更多永恒点数会略微增加遗迹碎片
+          更多永恒点数会略微提高遗迹碎片收益。
           <br>
-          的收益。生效的不同符文效果越多，
+          不同的符文效果越多，
           <br>
-          获得的遗迹碎片就越多。
+          遗迹碎片收益就会显著提高。
         </div>
         <EffarigUnlockButton
           v-for="(unlock, i) in shopUnlocks"

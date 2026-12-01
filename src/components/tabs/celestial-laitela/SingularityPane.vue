@@ -30,7 +30,7 @@ export default {
       if (this.canPerformSingularity) {
         return formText;
       }
-      return `需要达到 ${format(this.singularityCap)} 暗能量才能${formText}`;
+      return `暗能量达到 ${format(this.singularityCap)} 后，即可${formText}`;
     },
     singularityWaitText() {
       let singularityTime = this.currentTimeToSingularity;
@@ -103,8 +103,8 @@ export default {
     },
     formatRate(rate) {
       if (rate < 1 / 60) return `${format(3600 * rate, 2, 3)}/小时`;
-      if (rate < 1) return `${format(60 * rate, 2, 3)} 每分钟`;
-      return `每秒 ${format(rate, 2, 3)}`;
+      if (rate < 1) return `${format(60 * rate, 2, 3)}/分钟`;
+      return `${format(rate, 2, 3)}/秒`;
     },
     condenseClassObject() {
       return {
@@ -148,7 +148,7 @@ export default {
           :ach-tooltip="decreaseTooltip"
           @click="decreaseCap"
         >
-          降低奇点上限。
+          降低凝聚门槛
         </button>
         <button
           class="c-laitela-singularity__cap-control"
@@ -156,12 +156,12 @@ export default {
           :ach-tooltip="increaseTooltip"
           @click="increaseCap"
         >
-          增加上限
+          提高凝聚门槛
         </button>
         <br>
-        每调整一档，所需暗能量增加 {{ formatX(10) }}，
+        每提高一档，所需暗能量乘以 {{ formatX(10) }}，
         <br>
-        但同时也会使奇点获取量增加 {{ formatX(perStepFactor) }}。
+        每次获得的奇点数量也会乘以 {{ formatX(perStepFactor) }}。
       </div>
       <div v-else>
         <br>
@@ -171,7 +171,7 @@ export default {
         <br>
       </div>
       <br>
-      完成 <span v-if="hasAutoSingularity">（自动）</span>凝聚所需总时间：{{ baseSingularityTime }}
+      <span v-if="hasAutoSingularity">自动</span>凝聚所需总时间：{{ baseSingularityTime }}
       <span v-if="hasAutoSingularity && autoSingularityFactor !== 1">
         (+{{ additionalSingularityTime }})
       </span>

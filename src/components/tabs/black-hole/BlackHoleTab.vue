@@ -33,11 +33,11 @@ export default {
     pauseModeString() {
       switch (this.pauseMode) {
         case BLACK_HOLE_PAUSE_MODE.NO_PAUSE:
-          return "禁用";
+          return "不自动暂停";
         case BLACK_HOLE_PAUSE_MODE.PAUSE_BEFORE_BH1:
-          return this.hasBH2 ? "黑洞 1 启动之前" : "启动之前";
+          return this.hasBH2 ? "黑洞 1 激活前" : "激活前";
         case BLACK_HOLE_PAUSE_MODE.PAUSE_BEFORE_BH2:
-          return "黑洞 2 启动之前";
+          return "黑洞 2 激活前";
         default:
           throw new Error("Unrecognized BH offline pausing mode");
       }
@@ -68,7 +68,7 @@ export default {
         BlackHole(2).duration / BlackHole(2).cycleLength];
       this.detailedBH2 = this.bh2Status();
 
-      if (player.blackHoleNegative < 1 && !this.isLaitela) this.stateChange = this.isPaused ? "恢复" : "反转";
+      if (player.blackHoleNegative < 1 && !this.isLaitela) this.stateChange = this.isPaused ? "取消反转" : "反转";
       else this.stateChange = this.isPaused ? "解除暂停" : "暂停";
     },
     bh2Status() {
@@ -151,7 +151,7 @@ export default {
       class="c-black-hole-disabled-description"
     >
       <i v-if="isEnslaved">
-        你必须…寻找…其他方法…
+        你必须……寻找……别的办法……
         <br>
       </i>
       本次现实的机制不允许启用黑洞。
@@ -166,7 +166,7 @@ export default {
       初始为 {{ formatX(180) }} 的速度，持续 {{ formatInt(10) }} 秒，每小时一次。
       <br>
       <br>
-      解锁黑洞还会获得 {{ formatInt(10) }} 点自动机点数。
+      解锁黑洞还会获得 {{ formatInt(10) }} 自动机点数。
     </div>
     <template v-else>
       <div class="c-subtab-option-container">
@@ -205,10 +205,9 @@ export default {
         </span>
         <br>
         <div v-if="!isPermanent">
-          当黑洞的启动时间占比大于 {{ formatPercents(0.9999, 2) }} 时
-黑洞将永久启动
+          黑洞处于激活状态的时间超过 {{ formatPercents(0.9999, 2) }} 后，就会永久激活。
           <br>
-          启动时间占比：{{ formatPercents(blackHoleUptime[0], 3) }}
+          激活时间占比：{{ formatPercents(blackHoleUptime[0], 3) }}
           <span v-if="hasBH2">和 {{ formatPercents(blackHoleUptime[1], 3) }}</span>
         </div>
         <BlackHoleChargingSliders

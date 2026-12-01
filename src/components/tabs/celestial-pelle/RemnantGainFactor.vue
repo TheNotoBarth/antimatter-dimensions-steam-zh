@@ -47,7 +47,7 @@ export default {
   <div class="c-remnant-factors-container">
     <ExpandingControlBox
       container-class="c-remnant-factors"
-      label="遗物收益因素"
+      label="遗物收益计算"
       :style="{ opacity }"
     >
       <template #dropdown>

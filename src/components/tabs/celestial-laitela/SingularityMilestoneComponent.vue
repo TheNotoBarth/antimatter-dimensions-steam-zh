@@ -67,7 +67,7 @@ export default {
     },
     completionsDisplay() {
       const maxStr = Number.isFinite(this.limit) ? formatInt(this.maxCompletions) : "∞";
-      return `${formatInt(this.completions)}/${maxStr} ${pluralize("次完成", this.completions)}`;
+      return `${formatInt(this.completions)}/${maxStr} 次完成`;
     },
     progressDisplay() {
       const condenseCount = this.remainingSingularities / this.singularitiesPerCondense;
@@ -80,7 +80,7 @@ export default {
         case SINGULARITY_MILESTONE_RESOURCE.MANUAL_TIME:
           thisSingularityTime = Math.clampMin(0, this.currentCondenseTime);
           extraTime = Math.ceil(condenseCount - 1) * this.baseCondenseTime;
-          return `需 ${TimeSpan.fromSeconds(thisSingularityTime + extraTime).toStringShort()} （手动）`;
+          return `还需 ${TimeSpan.fromSeconds(thisSingularityTime + extraTime).toStringShort()}（手动）`;
         case SINGULARITY_MILESTONE_RESOURCE.AUTO_TIME:
           thisSingularityTime = Math.clampMin(0, this.currentCondenseTime + this.autoCondenseDelay);
           extraTime = Math.ceil(condenseCount - 1) * (this.baseCondenseTime + this.autoCondenseDelay);

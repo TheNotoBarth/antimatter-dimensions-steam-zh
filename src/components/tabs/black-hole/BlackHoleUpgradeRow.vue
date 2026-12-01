@@ -35,8 +35,8 @@ export default {
     powerConfig() {
       return {
         upgrade: this.blackHole.powerUpgrade,
-        description: () => `使${this.blackHoleDescription}增强 ${formatPercents(0.35)}`,
-        effectTitle: "当前威力",
+        description: () => `使${this.blackHoleDescription}的速度倍率提高 ${formatPercents(0.35)}`,
+        effectTitle: "当前速度倍率",
         formatEffect: value => `${formatX(value, 2, 2)}`
       };
     },

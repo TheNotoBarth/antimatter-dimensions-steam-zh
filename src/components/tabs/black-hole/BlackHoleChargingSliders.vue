@@ -26,7 +26,7 @@ export default {
         : "黑洞必须处于暂停状态才能反转";
     },
     reqLockText() {
-      return `由于“${ImaginaryUpgrade(24).name}”的锁定，反转强度不能被修改。`;
+      return `“${ImaginaryUpgrade(24).name}”的条件保护已锁定反转强度。`;
     }
   },
   methods: {
@@ -87,7 +87,7 @@ export default {
         {{ reqLockText }}
       </div>
       <br>
-      反转黑洞仅影响其自身的加速效果，不影响其他升级或效果，但会间接作用于鹿颈长的游戏速度指数的效果。
+      黑洞反转只改变黑洞本身的速度倍率，也会间接影响鹿颈长对游戏速度施加的指数。
     </div>
   </div>
 </template>

@@ -94,7 +94,7 @@ export default {
       <span v-else>
         <br>
         <b>
-          暗能量额外 {{ formatX(8) }}
+          暗能量产量额外乘以 {{ formatX(8) }}
         </b>
         <br><br>
         莱特拉的现实已完全瓦解，奖励已达到上限。

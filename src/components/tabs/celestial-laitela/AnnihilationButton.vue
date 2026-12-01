@@ -58,18 +58,18 @@ export default {
       class="l-laitela-annihilation-button c-laitela-annihilation-button"
       @click="annihilate"
     >
-      <b>进行暗物质湮灭</b>
+      <b>湮灭暗物质维度</b>
     </button>
     <br>
     <br>
     <span v-if="darkMatterMult > 1">
-      当前对所有暗物质维度的倍率： <b>{{ formatX(darkMatterMult, 2, 2) }}</b>
+      当前暗物质维度倍率： <b>{{ formatX(darkMatterMult, 2, 2) }}</b>
       <br>
       <br>
       湮灭会重置暗物质和暗物质维度，并将湮灭倍率提高
       <b>+{{ format(darkMatterMultGain, 2, 2) }}</b>。
       <br>
-      （上次湮灭后倍率的 <b>{{ formatX(darkMatterMultRatio, 2, 2) }}</b>）
+      （相当于湮灭前倍率的 <b>{{ formatX(darkMatterMultRatio, 2, 2) }}</b>）
       <span v-if="autobuyerUnlocked">
         <br>
         <br>
@@ -85,7 +85,7 @@ export default {
       </span>
     </span>
     <span v-else>
-      湮灭将重置你的暗物质和暗物质维度，湮灭后暗物质维度获得 <b>{{ formatX(1 + darkMatterMultGain, 2, 2) }}</b> 的倍率加成。
+      湮灭将重置你的暗物质和暗物质维度，为全部暗物质维度提供 <b>{{ formatX(1 + darkMatterMultGain, 2, 2) }}</b> 的永久倍率。
     </span>
   </div>
 </template>

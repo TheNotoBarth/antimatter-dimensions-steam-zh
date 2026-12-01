@@ -65,7 +65,7 @@ export default {
     },
     intervalText() {
       const interval = this.hoverOverAscension ? this.intervalAfterAscension : this.interval;
-      const str = interval > 1000 ? `${format(interval / 1000, 2, 2)}s` : `${format(interval, 2, 2)}毫秒`;
+      const str = interval > 1000 ? `${format(interval / 1000, 2, 2)} 秒` : `${format(interval, 2, 2)} 毫秒`;
       const line1 = this.hoverOverAscension ? `<b>${str}</b>` : str;
 
       let line2;
@@ -165,7 +165,7 @@ export default {
     </div>
     <div>
       平均增速：{{ format(productionPerSecond, 2, 2) }}/秒
-（+{{ formatPercents(percentPerSecond, 2, 2) }}/秒）
+      （+{{ formatPercents(percentPerSecond, 2, 2) }}/秒）
     </div>
     <div class="c-dark-matter-dimension-buttons">
       <button
@@ -196,7 +196,7 @@ export default {
       </button>
     </div>
     <div v-if="interval > 200">
-      时刻：{{ formatInt(timer) }} 毫秒（{{ formatPercents(timerPercent, 1) }}）
+      本轮已过：{{ formatInt(timer) }} 毫秒（{{ formatPercents(timerPercent, 1) }}）
     </div>
     <div v-else>
       {{ format(1000 / interval, 2, 2) }} 次/秒
