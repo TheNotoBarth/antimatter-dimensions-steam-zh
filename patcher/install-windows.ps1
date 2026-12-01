@@ -236,7 +236,9 @@ foreach ($rel in @(
   "js/chunk-vendors.js",
   "js/chunk-vendors.js.map",
   "js/steam-firebase-config.js",
-  "stylesheets/zh-cn.css"
+  "stylesheets/zh-cn.css",
+  "stylesheets/fonts/SourceHanSansCN-VF.woff2",
+  "stylesheets/fonts/SourceHanSans-OFL.txt"
 )) {
   $fp = Join-Path $PayloadDir ($rel.Replace("/", "\"))
   if (Test-Path $fp) {

@@ -15,6 +15,8 @@ PAYLOAD_FILES = [
     "js/chunk-vendors.js",
     "js/steam-firebase-config.js",
     "stylesheets/zh-cn.css",
+    "stylesheets/fonts/SourceHanSansCN-VF.woff2",
+    "stylesheets/fonts/SourceHanSans-OFL.txt",
 ]
 
 PATCHER_FILES = [

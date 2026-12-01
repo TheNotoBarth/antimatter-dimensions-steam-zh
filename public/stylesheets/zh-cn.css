@@ -1,16 +1,26 @@
 /* Chinese typography and layout adjustments for Antimatter Dimensions Steam Zh-CN */
 
 :root {
-  --ad-zh-font-sans: "Noto Sans SC", "Noto Sans CJK SC", "Microsoft YaHei UI", "Microsoft YaHei",
-    "PingFang SC", "Source Han Sans SC", "Hiragino Sans GB", Typewriter, sans-serif;
+  --ad-zh-font-sans: "Source Han Sans CN", "Source Han Sans SC", "Microsoft YaHei UI", "Microsoft YaHei",
+    "PingFang SC", "Hiragino Sans GB", Typewriter, sans-serif;
   --ad-zh-font-mono: "PT Mono", Consolas, "Courier New", var(--ad-zh-font-sans);
+}
+
+@font-face {
+  font-family: "Source Han Sans CN";
+  src: url("fonts/SourceHanSansCN-VF.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 250 900;
+  font-display: swap;
 }
 
 /* Many game controls name Typewriter directly. Keep the bundled face available for private-use game glyphs. */
 @font-face {
   font-family: Typewriter;
-  src: local("Noto Sans SC"), local("NotoSansSC-Thin");
-  font-weight: 100 900;
+  src: url("fonts/SourceHanSansCN-VF.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 250 900;
+  font-display: swap;
   unicode-range: U+0000-D7FF, U+F900-FFFF, U+10000-2FFFF;
 }
 
