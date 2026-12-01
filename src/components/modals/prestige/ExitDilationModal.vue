@@ -16,8 +16,8 @@ export default {
   },
   computed: {
     gainText() {
-      if (this.tachyonGain.lte(0)) return `无法获得任何东西`;
-      return `获得 ${quantify("Tachyon Particle", this.tachyonGain, 2, 1)} 个超光速粒子`;
+      if (this.tachyonGain.lte(0)) return `不会获得超光速粒子`;
+      return `获得 ${format(this.tachyonGain, 2, 1)} 个超光速粒子`;
     },
     isInEC() {
       return Player.anyChallenge instanceof EternityChallengeState;
@@ -54,7 +54,7 @@ export default {
   >
     <template #header>
       <span v-if="isDoomed">
-        你不能退出被毁灭的膨胀
+        毁灭期间无法退出时间膨胀
       </span>
       <span v-else>
         你将退出时间膨胀
@@ -62,7 +62,7 @@ export default {
     </template>
     <div class="c-modal-message__text">
       <span v-if="isDoomed">
-        退出时间膨胀将{{ gainText }}，并重置本次永恒。
+        毁灭期间，时间膨胀会持续生效。你{{ gainText }}，同时重置本次永恒。
       </span>
       <span v-else>
         如果你现在退出时间膨胀，你将{{ gainText }}。

@@ -31,7 +31,7 @@ export default {
   },
   computed: {
     firstRealityText() {
-      return `现实会重置大部分游戏进度，保留你的挑战记录和「统计」页「常规」栏的数据。前 ${formatInt(13)} 行成就也会重置，此后每隔 ${timeDisplayNoDecimals(30 * 60000)} 自动恢复一个成就。现实会根据永恒点数给予现实机器，还会奖励一枚符文，其等级取决于永恒点数、复制器和膨胀时间。你也会获得一点复兴点数，可用来购买复兴，并解锁各项升级。`;
+      return `现实会重置大部分游戏进度，保留你的挑战记录和「统计」页「常规」栏的数据。前 ${formatInt(13)} 行成就也会重置，此后每隔 ${timeDisplayNoDecimals(30 * 60000)} 自动恢复一个成就。现实会根据永恒点数给予现实机器，还会奖励一枚符文，其等级取决于永恒点数、复制器和膨胀时间。你也会获得 1 复兴点数，可用来解锁复兴节点，并解锁各项升级。`;
     },
     canSacrifice() {
       return RealityUpgrade(19).isEffectActive;
@@ -50,13 +50,13 @@ export default {
     },
     gained() {
       const gainedResources = [];
-      gainedResources.push(`${quantifyInt("Reality", this.simRealities)}`);
-      gainedResources.push(`${quantifyInt("Perk Point", this.simRealities)}`);
-      gainedResources.push(`${quantify("Reality Machine", this.realityMachines, 2)}`);
+      gainedResources.push(`${formatInt(this.simRealities)} 次现实`);
+      gainedResources.push(`${formatInt(this.simRealities)} 复兴点数`);
+      gainedResources.push(`${format(this.realityMachines, 2)} 台现实机器`);
       if (this.effarigUnlocked) {
-        gainedResources.push(`${quantify("Relic Shard", this.shardsGained, 2)}`);
+        gainedResources.push(`${format(this.shardsGained, 2)} 遗物碎片`);
       }
-      return `你将获得 ${makeEnumeration(gainedResources)}`;
+      return `你将获得 ${makeEnumeration(gainedResources)}。`;
     },
     levelStats() {
       const comparison = this.level === this.bestLevel
@@ -169,7 +169,7 @@ export default {
     </div>
     <div v-if="simRealities > 1">
       <br>
-      选择此符文后，游戏将模拟你剩余的现实，
+      选定符文后，游戏会模拟其余现实，
       <br>
       并根据符文筛选设置自动选择另外 {{ quantifyInt("枚符文", simRealities - 1) }}。
     </div>
@@ -184,7 +184,7 @@ export default {
       class="o-warning"
     >
       <span v-if="simRealities > 1">
-        你将模拟的现实数量超过你可用的背包空间；这可能导致部分符文被献祭。
+        要模拟的现实次数超过背包空位数，部分符文可能会被献祭。
       </span>
       <span v-else>
         你没有任何空闲的背包空间——你选择的符文将被自动 {{ canSacrifice ? "献祭" : "删除" }}！

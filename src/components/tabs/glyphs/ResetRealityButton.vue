@@ -31,6 +31,7 @@ export default {
         if (confirms.exitChallenge) Modal.exitChallenge.show({
           challengeName: "天神的现实",
           normalName: "现实",
+          isCelestial: true,
           hasHigherLayers: false,
           exitFn: () => beginProcessReality(getRealityProps(true))
         });

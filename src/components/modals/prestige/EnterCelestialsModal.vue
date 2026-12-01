@@ -41,22 +41,22 @@ export default {
       return `${this.name}的现实`;
     },
     message() {
-      return `进行一次现实重置，随后进入${this.name}。在祂的现实中，你将：`;
+      return `进行一次现实重置，进入${this.name}的现实：`;
     },
     extraLine() {
       switch (this.number) {
         case 0:
           return this.teresaBestAM.eq(1)
-            ? `你还没有解锁特蕾莎的现实的奖励。 解锁该奖励需要购买解锁现实的时间研究，并完成一次现实。`
+            ? `你还没解锁特蕾莎的现实奖励。请购买现实研究，并首次完成她的现实。`
             : `你在特蕾莎现实中的最高纪录为 ${format(this.teresaBestAM, 2, 2)} 反物质，因此符文献祭效果获得 ${formatX(this.teresaRunMult, 2)} 倍率。`;
         case 1: return this.effarigDone
           ? "已完成鹿颈长的所有层级！"
           : `你现在在 ${this.effarigLayer} 层级。`;
         case 2: return this.enslavedDone
-          ? "我们……的帮助……还不够……"
-          : "我们……能帮一下……让我们……帮一下";
+          ? "我们……帮得……还不够吗……"
+          : "我们……能帮忙……让我们……帮你……";
         case 3: return "";
-        case 4: return `在太阳神的现实中，一些资源将基于它们的数量，生成记忆块，进而获得天神记忆。`;
+        case 4: return `在太阳神的现实中，部分资源会根据各自的数量生成记忆碎片，用于积累天神记忆：`;
         case 5: return this.laitelaFastest >= 300
           ? "你尚未完成莱特拉的该层级现实。"
           : `完成此层级的最快用时为 ${this.laitelaTime}.`;

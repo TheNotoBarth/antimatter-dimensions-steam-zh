@@ -213,7 +213,7 @@ export default {
         :class="realityGlyphCreationClass"
         onclick="Modal.realityGlyph.show()"
       >
-        查看你能创造的现实符文
+        查看现实符文的制作方式
       </PrimaryButton>
     </div>
     <AlchemyResourceInfo
@@ -223,9 +223,9 @@ export default {
     <br>
     你现在可以通过「符文」页的符文筛选设置精炼符文。
     <br>
-    精炼符文时，最多只能获得相当于其历史最高精炼值 {{ formatX(capFactor) }} 的炼金资源。
+    各炼金资源的累积上限为对应符文最高单次精炼产量的 {{ formatX(capFactor) }}。
     <span v-if="reactionsAvailable">
-      每进行一次现实，发生一次反应，不受利用储存的现实时间进行现实扩增的影响。
+      每次现实只触发一次炼金反应。消耗储存的现实时间来扩增现实，也不会增加反应次数。
     </span>
     <div
       class="l-alchemy-circle"

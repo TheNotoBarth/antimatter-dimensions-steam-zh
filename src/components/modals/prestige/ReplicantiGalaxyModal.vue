@@ -15,7 +15,7 @@ export default {
   },
   computed: {
     topLabel() {
-      return `你将要购买 ${quantifyInt("Replicanti Galaxy", this.canBeBought)} 个复制器星系`;
+      return `即将购买 ${formatInt(this.canBeBought)} 个复制器星系`;
     },
     message() {
       const reductionString = this.divideReplicanti

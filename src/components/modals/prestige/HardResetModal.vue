@@ -56,7 +56,7 @@ export default {
         </span>
         <span v-if="hasSpeedrun">
           <br>
-          你将失去进行速通的能力。要重新开始游戏，请改用“开始速通”按钮。
+          你将失去进行速通的能力。要重新开始本次速通，请使用“开始速通”按钮。
         </span>
       </div>
     </div>
@@ -72,7 +72,7 @@ export default {
         v-if="willHardReset"
         class="c-modal-hard-reset-danger"
       >
-        短语已确认——继续将会不可逆地删除你的存档！
+        短语匹配。继续操作将永久删除这个存档！
       </div>
       <div v-else>
         输入正确的短语以重置游戏。

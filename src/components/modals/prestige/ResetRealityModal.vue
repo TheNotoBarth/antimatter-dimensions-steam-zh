@@ -37,7 +37,7 @@ export default {
       你即将重置{{ resetTerm }}
     </template>
     <div class="c-modal-message__text">
-      这会将你重置到 {{ resetTerm }} 的起点，你不会从当前 {{ resetTerm }} 的进度中获得任何奖励。
+      你将回到本次{{ resetTerm }}的起点，本次进度不会结算奖励。
       <br>
       <br>
       你确定要这样做吗？
@@ -46,7 +46,7 @@ export default {
         class="c-has-rewards"
       >
         <br>
-        你目前可以进行现实并获得其所有普通奖励，但如果你在此处选择重置，将无法获得这些奖励。要获得奖励，请使用“进行新的现实”按钮。
+        你现在已满足现实条件。若要领取正常奖励，请点击“创造新的现实”。
       </div>
       <br>
     </div>

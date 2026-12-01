@@ -18,14 +18,14 @@ export default {
     message() {
       return PlayerProgress.eternityUnlocked()
         ? `永恒会重置大部分进度，保留成就、挑战记录和「统计」页「常规」栏的数据。`
-        : `永恒会重置大部分进度，保留成就、挑战记录和「统计」页「常规」栏的数据。首次完成永恒还会获得一点永恒点数，并解锁各项升级。`;
+        : `永恒会重置大部分进度，保留成就、挑战记录和「统计」页「常规」栏的数据。首次完成永恒还会获得 1 永恒点数，并解锁各项升级。`;
     },
     gainedEPOnEternity() {
-      return `永恒后将获得 ${quantify("次永恒", this.gainedEternities, 2)} 和 ${quantify("点永恒点数", this.gainedEternityPoints, 2)}。`;
+      return `永恒后将获得 ${quantify("次永恒", this.gainedEternities, 2)} 和 ${quantify("永恒点数", this.gainedEternityPoints, 2)}。`;
     },
     startWithIP() {
       return this.startingIP.gt(0)
-        ? `下次永恒开始时会拥有 ${quantify("点无限点数", this.startingIP, 2)}。`
+        ? `下次永恒开始时会拥有 ${quantify("无限点数", this.startingIP, 2)}。`
         : ``;
     },
     eternityChallenge() {
@@ -57,7 +57,7 @@ export default {
 
 <template>
   <ResetModal
-    :header="exitingEC ? '完成永恒挑战' : '你将要进行一次永恒'"
+    :header="exitingEC ? '完成永恒挑战' : '即将完成永恒'"
     :message="message"
     :gained-resources="gainedEPOnEternity"
     :starting-resources="startWithIP"

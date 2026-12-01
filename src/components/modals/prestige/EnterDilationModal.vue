@@ -20,7 +20,7 @@ export default {
         return "这是你的第一次时间膨胀";
       }
       if (!isInCelestialReality() && Ra.unlocks.unlockDilationStartingTP.canBeApplied) {
-        return `由于特蕾莎等级 ${formatInt(25)} 奖励的限制，你已获得当前可达的最大超光速粒子数量。`;
+        return `得益于特蕾莎的 ${formatInt(25)} 级奖励，你已拥有当前所能获得的最多超光速粒子。`;
       }
       return `你上次以 ${format(player.dilation.lastEP, 2, 2)} 永恒点数完成了时间膨胀。`;
     }

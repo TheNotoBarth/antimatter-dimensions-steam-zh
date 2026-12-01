@@ -15,6 +15,7 @@ export default {
       type: String,
       required: true,
     },
+    isCelestial: Boolean,
     hasHigherLayers: {
       type: Boolean,
       required: true,
@@ -25,9 +26,6 @@ export default {
     }
   },
   computed: {
-    isCelestial() {
-      return this.challengeName.match("Reality");
-    },
     isRestarting() {
       return this.isCelestial ? player.options.retryCelestial : player.options.retryChallenge;
     }
@@ -52,13 +50,13 @@ export default {
 
     <div class="c-modal-message__text">
       <span v-if="isRestarting">
-        确认此弹窗后，你会立即重新进入 {{ challengeName }}。
+        确认后将立即重新开始{{ challengeName }}。
       </span>
       <span v-else>
-        这会将你放回一个没有任何限制的普通 {{ normalName }} 中。
+        退出后将回到普通{{ normalName }}，本次挑战的限制随之解除。
       </span>
       <span v-if="hasHigherLayers">
-        来自更高层级限制的其他效果仍将继续生效。
+        更高层级的限制仍然生效。
       </span>
     </div>
     <template #confirm-text>

@@ -146,6 +146,7 @@ export default {
           {
             challengeName: names.chall,
             normalName: names.normal,
+            isCelestial: !Player.isInAnyChallenge,
             hasHigherLayers: this.inPelle || this.activeChallengeNames.length > 1,
             exitFn: clickFn
           }

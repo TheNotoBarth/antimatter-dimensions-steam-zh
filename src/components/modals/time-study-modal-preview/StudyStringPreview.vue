@@ -147,7 +147,7 @@ export default {
       v-else
       class="c-unavailable-warning"
     >
-      预设无效
+      无法显示预览
     </span>
   </div>
 </template>
