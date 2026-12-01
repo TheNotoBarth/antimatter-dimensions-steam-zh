@@ -111,7 +111,7 @@ export default {
       你仍需在时间研究树中解锁现实。
     </span>
     <span v-else-if="suggestions.length === 0">
-      已准备现实！你已解锁本次现实中所有可用的升级！
+      可以开始新的现实了！本次现实的可用升级已全部解锁。
     </span>
     <span v-else>
       <i :class="dropDownIconClass" />

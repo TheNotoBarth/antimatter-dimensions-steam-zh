@@ -40,7 +40,7 @@ export default {
     >
       按等级排序
       <div class="c-glyph-inventory-option__tooltip">
-        按符文等级排序
+        按符文等级从高到低排列
       </div>
     </button>
     <button
@@ -56,9 +56,9 @@ export default {
       class="c-glyph-inventory-option"
       @click="sortByEffect"
     >
-      按词条排序
+      按效果排序
       <div class="c-glyph-inventory-option__tooltip">
-        按符文词条分组
+        按符文效果分组
       </div>
     </button>
     <button
@@ -75,9 +75,9 @@ export default {
       class="c-glyph-inventory-option"
       @click="collapseEmpty"
     >
-      清除空格
+      填补空槽
       <div class="c-glyph-inventory-option__tooltip">
-        将所有符文转移至最早可用槽位
+        将符文集中到靠前的空槽中
       </div>
     </button>
   </div>

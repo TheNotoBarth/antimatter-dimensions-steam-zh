@@ -18,10 +18,10 @@ export default {
       return "删除";
     },
     autoCleanTooltip() {
-      return `${this.removeString} 在所有方面都劣于足够数量其他符文的符文${this.hasPerkShop ? " (ignores customized Glyphs)" : ""}`;
+      return `${this.removeString}那些各项属性均不如多枚其他符文的符文${this.hasPerkShop ? "（跳过自定义外观的符文）" : ""}`;
     },
     harshAutoCleanTooltip() {
-      return `${this.removeString}所有在每项属性上都劣于另一枚符文的符文${this.hasPerkShop ? " (includes customized Glyphs)" : ""}`;
+      return `${this.removeString}所有各项属性均不如任一其他符文的符文${this.hasPerkShop ? "（包含自定义外观的符文）" : ""}`;
     },
     deleteRejectedTooltip() {
       const negativeWarning = AutoGlyphProcessor.hasNegativeEffectScore()
@@ -91,7 +91,7 @@ export default {
       class="c-glyph-inventory-option"
       @click="autoClean"
     >
-      净化符文仓库
+      清理符文
       <div class="c-glyph-inventory-option__tooltip">
         {{ autoCleanTooltip }}
       </div>
@@ -100,7 +100,7 @@ export default {
       class="c-glyph-inventory-option"
       @click="harshAutoClean"
     >
-      强力净化符文仓库
+      彻底清理符文
       <div class="c-glyph-inventory-option__tooltip">
         {{ harshAutoCleanTooltip }}
       </div>

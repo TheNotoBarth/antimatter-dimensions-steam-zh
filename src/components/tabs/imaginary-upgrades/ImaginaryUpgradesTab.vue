@@ -16,7 +16,7 @@ export default {
   },
   computed: {
     upgrades: () => ImaginaryUpgrades.all,
-    lockTooltip: () => `条件锁只阻止会使条件失败的手动或自动操作。相关升级仍会生效，也可能导致条件失败。`,
+    lockTooltip: () => `条件保护只阻止会使条件失败的手动或自动操作。相关升级仍然生效，也可能使条件失败。`,
   },
   methods: {
     update() {
@@ -40,14 +40,14 @@ export default {
     <div class="c-info-text">
       你已达到现实的极限，无法持有超过 {{ format(capRM) }} 的现实机器。
       <br>
-      超过 {{ format(baseRMCap) }} 的机器将提高你可以拥有的虚幻机器的上限。
+      现实机器收益超过 {{ format(baseRMCap) }} 的部分会提高虚幻机器上限。
       <br>
       虚幻机器会随时间被动获得，直到达到上限，但随着接近上限，获得速度呈指数级减慢。
       <br>
       每 {{ formatInt(scaleTime) }} 秒，你的当前数量与上限之间的虚幻机器差额将减半。
       <br>
       <br>
-      前两组升级可以无限购买，其余的升级是一次性升级，除了需要虚幻机器外，还需要解锁条件。
+      前两行升级可以无限购买，其余的升级是一次性升级，除了需要虚幻机器外，还需要解锁条件。
       <br>
       此处升级的规则和显示方式与现实升级相同，但需要消耗虚幻机器。
       <span :ach-tooltip="lockTooltip">

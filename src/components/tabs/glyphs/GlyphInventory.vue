@@ -88,7 +88,7 @@ export default {
 
 <template>
   <div class="l-glyph-inventory">
-    点击并拖动或双击以装备符文
+    拖动或双击符文即可装备。
     <div
       v-for="row in rowCount"
       :key="protectedRows + row"

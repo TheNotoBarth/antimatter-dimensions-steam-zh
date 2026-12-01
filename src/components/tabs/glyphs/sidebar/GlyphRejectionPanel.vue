@@ -39,7 +39,7 @@ export default {
 <template>
   <div class="l-glyph-sacrifice-options c-glyph-sacrifice-options l-glyph-sidebar-panel-size">
     <span class="c-glyph-sacrifice-options__advanced">
-      清除和筛选符文的方式：
+      删除和筛选不合格符文时的处理方式：
     </span>
     <br>
     <div class="l-glyph-auto-pick-options__container">

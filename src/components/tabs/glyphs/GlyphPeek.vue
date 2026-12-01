@@ -68,7 +68,7 @@ export default {
         :flip-tooltip="true"
         :sort="false"
       />
-      （点击此文本显示详细信息）
+      （点击查看详情）
     </div>
     <div v-else>
       在永恒标签中购买现实研究以查看

@@ -56,8 +56,8 @@ export default {
       this.glyphSets = player.reality.glyphs.sets.map(g => Glyphs.copyForRecords(g.glyphs));
     },
     setName(id) {
-      const name = this.names[id] === "" ? "" : `: ${this.names[id]}`;
-      return `符文配置 #${id + 1} ${name}`;
+      const name = this.names[id] === "" ? "" : `：${this.names[id]}`;
+      return `符文预设 ${id + 1}${name}`;
     },
     saveGlyphSet(id) {
       if (!this.hasEquipped || player.reality.glyphs.sets[id].glyphs.length) return;
@@ -189,29 +189,29 @@ export default {
       ?
     </span>
     <div class="l-glyph-set-save__header">
-      加载符文预设时，将尝试匹配以下属性。“匹配”模式只会装备与预设完全相同的符文。 使用其他的设置，能在对应的位置上装备“更好的”符文。
+      加载符文预设时，将尝试匹配以下属性。“完全匹配”只装备和预设完全相同的符文。其他设置允许用属性更好的符文替代。
     </div>
     <div class="c-glyph-set-save-container">
       <ToggleButton
         v-model="effects"
         class="c-glyph-set-save-setting-button"
-        label="词条："
+        label="效果："
         on="包含"
-        off="匹配"
+        off="完全匹配"
       />
       <ToggleButton
         v-model="level"
         class="c-glyph-set-save-setting-button"
         label="等级："
-        on="增加"
-        off="匹配"
+        on="允许更高"
+        off="完全匹配"
       />
       <ToggleButton
         v-model="rarity"
         class="c-glyph-set-save-setting-button"
         label="稀有度："
-        on="增加"
-        off="匹配"
+        on="允许更高"
+        off="完全匹配"
       />
     </div>
     <div

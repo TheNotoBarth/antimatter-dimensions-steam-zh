@@ -1,17 +1,6 @@
 <script>
 import GlyphComponent from "@/components/GlyphComponent";
-
-const GLYPH_TYPE_NAMES = {
-  power: "力量",
-  infinity: "无限",
-  time: "时间",
-  replication: "复制",
-  dilation: "时间膨胀",
-  effarig: "鹿颈长",
-  reality: "现实",
-  cursed: "诅咒",
-  companion: "同伴",
-};
+import { glyphDisplayName } from "@/core/glyphs/glyph-cosmetics";
 
 export default {
   name: "GlyphShowcasePanelEntry",
@@ -54,7 +43,7 @@ export default {
       return this.glyph.type;
     },
     typeCapitalized() {
-      return GLYPH_TYPE_NAMES[this.type] ?? this.type.capitalize();
+      return glyphDisplayName(this.type);
     },
     level() {
       return this.glyph.level;

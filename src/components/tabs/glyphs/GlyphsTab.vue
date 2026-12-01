@@ -141,7 +141,7 @@ export default {
             for="autoRestart"
             class="o-clickable"
           >
-            进行现实后重新进入该天神的挑战
+            完成后重新进入该天神的现实
           </label>
         </div>
 
@@ -151,7 +151,7 @@ export default {
 
         <div v-if="showInstability">
           <br>
-          符文变得不稳定。\n\n
+          符文开始变得不稳定。
           <br>
           符文等级超过 {{ formatInt(instabilityThreshold) }} 后更难提升。
           <br>

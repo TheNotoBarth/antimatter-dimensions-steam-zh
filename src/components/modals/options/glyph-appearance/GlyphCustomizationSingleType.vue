@@ -1,6 +1,7 @@
 <script>
 import GlyphCustomizationSlidingWindow
   from "@/components/modals/options/glyph-appearance/GlyphCustomizationSlidingWindow";
+import { glyphDisplayName } from "@/core/glyphs/glyph-cosmetics";
 
 export default {
   name: "GlyphCustomizationSingleType",
@@ -20,7 +21,7 @@ export default {
   },
   computed: {
     name() {
-      return this.type.capitalize();
+      return glyphDisplayName(this.type);
     },
     symbols() {
       return GlyphAppearanceHandler.availableSymbols;

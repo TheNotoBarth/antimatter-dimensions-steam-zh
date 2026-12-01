@@ -483,13 +483,13 @@ function roundPreservingSum(data) {
       :style="rowStyle('info')"
       class="l-glyph-levels-and-weights__factor l-glyph-level-and-weights-note"
     >
-      注意：此处所有资源均为其实际值的 log10。
+      注意：这里的资源数值均已取以 10 为底的对数。
     </div>
     <div
       :style="rowStyle('info2')"
       class="l-glyph-levels-and-weights__factor l-glyph-level-and-weights-note"
     >
-      EP、复制器和膨胀时间使用本次现实中的最高值。
+      永恒点数、复制器和膨胀时间均采用本次现实中的最高值。
     </div>
     <template v-if="adjustVisible">
       <div

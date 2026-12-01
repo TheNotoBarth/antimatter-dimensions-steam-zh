@@ -1,6 +1,7 @@
 <script>
 import GlyphComponent from "@/components/GlyphComponent";
 import PrimaryButton from "@/components/PrimaryButton";
+import { glyphDisplayName } from "@/core/glyphs/glyph-cosmetics";
 
 export default {
   name: "SingleGlyphCustomzationPanel",
@@ -28,18 +29,21 @@ export default {
         cosmetic: g.cosmetic,
       };
     },
+    glyphTypeName() {
+      return glyphDisplayName(this.glyph.type);
+    },
     typeCosmetic() {
       const changes = [];
-      if (GlyphAppearanceHandler.symbolMap[this.glyph.type]) changes.push("Symbol");
-      if (GlyphAppearanceHandler.colorMap[this.glyph.type]) changes.push("Color");
+      if (GlyphAppearanceHandler.symbolMap[this.glyph.type]) changes.push("符号");
+      if (GlyphAppearanceHandler.colorMap[this.glyph.type]) changes.push("颜色");
       if (changes.length === 0) return "无";
       return changes.join("/");
     },
     specialCosmetic() {
-      if (this.glyph.cosmetic) return this.glyph.cosmetic.capitalize();
+      if (this.glyph.cosmetic) return glyphDisplayName(this.glyph.cosmetic);
       const changes = [];
-      if (this.glyph.symbol) changes.push("Symbol");
-      if (this.glyph.color) changes.push("Color");
+      if (this.glyph.symbol) changes.push("符号");
+      if (this.glyph.color) changes.push("颜色");
       if (changes.length === 0) return "无";
       return changes.join("/");
     }
@@ -97,29 +101,29 @@ export default {
       </div>
       <div class="c-glyph-info-section c-cosmetic-text">
         <u>皮肤属性：</u>
-        类型：{{ glyph.type.capitalize() }}
+        类型：{{ glyphTypeName }}
         <br>
-        全部：{{ typeCosmetic }}
+        该类型：{{ typeCosmetic }}
         <br>
-        单个：{{ specialCosmetic }}
+        此符文：{{ specialCosmetic }}
       </div>
       <div class="c-glyph-info-section">
         <PrimaryButton
           class="o-primary-btn--subtab-option"
           @click="openModal"
         >
-          选择皮肤！
+          自定义外观
         </PrimaryButton>
         <PrimaryButton
           class="o-primary-btn--subtab-option"
           @click="glyphID = -1"
         >
-          清空方框
+          清空预览
         </PrimaryButton>
       </div>
     </div>
     <div v-else>
-      将符文拖到此方框上以改变其外观！这会在当前位置生成一个视觉副本，但实际符文仍保留在你的库存中。移除、获得或移动任意符文都会清空此方框。
+      把符文拖到这里，就可以修改它的外观。这里显示的是预览，符文本身留在背包里。移除、获得或移动任何符文都会清空预览。
     </div>
   </div>
 </template>

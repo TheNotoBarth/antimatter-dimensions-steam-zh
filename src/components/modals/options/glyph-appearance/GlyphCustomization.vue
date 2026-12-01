@@ -3,6 +3,7 @@ import GlyphComponent from "@/components/GlyphComponent";
 import GlyphCustomizationSingleType from "@/components/modals/options/glyph-appearance/GlyphCustomizationSingleType";
 import PrimaryButton from "@/components/PrimaryButton";
 import PrimaryToggleButton from "@/components/PrimaryToggleButton";
+import { glyphDisplayName } from "@/core/glyphs/glyph-cosmetics";
 
 export default {
   name: "GlyphCustomization",
@@ -50,6 +51,7 @@ export default {
     },
   },
   methods: {
+    glyphDisplayName,
     update() {
       this.enabled = player.reality.glyphs.cosmetics.active;
       this.defaultKeySwap = true;
@@ -143,7 +145,7 @@ export default {
           @click="selectedIndex = index"
         >
           <GlyphComponent
-            v-tooltip="type.capitalize()"
+            v-tooltip="glyphDisplayName(type)"
             v-bind="glyphIconProps"
             :glyph="fakeGlyph(type)"
           />

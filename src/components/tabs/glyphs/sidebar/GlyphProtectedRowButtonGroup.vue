@@ -72,7 +72,7 @@ export default {
         v-if="isProtectedRowsMax()"
         class="c-glyph-inventory-option__tooltip"
       >
-        有一行格子会永久不受保护，可以放新的符文
+        始终保留至少一行普通槽位用于存放新符文。
       </div>
     </button>
     <button

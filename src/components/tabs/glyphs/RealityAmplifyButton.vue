@@ -14,7 +14,7 @@ export default {
       if (this.isDoomed) return "你无法扩增已被毁灭的现实";
       if (this.isDisabled) return "你无法扩增天神的现实";
       if (!this.canAmplify) {
-        return "储存更多现实时间或更快现实以扩增";
+        return "储存更多现实时间，或更快地完成本次现实，即可扩增。";
       }
       return null;
     },
@@ -54,7 +54,7 @@ export default {
       你无法扩增已被毁灭的现实。
     </div>
     <div v-else-if="canAmplify">
-      <span v-if="isActive">将被扩增：</span>
+      <span v-if="isActive">本次现实将扩增：</span>
       <span v-else>扩增本次现实：</span>
       <br>
       所有奖励 ×{{ formatInt(ratio) }}

@@ -20,9 +20,9 @@ export default {
   },
   computed: {
     sortModes() {
-      // These are the keys for AUTO_SORT_MODE, with SCORE only added conditionally if unlocked
-      const availableSortModes = ["无", "等级", "强度", "效果"];
-      if (this.showScoreFilter) availableSortModes.push("SCORE");
+      // Labels follow the stored numeric values of AUTO_SORT_MODE.
+      const availableSortModes = ["不排序", "等级", "强度", "效果"];
+      if (this.showScoreFilter) availableSortModes.push("筛选分数");
       return availableSortModes;
     },
     questionMarkTooltip() {
@@ -79,13 +79,13 @@ export default {
     <ToggleButton
       v-model="autoCollapse"
       class="c-glyph-inventory-option"
-      label="自动清除空格："
+      label="自动填补空槽："
     />
     <ToggleButton
       v-if="showAutoAutoClean"
       v-model="autoAutoClean"
       class="c-glyph-inventory-option"
-      label="现实后自动清理符文仓库："
+      label="现实后自动清理符文："
     />
     <ToggleButton
       v-if="showAutoAutoClean"

@@ -57,12 +57,10 @@ export default {
       };
     },
     questionmarkTooltip() {
-      return `所有符文选项都会被评分，并与基于当前模式的阈值进行比较；
-得分最高的符文将被选中，但若其得分低于阈值则仍会被献祭。
-（点击查看详情）`;
+      return `按当前模式为备选符文打分，并选中得分最高的一枚。如果它仍低于该模式的保留门槛，就会被献祭。（点击查看详情）`;
     },
     autoRealityTooltip() {
-      return `若开启自动现实功能，将忽略其他所有设置；当即将获得的符文均无法被保留时，立即执行现实。`;
+      return `开启自动现实后，若所有备选符文都不符合保留条件，就忽略其他设置，立即进行现实。`;
     },
     unlockedModes() {
       return Object.values(this.modes).filter(idx => this.isUnlocked(idx));
@@ -242,7 +240,7 @@ export default {
       class="c-glyph-sacrifice-options__advanced"
     >
       <br>
-      符文选分机制基于类型分配：系统将优先选择你当前符文献祭总值最低的类型所属符文。
+      按符文类型评分，优先选择当前总献祭值最低的那一类。
       <br>
       <br>
       该模式从不保留符文，且必定献祭所选中的符文。
@@ -262,7 +260,7 @@ export default {
         :value="effectCount"
         @blur="setEffectCount"
       >
-      个词条的符文。词条数量相等时，优先选择稀有度更高的符文。
+      项效果的符文。效果数量相同时，优先选择稀有度更高的符文。
     </div>
     <div
       v-if="mode === modes.RARITY_THRESHOLD"
@@ -363,7 +361,7 @@ export default {
       class="c-glyph-sacrifice-options__advanced"
     >
       <br>
-      符文评分基于当前炼金资源总量来分配。优先给予关联炼金资源总量最低的符文类型。
+      按当前炼金资源总量评分，优先选择对应炼金资源总量最低的符文类型。
       <br>
       <br>
       此模式从不保留符文。
@@ -373,7 +371,7 @@ export default {
       class="c-glyph-sacrifice-options__advanced"
     >
       <br>
-      符文将根据以下方式被赋予价值： <i>当前的</i> 精炼值来分配，并考虑各类型特定的资源上限。优先给予炼金资源价值最高的符文；会让你触及上限的符文的实际价值会更低。
+      以符文的<i>当前</i>精炼收益评分，并计入各类资源的上限。优先选择实际能精炼出最多炼金资源的符文。达到上限后，多出的资源不计入收益。
       <br>
       <br>
       此模式从不保留符文。

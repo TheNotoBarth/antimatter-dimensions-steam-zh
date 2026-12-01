@@ -2,6 +2,7 @@
 import GlyphCustomizationSingleType from "@/components/modals/options/glyph-appearance/GlyphCustomizationSingleType";
 import ModalWrapperOptions from "@/components/modals/options/ModalWrapperOptions";
 import PrimaryButton from "@/components/PrimaryButton";
+import { glyphDisplayName } from "@/core/glyphs/glyph-cosmetics";
 
 export default {
   name: "SingleGlyphAppearanceModal",
@@ -41,6 +42,7 @@ export default {
     });
   },
   methods: {
+    glyphDisplayName,
     update() {
       this.defaultKeySwap = true;
     },
@@ -93,7 +95,7 @@ export default {
         :class="cosmeticTypeClass(type)"
         @click="setType(type)"
       >
-        {{ type.capitalize() }}
+        {{ glyphDisplayName(type) }}
       </PrimaryButton>
     </div>
   </ModalWrapperOptions>

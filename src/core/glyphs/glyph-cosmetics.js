@@ -1,3 +1,21 @@
+const glyphDisplayNames = {
+  power: "力量",
+  infinity: "无限",
+  time: "时间",
+  replication: "复制",
+  dilation: "时间膨胀",
+  effarig: "鹿颈长",
+  reality: "现实",
+  cursed: "诅咒",
+  companion: "同伴",
+  music: "音乐",
+  blob: "团子",
+};
+
+export function glyphDisplayName(type) {
+  return glyphDisplayNames[type] ?? type.capitalize();
+}
+
 class CosmeticGlyphType {
   constructor(setup, isCosmetic) {
     this.id = setup.id;

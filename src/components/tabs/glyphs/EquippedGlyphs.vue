@@ -35,11 +35,10 @@ export default {
         : `${reset}后会保留当前装备的符文。`;
     },
     undoTooltip() {
-      if (!this.undoSlotsAvailable) return "仓库空间不足，无法卸下符文。";
+      if (!this.undoSlotsAvailable) return "背包空间不足，无法卸下符文。";
       return this.undoAvailable
-        ? ("卸下最后装备的符文，并将现实回退到装备前。" +
-          " 撤销最近装备的符文，并将现实返回至装备前的状态（多数资源将完全重置）。")
-        : "仅可撤销本轮现实中装备的符文操作。";
+        ? "卸下最后装备的符文，并回到装备前的进度。大多数资源将完全重置。"
+        : "只能撤销在本次现实中装备的符文。";
     },
     unequipText() {
       if (Pelle.isDoomed) return "在末日时卸下符文";
@@ -204,7 +203,7 @@ export default {
         :ach-tooltip="undoTooltip"
         @click="undo"
       >
-        <span>返回至 <b>撤销</b> 最近装备的符文</span>
+        <span>回退进度并<b>撤销</b>上次装备符文的操作</span>
       </button>
       <button
         class="l-glyph-equip-button c-reality-upgrade-btn"
@@ -213,7 +212,7 @@ export default {
         符文卸下后移动到
         <br>
         <span v-if="respecIntoProtected">保护格</span>
-        <span v-else>主仓库</span>
+        <span v-else>背包普通格</span>
       </button>
       <button
         class="l-glyph-equip-button-short c-reality-upgrade-btn"

@@ -34,7 +34,7 @@ export default {
       };
     },
     questionmarkTooltip() {
-      return `符文得分以稀有度为基础，每缺少一项指定效果便扣 ${formatInt(200)} 分。得分低于阈值的符文会被献祭。额外效果不加分。`;
+      return `符文得分以稀有度为基础，每缺少一项指定效果便扣 ${formatInt(200)} 分。得分低于所设稀有度的符文会被献祭。额外效果不加分。`;
     }
   },
   methods: {
@@ -84,7 +84,7 @@ export default {
         :style="descStyle"
       />
     </div>
-    点击可分别启用或禁用各项效果
+    点击效果可切换它是否必需。
   </div>
 </template>
 

@@ -141,9 +141,8 @@ export default {
         （已隐藏详情，点击以打开）
       </div>
       <div v-else>
-        当某种符文类型的总献祭值高于以下数值时
-该符文类型的某个效果将得到提升：<br>
-        当其符文类型的总献祭值高于以下数值时：
+        某类符文的总献祭值达到下列门槛时，<br>
+        该类符文的一项效果将获得强化：
         <br><br>
         <b>
           <span :style="addStyle">{{ format(addThreshold) }} - 额外增加一个次级效果</span>
@@ -153,7 +152,7 @@ export default {
           <span :style="boostStyle">{{ format(boostThreshold) }} - 基于符文献祭，提供额外加成</span>
         </b>
         <br><br>
-        当符文献祭效果达到 {{ format(maxSacrifice) }} 后，所有效果将无法继续提升。
+        总献祭值达到 {{ format(maxSacrifice) }} 后，献祭效果不再增强。
       </div>
     </div>
     <br>
@@ -162,7 +161,7 @@ export default {
     </div>
     <div v-if="anySacrifices && !isDoomed">
       <div v-if="teresaMult > 1">
-        符文献祭值会乘以 {{ formatX(teresaMult, 2, 2) }}；特蕾莎上次完成时的值为 {{ lastMachines }}。
+        符文献祭值会乘以 {{ formatX(teresaMult, 2, 2) }}。上次完成特蕾莎现实的纪录对应 {{ lastMachines }}。
         <span v-if="hasSeenRealityGlyph">
           现实符文不受此倍率影响，也不会获得异变效果。
         </span>
@@ -179,7 +178,7 @@ export default {
       v-else-if="isDoomed"
       class="pelle-current-glyph-effects"
     >
-      在末日状态下，符文献祭提供的所有加成都会被禁用，包括因变异符文而产生的效果变化。
+      在末日状态下，符文献祭提供的所有加成都会被禁用，包括因异变符文而产生的效果变化。
     </div>
     <div v-else>
       你尚未献祭过任何符文！
