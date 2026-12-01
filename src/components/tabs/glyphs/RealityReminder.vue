@@ -21,28 +21,28 @@ export default {
     suggestions() {
       const arr = [];
       if (this.purchasableTS > 0) {
-        arr.push(`Purchase more Time Studies (${formatInt(this.purchasableTS)} available)`);
+        arr.push(`购买更多时间研究（还有 ${formatInt(this.purchasableTS)} 项可买）`);
       }
       if (this.missingAchievements > 0) {
-        arr.push(`Complete the rest of your Achievements (${formatInt(this.missingAchievements)} left)`);
+        arr.push(`完成剩余成就（还差 ${formatInt(this.missingAchievements)} 项）`);
       }
       if (this.unpurchasedDilationUpgrades > 0) {
-        arr.push(`Purchase the remaining Dilation Upgrades (${formatInt(this.unpurchasedDilationUpgrades)} left)`);
+        arr.push(`购买剩余的时间膨胀升级（还差 ${formatInt(this.unpurchasedDilationUpgrades)} 项）`);
       }
       if (this.currLog10EP > 1.3 * this.cheapestLog10TD) {
-        arr.push(`Purchase more TDs (cheapest: ${format(Decimal.pow10(this.cheapestLog10TD))} EP)`);
+        arr.push(`购买更多时间维度（最低价 ${format(Decimal.pow10(this.cheapestLog10TD))} 永恒点数）`);
       }
       if (this.currLog10EP > 1.3 * this.multEPLog10Cost) {
-        arr.push(`Purchase more ${formatX(5)} EP (cost: ${format(Decimal.pow10(this.multEPLog10Cost))} EP)`);
+        arr.push(`购买 ${formatX(5)} 永恒点数倍率升级（价格 ${format(Decimal.pow10(this.multEPLog10Cost))} 永恒点数）`);
       }
       if (this.ecCount < 60) {
-        arr.push(`Finish the rest of your ECs (Done: ${formatInt(this.ecCount)}/${formatInt(60)})`);
+        arr.push(`完成剩余的永恒挑战（已完成 ${formatInt(this.ecCount)}/${formatInt(60)} 次）`);
       }
       if (!this.hasDilated) {
-        arr.push("Perform a Dilated Eternity");
+        arr.push("在时间膨胀中完成一次永恒");
       }
       if (this.availableCharges > 0) {
-        arr.push(`Charge more Infinity Upgrades (${formatInt(this.availableCharges)} available)`);
+        arr.push(`给更多无限升级充能（还能充能 ${formatInt(this.availableCharges)} 项）`);
       }
       return arr;
     },

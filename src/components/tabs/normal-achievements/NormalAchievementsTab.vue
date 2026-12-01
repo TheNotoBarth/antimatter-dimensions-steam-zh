@@ -42,14 +42,14 @@ export default {
       const boostList = [];
 
       const dimMultList = [];
-      dimMultList.push("Antimatter");
-      if (this.achMultToIDS) dimMultList.push("Infinity");
-      if (this.achMultToTDS) dimMultList.push("Time");
-      boostList.push(`${makeEnumeration(dimMultList)} Dimensions: ${achievementPower}`);
+      dimMultList.push("反物质维度");
+      if (this.achMultToIDS) dimMultList.push("无限维度");
+      if (this.achMultToTDS) dimMultList.push("时间维度");
+      boostList.push(`${makeEnumeration(dimMultList)}：${achievementPower}`);
 
-      if (this.achMultToTP) boostList.push(`Tachyon Particles: ${achTPEffect}`);
-      if (this.achMultToBH) boostList.push(`Black Hole Power: ${achievementPower}`);
-      if (this.achMultToTT) boostList.push(`Time Theorem production: ${achievementPower}`);
+      if (this.achMultToTP) boostList.push(`超光速粒子：${achTPEffect}`);
+      if (this.achMultToBH) boostList.push(`黑洞速度倍率：${achievementPower}`);
+      if (this.achMultToTT) boostList.push(`时间之理产量：${achievementPower}`);
       return `${boostList.join("<br>")}`;
     },
   },
