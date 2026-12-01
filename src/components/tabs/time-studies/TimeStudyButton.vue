@@ -118,10 +118,10 @@ export default {
     customCostStr() {
       const ttStr = this.setup.isSmall
         ? `${formatInt(this.config.cost)} TT`
-        : quantifyInt("Time Theorem", this.config.cost);
+        : quantifyInt("枚时间之理", this.config.cost);
       const stStr = this.setup.isSmall
         ? `${formatInt(this.STCost)} ST`
-        : quantifyInt("Space Theorem", this.STCost);
+        : quantifyInt("枚空间定理", this.STCost);
 
       const costs = [];
       if (this.config.cost) costs.push(ttStr);
