@@ -22,7 +22,7 @@ export const newsPart2 = [
   },
   {
     id: "a187",
-    text: "𝓒𝓮𝓬𝓲 𝓷'𝓮𝓼𝓽 𝓹𝓪𝓼 𝓾𝓷 𝓶𝓮𝓼𝓼𝓪𝓰𝓮 𝓭𝓮 𝓷𝓸𝓾𝓿𝓮𝓵𝓵𝓮𝓼 🚬"
+    text: "这不是一条新闻 🚬"
   },
   {
     id: "a188",
@@ -31,16 +31,16 @@ export const newsPart2 = [
   {
     id: "a189",
     text:
-      `Behind every man or woman stands, eventually, due to the earth being round, that exact same man or woman,
-      looking over their shoulder, stealing their own ideas.`
+      `由于地球是圆的，每个人身后最终站着的都会是他自己，
+正越过自己的肩膀偷走自己的点子。`
   },
   {
     id: "a190",
-    text: "Shame. Shame. Shame. 🔔"
+    text: "耻辱。耻辱。耻辱。🔔"
   },
   {
     id: "a191",
-    text: "Okay Google, Big Crunch"
+    text: "好的，Google，大坍缩。"
   },
   {
     id: "a192",
@@ -52,23 +52,17 @@ export const newsPart2 = [
   {
     id: "a193",
     text:
-      `Good morning viewers, this is Josh, and I'm your ANN host for today. Speaking of today, I'm told we've got
-      some really exciting news for you today, so let's just jump right into it. Looks like apparently somebody
-      was <i>not<i> nice today, and got an "Antimatter-storm", whatever that means... Guys is this the right
-      script? This is just nonsensical. It is? Alright... Next up we learn that "Nothing is created, nothing is
-      destroyed."... Okay seriously guys, this is a joke right? This isn't news, these are just random sentences!
-      You all said you'd help me out on my first day here but you're just hazing me! This is <i>not</i> the kind of
-      work environment I want to be in! I quit!`
+      `观众朋友们，早上好！我是 Josh，今天由我主持 ANN 新闻。说到今天，听说我们为各位准备了一些特别激动人心的消息，那就直奔主题吧。看来今天有人表现得<i>不<i>太乖，因而遭遇了一场“反物质风暴”——不管那是什么意思……伙计们，这真是正确的稿子吗？完全不知所云。真的是？好吧……下一条说：“没有什么被创造，也没有什么被毁灭。”……不是，伙计们，认真的吗？这是玩笑吧？这根本不是新闻，只是一堆随机句子！你们都说会在我上班第一天帮我，结果只是在捉弄新人！这<i>不</i>是我想待的工作环境！我不干了！`
   },
   {
     id: "a195",
     text:
-      `Clowns are unique in that there is no such thing as an anti-clown,
-      it's just another clown. Clowns are their own opposite.`
+      `小丑的独特之处在于，世上没有什么反小丑，
+那只会是另一个小丑。小丑就是自己的反面。`
   },
   {
     id: "a196",
-    text: "Disco Time! (click me!)",
+    text: "迪斯科时间！（点我！）",
     onClick() {
       let random = Math.random();
       // Golden ratio
@@ -77,110 +71,86 @@ export const newsPart2 = [
       random *= 255;
       const color = `hsl(${random}, 90%, 60%)`;
       return `<span style='color: ${color}; text-shadow: 0 0 0.5rem ${color};
-        animation: a-text-grow 0.4s infinite;'>Disco Time!</span>`;
+        animation: a-text-grow 0.4s infinite;'>迪斯科时间！</span>`;
     },
   },
   {
     id: "a197",
-    text: "In order to reach Reality in half an R press, we have to first talk about parallel dimensions."
+    text: "要在按半次 R 的时间里抵达现实，我们得先聊聊平行维度。"
   },
   {
     id: "a198",
     text:
-      `Hey there! Just to let you know, there a speck of dust on your screen. Can you help wipe it off?
-      It bothers me when l'm not clean. Thanks a lot!`
+      `嘿！提醒一下，你的屏幕上有一粒灰。能帮我擦掉吗？
+身上不干净会让我很难受。多谢！`
   },
   {
     id: "a199",
-    text: "The real update is the friends we made along the way."
+    text: "真正的更新，是我们沿途结识的朋友。"
   },
   {
     id: "a200",
     text:
-      `This former message has been revealed to be a duplicate of another message and has thus been removed.
-      We apologize for the inconvenience.`
+      `经查，此前的消息与另一条消息重复，现已删除。
+由此带来的不便，敬请谅解。`
   },
   {
     id: "a201",
-    text: "No wait stop don't click that hide news ticker button!"
+    text: "不，等等，住手！别点那个“隐藏新闻滚动条”按钮！"
   },
   {
     id: "a202",
     text:
-      `This is so sad. Alexa, please play a sad song so I can relate to its emotional mood, as I currently have poor
-      mental health and listen to music like this so I can feel bad about myself. I realize this is unhealthy, but
-      you are a robot incapable of sentient thought, so you're unable to make a choice to avoid contributing to my
-      self destructive behavior, and you'll play a sad song anyway.
-      <i>Now playing "Despacito" by "Luis Fonsi".</i>`
+      `这太悲伤了。Alexa，请播放一首悲伤的歌，让我能够共情它的情绪氛围；我目前心理状况不佳，总听这种音乐，好让自己更加难受。我知道这并不健康，但你只是一个无法产生自主意识的机器人，所以你无法选择拒绝助长我的自毁行为；无论如何，你还是会播放一首悲伤的歌。
+<i>正在播放 Luis Fonsi 的《Despacito》。</i>`
   },
   {
     id: "a203",
     text:
-      `3/4 of the news messages are fake and gotten off of the discord server without permission or credit given
-      to the original writer - anonymous discord server member`
+      `四分之三的新闻消息都是假的，而且未经原作者许可、也未注明出处，就从 Discord 服务器搬了过来。
+——一名匿名 Discord 服务器成员`
   },
   {
     id: "a204",
-    text: "What kind of tea is hard to swallow? Reali-tea."
+    text: "什么茶最难以下咽？现实茶。"
   },
   {
     id: "a205",
-    text: "Shoutouts to Simpleflips."
+    text: "向 Simpleflips 致意。"
   },
   {
     id: "a206",
     text:
-      `I visited the discord server of the game to have some friendly chat. At that point I got trolled by
-      the user called Cubic Frog.`
+      `我去了游戏的 Discord 服务器，想友好地聊上几句，结果被一位名叫 Cubic Frog 的用户狠狠戏弄了。`
   },
   {
     id: "a207",
     text:
-      `Hello, this is Josh, with today's forecast for your galaxy. We'll be hitting temperatures in the low
-      e10s today, and by this afternoon, it'll be cloudy with a chance of antimatter.`
+      `大家好，我是 Josh，下面播报今日星系天气。今天气温将处于较低的
+e10 量级，午后多云，局部地区可能出现反物质。`
   },
   {
     id: "a208",
     text:
-      `Hi, I'm Steve, and I'm also Steve. Our greatest responsibility is to serve our antimatter communities.
-      We are extremely proud of the quantity, unbalanced journalism that ANN news produces. But we're
-      concerned about the troubling trend of responsible, two-sided news stories plaguing the antimatter
-      universe. The sharing of unbiased and true news has become all too common on social media. More
-      alarmingly, some media outlets publish these same true stories, stories that aren't just propaganda,
-      without checking government talking points first. Unfortunately, some members of the media use their
-      platforms to push a logically sound opinion and unbiased agenda to diversify 'exactly what antimatter
-      thinks'. This is extremely dangerous to our dictatorship. At ANN it's our responsibility to pursue
-      and report the lies. We understand lies are neither 'left or right' politically. Our commitment to
-      fearmongering slander is the foundation of our credibility, now more than ever. But we are incorporeal
-      8D beings of antimatter, and sometimes our propaganda techniques might fall short. If you believe our
-      coverage is fair please reach out to us by going to ivark.github.io, navigating to the options tab,
-      and clicking on [HARD RESET]. We value your comments. We won't respond back to you because you would've
-      deleted your comment with the hard reset button before you get it. We work very hard to seek the lies
-      and strive to be unfair, lopsided and opinionated... We consider it our honor, our privilege, to
-      irresponsibly deliver the news every nanosecond. Thank you for watching and we appreciate your
-      feedback. All matter should be-`
+      `大家好，我是 Steve，我也是 Steve。我们最重大的责任，就是服务各个反物质社区。我们对 ANN 新闻所生产的海量失衡报道深感自豪；但如今，一股令人不安的风潮正荼毒反物质宇宙：负责任、兼听两面的新闻越来越多。在社交媒体上，分享公正而真实的新闻已经司空见惯。更令人震惊的是，一些媒体竟会发布同样真实、而且不只是宣传的报道，事先甚至不核对政府口径。遗憾的是，某些媒体人士利用平台推行逻辑自洽的观点和不偏不倚的议程，企图让“反物质究竟在想什么”变得多元。这对我们的独裁政权极其危险。在 ANN，追逐并报道谎言是我们的责任。我们明白，谎言在政治上既不“左”也不“右”。如今，我们的公信力比以往任何时候都更建立在煽动恐慌的诽谤之上。然而，我们毕竟是无实体的八维反物质生物，宣传手法偶尔也会失灵。如果你认为我们的报道很公正，请访问 ivark.github.io，进入“选项”标签页并点击[硬重置]与我们联系。我们珍视你的意见，但不会回复，因为在收到回复前，你早已用硬重置按钮删掉了自己的留言。我们竭力搜寻谎言，并努力做到不公、偏颇而主观……每隔一纳秒不负责任地播报新闻，是我们的荣幸与特权。感谢收看，也感谢反馈。所有物质都应当——`
   },
   {
     id: "a209",
     text:
-      `Have you ever heard the tale of the Antiwriter? I thought not. It's not a story the news tickers would tell
-      you. It's an Unhevi legend. Rumor has it that the Antiwriter contributes to the News every 5 hours with an
-      incredibly well written report, only to vanish again. Others think he doesn't exist at all, and is a
-      lie fabricated by Hevipelle to spread his propaganda. Perhaps he is real, and just a normal person like the
-      rest of us. In any case, we will probably never find out the identity of this mysterious poet.`
+      `你听说过“反作家”的故事吗？我想没有。这可不是新闻滚动条会告诉你的故事，而是一则 Unhevi 传说。据传，反作家每隔五小时便会为新闻贡献一篇文采绝佳的报道，随后再度消失。也有人认为他根本不存在，只是 Hevipelle 为散布宣传而捏造的谎言。或许他确有其人，也不过是像我们一样的普通人。无论如何，我们大概永远无法查明这位神秘诗人的真实身份。`
   },
   {
     id: "a210",
     get text() {
       const clicks = player.news.specialTickerData.uselessNewsClicks;
-      const quantity = quantify("time", clicks);
+      const quantity = quantify("次", clicks);
       if (clicks === 1) {
-        return `Nothing happens when you click this text. And yet, you've clicked it.`;
+        return `点击此文本不会发生任何事。然而，你已经点击了它一次。`;
       }
       if (clicks > 1) {
-        return `Nothing happens when you click this text. And yet, you've clicked it ${quantity}.`;
+        return `点击这段文字什么也不会发生。然而，你已经点了它 ${quantity}。`;
       }
-      return "Nothing happens when you click this text. And you understand that.";
+      return "点击这段文字什么也不会发生，而你很清楚这一点。";
     },
     onClick() {
       player.news.specialTickerData.uselessNewsClicks++;
@@ -191,111 +161,96 @@ export const newsPart2 = [
     id: "a211",
     get text() {
       const disses = [
-        "That's basically a rounding error.",
-        "That might as well be zero.",
-        "Did you forget an exponent somewhere?",
-        "Please, that's nothing."
+        "这基本上就是个舍入误差。",
+        "这基本上等于零。",
+        "你是不是在哪儿漏掉了一个指数？",
+        "拜托，这不算什么。"
       ];
       const diss = disses.randomElement();
-      return `Only ${format(Currency.antimatter.value, 2, 0)} antimatter? ${diss}`;
+      return `只有 ${format(Currency.antimatter.value, 2, 0)} 反物质？${diss}`;
     },
   },
   {
     id: "a212",
     text:
-      `Hey, you. You're finally awake. You were trying to get the 9th dimension, right? Walked right into that
-      Infinity, same as us, and that thief over there.`
+      `嘿，你。终于醒了。你是想去找第 9 维度，对吧？结果一头撞进了
+无限，跟我们还有那边那个贼一样。`
   },
   {
     id: "a213",
     text:
-    `Antimatter giraffes have incredibly fast reaction times. This explains why they've won 90% of
-    all gaming championships since anti-giraffe friendly controllers were invented.`
+    `反物质长颈鹿的反应速度非常快 这解释了为什么他们赢了90百分比(%)
+所有比赛冠军 自从反长颈鹿友好控制器被发明。`
   },
   {
     id: "a214",
-    text: "Barack Obamantimatter"
+    text: "巴拉克·奥巴马反物质"
   },
   {
     id: "a215",
     text:
-      `Local old man replaced lawn with antimatter grass to keep kids away. However,
-      when he attempted to water it, there were no survivors.`
+      `当地老人为了赶走孩子，把草坪换成了反物质草。然而，
+当他试图浇水时，无人生还。`
   },
   {
     id: "a216",
-    text: "Testing... testing... testing... Oh goddamn I was in prod again.",
+    text: "测试……测试……测试……该死，我又在生产环境里了。",
     isAdvertising: true
   },
   {
     id: "a217",
-    text: "The virgin matter vs the chad antimatter."
+    text: "弱小的物质，对阵强大的反物质。"
   },
   {
     id: "a218",
     text:
-      `After numerous catastrophic annihilation events, antimatter is
-      now classified as a controlled substance by the ADEA.`
+      `在无数灾难性的毁灭事件之后,反物质这是
+现被实体列为受控物质。`
   },
   {
     id: "a219",
     text:
-      `Hello, Vsauce, Michael here. We all know that the 9th dimension doesn't exist, but what is 9? You know it's
-      the number after 8... right? What if... there's a number in between? And no I'm not talking about numbers
-      like 8.5 or 8.76, I'm talking about an integer between 8 and 9. Now all this may sound crazy to you, and it
-      kinda is, but what if, we've missed a number? We've all been taught that 2 comes after 1 and 3 comes after
-      2, but what if the number that comes after 8 isn't 9? After years of research and experimentation, we've
-      finally found the number. It is dangerous, even knowing its existence will let it consume your mind, but
-      fortunately, we've developed a reverse-containment cell, meaning it's everywhere except here. Our brain has
-      a protection system, that specifically filters out any information regarding this number, that's how we've
-      been able to survive for this long, and why others like us went extinct in the past, but the number has been
-      getting stronger, slowly getting closer to breaking our protection. We've temporarily stopped the number from
-      slipping into our memory by using the world-wide memory manipulator located in this room to keep making
-      everyone think that 9 comes after 8 with a side effect that makes everyone think that 9 is evil, but this
-      won't last forever, as the number will keep getting stronger, and will eventually overpower the memory
-      manipulator. That's why you're here, you're one of the most intelligent people here, and we hope you can
-      help us on our journey to defeat that number. Our enemy is not 9, it is the hidden number between 8 and 9,
-      the missing number.`
+      `你好，Vsauce，我是 Michael。我们都知道第 9 维度并不存在，但“9”是什么？你知道它是 8 后面的数字……对吧？如果……中间还有一个数字呢？不，我说的不是 8.5 或 8.76，而是 8 与 9 之间的一个整数。你也许觉得这一切很疯狂，确实有点；但如果我们漏掉了一个数字呢？我们从小就被教导 1 后面是 2、2 后面是 3，可要是 8 后面的数字并不是 9 呢？经过多年研究和实验，我们终于找到了那个数字。它极其危险，哪怕只是知道它存在，也会让它吞噬你的心智。幸运的是，我们研发出了一间反向收容室，也就是说，除这里以外它无处不在。我们的大脑有一套保护系统，会专门过滤与这个数字有关的一切信息；正因如此，我们才能存活至今，而过去与我们相似的生物却走向灭绝。但这个数字正不断增强，逐渐逼近保护系统的极限。我们暂时借助这间屋里的全球记忆操纵器，反复让所有人相信 8 后面是 9，并产生让所有人认为 9 很邪恶的副作用，从而阻止那个数字溜进我们的记忆。然而这维持不了多久：它会继续增强，最终压过记忆操纵器。这就是你来到这里的原因。你是这里最聪明的人之一，我们希望你能与我们同行，击败那个数字。我们的敌人不是 9，而是藏在 8 与 9 之间的那个数字——缺失的数字。`
   },
   {
     id: "a220",
-    text: "antioop-"
+    text: "反弹-"
   },
   {
     id: "a221",
-    text: "Error 404: News message not found."
+    text: "错误 404：未找到新闻消息。"
   },
   {
     id: "a222",
-    text: "I love you 1e3000."
+    text: "我爱你，爱到 1e3000。"
   },
   {
     id: "a223",
-    text: "If you find your infinity lasting longer than 5 hours please contact a medical professional.",
+    text: "如果你的无限状态持续超过 5 小时，请咨询医疗专业人士。",
     get unlocked() { return PlayerProgress.infinityUnlocked(); }
   },
   {
     id: "a224",
     text:
-      `We've just gotten reports about an inaccuracy in the previous news message. We at ANN would like to formally
-      retract the story, and apologize to our loyal viewers.`
+      `我们刚刚收到消息 之前的新闻信息有不准确之处 我们安妮想正式地
+向忠实观众道歉`
   },
   {
     id: "a225",
-    text: "If you see this, you saw this."
+    text: "如果你看到这个,你看到这个。"
   },
   {
     id: "a226",
-    text: "Good mornging. That was not a typo. The inventors of English made the typo."
+    text: "早尚好。这不是错别字，是英语的发明者写错了。"
   },
   {
     id: "a227",
-    text: "What if... we touched... antimatter? Haha just kidding... Unless..?"
+    text: "要是……我们碰一下……反物质呢？哈哈，开玩笑的……除非？"
   },
   {
     id: "a228",
     text:
-      "Roses are blue, violets are red, those statements weren't peer reviewed, and my name is Fred. Nice to meet you!"
+      "玫瑰是蓝的，紫罗兰是红的，这些说法都没经过同行评审。我叫 Fred，很高兴认识你！"
   },
   {
     id: "a229",
@@ -304,16 +259,16 @@ export const newsPart2 = [
   {
     id: "a230",
     get text() {
-      return `You started playing this game nearly
-        ${TimeSpan.fromMilliseconds(Date.now() - player.records.gameCreatedTime).toString()}
-        ago. Thank you for playing!`;
+      return `你大约在
+${TimeSpan.fromMilliseconds(Date.now() - player.records.gameCreatedTime).toString()}
+前开始游玩本游戏。感谢你的陪伴！`;
     },
     dynamic: true
   },
   {
     id: "a231",
     get text() {
-      return `One, two, skip a few, 99, ${format(Number.MAX_VALUE, 2)}!`;
+      return `一,二,跳过几个99, ${format(Number.MAX_VALUE, 2)}!`;
     }
   },
   {
@@ -323,62 +278,60 @@ export const newsPart2 = [
   {
     id: "a233",
     get text() {
-      return `Level 10 crook, Level ${format(Number.MAX_VALUE, 2)} Boss,
-        that's how Antimatter Dimensions works.`;
+      return `职等10骗子,级别${format(Number.MAX_VALUE, 2)}头儿
+就是这样《反物质维度》工作时`;
     }
   },
   {
     id: "a234",
-    text: "Antimatter will never threaten to stab you. And, in fact, cannot speak."
+    text: "反物质绝不会威胁要刺伤你。事实上，它根本不会说话。"
   },
   {
     id: "a235",
-    text: "New antimatter on pizza recipe sparks outrage among traditional Italian chefs."
+    text: "全新的反物质披萨配方激怒了意大利传统厨师。"
   },
   {
     id: "a236",
-    text: "We'll be right back after this short word from our sponsors."
+    text: "广告很短，稍后回来。"
   },
   {
     id: "a237",
-    text: "Want to trade candy? I'll give you my Big Crunch for two Milky Ways."
+    text: "想交换糖果吗？我用一次大坍缩换你两条 Milky Way。"
   },
   {
     id: "a238",
     get text() {
-      return `AD Player: "How many orders of magnitude are you on?" Normal person: "Like, maybe 5 or 6 right now, my
-      dude." AD Player: "You are like a little baby. Watch this: <span style='animation: a-text-crunch
-      ${newsAnimSpd(22)}s 1; font-size: 0;'>C R O N C H</span>"`;
+      return `AD 玩家：“你现在到多少数量级了？”普通人：“大概五六个吧，老兄。”
+AD 玩家：“你简直像个婴儿。看好了：<span style='animation: a-text-crunch
+      ${newsAnimSpd(22)}s 1; font-size: 0;'>大 坍 缩</span>”`;
     },
   },
   {
     id: "a239",
-    text: "Oh gosh, would you look at the time! Only left 5 hours until the update!"
+    text: "天哪，看看时间！距离更新只剩 5 小时了！"
   },
   {
     id: "a240",
-    text: "Hi, my name is Max, and I would like it if people stopped trying to buy me."
+    text: "嗨，我叫 Max。要是大家不再试图“全部购买”我，我会很高兴。"
   },
   {
     id: "a241",
     text:
-      `Breaking news: the government is reporting the first ever official alien contact. These aliens appear to be
-      cats, but with highly sophisticated technology. They're capable of space travel and colonization to a far
-      greater degree than us, and they even have their own cryptocurrency, called "Blackcoin".`
+      `突发新闻：政府宣布，人类史上首次正式接触外星文明。这些外星人外表似乎是猫，却掌握着高度先进的技术。它们进行太空旅行与殖民的能力远胜于我们，甚至拥有自己的加密货币，名为“Blackcoin”。`
   },
   {
     id: "a242",
     text:
-      `"You can come up with the stupidest quote, credit it to some famous
-      person, and people will believe it." -Barack Obama`
+      `“再蠢的话，只要署上名人的名字，
+人们就会相信。”——贝拉克·奥巴马`
   },
   {
     id: "a243",
-    text: `"I'm having difficulty breathing. Please move your finger." -M`
+    text: `"我呼吸困难 请移动手指".-M`
   },
   {
     id: "a244",
-    text: "Don't mind me, just passing through."
+    text: "别在意，我只是路过。"
   },
   {
     id: "a245",
@@ -388,69 +341,52 @@ export const newsPart2 = [
       const theme = Theme.current().displayName();
       const reasons = {
         Normal:
-          `it has this certain elegant simplicity to it. You just know it's the way the developer intended you
-          to see the game.`,
+          `它有一种优雅的简约感。你一看就知道，这就是开发者希望你看到这个游戏的方式。`,
         Metro:
-          `of the beautiful thin borders, pixel perfect harsh geometric edges, and simply delightfully well
-          balanced color palette.`,
-        Dark: "it's very easy on the eyes, and has this nice playful tone to it in both the colors and the shapes.",
+          `那些漂亮的细边框、像素级精准的硬朗几何边缘，以及令人愉悦的、平衡得恰到好处的配色。`,
+        Dark: "它看起来非常护眼，无论配色还是形状都带着一种俏皮的格调。",
         DarkMetro:
-          `it's just so soothing to look at, with that perfect blend of professional and playful design,
-          with just a splash of color.`,
+          `它看起来就是那么舒缓，专业与俏皮的设计完美融合，再点缀上一抹色彩。`,
         Inverted:
-          `it gives you these transcendently beautiful color combinations that you would normally never
-          see in a typical dark theme.`,
+          `它带给你超凡美丽的配色组合，这些在典型的深色主题里通常是看不到的。`,
         InvertedMetro:
-          `it gives off this very stern vibe, with these highly contrasting colors clashing with a
-          professional modern sort of design.`,
-        AMOLED: "it saves 10% more energy compared to using a light theme. Doesn't everyone love saving energy?",
+          `它散发出一种非常严肃的气质，高对比度的配色与专业现代的设计风格相互碰撞。`,
+        AMOLED: "相比浅色主题，它能节省10%的能源。谁不喜欢节约能源呢？",
         AMOLEDMetro:
-          `it has a nice look to it that resembles the control panel of a sci-fi spaceship. ...No, you can't
-          actually fly a spaceship, unfortunately.`,
-        S1: "it really gets me in the holiday spirit. I can just feel the magic in the air!",
-        S2: "it makes me proud to be Finnish, and proud to celebrate all that we have accomplished as a people.",
-        S3: "it's a beautiful analogue for life, in that it's ever changing and never quite right.",
+          `它的外观很像科幻飞船的控制面板。……不，很遗憾，你并不能真的开飞船。`,
+        S1: "它真的让我充满了节日气氛。我都能感受到空气中的魔力！",
+        S2: "它让我为身为芬兰人而自豪，也为我们作为一个民族所取得的一切成就而自豪。",
+        S3: "它是人生的一个美丽写照：永远在变化，却从不会恰到好处。",
         S4:
-          `it has this wonderfully chaotic design, to the point where it's nearly completely impractical.
-          And there's a certain beauty in that.`,
+          `它的设计混乱得恰到好处，以至于几乎完全不具备实用性。而这其中自有一种美。`,
         S5:
-          `the image of that man permeates throughout all of pop culture. And having this blown-up
-          picture of him in the background is just rather humorous.`,
+          `那个人的形象遍布整个流行文化。把他这张放大的照片放在背景里实在相当滑稽。`,
         S6:
-          `that beautifully animated background just entrances you, and then the subtle tone and
-          colors pull you in and fully immerse you into the game.`,
-        S7: "I always had fond memories of that background from my childhood.",
-        S8: "it makes it a lot easier to sneak in a little gameplay at the office.",
-        S9: "lol you can't even ever see this in the game",
+          `那精美的动态背景让你如痴如醉，随后微妙的色调与配色将你拉入并让你完全沉浸到游戏之中。`,
+        S7: "那个背景总能让我想起童年的美好回忆。",
+        S8: "它让你更容易在办公室里偷偷玩上一小会儿。",
+        S9: "哈哈这条你在游戏里根本不可能看到",
         S10:
-          `it has a crisp and soothing design that really appeals, and its background is complex and enthralling.
-          It gives you the feeling of standing at the helm of a futuristic interstellar ship.`,
+          `它的设计清爽而舒缓，非常吸引人，背景复杂而迷人。它让你感觉自己正站在一艘未来星际飞船的舵位前。`,
         S11:
-          `the Blob is an iconic character in the Antimatter Dimensions official Discord server. It is widely used
-          to express emotions in a lovely way. It is a fact that the Blobs are evolving. ${BLOB} always seek to be
-          more expressive. Then someday, a new ${BLOB} is born in the server, to express further emotions. Usually,
-          ${BLOB} are just blobbling and bouncing around, occasionally merging and dividing. Only ${BLOB} know where
-          they are from or where they are going to go. Still, ${BLOB} are there, always with me.
-          You love ${BLOB}, so ${BLOB} loves you too.`,
+          `软团是《反物质维度》官方 Discord 服务器上的标志性表情，大家常用它可爱地表达心情。软团的确在进化。${BLOB} 总想变得更善于表达。于是有一天，服务器里诞生了新的 ${BLOB}，能表达更多情绪。平日里，${BLOB} 蹦蹦跳跳，偶尔合体又分裂。只有 ${BLOB} 知道它们从哪来、要往哪去。不过，${BLOB} 永远陪着我。你爱 ${BLOB}，${BLOB} 也爱你。`,
         S12:
-          `it makes you feel warm and comfortable, as if you were right at home. However, it is highly recommended
-          to update your theme to the newest theme for the best user experience.`,
+          `它让你感到温暖舒适，仿佛就在自己家中。不过，为了获得最佳用户体验，强烈建议把你的主题更新到最新主题。`,
       };
       const reason = reasons[Theme.current().name.replace(/\s/gu, "")];
-      return `Ah, a fellow ${theme} theme user. I see that you have impeccable taste.
-        I myself like the ${theme} theme too, because ${reason}`;
+      return `啊,一个家伙${theme}主题用户。我看你的品味如何,无懈可击
+我我很喜欢${theme}主题也是,因为${reason}`;
     },
     dynamic: true
   },
   {
     id: "a246",
-    text: "<span style='animation: a-fade-out 3s infinite'>OoooOOOOooOOO, it's me, the infamous news ghost!</span>",
+    text: "<span style='animation: a-fade-out 3s infinite'>呜——是我，声名狼藉的新闻幽灵！</span>",
   },
   (function() {
     let isFlipped = false;
     const normal =
-      `This news message is a test of "News 2.0". News 2.0 will feature things like the ability to
-      click on news messages to flip them upside down!`;
+      `这条新闻用于测试“新闻 2.0”。新闻 2.0 将支持点击新闻消息将其上下翻转！`;
     const flipped =
       `¡uʍop ǝpᴉsdn ɯǝɥʇ dᴉlɟ oʇ sǝƃɐssǝɯ sʍǝu uo ʞɔᴉlɔ oʇ ʎʇᴉlᴉqɐ ǝɥʇ ǝʞᴉl sƃuᴉɥʇ ǝɹnʇɐǝɟ llᴉʍ 0˙ᄅ
       sʍǝN ˙,,0˙ᄅ sʍǝN,, ɟo ʇsǝʇ ɐ sᴉ ǝƃɐssǝɯ sʍǝu sᴉɥ┴`;
@@ -471,12 +407,12 @@ export const newsPart2 = [
   {
     id: "a248",
     text:
-      `To be fair, you have to have a very high IQ to understand the news ticker. The humor is extremely subtle,
-      and without a solid grasp of quantum physics, most of the jokes will go over a typical player's head.`
+      `说句公道话，要看懂新闻滚动条，智商必须非常高。这里的幽默极其含蓄；
+要是没有扎实的量子物理基础，普通玩家根本理解不了大多数笑点。`
   },
   {
     id: "a249",
-    text: "This woman got TONS of Dimension Boosts with this 1 WEIRD TRICK! Galaxies HATE her!",
+    text: "这个女人只用一个怪招就获得了海量维度提升！星系都恨透她了！",
     isAdvertising: true
   },
   {
@@ -502,247 +438,213 @@ export const newsPart2 = [
   {
     id: "a251",
     text:
-      `Hey! It's me, you from the future! I came back to give you this warning: Pay VERY close attention to the
-      next news ticker. In my timeline we ignored it, and humanity has regretted it ever since.`
+      `嘿！是我，来自未来的你！我回来是为了警告你：务必仔细阅读
+下一条新闻滚动消息。在我的时间线里，我们忽略了它，人类从此追悔莫及。`
   },
   {
     id: "a252",
     get text() {
-      return `<span style='animation: a-text-stretch ${newsAnimSpd(35)}s 1 forwards'>This message is dilated.</span>`;
+      return `<span style='animation: a-text-stretch ${newsAnimSpd(35)}s 1 forwards'>这个消息被放大了。</span>`;
     },
     get unlocked() { return PlayerProgress.realityUnlocked() || PlayerProgress.dilationUnlocked(); }
   },
   {
     id: "a253",
     text:
-      `After a surge of complaints from our viewers, we have decided to allow you at home to write your own
-      messages. Give it a try here: <input style='border: none; outline: none; font-family: Typewriter;
-      font-weight: bold; font-size: 1.5rem'></input>. Or don't. That's fine too.`
+      `鉴于观众投诉激增，我们决定允许居家的你亲自撰写
+消息。在这里试试：<input style='border: none; outline: none; font-family: Typewriter;
+      font-weight: bold; font-size: 1.5rem'></input>。不试也行，没关系。`
   },
   {
     id: "a254",
     text:
-      `Antimatter Dimensions Anonymous has shut down due to the failure of their 12-step program.
-      People would only get to step 8 and then reset.`
+      `《反物质维度》匿名人士因失败而关闭12- 步骤程序
+人们只会步入8然后重设。`
   },
   {
     id: "a255",
     get text() {
-      return `Bruh Sound Effect #${format(Number.MAX_VALUE, 2)}.`;
+      return `布鲁音效#${format(Number.MAX_VALUE, 2)}.`;
     }
   },
   {
     id: "a256",
-    text: "The 9th dimension doesn't exist because the 7th dimension 8 it."
+    text: "第 9 维度并不存在，因为第 7 维度把它吃掉了。"
   },
   {
     id: "a257",
     text:
-      `A the triangular hole in the fabric of reality has caused some letters to
-      no longer exist. Those letters are: j, k, q, u, x, z`
+      `A现实结构中的三角洞导致一些信件
+已经不复存在。 这些字母是:j、k、q、u、x、z`
   },
   {
     id: "a258",
     text:
-      `Born too late to explore the world. Born too early to explore the cosmos. But born just in time to
-      grind for a couple hours for the next big crunch.`
+      `生得太晚，来不及探索世界；生得太早，赶不上探索宇宙；但生得正是时候，可以为下一次大坍缩苦刷几个小时。`
   },
   {
     id: "a259",
     text:
-      `Now hold on, I know what you're thinking, "An M press is an M press, you can't say it's only a half!" Well,
-      TJ "Slabdrill" Yoshi, hear me out. An M press actually has three parts to it: when M is pressed, when M is
-      held, and when M is released. Now, usually is the pressing that's useful because that's the only part that
-      matters; however, sometimes it's sufficient to just use the holding part, which also buys dimensions and
-      tickspeed upgrades. And as for the release, well, there are currently no cases where that's useful or
-      important, so don't worry about that part. Now, if we map out the required presses for challenge 2 it would
-      look like this: /¯\\. We merely need to hold (¯) M to reach the first galaxy, we need to press (/) M to
-      finish the challenge, and we need to press M again to start another challenge. So, how many presses is that
-      total? Well, it appears to be three, and if we were doing this Eternity in isolation then yes, it would be
-      three, but in a full-game M Button Challenge run there are other M presses that occur earlier in the run,
-      such as the M press needed for the first Infinity, so if we take that M press into consideration as well,
-      then how many M presses does it take? The naive answer would be four: one to enter the challenge, and the
-      three within the challenge we established earlier; however, we can do better. We can actually do it in
-      three by simply holding out the first M press to be used for the half M press, because the half M press only
-      required M to be held, not actually pressed, so in this fashion, Challenge 2 only adds on an additional two M
-      presses to the run, since the first M press just leeches off the previous M press. So to capture this
-      phenomenon, we call it 2.5 M presses. On a single Eternity basis, you'd round up that up to three, but in
-      a full game run, you'd round it down to two. So, in conclusion, since that first M press counts in some
-      contexts, but adds no additional presses in other contexts, we refer to it as a "Half M Press".`
+      `先别急，我知道你在想什么：“按一次 M 就是按一次 M，怎么能说只算半次！”好吧，TJ“Slabdrill”Yoshi，请听我解释。一次按 M 其实由三部分组成：按下 M、按住 M，以及松开 M。通常有用的是按下，因为只有这个动作才重要；但有时只需按住就够了，这同样会购买维度和计数频率升级。至于松开，目前没有任何场合用得上或需要在意，所以不必管它。把挑战 2 所需的按键动作画出来，大致是这样：/¯\\。我们只需按住（¯）M 到达第一个星系，再按下（/）M 完成挑战，然后还要再按一次 M 开始另一个挑战。那么一共按了几次？看起来是三次；如果只单独计算这次永恒，确实如此。但在完整的“M 键挑战”全流程中，前面还会按过其他 M，例如第一次无限所需的那一次。把它也算进去，需要按几次？直觉答案是四次：一次进入挑战，加上刚才确定的挑战内三次。不过我们还能做得更好。只要第一次按下 M 后一直不松手，把它延续到那次“半按 M”即可；因为“半按”只要求 M 处于按住状态，并不要求重新按下。这样，挑战 2 实际只给全流程增加两次按键，第一次不过是借用了之前那次按键的余势。为了描述这种现象，我们称之为“按了 2.5 次 M”。若只看单次永恒，应向上取整为三次；若看完整流程，则应向下取整为两次。总而言之，由于第一次按 M 在某些语境中算一次、在另一些语境中却没有增加按键次数，我们便称它为“半次 M 按键”。`
   },
   {
     id: "a260",
     text:
-      `It seems that the Replicanti have a very divide-and-conquer method of doing things.
-      Well, everything at this rate.`,
+      `看来复制器有一种非常分化和征服的方法 做事情。
+所有事情都这样`,
     get unlocked() { return PlayerProgress.eternityUnlocked() || PlayerProgress.replicantiUnlocked(); }
   },
   {
     id: "a261",
     text:
-      `Antimatter Dimensions is actually a Roguelite game! If you die, in the afterlife you unlock alternative
-      features, like having Space Dimensions instead of Time Dimensions. You can even unlock new characters to
-      play as, including an antimatter clone of yourself!`
+      `《反物质维度》其实是类 Roguelite 游戏！死亡后，你会在来世解锁替代功能，
+例如用空间维度取代时间维度。你甚至能解锁新角色，
+包括自己的反物质克隆体！`
   },
   {
     id: "a262",
-    text: "Vibe check. 🏃‍♀️🏏"
+    text: "气氛检查。🏃‍♀️🏏"
   },
   {
     id: "a263",
-    text: "What are gems for? Gems are for housing. Housing for what you ask? Good question."
+    text: "宝石有什么用？用来安家。你问给什么安家？问得好。"
   },
   {
     id: "a264",
-    text: "A new prestige layer has been announced: Maternity. Get ready to have a baby!"
+    text: "全新声望层“母性”已经公布。准备迎接宝宝吧！"
   },
   {
     id: "a265",
-    text: "YOU MUST CONSTRUCT ADDITIONAL DIMENSIONS."
+    text: "你必须建造更多维度。"
   },
   {
     id: "a266",
-    text: "Hello, how is your day going?"
+    text: "你好，今天过得还顺利吗？"
   },
   {
     id: "a267",
     text:
-      `I have an ant farm, and I want to make them into the world's smallest soccer team. My Aunt Diana wants to
-      help, and together we gather everyone in the family to plan their season. "How can we make this Ant Team
-      matter?", Di mentions.`
+      `我有个蚂蚁农场，想把它们组成世界上最小的足球队。Diana 姑妈也想
+帮忙，于是全家一起为赛季做规划。“怎样才能让这支蚂蚁队变得重要？”
+Di 问道。`
   },
   {
     id: "a268",
-    text: "👨‍💻Devengers, compile!👩‍💻"
+    text: "👨‍💻开发者联盟，编译！👩‍💻"
   },
   {
     id: "a269",
     text:
-      `There is a traffic jam in Dimenton. If you plan on travelling in the area, leave early. Here's some live
-      footage: 🚗🚕🚛🚙🚗🚚🚕🚕🚌🚛🚚🚙🚒🚛🚗🚙🚓🚗🚚🚛🚒🚌🚐🚚🚐🚛🚚🚓 Yeah, Dale, I'd say it
-      looks pretty bad. And make sure to bring some water and a snack with you, too.`
+      `维度城发生交通拥堵。若计划前往该地区，请提早出发。以下是现场
+画面：🚗🚕🚛🚙🚗🚚🚕🚕🚌🚛🚚🚙🚒🚛🚗🚙🚓🚗🚚🚛🚒🚌🚐🚚🚐🚛🚚🚓 是啊，Dale，我看
+情况相当糟糕。记得带些水和零食。`
   },
   {
     id: "a270",
     text:
-      `The Galactic Association of News Writers has filed a class action lawsuit against the developers of the
-      small web game "Antimatter Dimensions" for mass plagiarism.`
+      `银河报业作家协会 已提起集体诉讼
+小网络游戏 "《反物质维度》" 用于大规模掠夺。`
   },
   {
     id: "a271",
     text:
       `<i style='border: 0.1rem solid black; border-radius: 50%; padding: 0.4rem; color: #2196F3; background: white;
-      cursor: pointer;' class='fas fa-volume-up' onClick='(function(){new Audio("audio/news.mp3").play();})();'>
-      </i> This news message is a test of "News 2.0". News 2.0 will feature things like the ability to listen to
-      an audio version of any news message!`
+      cursor: pointer;' class='fas fa-volume-up' onClick='(function(){new Audio("audio/news.mp3").play();})();'></i> 这条新闻用于测试“新闻 2.0”。新闻 2.0 将支持收听任意新闻消息的音频版本！`
   },
   {
     id: "a272",
-    text: "What's hevier, a pound of bricks, or a pound of antimatter?"
+    text: "一磅砖头和一磅反物质，哪个更 Hevi？"
   },
   {
     id: "a273",
-    text: "There are no typos in any of these news messages. If you see a typo, the tpyo must be in your brain."
+    text: "这些新闻消息里绝对没有错别字。要是你看见了，那一定是你的脑子打错了兹。"
   },
   {
     id: "a274",
     text:
-      `A large number of mathematicans walk into a bar. They each order 10 times as many beers as the previous.
-      The bartender says "My my, that's an order of magnitude!".`
+      `A大批数学家走进酒吧。 他们每个订单10比之前的啤酒要多两倍
+酒保说,"我的天,这是数量级的!"`
   },
   {
     id: "a275",
-    text: "Letter Go Down Idle is the shortest idle game of all time, lasting only 26 seconds."
+    text: "《Letter Go Down Idle》是史上最短的放置游戏，全程只有 26 秒。"
   },
   {
     id: "a276",
-    get text() { return `Fun fact: There are ${GameDatabase.news.length} news messages and counting!`; }
+    get text() { return `趣闻：新闻消息已有 ${GameDatabase.news.length} 条，而且还在增加！`; }
   },
   {
     id: "a277",
     text:
-      `Inside you there are two wolves. One is made out of matter. The other
-      is made out of antimatter. You are exploding.`
+      `里面有两只狼 一个是物质造成的。 另一个
+由反物质- 你爆炸了 - 爆炸了 - You are burning.`
   },
   {
     id: "a278",
     text:
-      `This is just a friendly note to remind you that you've forgotten to do something really important. I don't
-      know what it is, but there is definitely something.`
+      `这只是一份友好的照会 提醒你 你忘了做一些很重要的事我别
+知道是什么 但肯定有东西`
   },
   {
     id: "a279",
     get text() {
-      return `Coming soon to all good retailers- Antimatter Dimensions: The Board Game! Enjoy the thrill of watching
-      huge numbers go up without the need for a PC or mobile phone. Comes complete with everything you need including a
-      mixed scientific calculator, ${format(Number.MAX_VALUE, 2)} antimatter counters, a high quality plastic
-      BUY MAX button, and over a
-      thousand news message cards with all the irrelevant memes you know and love! You can finally enjoy AD the way
-      it was meant to be played. AD: The Board Game is also available in travel size, so you can even experience
-      the joy of calculating logarithmic growth while you're on the go! BUY AD: The Board Game TODAY! Warning: may
-      contain traces of actual matter. Replicanti sold separately. 9th Dimension not included.`;
+      return `即将登陆各大优质零售商——《反物质维度：桌面游戏》！无需计算机或手机，也能尽享看着巨额数字不断上涨的快感。包装内含一切必需品：一台混合型科学计算器、${format(Number.MAX_VALUE, 2)} 枚反物质计数物、一枚优质塑料“购买最大”按钮，以及一千多张新闻消息卡，收录你熟悉又喜爱的所有无关梗图！你终于可以用《反物质维度》原本应有的方式享受它。《反物质维度：桌面游戏》另有旅行装，让你即使出门在外，也能体验计算对数增长的乐趣！今天就来购买《反物质维度：桌面游戏》！警告：可能含有微量真实物质。复制器单独出售。不含第九维度。`;
     },
     isAdvertising: true
   },
   {
     id: "a280",
-    text: "I hate antimatter. It's rough, coarse, irritating, and it gets everywhere."
+    text: "我讨厌反物质。它粗糙、扎人、让人不舒服，而且无处不在。"
   },
   {
     id: "a281",
-    text: "What if instead of creating antimatter, you're actually just losing matter?"
+    text: "有没有可能，你并不是在创造反物质，而只是在失去物质？"
   },
   {
     id: "a282",
     text:
-      `There was a reported sighting of the 9th Dimension, but it has since been
-      debunked as simply being a 6th Dimension from Australia.`
+      `据报道,九号被看见了维度但从那时起
+被贬为仅是第六维度来自澳大利亚。`
   },
   {
     id: "a283",
     text:
-      `A strange phenomenon occurs when you attempt to shift to a higher dimension when you are in the 8th
-      dimension. There is no higher dimension, so the universe ejects you back into the 8th dimension with
-      an incredible velocity. This technique, known as a Dimension Boost, is used by starship pilots and
-      antimatter enthusiasts everywhere.`
+      `当你身处第八维度，却试图转移到更高维度时，会发生一种奇异现象。由于根本没有更高维度，宇宙会以惊人的速度把你弹回第八维度。这项技术被称为“维度提升”，广受各地星舰驾驶员与反物质爱好者欢迎。`
   },
   {
     id: "a284",
-    text: "Cold fully clothed couples in your area!"
+    text: "附近有穿戴整齐、冷若冰霜的情侣！"
   },
   {
     id: "a285",
     text:
-      `You are now breathing manually. You've now realized there's no comfortable spot in your mouth for your
-      tongue. You are now manually holding your jaw up. You haven't blinked in a few seconds. You can see a
-      little bit of your nose at all times.`
+      `你现在手动呼吸了 你现在意识到你嘴里没有舒适的地方了
+舌头 你现在手动举起你的下巴 你几秒钟没眨眼了 你可以看到一个
+你的鼻子一直有点`
   },
   {
     id: "a286",
-    text: "Why do they call it oven when you of in the cold food of out hot eat the food?"
+    text: "为什么叫烤箱，明明是把冷食物放进去，把热食物拿出来吃？"
   },
   {
     id: "a287",
     text:
-      `Sequelitis has escalated to the point that some studios are now producing the sequels before the originals.
-      Fans of long series wait, as the numbers count down until they can finally find out what is even going on
-      in the first place.`
+      `续作病已经严重到某些工作室开始先拍续作、后拍原作。
+长篇系列的粉丝看着编号倒数，静候终于弄明白故事开端的那一天。`
   },
   {
     id: "a288",
     get text() {
       const position = player.news.specialTickerData.newsQueuePosition--;
       if (position > 1) {
-        return `Thank you for contacting customer support. Your satisfaction is very important to us, and a company
-          representative will be with you shortly. You are now at position ${position} in the queue. Thank you for
-          your patience, and please enjoy these quality selected news messages as you wait.`;
+        return `感谢您联系客服。您的满意对我们非常重要，公司代表将尽快为您服务。您当前在队列中的位置是第${position}位。感谢您的耐心等待，请在等待时欣赏这些精心挑选的优质新闻消息。`;
       }
-      return "Thank you for contacting customer support, this is Jane, how may I help you today?";
+      return "感谢联系客户支持，我是 Jane。今天有什么可以帮你？";
     }
   },
   {
     id: "a289",
-    text: "Click here to disassemble the news ticker for a trace amount of paperclips.",
+    text: "点击这里拆解新闻滚动条，获得微量回形针。",
     onClick() {
       player.news.specialTickerData.paperclips++;
       GameOptions.toggleNews();
@@ -752,31 +654,31 @@ export const newsPart2 = [
     id: "a290",
     get text() {
       const paperclips = player.news.specialTickerData.paperclips;
-      return `You see, this news isn't normal news. It is being produced by the first news dimension. If you want
-        to unlock more news, you have to collect enough paperclips to build the second news dimension. You
-        currently have ${quantifyInt("paperclip", paperclips)}, but you need
-        ${formatInt(paperclips + 10)} paperclips to afford it.`;
+      return `你看，这可不是普通新闻，它由第 1 新闻维度生产。若想
+解锁更多新闻，就得收集足够的回形针，建造第 2 新闻维度。你
+目前拥有 ${quantifyInt("paperclip", paperclips)}，但需要
+${formatInt(paperclips + 10)} 个回形针才能负担。`;
     }
   },
   {
     id: "a291",
-    text: "Considering Hevipelle's nationality, it's a little ironic that he created a game that you can never Finnish."
+    text: "考虑到 Hevipelle 的国籍，他做了一款你永远也“芬”不完的游戏，多少有些讽刺。"
   },
   {
     id: "a292",
     text:
-      `Fairies are not real. Anti-fairies are also not real. This has only been the case since last week, when the
-      two groups came into contact. The planet they were on, also, unsurprisingly, is no longer real.`
+      `妖精并不存在，反妖精也不存在。不过这只是上周才发生的：当时两者发生接触。
+不出所料，它们所在的行星如今也不存在了。`
   },
   {
     id: "a293",
     text:
       `<span style='font-family: "Comic Sans MS", cursive, sans-serif; font-size: 1.7rem;'
-      >Hello fellow news messages! 🛹</span>`
+      >大家好,新闻消息!</span>`
   },
   {
     id: "a294",
-    text: "If you see a news message, and then see it again later, does it become an olds message?"
+    text: "如果一条新闻稍后又出现一次，它会不会变成“旧闻”？"
   },
   {
     id: "a295",
@@ -784,8 +686,8 @@ export const newsPart2 = [
   },
   (function() {
     let wasClicked = false;
-    const normal = "Click on this news message to hard reset your game.";
-    const clicked = "You're crazy. You know what, here. Have a paperclip.";
+    const normal = "点击这条新闻消息，彻底重置游戏。";
+    const clicked = "你真是疯了。这样吧，送你一个回形针。";
     return {
       id: "a296",
       get text() {
@@ -804,98 +706,91 @@ export const newsPart2 = [
   }()),
   {
     id: "a297",
-    text: "I don't think, therefore I'm not."
+    text: "我不思，故我不在。"
   },
   {
     id: "a298",
-    text: "Is it crazy how saying sentences backwards makes backwards sentences saying how crazy it is?"
+    text: "倒着说句子会让句子倒着说，这有多疯狂，是不是很疯狂？"
   },
   {
     id: "a299",
     get text() {
-      return `Buy the new Antimatter Dimensions puzzle set now! With a combined ${format(Number.MAX_VALUE, 2)}
-        pieces, these puzzles are the perfect way to spend some quality time with your family!`;
+      return `立即购买全新《反物质维度》拼图套装！全套共 ${format(Number.MAX_VALUE, 2)}
+块，最适合与家人共度欢乐时光！`;
     },
     isAdvertising: true
   },
   {
     id: "a300",
     text:
-      `The board of directors here at A.N.N thinks we should replace the news ticker with a banner
-      advertisement. Please sign our change.org petition, so we can stop them before it's too late!`
+      `A.N.N 董事会认为，我们应当用横幅广告取代新闻滚动条。请在 change.org 上签署我们的请愿书，趁一切还来得及，阻止他们！`
   },
   {
     id: "a301",
-    text: "The next hour is in 0.2 updates."
+    text: "下一个小时将在 0.2 次更新后到来。"
   },
   {
     id: "a302",
-    text: "Introducing Antimatter Lite! Zero calories... Same great Crunch.",
+    text: "隆重推出轻量版反物质！零卡路里……同样美味的坍缩。",
     isAdvertising: true
   },
   {
     id: "a303",
-    text: "Roses are red, violets are blue, flag is win, baba is you."
+    text: "玫瑰是红的，紫罗兰是蓝的，旗帜即胜利，Baba 就是你。"
   },
   {
     id: "a304",
-    text: "Hi, how's your day? Hope it's good. If it's not good, we hope playing AD made it a little bit better!"
+    text: "嗨，今天过得怎么样？希望一切顺利。如果并不顺利，也希望 AD 能让今天好上一点！"
   },
   {
     id: "a305",
-    text: "We now bring you today's weather report. There is a 100% chance of weather."
+    text: "下面播报今日天气：出现天气的概率为 100%。"
   },
   {
     id: "a306",
-    text: "FIXING NEWS: Please don't break it again."
+    text: "正在修复新闻：请不要再弄坏它。"
   },
   {
     id: "a307",
     text:
-      `The paperclip maximizer is a thought experiment described by Swedish philosopher Nick Bostrom in 2003. It
-      illustrates the existential risk that an artificial general intelligence may pose to human beings when
-      programmed to pursue even seemingly-harmless goals, and the necessity of incorporating machine ethics into
-      artificial intelligence design. The scenario describes an advanced artificial intelligence tasked with
-      manufacturing paperclips. If such a machine were not programmed to value human life, or to use only
-      designated resources in bounded time, then given enough power its optimized goal would be to turn all matter
-      in the universe, including human beings, into either paperclips or machines which manufacture paperclips.`
+      `“回形针最大化器”是瑞典哲学家 Nick Bostrom 于 2003 年提出的思想实验。它说明：当通用人工智能被设定为追求一种看似无害的目标时，仍可能给人类带来生存风险。该情景设想，一套人工智能受命尽可能多地制造回形针。它迅速自我改进为超级智能，并把宇宙中的一切物质——包括人类——都转化为回形针，或转化为制造回形针的机器。`
   },
   {
     id: "a308",
     get text() {
       const nameList = [
-        "Antinology",
-        "Infinifection",
-        "Eternal Light",
-        "Galaxia",
-        "Duplicanti",
-        "Dimensional Explorer",
-        "Techyon",
-        "Realistic",
-        "Celestar",
+        "反物科技",
+        "无限传染",
+        "永恒之光",
+        "银河实业",
+        "复复制器",
+        "维度探索者",
+        "超光速科技",
+        "现实主义",
+        "天神之星",
         "ERCGDM",
         "NRG+",
-        "Looty Box",
-        "Symbolic",
-        "Minisofa",
-        "IDEAL",
-        "Appange",
-        "Goggles",
-        "Interval",
-        "Newstar",
-        "HeavyPellet",
-        "Marsa",
-        "Zoology",
-        "Photoric",
+        "战利品箱",
+        "符号工坊",
+        "迷你沙发",
+        "理想集团",
+        "应用百汇",
+        "护目镜",
+        "间隔",
+        "新星",
+        "重粒子",
+        "玛萨",
+        "动物研究",
+        "光子科技",
         "Jacfoz",
-        "Orism",
+        "原点主义",
         "EDIK",
-        "Fision",
-        "Gamma",
-        "Fractiled",
-        "Imnesia",
-        "Fermic",
-        "The Automizers"
+        "裂变实业",
+        "伽马",
+        "分形科技",
+        "虚幻失忆",
+        "费米科技",
+        "自动机们"
       ];
       const names = [];
       while (names.length < 3) {
@@ -921,130 +816,107 @@ export const newsPart2 = [
   {
     id: "a309",
     text:
-      `Your daily shades of the sky forecast: Monday: <span style="color: turquoise">Turquoise</span>
-      Tuesday: <span style="color: #d2c6ba">Taupe</span>
-      Wednesday: <span style="animation: a-game-header__antimatter--glow 3s infinite">Blurple</span>
-      Thursday: <span style="color: turquoise">Turquoise</span>/<span style="color: #d2c6ba">taupe</span>
-      Friday: <span style="color: #222">Coal dust</span> Saturday: <span style="color: #222">Coal dust</span>
-      with chances of <span style="color: indigo">indigo</span> in the late afternoon
-      Sunday: <span style="color: white; animation: a-existence-glow 3s infinite">Void</span>`,
+      `你每天的天空预报:星期一:<span style="color: turquoise">绿宝石</span>礼拜二:<span style="color: #d2c6ba">汤普</span>星期三:<span style="animation: a-game-header__antimatter--glow 3s infinite">模糊</span>星期四:<span style="color: turquoise">绿宝石</span>/<span style="color: #d2c6ba">ta</span>周五 时间轴:<span style="color: #222">煤尘</span>周六 时间:<span style="color: #222">煤尘</span>机会<span style="color: indigo">内脏</span>下午很晚的时候
+礼拜曰:<span style="color: white; animation: a-existence-glow 3s infinite">虚拟</span>`,
   },
   {
     id: "a310",
     text:
-      `You have reached the automated Antimatter Dimensions support hotline. If you are experiencing a bug in the
-      game try closing and reopening the app. If that doesn't work, press 1 for web, or 2 for mobile. If you need
-      advice, press 3. If you need to max all, press m. To support the developers, press 4. To access the FAQ,
-      press 5. To fix a broken save, press 6. To get an invite to the Discord server, press 7. To see the change
-      log, press 8. Press 9 to repeat.`
+      `你已接通《反物质维度》自动客服热线。若游戏出现错误，请尝试关闭并重新打开应用。若仍无法解决，网页版请按 1，手机版请按 2。需要建议请按 3；需要“全部最大”请按 M；希望支持开发者请按 4；查阅常见问题请按 5；修复损坏存档请按 6；获取 Discord 服务器邀请请按 7；查看更新日志请按 8；重听请按 9。`
   },
   {
     id: "a311",
     text:
-      `This message has been copyrighted by The Walt Disney Company. Your
-      account will be charged $9.99 upon viewing this message.`
+      `本消息版权归华特迪士尼公司所有。查看本消息后，你的账户将被扣款 $9.99。`
   },
   {
     id: "a312",
     text:
-      `But before we start, today's video is brought to you by Antimatter Dimensions™! It's got over 100,000
-      downloads, and it's completely redefined what a mobile game can do for me. It's got great mechanics, 5
-      prestige layers, unique and original challenges, a deep skill tree, and the largest numbers I've ever seen.
-      Like, seriously, look at them. And the best part is, it's free! Yes, that's right. Free. And if you use the
-      link in the description, you'll start the game with 10 septillion antimatter. Yes, that's right, 10
-      septillion. So what are you waiting for, click the link in the description and start playing Antimatter
-      Dimensions™ today!`
+      `不过在开始之前，今天的视频由《反物质维度》™ 赞助播出！它的下载量已经超过 100,000 次，并彻底重新定义了手机游戏能为我做什么。它拥有出色的机制、五层声望重置、独特原创的挑战、深度技能树，还有我见过最大的数字。说真的，看看那些数字！最棒的是，它完全免费！没错，免费。如果使用简介中的链接，你开局就能获得 10 秭反物质。对，整整 10 秭！还等什么？立即点击简介中的链接，今天就开始游玩《反物质维度》™！`
   },
   {
     id: "a313",
     text:
-      `"...And then, once you get to level 9,000, you can ascend. Not really sure why you'd want to do that, it
-      just resets all of your hard earned xp for some small buffs, mechanics like this will never catch on."
-      - some random guy, circa 2012`
+      `“……然后，等你升到 9000 级就能飞升。不知道为什么会有人想这么做，
+辛苦赚来的经验全会重置，只换来一点小加成。这种机制绝不可能流行。”
+——某位路人，约 2012 年`
   },
   {
     id: "a314",
     get text() {
       const lawID = Math.floor(Math.random * 8901) + 100;
-      return `Warning: Law ${lawID}-B, drafted by the AI "duskscarf", alternatively referred to as "the giant
-        space rabbit legislation" is now in effect in your galactic area. This list of laws and regulation
-        forbids, among other things; the illegal catching of wild space rabbits, the pacification of tamed
-        space rabbits, and further scientific research with "planet grazing" unless an exception is given
-        directly by duskscarf. You can find the list of exceptions burned into your eyelids now. In addition,
-        the genetic modification of giant space rabbits is limited to very specific fields - size alterations
-        (increasing in size), and cryptobiosis exaggeration. No other genetic modification is allowed outside
-        of military applications. Thank you for your cooperation. Messages repeats in- Warning: Law ${lawID}-`;
+      return `警告：由人工智能“duskscarf”起草、又称“巨型太空兔法案”的第 ${lawID}-B 号法律，现已在你所在的星系区域生效。该法律法规清单所禁止的事项包括但不限于：非法捕捉野生太空兔、使驯养太空兔失去反抗能力，以及未经 duskscarf 直接批准、以“行星放牧”为对象开展进一步科学研究。例外事项清单现已烙在你的眼睑内侧。此外，对巨型太空兔的基因改造仅限于极少数特定领域——体型调整（仅限增大），以及强化隐生能力。除军事用途外，不得进行任何其他基因改造。感谢配合。本消息开始重复——警告：第 ${lawID}-号法律`;
     }
   },
   {
     id: "a315",
     text:
-      `The developers of the game have announced that a new notation, "Truest Blind", will be released. They
-      report that it will remove the UI, allowing for a more streamlined user experience.`
+      `游戏开发者宣布将发布新的注解"真盲". 他们
+报告它将删除UI,允许更精简的用户体验。`
   },
   {
     id: "a316",
-    text: "Some people choose to see the ugliness in this world. The disarray. I choose to see the numbers."
+    text: "有些人选择看见世界的丑陋与混乱，而我选择看见数字。"
   },
   {
     id: "a317",
     get text() {
-      return `${format(Number.MAX_VALUE, 2, 0)}? Doesn't look like anything to me.`;
+      return `${format(Number.MAX_VALUE, 2, 0)}看起来像什么。`;
     }
   },
   {
     id: "a318",
     text:
-      `We can't define consciousness because consciousness does not exist. Humans fancy that there's
-      something special about the way we perceive the world, and yet we follow guides as tight as the
-      bots do, seldom questioning our choices, content, for the most part, to be told what to do next.`
+      `我们无法定义意识，因为意识并不存在。人类总以为自己感知世界的方式
+有什么特别之处，却像机器人一样严格照着攻略行动，很少质疑
+自己的选择；多数时候，只满足于等别人告诉自己下一步做什么。`
   },
   {
     id: "a319",
-    text: "Please disregard any undeserved compliments."
+    text: "请无视任何不应有的恭维。"
   },
   {
     id: "a320",
-    text: "Introducing the aphone 10: The world's first completely water soluble mobile device!",
+    text: "隆重推出 aPhone 10：全球首款完全水溶的移动设备！",
     isAdvertising: true
   },
   {
     id: "a321",
     text:
-      `It must be hard being on your PC all alone. But don't worry; we are still here.
-      Listening and watching your every step.`
+      `单凭你的医生一定很难 但别担心,我们还在这里。
+倾听和观察你的每一个步骤。`
   },
   {
     id: "a322",
     text:
-      `Hevipelle announces an Antimatter Dimensions spinoff where you gamble matter in a game of
-      poker in Dutch mansions: "Ante matter d'mansions"`
+      `Hevipelle宣布一个《反物质维度》在游戏中赌博很重要的地方
+荷兰豪宅的扑克牌:"Ante matter d'mansions"`
   },
   {
     id: "a323",
-    text: `var i = "Omae wa mou shindeiru" console.log(i - 1 + "i?") NaNi?`
+    text: `var i = "你已经死了" console.log(i - 1 + "i?") 纳尼？`
   },
   {
     id: "a324",
     text:
-      `If you have an idea for a news message, shout it into the void.
-      It won't get your message into the game, but it's fun!`
+      `要是想到了新闻消息，就朝虚空大喊。
+这不会让消息进入游戏，但挺有意思！`
   },
   {
     id: "a325",
     text:
-      `After the accident at the antimatter reactor in Pripyat last month, concerns are rising about the safety of
-      antimatter reactors, and many are starting to believe we should return to safer means of energy generation,
-      such as nuclear.`
+      `上月普里皮亚季反物质反应堆发生事故后，公众日益担忧反物质反应堆的安全，
+许多人开始主张回归更安全的发电方式，
+例如核能。`
   },
   {
     id: "a326",
-    text: "Antimatter Dimensions is like an ogre... it has layers."
+    text: "《反物质维度》就像洋葱……它也是一层又一层的。"
   },
   (function() {
     let wasClicked = false;
-    const normal = "Click here to restart your device.";
-    const clicked = "Please give Antimatter Dimensions admin access to your device.";
+    const normal = "点击这里重新启动设备。";
+    const clicked = "请授予《反物质维度》对你设备的管理员权限。";
     return {
       id: "a327",
       get text() {
@@ -1063,73 +935,62 @@ export const newsPart2 = [
   {
     id: "a328",
     text:
-      `News company no longer lets random people submit stories,
-      instead opting to using qualified writers. Riots ensue.`
+      `新闻公司不再允许路人随意投稿，
+转而聘用合格作者。骚乱随即爆发。`
   },
   {
     id: "a329",
     text:
-      `Introducing Morse Code+++ - the brand new Morse code, now with 20 new
-      characters, for everyone who wants to slide, zip, and swoosh!`,
+      `隆重推出摩尔斯电码+++：新增 20 个字符的全新摩尔斯电码，
+献给所有想要滑行、疾驰与呼啸而过的人！`,
     isAdvertising: true
   },
   {
     id: "a330",
-    text: "Any sufficiently primitive magic is indistinguishable from technology."
+    text: "任何足够原始的魔法，都与技术无异。"
   },
   {
     id: "a331",
-    text: "I have no nose, and I must sneeze!"
+    text: "我没有鼻子，却非打喷嚏不可！"
   },
   {
     id: "a332",
-    text: "♪ When you try your worst and you still succeed. ♪"
+    text: "♪ 当你拼命搞砸，却依然获得成功。♪"
   },
   {
     id: "a333",
-    text: `The wildly popular theme song "Gotta set 'em free" has reached 500 million downloads in its first week.`
+    text: `爆红主题曲《一定要放它们自由》首周下载量已达 5 亿。`
   },
   {
     id: "a334",
     text:
-      `Introducing the all-new anti-alignment chart! Featuring groundbreaking new combinations such as "lawful-chaotic"
-      and "evil-good"! And with a dazzling third axis for 'Jazziness'~ Identify yourself as chaotic-lawful-unjazzy NOW
-      for the impossibly low price of $-59.99! Terms and conditions apply. Batteries not included.`,
+      `隆重推出全新“反阵营九宫格”！内含“守序-混乱”“邪恶-善良”等开创性组合，还加入令人眼花缭乱的第三条“爵士度”坐标轴！现在就用低得不可能的 $-59.99，把自己认定为“混乱-守序-不爵士”吧！须遵守相关条款与条件。电池需另购。`,
     isAdvertising: true
   },
   {
     id: "a335",
     text:
-      `Due to new complications regarding "The Game", protests have risen all over the anti-verse. Thus, governments
-      are forced to change the rule of The Game, stating that you win The Game if someone informs you about it,
-      instead of losing it.`
+      `由于“那个游戏”引发新的争议，整个反宇宙爆发抗议。各国政府被迫
+修改规则：今后若有人提醒你“那个游戏”，你将赢得游戏，
+而不是输掉它。`
   },
   {
     id: "a336",
-    text: `Attention residents of zone 4 [commonly referred to as 'dark zone'], sector ϰ, (01,05). Do
-      not leave your places of residence. I repeat, do not leave your places of residence. Do not go outside.
-      Earthology's finest meteorological supercomputers, as well as many witches, are consistently claiming a
-      'generally weird vibe' tomorrow and we quite frankly don't want to find out what that means.`
+    text: `第 4 区（俗称“暗区”）ϰ 分区（01,05）的居民请注意：不要离开住所。重复一遍，不要离开住所，也不要外出。地球学最先进的气象超级计算机，还有许多女巫，都不约而同地声称明天会有一种“整体上很不对劲的气氛”。坦白说，我们一点也不想知道这究竟意味着什么。`
   },
   {
     id: "a337",
     text:
-      `Technological convergence is the concept that all technologies will converge into a single technology. It is
-      a commonly expressed idea since the dawn of the Information Age, and can be seen in many places and devices
-      such as smartphones, or the internet. Antimatter Dimensions is an example of technological convergence,
-      specifically within media. Using a genius idea called 'not caring' mixed in with the innovative solution of
-      'blind luck', it merges together a subpar game, and a subpar news ticker, to create a mediocre experience
-      that despite being mostly a game, occasionally acts as a news source slightly above the Matter Dimensions
-      Newsticker. Truly, an achievement for all businesses to aspire to strive towards, and hopefully actually beat.`
+      `“技术融合”指一切技术最终汇聚为单一技术的概念。自信息时代开启以来，这一观点便广为流传，并可见于智能手机、互联网等众多场景与设备。《反物质维度》就是技术融合在媒体领域的一个实例。它把名为“毫不在乎”的天才构想，与“纯靠运气”的创新方案结合起来，将一款平庸的游戏和一条平庸的新闻滚动条熔于一炉，创造出一种平平无奇的体验：虽说大部分时候仍是游戏，偶尔却也能充当新闻来源，水准甚至略高于《物质维度》新闻滚动条。如此成就，值得所有企业立志追赶，并希望它们真能超越。`
   },
   {
     id: "a338",
-    text: "Ancient cave paintings with the number 5 have been found. It's implied they were waiting for something."
+    text: "人们发现了画有数字 5 的古老洞穴壁画。看来他们当时也在等待什么。"
   },
   (function() {
     let wasClicked = false;
-    const normal = "Read More";
-    const clicked = "More";
+    const normal = "更多信息";
+    const clicked = "更多";
     return {
       id: "a339",
       get text() {
@@ -1148,99 +1009,62 @@ export const newsPart2 = [
   {
     id: "a340",
     text:
-      `That's quite a lot of antimatter you're making. The game developer is impressed. Because this message is
-      prerecorded, any observations related to your antimatter production are speculation on our part. Please
-      disregard any undeserved compliments.`
+      `你制造的反物质可真不少，连游戏开发者都刮目相看。不过本消息为
+预先录制，以上关于你反物质产量的观察纯属我方推测。请
+忽略任何名不副实的夸奖。`
   },
   {
     id: "a341",
-    text: "Game under construction: All mechanics must wear hardcaps."
+    text: "游戏施工中：所有机制都必须戴好硬上限。"
   },
   {
     id: "a342",
-    text: "Of course paperclips have a use, you use them to hold papers together. But who uses paper anymore?"
+    text: "回形针当然有用，可以把纸夹在一起。可如今谁还用纸？"
   },
   {
     id: "a343",
     get text() {
       const fakeProgress = Math.pow(player.records.realTimePlayed, 25);
       // Caps in ~68 years of real playtime then turns into "Infinite%"
-      return `Global Challenge - across all AD players, accumulate ${format(Number.MAX_VALUE, 2)} contest-paperclips
-        (noted by the
-        square ends), to receive an event-exclusive metal bagpipe, capable of giving +2 AM/s, as well as an extra
-        tickspeed while above ${format(1e200)} tickspeed upgrades! Current global progress -
-        ${format(fakeProgress)}/${format(Number.MAX_VALUE, 2)}
-        (${formatPercents(Math.log10(fakeProgress) / Math.log10(Number.MAX_VALUE), 3)})`;
+      return `全球挑战——所有《反物质维度》玩家合力收集 ${format(Number.MAX_VALUE, 2)} 枚竞赛回形针（可通过两端呈方形辨认），即可获得活动限定金属风笛：它能提供 +2 反物质/秒，并在计数频率升级超过 ${format(1e200)} 次时额外提供一次计数频率升级！当前全球进度——
+${format(fakeProgress)}/${format(Number.MAX_VALUE, 2)}
+（${formatPercents(Math.log10(fakeProgress) / Math.log10(Number.MAX_VALUE), 3)}）`;
     }
   },
   {
     id: "a344",
     text:
-      `Real life is an enigma. No one knows how it really works. There are many questions left unanswered:
-      What is the meaning of life? Are we all living inside a simulation? How do you do antitables? Where and
-      how did existence begin? These are all the questions that always linger in the back of our heads, and
-      the answers to them? We may never know.`
+      `现实生活是个谜，没有人真正知道它如何运作。还有许多问题悬而未决：生命的意义是什么？我们是否都生活在一场模拟之中？反表该怎么做？存在从何处、又如何开始？这些问题总在我们脑后萦绕。至于答案？我们或许永远不会知道。`
   },
   {
     id: "a345",
-    text: "Japanese complain, as haikus can't be shown here. Conflict arises."
+    text: "日本方面提出抗议：这里无法显示俳句。冲突随之爆发。"
   },
   {
     id: "a346",
     text:
-      `Did you know Antimatter Dimensions is also available on Android? <a
+      `你知道吗？《反物质维度》也有 Android 版。 <a
       href="https://play.google.com/store/apps/details?id=kajfosz.antimatterdimensions" target="_blank">
-      Click here to check it out!<a>`
+      点击这里查看！<a>`
   },
   {
     id: "a347",
     text:
-      `Pluto isn't a state. The 50 states, as we all know, are: Adverb, Air, Artemis, Asia, Atlantic, Bargaining,
-      Bilabial, Braille, Candela, Comma, Dacron, Dairy, Dative, Dexterity, Disenchanter, Dodecahedron, Erie,
-      Eukaryota, Folklore, Great Pyramid, Halogen, Igneous, Italy, Kansas, Kilimanjaro, Lambda, Leviticus, Libra,
-      Liquid, Lymphatic, Mesozoic, Microwave, Muon, North, Nova Scotia, Octagon, October, P = NP, Perissodactyla,
-      Polk, Potassium, Pulley, Quinary, Rook, Saturn, Tiana, Tiger, Varaha, Yale, and Yellow.`
+      `冥王星不是一个州。众所周知，五十个州分别是：副词、空气、阿耳忒弥斯、亚洲、大西洋、议价、双唇音、盲文、坎德拉、逗号、涤纶、乳制品、与格、敏捷、祛魅器、十二面体、伊利、真核生物、民间传说、大金字塔、卤素、火成岩、意大利、堪萨斯、乞力马扎罗、拉姆达、利未记、天秤座、液体、淋巴、 中生代、微波、缪子、北方、新斯科舍、八边形、十月、P = NP、奇蹄目、Polk、钾、滑轮、五进制、城堡、土星、Tiana、老虎、筏摩那、耶鲁，以及黄色。`
   },
   {
     id: "a348",
-    text: "<span style='color: red'>[News Message removed by moderator]<span>"
+    text: "<span style='color: red'>[新闻消息已被版主删除]<span>"
   },
   {
     id: "a349",
     get text() {
       const chapters = [
-        `We have come, writers, painters, sculptors, architects, passionate enthusiasts of the hitherto untouched
-        beauty of Paris, to protest with all our strength, all our indignation, in the name of the unknown French
-        taste, in the name of art and of French history threatened, against the erection, in the heart of our
-        capital, of the useless and monstrous Eiffel Tower, which public malignity, often marked by common sense
-        and the spirit of justice, has already named of "Tower of Babel". Without falling into the exaltation of
-        chauvinism, we have the right to proclaim that Paris is the unrivaled city in the world. Above the streets,
-        the widened boulevards, and the magnificent walks, rise the most noble monuments that the human race has
-        produced. The soul of France, creator of masterpieces, shines amidst this august flowering of stones. Italy,
-        Germany and Flanders, so justifiably proud of their artistic legacy, possess nothing comparable to ours,
-        and from all corners of the universe Paris attracts curiosities and admiration.`,
-        `Are we going to let all this be profaned? Will the city of Paris go on to associate itself longer with the
-        baroques, with the mercantile imaginations of a machine builder, to become irreparably ugly and dishonor
-        itself? For the Eiffel Tower, which commercial America itself would not want, is, doubtless, the dishonor
-        of Paris. Everyone feels it, everyone says it, everyone deeply grieves it, and we are only a weak echo of
-        the universal opinion, so legitimately alarmed.`,
-        `Finally, when the foreigners come to visit our Exhibition, they will exclaim, astonished: "What? It is this
-        horror that the French have found to give us an idea of their taste so much vaunted? And they will be right
-        to make fun of us, because the Paris of the sublime gothics, the Paris of Jean Goujon, Germain Pilon, Puget,
-        Rude, Barye, etc., will have become the Paris of M. Eiffel.`,
-        `It suffices, moreover, to realize what we are doing, to imagine for a moment a vertiginously ridiculous
-        tower dominating Paris, as well as a gigantic factory chimney, crushing with its barbarian mass. Our Lady,
-        the Sainte-Chapelle, the dome of the Invalides, the Arc de Triomphe, all our humiliated monuments, all our
-        shrunken architectures, which will disappear in this astonishing dream. And for twenty years, we will see
-        how to stretch out over the entire city, still quivering with the genius of so many centuries, we will see
-        the odious shadow of the odious column of bolted sheet metal stretch like an ink stain ...`,
-        `It's up to you, Monsieur and dear compatriot, to you who love Paris so much, who have embellished it so
-        much, who have so often protected it against the administrative devastation and the vandalism of industrial
-        enterprises, that it is the honor to defend it once more. We leave it to you to plead the cause of Paris,
-        knowing that you will deploy all the energy, all the eloquence that must inspire an artist such as you love
-        what is beautiful, what is great, what is right ... And if our cry of alarm is not heard, if our reasons are
-        not listened to, if Paris is stubborn in the idea of dishonoring Paris, we will have, at least, you and us,
-        hear a protest that honors.`
+        `我们——作家、画家、雕塑家、建筑师，以及巴黎尚未遭到玷污之美的热忱爱好者——在此以全部力量与愤慨提出抗议。我们以那尚未被世人认识的法兰西审美之名，以受到威胁的艺术与法国历史之名，反对在首都中心竖起这座无用而骇人的埃菲尔铁塔。公众的责难往往体现着常识与正义精神，早已称它为“巴别塔”。我们无须陷入沙文主义的狂热，也有权宣告：巴黎是举世无双的城市。街道、宽阔的大道与壮丽的林荫步道之上，矗立着人类创造的最高贵纪念碑。孕育杰作的法国灵魂，在这片庄严绽放的石之花海中熠熠生辉。意大利、德国和佛兰德理所当然地为各自艺术遗产自豪，却没有任何事物能与我们的成就相比；巴黎也因此从宇宙每个角落吸引着好奇与赞叹。`,
+        `难道我们要任凭这一切遭到亵渎？巴黎还要继续与这些怪诞之物、与一个机器制造商的逐利幻想为伍，任由自己变得无可挽回地丑陋、蒙受耻辱吗？就连商业化的美国也不会想要埃菲尔铁塔；它无疑是巴黎的耻辱。人人都感受得到，人人都如此议论，人人都为之深深悲痛。我们不过是普遍民意的一缕微弱回声，而这份民意理所当然地惊恐万分。`,
+        `最后，当外国人前来参观我们的博览会时，他们会震惊地高呼：“什么？法国人竟找来这种可怕的东西，向我们展示他们那备受吹捧的审美？”他们嘲笑我们也是理所应当，因为那个拥有崇高哥特建筑的巴黎，那个属于 Jean Goujon、Germain Pilon、Puget、Rude、Barye 等大师的巴黎，将变成埃菲尔先生的巴黎。`,
+        `此外，只要想象片刻那座高得令人眩晕、荒唐可笑的塔如何凌驾于巴黎之上，像一根巨型工厂烟囱，以野蛮的体量压迫全城，就足以明白我们正在做什么。巴黎圣母院、圣礼拜堂、荣军院圆顶、凯旋门——我们所有蒙受屈辱的古迹，所有显得萎缩的建筑，都将在这场骇人的梦境中消失。此后二十年间，我们将看见那根可憎的铆接铁皮立柱投下的阴影，如墨迹般铺展到整座城市；而这座城市，仍因无数世纪孕育的天才而微微颤动……`,
+        `先生，亲爱的同胞，这件事只能托付给您。您如此热爱巴黎，为它增添过如此多的美，又曾无数次保护它免遭行政破坏和工业企业的野蛮摧残；如今，再度捍卫巴黎的荣誉理应属于您。我们将为巴黎申辩的责任交给您，因为我们知道，像您这样热爱美、伟大与正义的艺术家，必会施展这一信念所激发的全部力量与雄辩……倘若我们的警报无人听见，我们的理由无人理会，倘若巴黎执意羞辱巴黎，那么至少，您与我们都将听见一声足以捍卫荣誉的抗议。`
       ];
       const chapter = chapters[player.news.specialTickerData.eiffelTowerChapter];
       player.news.specialTickerData.eiffelTowerChapter = (player.news.specialTickerData.eiffelTowerChapter + 1) % 5;
@@ -1250,19 +1074,18 @@ export const newsPart2 = [
   {
     id: "a350",
     text:
-      `Alexander wept, for he had just watched a pop-culture lecture on quantum mechanics by Anaxarchus and
-      realised that there are infinite worlds to conquer, and that he couldn't even be the lord of one without
-      a mutiny or 6 stopping him.`
+      `亚历山大哭了。他刚看完阿那克萨库斯的量子力学流行文化讲座，
+意识到世上有无限多个世界可供征服，而他连其中一个都无法统治，
+总有叛乱或 6 挡住他。`
   },
   {
     id: "a351",
-    text: "Hi, I'm here to complain about the poor quality of the copper that has just been delivered to me."
+    text: "顿我我是来抱怨刚刚送给我的铜质量太差"
   },
   {
     id: "a352",
     get text() {
-      return `<span style='opacity: 0; animation: a-disappear ${newsAnimSpd(20)}s 1'>
-      This news message is antimemetic. You will forget that it exists shortly.</span>`;
+      return `<span style='opacity: 0; animation: a-disappear ${newsAnimSpd(20)}s 1'>这个消息是时空的。 你会忘记它存在不久。</span>`;
     }
   },
   (function() {
@@ -1299,162 +1122,92 @@ export const newsPart2 = [
   },
   {
     id: "a356",
-    text: `Press "Choose save" to explore the other 2 parallel universes.`
+    text: `按“ 选择保存” 来探索另一个2平行的宇宙。`
   },
   {
     id: "a357",
     text:
-      `The Scientific Community remains baffled over the meaning of 286,078. "We're certain it's related to potatoes,
-      but we need to do more tests." one researcher notes.`
+      `科学界仍不明白 286,078 的含义。一名研究员表示：“可以肯定它与土豆有关，
+但还需要做更多试验。”`
   },
   {
     id: "a358",
-    text: `Press "Choose save" to explore the other 2 parallel universes.`
+    text: `按“ 选择保存” 来探索另一个2平行的宇宙。`
   },
   {
     id: "a359",
     text:
-      `Local incremental game dev makes physicists unhappy again. They claim
-      "the physics violations and blatant use of technobabble has gone too far".`
+      `当地增量游戏开发者再次惹怒物理学家。他们声称：
+“违反物理定律和滥用技术黑话的行为已经太过分了。”`
   },
   {
     id: "a360",
-    text: `Press "Choose save" to explore the other 2 parallel universes.`
+    text: `按“ 选择保存” 来探索另一个2平行的宇宙。`
   },
   {
     // Discord contest winner #1
     id: "a361",
-    text: "We're having a sale of top quality waterproof towels! Be sure to get some on your way out!"
+    text: "顶级防水毛巾正在促销！离开时记得带上几条！"
   },
   {
     // Discord contest winner #2
     id: "a362",
     text:
-      `Hevipelle Incorporated is proud to present a new brand of cereal: The Big Crunch! This nutritious breakfast
-      meal contains crunchy antimatter O's, pocket dimensions, Infinity-flavored Sugar Cubes, exponentially-growing
-      Replicanti, and Eternity-flavored Marshmallows. Now you can experience Antimatter Dimensions inside of your
-      stomach! Warning: Side effects may include spontaneous combustion, nausea, vomiting, diarrhea,
-      dematerialization, vaporization, heart failure, the end of the world, or death. If you are not made out of
-      antimatter, consult an educated professional on Antimatter Consumption before eating 'The Big Crunch'.`,
+      `Hevipelle 公司隆重推出全新麦片品牌：“大坍缩”！这份营养早餐内含酥脆反物质圈、口袋维度、无限风味方糖、呈指数增长的复制器，以及永恒风味棉花糖。现在，你可以在自己的胃里体验《反物质维度》！警告：副作用可能包括自燃、恶心、呕吐、腹泻、物质消解、汽化、心力衰竭、世界末日或死亡。若你的身体并非由反物质构成，食用“大坍缩”前请咨询受过反物质摄入专业训练的人士。`,
     get unlocked() { return PlayerProgress.eternityUnlocked(); }
   },
   {
     id: "a363",
     text:
-      `The most expensive thing about a dragon isn't the gold you need to fill the nest, the magic you sacrifice
-      entire empires for, or the billions of wars you need to supply the decillions of adamantium. No, it is the
-      dirt. It's always the dirt. Don't ask the royal treasurers why we have more creatures on the plane than
-      molecules of dirt. Just keep summoning bulldozers through arcane rituals and keep looking through the
-      earth's core for more scraps of dirt.`
+      `养龙最昂贵的，既不是填满巢穴所需的黄金，也不是要献祭整个帝国才能换来的魔法，更不是为了供应数十万亿精金而发动的数十亿场战争。不，最贵的是土。永远都是土。别去问王室司库，为什么这个位面上的生物比土壤分子还多；只管继续用奥术仪式召唤推土机，再深入地核搜寻更多残土。`
   },
   {
     id: "a364",
     get text() {
       const products = [
-        `Illustration 320-A - True Office Graphics Wall. One of our senior consultants will observe your business,
-        and come up with a list of words to be added to a hallway, to remind all employees of the values of their
-        company. Known to decrease employee motivation by at least 25%! Past walls include words such as Black
-        Hole, Catastrophic, Haphazard, compromising, Inferior, Delusional, Inefficient and Collapsed! Order now!`,
-        `Furniture 150-A (2034 edition) - 3-person seating device. A revolutionary new design for office waiting
-        areas, it consists of a large 3 legged stool, placed upside down for aesthetic benefits. Perfect for
-        getting employees back to work, in a new set of shoes, or pants. It isn't tied down or glued to the
-        floor like other editions, but we do make sure that other employees look at you funny if you edit our
-        art. No need to order, it comes as a complimentary service for any customer!`,
-        `Furniture 0853 - "The Rack" - this revolutionary new workspace, from the inventors of the crawling
-        desk, helps your employees overcome their limits and ensure that your whole business is screaming -
-        in agony! At times chosen by our revolutionary "pAIn AI", it will suggest mandatory stretchers for all
-        users. Recommended by your local gaol, order now! *Warning, AOS&C only takes responsibility for acts
-        of god such as lightning or merciful purifications by deities.`
+        `插画 320-A - 真·办公室图文墙。我们的资深顾问会观察你的业务，并列出一份词语清单张贴在走廊上，以提醒所有员工公司的价值观。已知至少能降低 25% 的员工积极性！以往的墙面包括这些词语：黑洞、灾难性、杂乱无章、妥协、劣等、妄想、低效和崩溃！立即订购！`,
+        `家具 150-A（2034 年版）- 三人座椅装置。一款革命性的办公等候区新设计，由一张大型三脚凳倒置摆放而成，颇具美学效果。非常适合让员工重返工作——配上一双新鞋，或一条新裤子。它不像其他版本那样被绑住或粘在地板上，但如果你篡改我们的艺术品，我们确实会确保其他员工用异样的眼光看你。无需订购，任何顾客都可免费享受！`,
+        `家具 0853 - “刑架” - 这款革命性的全新工作台来自爬行桌的发明者，能帮助你的员工突破自身极限，并确保你的整个公司都在尖叫——痛苦地尖叫！在我们革命性的“pAIn AI”指定的时刻，它会为所有用户推荐强制拉伸。本地监狱倾情推荐，立即订购！*警告：AOS&C 仅对闪电或神明慈悲的净化等天灾行为承担责任。`
       ];
       const product = products.randomElement();
-      return `Antimatter Office Supplies and Co present their new "Modern Office" catalogue! Each template
-        design can be customised for your business, and offers a unique way to promote business synergy! Here
-        is a sneak preview of one of their newest items: ${product}`;
+      return `反物质办公用品公司隆重推出全新《现代办公室》目录！每套模板
+均可按企业需求定制，以独特方式促进业务协同！以下是
+其中一款新品的抢先预览：${product}`;
     },
   },
   {
     id: "a365",
-    text: "I don't like Replicanti. They're coarse and rough and irritating and they replicate everywhere.",
+    text: "我不喜欢复制器它们粗糙粗糙 刺激 到处复制",
     get unlocked() { return PlayerProgress.eternityUnlocked() || PlayerProgress.replicantiUnlocked(); }
   },
   {
     id: "a366",
     text:
-      `Stage magic, such as illusions, has an interesting history. A mix of charlatans attempting to scam people,
-      and actors acting out performances using illusions or sleight of hand. Altering styles of magic, and continued
-      discourse and disagreements over whether it should be stated that it is an illusion, and whether people will
-      magically realise that it is fake and that it does not need to be stated. A schism a century ago split magic
-      into 2 types - gentle, simplistic utilitarian tricks and grand spectacles involving the flashy machinery and
-      beautiful assistants - originating from the popularisation of a single trick involving sawing a person in
-      half. Much more interesting than watching some TV psychic pretending to pull a lottery ticket out from a news
-      ticker, at any rate. Speaking of which, tonight's lottery numbers are 23, 10, 81, 106.4, 3 + 2i, and e.`
+      `舞台魔术，例如幻术，有一段颇有意思的历史。它既包括骗子试图蒙骗大众，也包括演员运用幻觉或手法进行表演。魔术风格不断演变，围绕“是否应明确说明这是幻术”以及“观众会不会自己神奇地意识到表演是假的、无须特别声明”的争论也从未停歇。一个世纪前，魔术界的一次分裂将其分成两类：温和、简朴而实用的把戏，以及配有炫目机械和美丽助手的宏大奇观；后者源自一项“把人锯成两半”的把戏流行开来。无论如何，这可比看电视通灵师假装从新闻滚动条里抽出彩票有趣多了。说到彩票，今晚的中奖号码是 23、10、81、106.4、3 + 2i 和 e。`
   },
   {
     id: "a367",
     text:
-      `Snakes look scary, and they absolutely are and you should run, calmly, from every snake you see. But, luckily
-      for you, snakes don't often take the initiative to bite - excluding the really mean ones. If they've gone out
-      of their way to bite you, there's generally 4 reasons. 1- The Snake is Mean. 2- You scared the snake. Snakes
-      are scary to you, but you are scary to snakes. Be the bigger lizard when you meet a snake. 3- You entered the
-      territory of the snake. Often, a snake will warn you if you do this - this is why rattle snakes rattle. If you
-      don't listen to the warning, they'll bite you. And the most important reason, 4- the snake finds you ugly.
-      This is the fault of the snake's ocular system, but is the most common form of bites in at least 2
-      jurisdictions. And if you get bitten by a snake, by virtue of being a scarily ugly lizard who keeps stumbling
-      into the wrong bushes, there's 3 main things you can do. First, calm down, again, and stay calm. Secondly,
-      immobilise the area around site that was bitten, and try using a compression bandage. Snake venom vision is
-      entirely based on movement of the object it's currently in. And third, calmly, call for help from other
-      lizards. Excluding the snake. The snake's too mean to help you.`
+      `蛇看起来很吓人，而且它们确实很吓人；每当看到蛇，你都应当冷静地跑开。幸运的是，蛇通常不会主动咬人——特别坏的蛇除外。如果它特意跑来咬你，一般有四个原因。第一，蛇很坏。第二，你吓到了蛇。蛇令你害怕，你也令蛇害怕；遇见蛇时，要做那只更大度的蜥蜴。第三，你闯进了蛇的领地。蛇通常会发出警告，响尾蛇摇响尾巴就是这个道理；不听警告，它便会咬你。第四，也是最重要的一点：蛇觉得你长得丑。这是蛇的视觉系统之过，但至少在两个司法辖区，它都是最常见的蛇咬原因。假如你作为一只吓人又难看的蜥蜴，总是不慎跌进错误的灌木丛，最终被蛇咬伤，主要可以做三件事。首先，冷静下来；再说一遍，保持冷静。其次，让伤口周围保持固定，并尝试使用加压绷带。蛇毒的视觉完全依赖其所在物体的运动。第三，冷静地向其他蜥蜴求助——蛇除外，那条蛇坏得很，不会帮你。`
   },
   {
     id: "a368",
     text:
-      `I suspect more people would press the hard reset button if genuine effort was done to make the process as
-      miserable as possible. A slow removal of resources, with unique nerfs just to stop you from progressing. The
-      destruction of UI, turning from usable to unusable, arcane and unwieldy, requiring memory and luck to even
-      continue this quest. Randomness, against the player for even the simplest actions, to punish the thought of
-      progression. Hooks and traps and disasters and low rolls for a chance see progression, which entirely consists
-      of putting the state of the game further from anything deemed reasonable. A situation where the character is
-      broken just to tell you to leave… but the damage is already done, if it is even possible to turn back. And…
-      from there, a hard reset probably isn't enough. It would have to be… harder. Not just a hard reset, but a
-      cookie, something in local storage designed specifically to make it impossible to actually start a new game.
-      Or, something more malicious? And despite this, people would still throw themselves into this nightmare, for
-      humanity knows no bounds in its endless curiosity. No amount of warnings will stop everyone. They will find
-      a way to proceed, given it exists, and may even complain when it isn't as punishing as expected. So, do you
-      want to push the button, and experience the depths of despair, willingly? Hopefully not, because it isn't here.`
+      `我怀疑，如果有人真下功夫把硬重置做得尽可能痛苦，反而会有更多人按下那个按钮。资源会缓慢流失，还会出现专门阻止你推进的独特削弱；界面遭到破坏，从可用变得不可用，晦涩、笨重，连继续这段旅程都要依靠记忆与运气；随机性会在最简单的操作中与玩家作对，惩罚任何试图推进的念头；钩子、陷阱、灾难与糟糕的投骰结果，换来一丝看见进展的机会，而所谓进展，只是让游戏状态离一切“合理”愈来愈远。角色被彻底毁掉，仿佛只为劝你离开……可伤害早已造成，甚至未必还能回头。然后……普通的硬重置恐怕也不够。它必须更……硬。不只是硬重置，还要写入一枚专门设计的本地存储 Cookie，让人根本无法真正开始新游戏。又或者，来点更恶毒的手段？即便如此，人们仍会主动投身这场噩梦，因为人类无尽的好奇心从无边界。再多警告也不可能拦住所有人。只要前路存在，他们就会找到办法继续，甚至还会抱怨惩罚没有预想中严酷。所以，你愿意主动按下按钮，亲身坠入绝望的最深处吗？但愿不会，因为这里根本没有这个按钮。`
   },
   {
     id: "a369",
     text:
-      `An empire-building project is one of the most difficult things to implement. Thousands of hours of time,
-      planning, effort, consultation, and political manoeuvring to create truly airbreaking endeavours. Take the
-      Realmway Revitalisation Roadmap, a revolutionary program referred to by the 3 R's, which is known as the
-      pinnacle of the most famous of the empire's bureaucratic infrastructure committees - the EMIF (empire magic
-      infrastructure foundation) - not to be confused with the EAIF (Electric airship investment fund) or the
-      NMIC (National Magical Infrastructure Coalition). The goal of the three R's, set out by the EMIF, was to
-      reinstate a mana trade corridor for SMSS (Small-Medium Steam Shuttles), a vital part of the burgeoning
-      consolidated states after their unfortunate pillaging during the NELC (ninth empire liberation crusade).
-      The three R's was a multi stage project - stage 1 was a survey glyph in the air - all big things start with
-      a small step. Stage 2, the unveiling of the EMOF (Empire Mechanical Obliteration Forcefield) had over 50
-      dignitaries - multiple emperors (from federated states to organisational leaders), foreign rulers, EMDF
-      (Effluent Manifested Destiny Families) who currently own the land, and even some of the forecast witches,
-      all gathered together to unveil the project in a show of EOSF (Empire Official Solidarity Friendships).
-      Sadly, the project was eventually cancelled at stage 215, as the creation of the EMTF (Excrement Material
-      Transmutation Facility) for the contractors exploded after coming into contact with a SMEA (Small-Medium
-      Electric Airship) placing the last survey peg from stage 459 due to a time vortex created by an argument
-      at the WAIC (Witches Annual Infrastructure Committee) as part of stage 56. Truly, tragic stuff - 3 award
-      nominations and 2 wins during that process due to EBIF (Efficient Bureaucracy In (the) Field).`
+      `建设帝国，是世上最难落实的项目之一。为了成就真正“破空而出”的宏图，往往要投入数千小时，经历规划、执行、磋商与政治斡旋。以“界道振兴路线图”为例：这项革命性计划简称“3R”，堪称帝国最著名的官僚基础设施委员会——EMIF（帝国魔法基础设施基金会）的巅峰之作；请勿将其与 EAIF（电动飞空艇投资基金）或 NMIC（国家魔法基础设施联盟）混淆。EMIF 制定的 3R 目标，是为 SMSS（中小型蒸汽穿梭艇）恢复一条魔力贸易走廊；在 NELC（第九次帝国解放十字军东征）不幸洗劫之后，这条走廊对蓬勃发展的联合诸邦至关重要。3R 是一项多阶段工程。第 1 阶段是在空中布设勘测符文，毕竟万事都始于一小步。第 2 阶段举行 EMOF（帝国机械湮灭力场）揭幕仪式，五十多位显贵到场：既有多位皇帝（从联邦国家元首到组织领袖），也有外国统治者、目前拥有该地的 EMDF（富裕昭昭天命家族），甚至还有几位预报女巫；众人齐聚一堂，以 EOSF（帝国官方团结友谊）的名义为项目揭幕。遗憾的是，工程最终在第 215 阶段遭到取消：承包商使用的 EMTF（排泄物材料嬗变设施）与一艘 SMEA（中小型电动飞空艇）相撞后爆炸。那艘飞空艇当时正安放第 459 阶段的最后一根勘测桩，却因第 56 阶段 WAIC（女巫年度基础设施委员会）的一场争论所制造的时间涡流而来到此处。实在令人悲痛：整个过程中，凭借 EBIF（现场高效官僚主义），该项目还获得了三项大奖提名，并两度获奖。`
   },
   {
     id: "a370",
     text:
-      "Man tries installing cookies to store computer data, accidentally cleans them due to being too delicious."
+      "男子试图安装 Cookie 储存电脑数据，却因它们太美味而不慎清空。"
   },
   {
     id: "a371",
     text:
-      `Pop quiz: there are 3 doors, you pick a door at random, and get to keep what's behind the door. The doors
-      have 2 golden goats, 2 silver goats, and a gold and a silver goat. After you pick a door, the door with the
-      lowest $ worth of goats will be opened and shown to you. After this, you are given the choice to swap.
-      What is the probability that you will swap doors?`
+      `随堂测验：面前有三扇门，你随机选一扇，并可带走门后的东西。三扇门后分别有两只金山羊、两只银山羊，以及一金一银两只山羊。你选门后，山羊总价最低的那扇门会被打开给你看，随后你可以选择换门。请问，你最终选择换门的概率是多少？`
   }
 ];
