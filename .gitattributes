@@ -5,3 +5,5 @@
 *.md     eol=crlf
 *.txt    eol=crlf
 *.json   eol=crlf
+patcher/*.bat text eol=crlf
+patcher/install-windows.ps1 text eol=crlf

@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
   《反物质维度》Steam 源码级完全汉化 — 零依赖 Windows 一键安装 / 还原脚本
   无需安装 Node.js、Python 或 7-Zip，直接使用 Windows 内置 PowerShell 修补本地 app.asar。
@@ -320,10 +320,8 @@ foreach ($rel in ($Replacements.Keys | Sort-Object)) {
   }
 }
 
-Add-Type -AssemblyName System.Web.Extensions
-$ser = New-Object System.Web.Script.Serialization.JavaScriptSerializer
-$ser.MaxJsonLength = 67108864
-$headerJsonBytes = [System.Text.Encoding]::UTF8.GetBytes($ser.Serialize($NewTree))
+$headerJson = ConvertTo-Json -InputObject $NewTree -Depth 100 -Compress
+$headerJsonBytes = [System.Text.Encoding]::UTF8.GetBytes($headerJson)
 [uint32]$strLen = $headerJsonBytes.Length
 [uint32]$pad = (4 - ($strLen % 4)) % 4
 [uint32]$headerPayloadSize = 4 + $strLen + $pad
