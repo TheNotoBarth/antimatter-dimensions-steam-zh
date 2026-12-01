@@ -15,189 +15,162 @@ export const newsPart3 = [
   {
     id: "a372",
     text:
-      `If you're ever lost in a forest, look at the trees around you. It's said that moss grows north, so by the
-      time you've finished looking at a tree, a roaming guitarist will run up to you and ask if you want to hear
-      wonderwall`
+      `如果你在森林中迷路，就看看周围的树。据说苔藓长在北面，所以等你
+看完一棵树时，某位游荡的吉他手就会跑过来，问你想不想听
+《Wonderwall》。`
   },
   {
     id: "a373",
     text:
-      `As a symbol of friendship between the Matter and Antimatter Periodic Tables, they have done an exchange of
-      elements. The element of Mony is now part of the Antimatter Periodic Table, while Antimony has been added
-      to the regular Periodic Table.`
+      `作为物质与人类友谊的象征反物质周期表,它们已经交换了
+要素。 摩尼的元素现在属于反物质周期表,同时添加锑
+改为普通定期表格。`
   },
   {
     id: "a374",
-    text: "This newsticker was specifically designed for promotional purposes only."
+    text: "这条新闻滚动消息专为宣传用途而设计。"
   },
   {
     id: "a375",
     text:
-      `As you probably know, it is traditional to give gifts made of certain materials to celebrate anniversaries
-      The classic ones are silver at 25 and gold at 50. Here are some little known anniversary gifts:
-      Pineapple - 37 years Hellstone - 66 years Lizardite- 82 years Nitrowhisperin- 86 years Taconite - 95 years
-      Hatchettite - 100 years Electrum - 110 Yakitoda - 111 years years Fordite - 119 years Bloodstone - 120 years
-      Celestite - 125 years Jet - 140 years Petroleum - 145 years Steel - 150 years Cummingtonite - 198 years
-      Concrete - 200 years Laserblue- 210 years Painite - 250 years Parisite - 255 years Parasite - 260 years
-      Carbon Nanotubes - 300 years Mercury - 310 years Martian Soil - 340 years Neptunium - 370 years
-      Uranium - 380 years Plutonium - 390 years Xium - 400 years Blaze rods - 420 years Asbestos - 430 years
-      Gabite - 444 years Crimtane - 666 years Lagga - 777 years`
+      `你或许知道，人们传统上会用特定材料制成的礼物来纪念周年：最经典的是 25 周年赠银、50 周年赠金。下面是一些鲜为人知的周年礼物：菠萝——37 周年；地狱石——66 周年；蜥蜴石——82 周年；Nitrowhisperin——86 周年；铁燧岩——95 周年；Hatchettite——100 周年；琥珀金——110 周年；Yakitoda——111 周年；福特矿——119 周年；血石——120 周年；天青石——125 周年；煤玉——140 周年；石油——145 周年；钢——150 周年；硅镁石——198 周年；混凝土——200 周年；Laserblue——210 周年；铝硼锆钙石——250 周年；磷灰石——255 周年；寄生物——260 周年；碳纳米管——300 周年；汞——310 周年；火星土壤——340 周年；镎——370 周年；铀——380 周年；钚——390 周年；Xium——400 周年；烈焰棒——420 周年；石棉——430 周年；尖牙陆鲨——444 周年；猩红矿——666 周年；Lagga——777 周年。`
   },
   {
     id: "a376",
     text:
-      `Big tech companies have collaborated to create a new neural network that's trained in the generation of rap
-      lyrics, called RAP-3. First lyrical generations include "Call me prometheus 'cuz I bring the fire" and
-      "Call me Sonic the way I'm gettin' these rings". Critics say it still has a way to go before it replaces
-      traditional music.`
+      `多家科技巨头联手打造了一套专门生成说唱歌词的新神经网络，名为 RAP-3。首批歌词包括：“叫我普罗米修斯，因为我带来了火”，以及“叫我索尼克，看我把这些金环统统收入囊中”。评论家表示，它距离取代传统音乐仍有一段路要走。`
   },
   {
     id: "a377",
     text:
-      `With the new android OS, android 20, being predicted in the near future, the new system for internal codenames
-      has been revealed. The first codename, as it currently stands, is “antimatter”. This conveniently works well
-      with the predicted generation of phones that will use Android 20 - these phones will be the most explosive
-      ever due to their annihilation-based power source. Sources tell us that a billion dollar research unit is
-      working on a name for android 21, by tradition to start with B, “that doesn't sound too bad when you think
-      about it”. `
+      `与新的机器人Os,和机器人20新的内部代号系统
+已经显示。 目前的第一个代号是“反物质“......”。 这很方便
+与预测的将使用的手机的生成Android 20- 这些电话是最爆炸的
+因为它们的毁灭动力源。 来源告诉我们 10亿美元的研究单位
+正在研究机器人的名称21,按照传统从B,“这听起来并不太糟糕,当你认为
+有关这个问题”。 `
   },
   {
     id: "a378",
-    text: "If every antimatter were an apple, you would have enough to keep all the doctors away for 3000 years"
+    text: "如果有的话反物质是一个苹果,你会有足够的 使所有的医生远离3000年份"
   },
   {
     id: "a379",
     get text() {
-      return `THE ${format(Number.MAX_VALUE, 2)} PIECE! THE ${format(Number.MAX_VALUE, 2)} PIECE IS REAL!`;
+      return `${format(Number.MAX_VALUE, 2)} 宝藏！${format(Number.MAX_VALUE, 2)} 宝藏是真实存在的！`;
     }
   },
   {
     id: "a380",
     text:
-      `The FitnessGram Pacer Test is a multistage aerobic capacity test that progressively gets more difficult
-      as it continues. The 20 meter pacer test will begin in 30 seconds. Line up at the start. The running speed
-      starts slowly, but gets faster each minute after you hear this signal. [beep] A single lap should be
-      completed each time you hear this sound. [ding] Remember to run in a straight line, and run as long as
-      possible. The second time you fail to complete a lap before the sound, your test is over. The test will
-      begin on the word start. On your mark, get ready, start.`
+      `FitnessGram 往返跑测试是一项多阶段有氧能力测试，会随着进行逐渐变难。20 米往返跑将在 30 秒后开始，请在起点列队。跑步速度起初较慢，但每当听到这个信号后，每分钟都会加快。[哔声] 每次听到这个声音时都应完成一圈。[叮声] 请沿直线奔跑，并尽可能坚持。第二次未能在提示音前完成一圈时，测试结束。听到“开始”后测试正式进行。各就各位，准备，开始。`
   },
   {
     id: "a381",
-    text: "Why do they call it second dimension when you of in the first dimension of out second eat the dimension?"
+    text: "为什么叫第 2 维度，明明你在第 1 维度里把第 2 维度吃出了维度？"
   },
   {
     id: "a382",
     text:
-      "Any AD player born after 1993 can't joke... All they know is 5 hours, paperclips, 1.79e308 & Ninth Dimension."
+      "1993 年后出生的 AD 玩家都不会讲笑话……他们只知道五小时、回形针、1.79e308 和第 9 维度。"
   },
   {
     id: "a383",
     text:
-      "The only thing better than an anti-joke is two. Like the number. Not two anti-jokes. I just like the number two."
+      "比一个反笑话更好的只有“二”。我是说数字二，不是两个反笑话。我就是喜欢二。"
   },
   {
     id: "a384",
-    text: "Click here to make nothing happen."
+    text: "点击这里使无事发生 。"
   },
   {
     id: "a385",
     text:
-      `I wonder... Why did Apple skip iPhone 9 and Microsoft skip Windows 9...
-      Was it because they were bribed by a game developer?`
+      `真奇怪……苹果为什么跳过 iPhone 9，微软又为什么跳过 Windows 9……
+难道他们被某位游戏开发者收买了？`
   },
   {
     id: "a386",
-    text: "9 out of 10 doctors recommended against trying to touch antimatter. We haven't heard back from the 10th one."
+    text: "9调出10医生建议不要碰反物质我们还没从第10回话"
   },
   {
     id: "a387",
     text:
-      `In spring, Man built a pillar. In summer, another. Throughout autumn they held. But in winter, one experienced
-      an unexpected (See definition in: Abstract Multidimensional Retrocausal Physics) ZW-Class "Ascension" event,
-      and is hypothesised to have fallen into a dimensional loophole, where it, by definition, has to take up more
-      dimensions than itself. Current efforts at retrieving the pillar and returning it to baseline reality have been
-      unsuccessful (See test log 2453-3e9a-50d1-84fc for more details)`
+      `春天，人类建起一根柱子；夏天，又建起一根。整个秋天，它们都安然屹立。然而到了冬天，其中一根遭遇了意外的 ZW 级“升天”事件（定义参见《抽象多维逆因果物理学》）。据推测，它坠入了一处维度漏洞；按照定义，它在那里必须占据比自身更多的维度。目前，寻回该柱并使其返回基准现实的行动均告失败（详情参见测试日志 2453-3e9a-50d1-84fc）。`
   },
   {
     id: "a388",
     text:
-      `In light of recent events, we'd like to issue an official statement. Antimatter Dimensions™ is in no way
-      affiliated with Jimmy's Causality Violating Brainworms™. We do not endorse, nor were we involved in their creation
-      of the product which was involved in several catastrophic dimension-destabilising and reality-toppling incidents.
-      We almost certainly did not sign a contract at 5:30:26 UTC on 08/12/1994 after discussing how we could benefit
-      from destabilising and warping dimensions. There was no industrial zone constructed in the 5th Orion Arm of the
-      వ' galaxy, and even if they were we did not install localised anomalies following the Scranton Reality Anti-anchor
-      mechanism. Additionally, no time loop is occurring at Acroamatic Abatement Facility AAF-D in site 43. We apologise
-      if things seemed this way, and we will be more thorough in cracking down misinformation in the future.`
+      `鉴于近期事件，我们谨发布一份正式声明。《反物质维度》™ 与 Jimmy 的“违反因果律脑虫”™ 绝无任何关联。我们不认可该产品，也未参与其研发；该产品曾卷入多起灾难性的维度失稳及现实倾覆事故。我们几乎可以肯定，自己没有在 1994 年 08 月 12 日 5:30:26 UTC 签署合同，更没有事先讨论过如何从破坏和扭曲维度中获利。వ' 星系第五猎户臂从未建设过工业区；即便建过，我们也没有按照“斯克兰顿现实反锚”机制安装局部异常。此外，43 号站点的 AAF-D“无彩消减设施”绝未发生任何时间循环。如果事态看起来确实如此，我们深表歉意，今后一定会更加彻底地打击错误信息。`
   },
   {
     id: "a389",
-    text: "If only we could condense the antimatter in the universe into cookies..."
+    text: "如果我们能凝聚反物质在宇宙变成饼干..."
   },
   {
     id: "a390",
     text:
-      `Can you believe it guys? Update, just 5 hours away. Update is in a 5 hours. Wahoo. I'm so happy about this
-      information. Update just 5 hours away. Oh wow. Can you believe it? Update just in a 5 hours. It got here so
-      fast. Update, just 5 hours.`
+      `你们敢信吗？更新只剩五小时。五小时后就更新。哇哦，知道这个消息我太开心了。
+更新只剩五小时。天哪，敢信吗？再五小时就更新。它来得真是
+太快了。更新，只剩五小时。`
   },
   {
     id: "l1",
-    text: "You just made your 1,000,000,000,000,000th antimatter. This one tastes like chicken.",
+    text: "你刚刚做了你的1,000,000,000,0001 000个反物质这个味道像鸡肉",
     get unlocked() { return Currency.antimatter.exponent === 15; }
   },
   {
     id: "l2",
-    text: "Nerf the galaxies please.",
+    text: "请把星系弄死",
     get unlocked() { return player.galaxies === 2 || Currency.infinities.gt(0); }
   },
   {
     id: "l3",
-    text: "What do you mean, more than two dimensions??? We're on a screen, clearly there are only 2 dimensions.",
+    text: "什么叫不止二维？？？我们就在屏幕上，显然这里只有两个维度。",
     get unlocked() { return AntimatterDimension(3).amount.gt(0) || DimBoost.totalBoosts > 0; }
   },
   {
     id: "l4",
-    text: "How much is Infinity? -literally everyone at least once",
+    text: "多少钱无限-至少每个人一次",
     get unlocked() { return AntimatterDimension(8).amount.eq(190) || Currency.infinities.gt(0); }
   },
   {
     id: "l5",
-    text: "Eh, the Fourth Dimension is alright...",
+    text: "额,第四维度没事...",
     get unlocked() { return AntimatterDimension(4).amount.gt(0) && AntimatterDimension(5).amount.eq(0); }
   },
   {
     id: "l6",
     text:
-      `Antimatter people seem to be even more afraid of 13 than we are. They destroyed
-      entire galaxies just to remove 13 from their percents.`,
+      `反物质人们似乎更害怕13胜过我们 他们摧毁了
+整个星系只是去除13从他们的百分数。`,
     get unlocked() { return player.galaxies > 0 || Currency.infinities.gt(0); }
   },
   {
     id: "l7",
-    text: "To understand dimensional sacrifice, you do actually need a PhD in theoretical physics. Sorry!",
+    text: "要理解维度献祭，你还真得有个理论物理学博士学位。抱歉！",
     get unlocked() { return player.sacrificed.e >= 10 || DimBoost.totalBoosts >= 6; }
   },
   {
     id: "l8",
-    text: "A new group for the standardisation of numbers have come forward with a novel new format involving emoji's.",
+    text: "A新的数字标准化小组 提出了一个新的格式 涉及emoji的。",
     get unlocked() { return player.requirementChecks.permanent.emojiGalaxies > 0; }
   },
   {
     id: "l9",
-    text: "Antimatter ice cream stand has recently opened- they have octillions of flavors!",
+    text: "反物质冰激凌摊最近开张了 他们的口味太浓了",
     get unlocked() { return player.records.totalAntimatter.e >= 27; }
   },
   {
     id: "l10",
     text:
-      `The Heavenly Pelle has generated too much antimatter and needed to create another galaxy.
-      This one can be seen in the southwestern sky.`,
+      `天界佩勒制造了太多反物质，只好再创造一个星系。
+如今在西南天空便能看到它。`,
     get unlocked() { return player.galaxies > 0 || Currency.infinities.gt(0); }
   },
   {
     id: "l11",
-    text: "9th Dimension is a lie.",
+    text: "第九届维度是一个谎言。",
     get unlocked() {
       return DimBoost.totalBoosts >= 5 ||
       player.galaxies > 0 ||
@@ -206,7 +179,7 @@ export const newsPart3 = [
   },
   {
     id: "l12",
-    text: "The square root of 9 is 3, therefore the 9th dimension can't exist.",
+    text: "9 的平方根是 3，所以第 9 维度不可能存在。",
     get unlocked() {
       return DimBoost.totalBoosts >= 5 ||
       player.galaxies > 0 ||
@@ -215,7 +188,7 @@ export const newsPart3 = [
   },
   {
     id: "l13",
-    text: "You got assimilated by the 9th dimension? Just call your doctor for mental illness!",
+    text: "你被第 9 维度同化了？快给精神科医生打电话！",
     get unlocked() {
       return DimBoost.totalBoosts >= 5 ||
       player.galaxies > 0 ||
@@ -224,7 +197,7 @@ export const newsPart3 = [
   },
   {
     id: "l14",
-    text: "Why is there no 9th dimension? Because 7 8 9.",
+    text: "为什么没有第 9 维度？因为 7 吃了 9。",
     get unlocked() {
       return DimBoost.totalBoosts >= 5 ||
       player.galaxies > 0 ||
@@ -233,7 +206,7 @@ export const newsPart3 = [
   },
   {
     id: "l15",
-    text: "The 9th dimension cannot exist because the Nein-speaking nazis died in WW2.",
+    text: "第 9 维度不可能存在，因为说“Nein”的纳粹已在二战中败亡。",
     get unlocked() {
       return DimBoost.totalBoosts >= 5 ||
       player.galaxies > 0 ||
@@ -243,8 +216,8 @@ export const newsPart3 = [
   {
     id: "l16",
     text:
-      `If you break the fourth wall... well, there's still the fifth, sixth, seventh, and eighth to get through
-      before you encounter bad things, so you should be fine`,
+      `如果你打破了第四面墙... 还有第五,第六,第七和第八面
+在遇到坏事之前,你应该没事`,
     get unlocked() {
       return DimBoost.totalBoosts >= 5 ||
       player.galaxies > 0 ||
@@ -254,10 +227,7 @@ export const newsPart3 = [
   {
     id: "l17",
     text:
-      `Conditions must be met for Hevipelle to sleep. First, it needs to be a blue moon. Second, a specific town
-      in the arctic must have not seen light for a month. Third, he needs to release an AD update. And finally,
-      no one on the Discord can be on dimension 9. Only then can he rest, for up to 6 hours, before waking up
-      forcefully to avoid getting the offline achievement.`,
+      `Hevipelle 想要睡觉，必须满足若干条件。第一，天上必须出现蓝月。第二，北极地区某座特定城镇必须整整一个月不见阳光。第三，他必须发布一次《反物质维度》更新。最后，Discord 里不能有任何人抵达第九维度。只有这样，他才能休息至多六小时，然后为了避免获得离线成就，被迫重新醒来。`,
     get unlocked() {
       return DimBoost.totalBoosts >= 5 ||
       player.galaxies > 0 ||
@@ -266,7 +236,7 @@ export const newsPart3 = [
   },
   {
     id: "l18",
-    text: "If the 9th dimension is all evil, then is 3 the root of all evil?",
+    text: "如果第 9 维度是万恶之源，那 3 就是万恶的平方根吗？",
     get unlocked() {
       return DimBoost.totalBoosts >= 5 ||
       player.galaxies > 0 ||
@@ -276,8 +246,8 @@ export const newsPart3 = [
   {
     id: "l19",
     text:
-      `I'll have 1e29 number 9s, a number 1e9 large, a number 6 with extra replicanti, a number 1e7, two 4e5s,
-      one with matter, and a large time vortex.`,
+      `我要 1e29 份 9 号，1 份 1e9 加大，1 份 6 号多加复制器，1 份 1e7，2 份 4e5，
+其中一份加物质，再来一个大型时间涡旋。`,
     get unlocked() {
       return DimBoost.totalBoosts >= 5 ||
       player.galaxies > 0 ||
@@ -286,200 +256,198 @@ export const newsPart3 = [
   },
   {
     id: "l20",
-    text: "Infinity: the one thing that's supposed to break.",
+    text: "无限：唯一理应被突破的东西。",
     get unlocked() { return PlayerProgress.infinityUnlocked(); }
   },
   {
     id: "l21",
-    get text() { return `I've got ${format(Number.MAX_VALUE, 2)} problems, but none of them antimatter.`; },
+    get text() { return `我有 ${format(Number.MAX_VALUE, 2)} 个麻烦，但没有一个与反物质有关。`; },
     get unlocked() { return Currency.infinities.gt(0) && !PlayerProgress.hasBroken(); }
   },
   {
     id: "l22",
-    text: "Anti Emoji Movie a huge hit!",
+    text: "《反表情奇幻冒险》大获成功！",
     get unlocked() { return player.requirementChecks.permanent.emojiGalaxies >= 5; }
   },
   {
     id: "l23",
-    text: "If this game was made by Valve, Zero Deaths would be impossible.",
+    text: "要是这游戏由 Valve 制作，“零死亡”就永远不可能实现。",
     get unlocked() { return Achievement(64).isUnlocked; }
   },
   {
     id: "l24",
-    text: "Florida man attempts to get Zero Deaths on first run, is stopped by heat death of the universe.",
+    text: "佛罗里达男子首轮挑战“零死亡”，却被宇宙热寂阻止。",
     get unlocked() { return Achievement(64).isUnlocked; }
   },
   {
     id: "l25",
-    text: "\"Having done half the achievements isn't much of an achievement\" -Boo",
+    text: "\"做了一半的成绩 不算什么成就\"-Boo",
     get unlocked() { return Achievements.effectiveCount >= GameDatabase.achievements.normal.length / 2; }
   },
   {
     id: "l26",
     text:
-      `Thanos is gonna be super dissapointed when he shows up with a fully powered Infinity gauntlet, and Hevi
-      has a fully powered Eternity gauntlet.`,
+      `塔诺斯要是出现 拥有全能的电源无限勇士,还有Hevi有全能电源永恒胆小鬼。`,
     get unlocked() { return PlayerProgress.eternityUnlocked(); }
   },
   {
     id: "l27",
     text:
-      "New strange material was been found. It seems to grow exponentially, but only helps with antimatter production.",
+      "发现了新的奇怪材料。 它似乎呈指数增长,但只是帮助反物质生产。",
     get unlocked() { return PlayerProgress.replicantiUnlocked() && player.replicanti.chance === 0.01; }
   },
   {
     id: "l28",
-    text: "It seems this \"replicanti\" stuff won't be growing any faster now.",
+    text: "看来这个\"复制器\"现在不会发展得更快了",
     get unlocked() { return player.replicanti.chance === 1 && player.replicanti.interval === 1; }
   },
   {
     id: "l29",
     text:
-      `If you wrote down 3 numbers a second, it would take you less time to write down your antimatter
-      amount than it would Hevipelle to update the game.`,
+      `如果你写下来3数字一秒钟,它会花费你少 时间写你反物质数额大于Hevipelle来更新游戏。`,
     get unlocked() { return Currency.antimatter.exponent >= 100000; }
   },
   {
     id: "l30",
-    text: "Does Hevi just pick quotes to put into the game?",
+    text: "Hevi 就是随便挑几句话塞进游戏里吗？",
     get unlocked() { return NewsHandler.uniqueTickersSeen >= 30; }
   },
   {
     id: "l31",
-    text: "New news company has become rivals with us. They are made entirely of antimatter.",
+    text: "一家新成立的新闻公司成了我们的对手。他们完全由反物质构成。",
     get unlocked() { return NewsHandler.uniqueTickersSeen >= 80; }
   },
   {
     id: "l32",
-    text: "How many times can we use \"Anti\" in a row before people stop listening?",
+    text: "我们能连续说多少次“反”，才会让人不想再听？",
     get unlocked() { return NewsHandler.uniqueTickersSeen >= 100; }
   },
   {
     id: "l33",
-    text: "Does Hevi even check #news-ticker-suggestions anymore?",
+    text: "Hevi 现在还会看 #news-ticker-suggestions 吗？",
     get unlocked() { return NewsHandler.uniqueTickersSeen >= 120; }
   },
   {
     id: "l34",
-    text: "Need more quotes! -hevipelle",
+    text: "需要更多的报价!-Hevipelle",
     get unlocked() { return NewsHandler.uniqueTickersSeen >= 135; }
   },
   {
     id: "l35",
-    text: "Man destroys known universe with antimatter, writes news tickers to keep from feeling lonely.",
+    text: "一名男子用反物质毁灭了已知宇宙，又因不堪寂寞而写起了新闻滚动条。",
     get unlocked() { return NewsHandler.uniqueTickersSeen >= 150; }
   },
   {
     id: "l36",
-    text: "You're almost there!",
+    text: "就快到了！",
     get unlocked() { return NewsHandler.uniqueTickersSeen >= 160; }
   },
   {
     id: "l37",
-    text: "You can stop now",
+    text: "你现在可以停下来了",
     get unlocked() { return NewsHandler.uniqueTickersSeen >= 165; }
   },
   {
     id: "l38",
-    text: "fucking hacker",
+    text: "他妈的黑客",
     get unlocked() { return NewsHandler.uniqueTickersSeen > GameDatabase.news.length; }
   },
   {
     id: "l39",
-    text: "Asian man trys to steal the trophy of fastest infinity of -1 seconds, AND HE DOES IT!",
+    text: "亚洲男子试图夺走 -1 秒最快无限纪录的奖杯，而且他真做到了！",
     get unlocked() { return NewsHandler.hasSeenNews("l1"); }
   },
   {
     id: "l40",
     text:
-      `I broke the 8th wall, there is only chaos, Slabdrill is ritually sacrificing antimatter to the 9th
-      dimension. This will be my last entry, may Hevipelle have mercy on our souls, we didn't listen,
-      We should have listened.`,
+      `我打破了第 8 面墙，那里只有混沌。Slabdrill 正举行仪式，将反物质献祭给第 9
+维度。这将是我最后的记录。愿 Hevipelle 怜悯我们的灵魂。我们没有听劝，
+我们本该听的。`,
     get unlocked() { return NewsHandler.hasSeenNews("l58"); }
   },
   {
     id: "l41",
-    text: "I thought the update was 5 hours away... -new players after more than 5 hours of gameplay",
+    text: "我以为更新是5几个小时后...5游戏时间",
     get unlocked() { return Time.totalTimePlayed.totalHours >= 5; }
   },
   {
     id: "l42",
     text:
-      `Somebody told me to wait five hours for the update yesterday but it's today
-      and it still hasn't come! What do I do?`,
+      `昨天有人叫我等五小时更新，可今天都到了，
+更新还是没来！我该怎么办？`,
     get unlocked() { return Time.totalTimePlayed.totalHours >= 5; }
   },
   {
     id: "l43",
-    text: "You do know that you won't reach Infinity in -1 seconds, right?",
+    text: "你知道自己不可能在 -1 秒内达到无限，对吧？",
     get unlocked() { return player.records.bestInfinity.time === 0.1; }
   },
   {
     id: "l44",
-    text: "Where does Antimatter Nemo live? In a NNnNeMI-NNnNe.",
+    text: "反物质尼莫住在哪里？住在 NNnNeMI-NNnNe 里。",
     get unlocked() { return player.records.totalAntimatter.e >= 3e6; }
   },
   {
     id: "l45",
-    text: "Anti Emoji Movie MMMCMXCIX is a major hit!",
+    text: "《反表情奇幻冒险 MMMCMXCIX》大获成功！",
     get unlocked() { return player.requirementChecks.permanent.emojiGalaxies >= 3999; }
   },
   {
     id: "l46",
-    text: "Achievement Unlocked!",
+    text: "成就已解锁！",
     get unlocked() { return Achievements.effectiveCount >= GameDatabase.achievements.normal.length; }
   },
   {
     id: "l47",
-    text: "The achievement is for two million, not two billion...",
+    text: "成就是两百万,不是二十亿...",
     get unlocked() { return Currency.infinities.gt(2e9); }
   },
   {
     id: "l48",
-    text: "Keep up the quick pace!",
+    text: "保持这个速度！",
     get unlocked() { return AchievementTimers.marathon1.time > 1200; }
   },
   {
     id: "l49",
-    text: "One day you will stop your incessant grind.",
+    text: "总有一天你会停止不断磨磨。",
     get unlocked() { return Currency.eternities.gt(50000); }
   },
   {
     id: "l50",
-    text: "You can probably stop farming for eternities now...",
+    text: "你可能可以停止耕作 的道德现在...",
     get unlocked() { return Currency.eternities.gt(DC.D2E6); }
   },
   {
     id: "l51",
-    text: "Are you serious?",
+    text: "你是认真的吗？",
     get unlocked() { return Time.worstChallenge.totalSeconds <= 1; }
   },
   {
     id: "l52",
-    text: "Timing is key.",
+    text: "时机是关键。",
     get unlocked() { return player.records.thisEternity.realTime < 10; }
   },
   {
     id: "l53",
-    text: "If you want to farm infinities, why don't you just get the time study?",
+    text: "想刷无限次数，为什么不直接买对应的时间研究？",
     get unlocked() { return !TimeStudy(32).isBought && Currency.infinities.gt(72000 * 168); }
   },
   {
     id: "l54",
     get text() {
       const names = [];
-      if (PlayerProgress.infinityUnlocked()) names.push("Infinity");
-      if (PlayerProgress.eternityUnlocked()) names.push("Eternity");
-      if (PlayerProgress.dilationUnlocked()) names.push("Dilation");
-      if (PlayerProgress.realityUnlocked()) names.push("Reality");
+      if (PlayerProgress.infinityUnlocked()) names.push("无限");
+      if (PlayerProgress.eternityUnlocked()) names.push("永恒");
+      if (PlayerProgress.dilationUnlocked()) names.push("时间膨胀");
+      if (PlayerProgress.realityUnlocked()) names.push("现实");
 
       const game1Name = names.randomElement();
       let game2Name = names.randomElement();
       while (game2Name === game1Name) {
         game2Name = names.randomElement();
       }
-      return `Pokemon ${game1Name} and ${game2Name} were just released! This new generation brings the total number ` +
-        "of Pokemon up to 1e151. Good luck catching 'em all!";
+      return `宝可梦${game1Name}和${game2Name}刚刚发布！这一新世代使总数 ` +
+        "宝可梦总数增至 1e151。祝你早日全部收服！";
     },
     get unlocked() { return PlayerProgress.eternityUnlocked(); },
     isAdvertising: true
@@ -488,132 +456,98 @@ export const newsPart3 = [
     id: "l55",
     get text() {
       const recipes = [
-        "a Replicanti cake: Gather some Replicanti, place in oven, and watch rise. And rise. And rise.",
-        "an antimatter cake: Gather some antimatter, place in oven, and <b>BOOM<b>.",
-        "an Eternity cake: Gather some Eternity Points, place in oven, and wait...",
-        "an Infinity cake: Gather some Infinity Points, place in oven, and watch them shatter spacetime."
+        "复制器蛋糕：收集一些复制器，放进烤箱，然后看着它膨胀。再膨胀。再膨胀。",
+        "反物质蛋糕：抓一把反物质放进烤箱，然后就听见<b>砰<b>的一声。",
+        "永恒蛋糕：取一些永恒点数，放进烤箱，慢慢等……",
+        "无限蛋糕：取一些无限点数，放进烤箱，看它们把时空震碎。"
       ];
       const recipe = recipes.randomElement();
-      return `How to bake ${recipe}`;
+      return `怎样烤?${recipe}`;
     },
     get unlocked() { return PlayerProgress.eternityUnlocked(); }
   },
   {
     id: "l56",
-    text: "Reality Challenges are the new 9th Dimension is the new orange.",
+    text: "现实挑战是新的第九维度这是新的橙色。",
     get unlocked() { return PlayerProgress.realityUnlocked(); }
   },
   {
     id: "l57",
     text:
-      `Jake returned home from a long day at school. On his way home, he came across a curious little object.
-      Transparent, but opaque. Shimmering, but gloomy. Heavy, but weightless. Jake brought the object to his
-      mother. "Mom, I found this thing on the sidewalk, can I keep it?", Jake said. His mother turned around
-      to view the object her son spoke of. Her pupils dilated, "Jake, get that thing out of the house now!"
-      she yelled. Jake was confused, as it seemed quite the harmless thing to him. He asked "But mom, wh-",
-      but before he could finish, the object appeared to undergo mitosis at what seemed like an impossible
-      speed, and the second copy slipped out of his hand and onto the floor. His mother rushed over to
-      him, and tried to grab the object, but it replicated again. "Jake... No matter what happens, don't
-      forget that I love you honey...". She wrapped her arms around him. "M-mom, what's happening?" Jake asked,
-      with a quivering fear in his voice. His mother cried a single tear. "⭔⭚⦕꒜ brand Replicanti..." she said,
-      in a somber tone. The Replicanti continued to replicate at a faster and faster pace. The bottom third of the
-      house was now full of Replicanti. Then the bottom half. Then the entire house. The mother and child were
-      trapped between the walls of their home and the Replicanti. Doomed to live the short rest of their life in
-      that inorganic coffin, as the air remaining in their lungs slowly depleted. But that wasn't the end; far from
-      it. The Replicanti began to replicate outside of the house, flooding out in a shimmering landslide. A few
-      neighbours noticed the strange objects, almost liquid-like in their appearance, and attempted to run.
-      But the Replicanti continued to replicate, and accelerate. Soon the entire block was covered in them; was
-      them. Shortly after, several blocks. The city. The surrounding cities. The country. All the countries. All
-      the planet. All the solar system. All the galaxy. All.`,
+      `Jake 放学回家时捡到一个奇怪的小物体：透明却不透明，闪耀却阴沉，沉重却没有重量。他把它拿给母亲看。母亲惊恐地让他立刻把东西扔出去，但它突然开始以不可思议的速度复制。母亲抱紧 Jake，含泪说：“⭔⭚⦕꒜ 牌复制器……”复制器越来越快地增殖，先填满房屋，再淹没街区、城市、国家、整个星球、太阳系与银河。全部。`,
     get unlocked() { return player.replicanti.unl; }
   },
   {
     id: "l58",
     text:
-      `The Holy trinity of Hevipelle, Antimatter, Infinity Points, and Eternity Points. These 3 resources let us
-      access Hevi's gift, Time Theorems. And with these Time Theorems, we reach out to Hevi, and call, “Hevi, bless
-      us on this fine day!” And Hevi does. He give us the blessing of Time Studies. These Time Studies were
-      blessings so powerful, Hevi restricted their power. He said, “I will give you a choice of three paths” and
-      then humanity chose. The short, cheap route of Antimatter Dimensions, giving instant gratification, the
-      powerful choice of Infinity Dimensions, which were a fast, middle ground path, or Time Dimension, the long
-      wait, and struggle, of humanity. Then, as humanity chose, a crack broke the earth. A serpent snaked out and
-      sneered to humanity, “I will offer the powerful choice of a ninth dimension! I am Slabdrill, lord of all
-      Unhevi. Humanity rose and said “ Begone Slabdrill! We want none of your foul Heresy!” And Hevi rose as well,
-      and smote Slabdrill with his godlike power. As Slabdrill's corpse fell into the earth, he cried “ this will
-      not be the last of me! Hevi will betr-“ and he fell in the Abyss of matter. Hevi gifted humanity with
-      Eternity upgrades, which boosted infinity dimensions and time dimensions. And Hevi gave humanity his greatest
-      gift. EP multipliers. He said, these will multiply all EP gained by 5, but their cost will increase 50 times.
-      Use them wisely. And Humanity journeyed off with their new power, as Slabdrill's words echoed in their heads.`,
+      `Hevipelle、反物质、无限点数与永恒点数，构成了神圣的“三位一体”。这三种资源让我们得以领受 Hevi 的恩赐——时间之理。借助时间之理，我们向 Hevi 伸出双手，高呼：“Hevi，请在这美好的一天赐福于我们！”Hevi 果真应允，赐下时间研究的祝福。这份祝福力量过于强大，Hevi 因而限制了它。祂说：“我将赐予你们三条道路。”于是人类作出了选择：一条是反物质维度，短捷而廉价，能带来即时满足；一条是无限维度，强大、迅速而折中；还有一条是时间维度，象征人类漫长的等待与挣扎。就在人类选择之际，大地迸开裂缝，一条巨蛇蜿蜒而出，向众人冷笑：“我将赐予你们强大的第九维度！吾乃 Slabdrill，一切 Unhevi 之主。”人类挺身而出：“滚开，Slabdrill！我们绝不要你那邪恶的异端！”Hevi 也随之升起，以神一般的伟力击倒 Slabdrill。当他的尸身坠入大地时，他哭喊道：“我绝不会就此消亡！Hevi 会背——”话未说完，便跌入物质深渊。Hevi 又赐给人类永恒升级，使无限维度与时间维度更加强大；随后，祂献上最伟大的礼物——永恒点数倍增器。祂说：“它们会让获得的全部永恒点数变为五倍，但价格也会涨至五十倍。务必善加利用。”于是人类带着新力量踏上旅途，而 Slabdrill 的遗言仍在脑海中回荡。`,
     get unlocked() { return PlayerProgress.eternityUnlocked(); }
   },
   {
     id: "l59",
     text:
-      `The debate on the singular form of Replicanti rages on. Team "Replicantus"'s base has been ransacked
-      by Team "Also Replicanti", and many of their dimensions were stolen. Team "The Plural Is Replicantis"
-      is still lying low after their plan to hack the dictionary failed.`,
+      `关于 " 单一形式 " 的辩论复制器愤怒。 "Replicantus"队的基地被洗劫一空
+由团队"同样复制器" ,其许多维度被盗。 团队"多元是复制器s"
+在他们黑进字典的计划失败后 仍然低调地躺着`,
     get unlocked() { return player.replicanti.unl; }
   },
   {
     id: "l60",
     get text() {
-      return `Breaking News! Time Shard mine collapses! ${Math.floor(20 + Math.random() * 236)} miners trapped inside!`;
+      return `突发新闻！时间碎片矿井坍塌，${Math.floor(20 + Math.random() * 236)} 名矿工被困井下！`;
     },
     get unlocked() { return PlayerProgress.eternityUnlocked(); }
   },
   {
     id: "l61",
     text:
-      `Millenials are killing the challenge industry, say antimatter experts; "Nowadays they start with
-      challenges completed and infinity broken; it's just not how it used to be".`,
+      `反物质专家称，千禧一代正在毁掉挑战产业：“如今他们开局就完成挑战、突破无限，
+世道已经和从前不一样了。”`,
     get unlocked() { return PlayerProgress.infinityUnlocked(); }
   },
   {
     id: "l62",
     text:
-      `Computer scientists are outraged, "What even are Infinity Points? IP stands for Internet Protocol!".
-      Debates continue to intensify, more at 7.`,
+      `计算机科学家群情激愤：“无限点数算什么？IP 明明是互联网协议！”
+争论仍在升级，七点为您继续报道。`,
     get unlocked() { return PlayerProgress.infinityUnlocked(); }
   },
   {
     id: "l63",
     text:
-      `Do you feel that time has been going slower? Study reveals that 1 second now last approximately 1.3 seconds.
-      Scientists are calling this phenomenon Time Dilation.`,
+      `你觉得时间变慢了吗？研究显示，现在 1 秒约持续 1.3 秒。
+科学家将这一现象称为时间膨胀。`,
     get unlocked() { return PlayerProgress.dilationUnlocked(); }
   },
   {
     id: "l64",
     text:
-      `Injustice in the Antimatter Academia: Beginners are only allowed to choose one field of study while the elite
-      can pick all three. "Its just not fair, man. How come they can do it?" Questions frustrated student.`,
+      `反物质学界的不公：新生只能选择一个研究方向，精英却能三个全选。
+“这也太不公平了，凭什么他们可以？”一名受挫学生质问道。`,
     get unlocked() { return PlayerProgress.eternityUnlocked(); }
   },
   {
     id: "l65",
     text:
-      `It turns out that nobody actually knows what Infinity Points look like. Even the people who work on storing
-      them are specifically told not to look at them because they apparently "kill anyone who even looks at them",
-      to the point of sometimes working with blindfolds on. But today that will change. I am right here, in front
-      of an Infinity Point Depot, ready to tell all of you what they look like in 3, 2, 1-`,
+      `原来没人知道无限点数看起来像。 即使是那些从事储存工作的人
+他们被告知不要看他们 因为他们显然"杀死任何看他们的人"
+以至于有时被蒙住眼睛 但今天情况将发生变化。我就在这里,在前面
+一、导 言无限点数Depot,准备好告诉大家他们的样子3, 2, 1-`,
     get unlocked() { return PlayerProgress.infinityUnlocked(); }
   },
   {
     id: "l66",
     text:
-      `Humanity shocked as failed Time Dilation experiment causes a visual glitch in spacetime. It is now visible
-      in the night sky just above the Celestial Equator.`,
+      `时间膨胀实验失败，在时空中造成可见故障，人类为之震惊。如今夜空中
+天球赤道正上方就能看到它。`,
     get unlocked() { return PlayerProgress.dilationUnlocked(); }
   },
   {
     id: "l67",
     text:
-      `Snorting crushed up Time Shards is slowly turning into a fad challenge amongst the most bored of people. It's
-      said that the high it gives makes them experience as if the world itself is speeding up around you, which is
-      why it's been called The <span style="color: var(--color-eternity)">Timelapse Challenge</span>. &nbsp;&nbsp
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-      Dehydration deaths are through the roof as people mysteriously forget to drink water for several days.
-      Trace amounts of Time Shards are being found in their bodies.`,
+      `把碾碎的时间碎片吸进鼻子，正在最无聊的一群人中慢慢变成一种流行挑战。据说它带来的亢奋感，会让人觉得整个世界都在身边加速，因此这项活动被称为 <span style="color: var(--color-eternity)">时间流逝挑战</span>。 &nbsp;&nbsp
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+由于人们莫名其妙地连续几天忘记喝水，脱水死亡人数暴增。死者体内发现了微量时间碎片。`,
     get unlocked() { return PlayerProgress.eternityUnlocked(); }
   },
   {
@@ -622,151 +556,117 @@ export const newsPart3 = [
       let protestText = "";
       if (InfinityChallenge(4).isRunning)
         protestText =
-          `Let's take it to this guy, who's part of the side that believes it's Infinity Challenge 4. What do you have
-          to say? "Obviously Infinity Challenge 4 is the worst one, I mean, what am I even supposed to do? I keep
-          trying but every time I keep getting stuck and nowhere close to the end! How are you even supposed to do it?"
-          What a passionate man. This is your local news host, and we'll come back with further information later.`;
+          `先来采访这位觉得无限挑战 4 最难的先生。您怎么看？「最糟的肯定是无限挑战 4 啊！我到底该怎么打？我试了那么多次，每次都卡住，连终点的影子都看不见！这要怎么过啊？」真是一位热情的先生。这里是本地新闻，我们稍后带来进一步报道。`;
       else if (InfinityChallenge(5).isRunning)
         protestText =
-          `So up next let's talk to this guy is holding a sign that says "IC5 Unfair". What is the point your group
-          is trying to make? "Can't you read the sign? If your comprehension is that bad then Infinity Challenge 5
-          will squash you without even giving you a fair chan-" How... Interesting. This is your local news host,
-          and we'll come back with further information later.`;
+          `接下来看看这位举着「IC5 不公平」牌子的先生。你们这一派想表达什么？「牌子上不是写了吗？你的理解力要是这么差，无限挑战 5 会直接碾过你，连公平竞争的机会都不——」真是……有意思。这里是本地新闻，我们稍后带来进一步报道。`;
       else
         protestText =
-          `Finally, let's chat with this woman who doesn't seem to be in either side. What's your opinion on the
-          matter? "Personally, I thought Tickspeed Autobuyer Challenge was worse than both-" "GET HER!!" "WAIT NO-"
-          Well, seems like this just took a turn, so I'm getting as far away as I possibly can. This is your local
-          news host, and we'll come back with further information... someday.`;
-      return `Hello, this is your local always reliable news source, and today people are taking over the streets
-        as they fight over which Infinity Challenge is worse. ${protestText}`;
+          `最后，我们来和这位似乎哪边都不站的女性聊聊。你对此事有何看法？“就我个人而言，我觉得计数频率自动购买器挑战比那两个都要糟——” “抓住她！！” “等等，不要——” 好吧，事情似乎急转直下，所以我要尽快远离这是非之地。我是你们的本地新闻主持人，我们会在……某天带着更多消息回来。`;
+      return `你好,这是你当地可靠的新闻来源 今天人们正在接管街道
+当他们争先恐后无限挑战更严重。${protestText}`;
     },
     get unlocked() { return InfinityChallenge(1).isUnlocked || PlayerProgress.eternityUnlocked(); }
   },
   {
     id: "l69",
-    text: "Friendship ended with Replicanti, now Replicanti Galaxies is my new best friend.",
+    text: "友谊结束复制器现在复制器星系是我的新好友,我很高兴见到你",
     get unlocked() { return PlayerProgress.replicantiUnlocked(); }
   },
   {
     id: "l70",
     text:
-      `"Zurkrbarg, Celestial of Privacy" has announced their plans to release a new version
-      of their popular social media universe, "All".`,
+      `“隐私天神 Zurkrbarg”宣布，计划推出旗下热门社交媒体宇宙“All”的新版本。`,
     get unlocked() { return Teresa.isUnlocked; }
   },
   {
     id: "l71",
-    text: "Other languages await... I need to become a programmer",
+    text: "其他语言等待...我需要成为程序员",
     get unlocked() { return Player.canEternity || PlayerProgress.eternityUnlocked(); }
   },
   {
     id: "l72",
     get text() {
       const scenarios = [
-        `our contestants struggle to survive in the desolate wasteland of Eternity Challenge 8 -
-        running out of Replicanti and Infinity Dimensions, what will they turn to?`,
-        "we investigate reports of a Time Shard mine collapsing at 26:90.",
-        "we invite an amateur on to explain what the reward for Infinity Challenge 9 would be.",
-        "our friends over at ANN explain how they produce their broadcasts.",
-        "we invite local idle gamers over to explain how they play their favorite games.",
-        `<span style='font-family: Barrio'>send 10,000 Support The Developer
-        coins or you will never see RealiTV again.</span>`,
-        "we break down exactly what went wrong in the black hole powering our city yesterday.",
-        "we go over our 10-day weather forcasts.",
-        `YOU MUST PAY ${format(player.reality.realityMachines.times(10).max(10))}
-        REALITY MACHINES TO CONTINUE VIEWING THIS PROGRAM.`,
-        "we witness the release of the hypnodrones.",
-        "our great and grand overlord lets us have a single antimatter.",
-        `Bill Nye explains how Replicanti replicate, and teaches how to spot dangerous conspiracy theories
-        such as "ingesting antimatter is perfectly fine" and "Antimatter Galaxies aren't worth it".`,
-        "the world's greatest philosophers debate if we are the real antimatter.",
-        "resident baker explains how ordinary objects can transmorph into cake if not watched constantly."
+        `选手们在永恒挑战 8 的荒原上挣扎求生，复制器和无限维度都快用完了，他们该怎么办？`,
+        "我们正在调查一起时间碎片矿井在26:90坍塌的事故报告。",
+        "我们请来一位业余玩家聊聊无限挑战 9 会给什么奖励。",
+        "我们在 ANN 的朋友们将为我们讲解他们是如何制作节目的。",
+        "我们请来了本地的放置类玩家，让他们讲解自己是如何游玩心爱游戏的。",
+        `<span style='font-family: Barrio'>交出 10,000 枚“支持开发者”硬币，否则你将再也看不到 RealiTV。</span>`,
+        "我们来详细剖析昨天为我们城市供能的黑洞到底哪里出了问题。",
+        "我们来看看未来 10 天的天气预报。",
+        `请支付 ${format(player.reality.realityMachines.times(10).max(10))} 台现实机器以继续收看本节目。`,
+        "我们见证了催眠无人机的发布。",
+        "我们伟大崇高的统治者准许我们拥有一单位反物质。",
+        `比尔·奈将解释复制器如何复制，还会教你辨识危险的阴谋论，例如「吃反物质完全没事」和「反物质星系不值得买」。`,
+        "世界上最杰出的哲学家将辩论：我们才是真正的反物质吗？",
+        "驻场面包师将为你讲解，普通物品如何在无人时刻盯着的情况下变形为蛋糕。"
       ];
       const scenario = scenarios.randomElement();
-      return `Next time on RealiTV, ${scenario}`;
+      return `下一次在RealitV上,${scenario}`;
     },
     get unlocked() { return PlayerProgress.realityUnlocked(); }
   },
   {
     id: "l73",
-    text: "A long time ago in a distant galaxy far, far away, the cost scaling changed.",
+    text: "很久以前，在一个遥远、非常遥远的星系里，费用增长规则变了。",
     get unlocked() { return PlayerProgress.eternityUnlocked(); }
   },
   {
     id: "l74",
-    text: "Introducing a new feature: Reality Studies! Get in-game benefits for studying in real life!",
+    text: "隆重推出新功能：现实研究！在现实中学习，即可获得游戏内收益！",
     get unlocked() { return PlayerProgress.realityUnlocked(); }
   },
   {
     id: "l75",
     text:
-      `Here at Antimatter Dimensions, we pride ourselves in the quality of our products. For example: Did you know
-      that every Infinity Point is unique? That's right! They all have different personalities, their own feelings,
-      their own thoughts... I hope you can sleep well tonight, knowing this... Remember all of those Infinity
-      points you've spent? They had families, and they miss them... Look at what you've done. You're a monster.`,
+      `在《反物质维度》，我们为产品品质深感自豪。举个例子：你知道每一个无限点数都是独一无二的吗？没错！它们各有不同的性格、感情和思想……知道这些之后，希望你今晚还能睡得安稳……还记得自己花掉的那些无限点数吗？它们也有家人，而家人都很想念它们……看看你都做了什么。你这个怪物。`,
     get unlocked() { return PlayerProgress.infinityUnlocked(); }
   },
   {
     id: "l76",
-    text: "So, you've reached the prestige layer after Infinity? It's about time...",
+    text: "所以,你达到了威望的层次无限是时候了...",
     get unlocked() { return PlayerProgress.eternityUnlocked(); }
   },
   {
     id: "l77",
-    text: "Improve your perks through selective breeding and cutting edge epigenetics technology.",
+    text: "通过选择性繁殖和尖端遗传学技术改善你的优势。",
     get unlocked() { return PlayerProgress.realityUnlocked(); }
   },
   {
     id: "l78",
     text:
-      `Warning - Genetically Modified Perk Points are not suitable for; consumption, physical contact, inhalation,
-      exhalation, mental contact and scouring by both seen and unseen eyes. Do not put near a flammable,
-      inflammable, conducting, insulating, variable, biological or mechanical substance. Existence at your own risk.`,
+      `警告——转基因复兴点数不适合食用、身体接触、吸入、呼出、精神接触，也不适合被肉眼或不可见之眼反复端详。请勿将其置于可燃、易燃、导电、绝缘、可变、生物或机械物质附近。存在风险由你自行承担。`,
     get unlocked() { return PlayerProgress.realityUnlocked(); }
   },
   {
     id: "l79",
     text:
-      `The Intergalactic Antimatter Revenue Service, contrary to popular belief, does have the ability to pay taxes
-      on AM gained through non-scrupulous methods, ie anything not done via legally-mandated dimensions or modified
-      through challenge courses. Section NY-8N lists 3 specific methodologies - illegal news ticker giveaways,
-      unrecognised dimensions, and modifications to the fabric of space time - as well as a miscellaneous for any
-      unique AM methods that may pop up in the future. And although you will have to pay the top AM tax rate of 99%,
-      it can save you money in the long run - if you are forced to switch realities due to a celestial decision you
-      can gain a portion of the tax you paid back from the IARS as a tax deduction, as well as make a deduction to
-      pay for the arbiters who represent you. Of course, any [PLAYER REFERENCE NOT FOUND] worth their RM knows that
-      the real way to hide illegal profits of crime is  in personalised pocket dimensions, hyperspliced waveform
-      banks and nanoshells, which requires extensive R&D to implement. As such, reporting illegal AM gain is only
-      recommended if you're too rich to hide your gains, but too poor to hide your gains.`,
+      `与大众认知相反，星际反物质税务局确实允许你为通过不正当手段获得的反物质缴税，也就是任何并非来自法定维度、或经过挑战课程改造的收入。NY-8N 条款列出了三种具体方式：非法新闻滚动条赠礼、未经承认的维度，以及篡改时空结构；另设“其他”一项，以涵盖今后可能出现的独特反物质获取方式。虽然你必须按 99% 的最高反物质税率缴纳，但长远来看仍可能省钱：如果天神的一项决定迫使你切换现实，IARS 可将你已缴税款的一部分作为退税返还，你还可以扣除聘请仲裁代理人的费用。当然，任何配得上自己现实机器的[未找到玩家引用]都知道，隐藏非法犯罪所得的真正办法，是使用定制口袋维度、超拼接波形银行和纳米壳；只是这些技术需要投入大量研发才能实施。因此，只有当你富得无法藏住收益、却又穷得无法藏住收益时，我们才建议申报非法反物质收入。`,
     get unlocked() { return PlayerProgress.realityUnlocked(); }
   },
   {
     id: "l80",
     get text() {
-      return `"Average person produces ${format("3e999999996", 2)} antimatter a year" factoid actually just statistical
-      error. Average person produces 0 antimatter per year. "Developer Dimension" Georg, who lives in a cave &
-      produces over ${format("1e1000000000", 2)} each day, is an outlier and should not have been counted.`;
+      return `"豪华的人生产${format("3e999999996", 2)} 反物质一年"的事实 实际上是统计
+错误。 平均产量0 反物质每年。 "开发者维度住在洞穴里的格奥尔格
+生产结束${format("1e1000000000", 2)}每天,都是外人,不应该被计算在内。`;
     },
     get unlocked() { return PlayerProgress.hasBroken(); }
   },
   {
     id: "l81",
     text:
-      `The world is in chaos as the laws of math have been rewritten! Many things that were thought
-      to be infinite are now just really big numbers!`,
+      `数学定律遭到改写，世界陷入混乱！许多过去被认为
+无限的东西，如今不过是非常大的数字！`,
     get unlocked() { return PlayerProgress.hasBroken(); }
   },
   {
     id: "l82",
     get text() {
-      return `The Great Scribes of Antia have labored intensively for years. They were given a mammoth task from the
-      gods; write out an incomprehensibly long number. These scribes took turns, each writing out a few numbers a
-      second, writing day and night, for what seemed like an eternity. At last, after
-      ${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()}, they finally accomplished
-      the impossible. That week, when they went to worship their gods, they sent them a simple message: "What was
-      the purpose? What made our years of labor significant?" The gods responded duly: "We wanted to know how long
-      it would take to write out, for a statistic in our game."`;
+      return `安提亚的大抄写员们辛勤劳作了许多年。诸神交给他们一项艰巨任务：完整写出一个长得不可理喻的数字。抄写员轮班工作，每人每秒写下几个数字，日夜不停，仿佛经历了整个永恒。终于，在
+${TimeSpan.fromSeconds(Currency.antimatter.value.log10() / 3).toString()} 之后，他们完成了这项不可能的任务。那一周，当他们前去礼拜诸神时，只传去一条简单的信息：“这一切有何意义？我们多年的劳动究竟重要在哪里？”诸神郑重答道：“我们只是想知道，为了给游戏做一项统计，把它完整写出来需要多久。”`;
     },
     // 3 years of time to write
     get unlocked() { return Currency.antimatter.value.gte("1e777600"); }
@@ -774,373 +674,356 @@ export const newsPart3 = [
   {
     id: "l83",
     text:
-      `AD Patch Notes: Cleaned up the celestial problem Made Antimatter care about annihilation more Added mouths
-      Removed mouths Stopped unwanted interlopers from corporate takeovers of shops Fixed problem with newstickers
-      hanging in the air Dead replicanti remain in their galaxies Redefined interlopers to not include [REDACTED]
-      Tachyon Particles get stuck in the top left corner of the screen, obliterate time Added Coriolis effect to
-      Galaxy Spin Direction`,
+      `AD 补丁说明：清理了天神问题；让反物质更重视湮灭；添加了嘴；移除了嘴；阻止不速之客恶意收购商店；修复新闻条悬在空中的问题；死亡的复制器会留在原星系；重新定义“不速之客”，不再包括[已编辑]；超光速粒子会卡在屏幕左上角并抹除时间；为星系旋转方向加入科里奥利效应。`,
     get unlocked() { return Teresa.isUnlocked; }
   },
   {
     id: "l84",
     get text() {
-      return `For the record, you currently have ${player.news.specialTickerData.paperclips}
-      Useless Paperclips. You may want to spend them on something.`;
+      return `郑重记录：你目前拥有 ${player.news.specialTickerData.paperclips} 个
+无用回形针。或许该找个地方把它们花掉。`;
     },
     get unlocked() { return player.news.specialTickerData.paperclips > 0; }
   },
   {
     id: "l85",
     text:
-      `On opposite day, the new update is just -5 hours away. You begin increasing your Matter. Once you acquire a
-      huge abundance of Matter, you must become Infinitesimal. After increasing your wealth in Infinitesimal Points,
-      you can eventually Jiffy, the shortest unit of time. After enough time, your Jiffies will accumulate, and you
-      will Contract Time. Contracting Time will grant you enough of a boost to eventually Fantasy, the final layer
-      of maintenance. However, you find out that it was all a dream. Your Antimatter is safe and well, and the new
-      update is still just 5 hours away.`,
+      `在“反着来日”，新更新只剩 -5 小时就要发布。你开始增加物质。获得海量物质后，你必须变得无穷小。继续积累无穷小点数，你最终可以“瞬间”，也就是最短的时间单位。经过足够久，你的瞬间不断积累，于是你将“收缩时间”。收缩时间会提供足够的增益，让你最终进入“幻想”，维护层的最后阶段。然而，你发现这一切都只是一场梦。你的反物质安然无恙，而新更新依旧还要 5 小时才会发布。`,
     get unlocked() { return PlayerProgress.realityUnlocked(); }
   },
   {
     id: "l86",
     text:
-      `Hello, player. I'd like to play a game. In front of you is a pile of replicanti. They are currently frozen in
-      time, and cannot replicate. To your right is a computer playing Antimatter Dimensions on an empty save. You
-      must reach infinity. However, once you buy a 1st dimension, the replicanti will start replicating. As you know,
-      they replicate fast, and if they fill up the room you will suffocate. If you reach infinity before that, they
-      will be frozen again. The clock is ticking. Start now.`,
+      `你好，玩家。我想和你玩个游戏。你面前有一堆复制器，它们目前被冻结在时间中，无法复制。你的右侧有一台计算机，正以空白存档运行《反物质维度》。你必须抵达无限。然而，一旦购买第一维度，复制器便会开始复制。你知道它们复制得有多快；如果它们塞满房间，你就会窒息。若能在此之前抵达无限，它们将再次被冻结。时间正在流逝。现在开始。`,
     get unlocked() { return PlayerProgress.replicantiUnlocked(); }
   },
   {
     id: "l87",
     text:
-      `"To see a World in a Grain of Sand. And a Heaven in a Wild Flower. Hold Infinity in the palm of your hand.
-      And Eternity in an hour. And Reality in about 5 hours™️" ~Anti-William Blake `,
+      `“一沙一世界，一花一天堂。掌中握无限，
+刹那含永恒，现实约五小时后到™️。”——反威廉·布莱克 `,
     get unlocked() { return PlayerProgress.realityUnlocked(); }
   },
   {
     id: "l88",
     text:
-      `Our deepest apologies for the new glyph mechanic. The intent is to provide players with a sense of pride and
-      accomplishment for unlocking rare glyphs. We selected initial values based upon data from the final wave of
-      testing and other adjustments made to milestone rewards before launch. Among other things, we're looking at
-      average per-player credit earn rates on a daily basis, and we'll be making constant adjustments to ensure that
-      players have challenges that are compelling, rewarding, and of course attainable via gameplay.`,
+      `我们对全新的符文机制深表歉意。设计初衷，是让玩家在解锁稀有符文时获得自豪感与成就感。初始数值是根据最后一轮测试的数据，以及上线前对里程碑奖励所作的其他调整而确定的。除此之外，我们还会每日考察每位玩家的平均货币获取速度，并持续进行调整，确保玩家面对的挑战既引人入胜、回报丰厚，又当然能够通过正常游玩达成。`,
     get unlocked() { return PlayerProgress.realityUnlocked(); }
   },
   {
     id: "r1",
-    text: "This news message is 100x rarer than all the others.",
+    text: "这条新闻比其他新闻稀有 100 倍。",
     get unlocked() { return Math.random() < 0.01; }
   },
   {
     id: "p1",
-    text: "Is this a jojo reference?",
+    text: "这是 JOJO 梗吗？",
   },
   {
     id: "p2",
-    text: 'Die Zahlen gehen hoooch'
+    text: "数字涨涨涨——！"
   },
   /* eslint-disable max-len */
   {
     id: "ai1",
-    text: "If you are the game, then you can use the cheat to unlock a secret achievement...but it costs e1100 antimatter!?!"
+    text: "如果你是游戏,那么你可以利用欺骗来解锁一个秘密成就... 但代价是e1100反物质!?!"
   },
   {
     id: "ai2",
-    text: "\"Hm, I don't know how to fix this.\" - Someone who has not unlocked the achievement btw"
+    text: "“嗯，我不知道该怎么修。”——顺带一提，某个尚未解锁成就的人"
   },
   {
     id: "ai3",
-    text: "I thought the game was supposed to have a hard reset after eternity, but then I got randomized to start my first game with no save file \uD83D\uDE26",
+    text: "我以为游戏在永生后会很难重置,但后来我随机开始我的第一个没有保存文件的游戏QQ",
     get unlocked() { return PlayerProgress.eternityUnlocked(); }
   },
   {
     id: "ai4",
-    text: "I thought the update was 5 hours ago... I guess we'll have to put it back in 5 hours"
+    text: "我以为更新是5几小时前...我看来我们要放回去了5小时"
   },
   {
     id: "ai5",
-    get text() { return `Local man finds ${format(Number.MAX_VALUE, 2)} Planck volumes in his freezer.`; }
+    get text() { return `本地人发现${format(Number.MAX_VALUE, 2)}普朗克的冰柜里有很多卷`; }
   },
   {
     id: "ai6",
-    text: "ahah bad ticker suggestion"
+    text: "错误的提示"
   },
   {
     id: "ai7",
-    text: "I see you playing this game with an empty stomach and you're gonna start playing this game with an empty wallet."
+    text: "我看着你用空胃玩这个游戏 然后用空钱包开始玩这个游戏"
   },
   {
     id: "ai8",
-    text: "just start... clicking. dont even think about wasting time. just do it."
+    text: "开始... 点击 不要考虑浪费时间。 只要做到这一点。"
   },
   {
     id: "ai9",
-    text: "the idea that the 9th dimension creates the 8th dimension is crazy"
+    text: "九维创造八维的想法是疯狂的"
   },
   {
     id: "ai10",
-    text: "...does that mean the [REDACTED] dimension produces the [REDACTED] dimension?"
+    text: "……这是否意味着[已编辑]维度会生产[已编辑]维度？"
   },
   {
     id: "ai11",
-    text: "\"click here to buy a stack of paperclips\" (when clicked you get Rickroll)",
+    text: "\"点击这里购买一叠纸盘\" (点击时获得 Rickroll)",
     onClick() { window.open("https://www.youtube.com/watch?v=dQw4w9WgXcQ"); }
   },
   {
     id: "ai12",
-    text: "In my spare time I read the short stories by T. H. White."
+    text: "我空闲时间我阅读短篇小说T. H白色的 白色的 白色的"
   },
   {
     id: "ai13",
-    text: "Holy crap, that's pretty wild"
+    text: "天啊,这太疯狂了"
   },
   {
     id: "ai14",
-    text: "Extinction is not a real thing. You can't wear the same hat 24/7."
+    text: "灭绝并不存在。你总不能一天到晚戴着同一顶帽子。"
   },
   {
     id: "ai15",
-    text: "If you can read this you've escaped from the game."
+    text: "如果你能读到这个 你从游戏中逃脱了"
   },
   {
     id: "ai16",
-    text: "\"The hat trick I would love to see it\" - Noah Feldman"
+    text: "\"帽子戏法我- 诺亚·费尔德曼"
   },
   {
     id: "ai17",
-    text: "look at hevi fight riotously on the discord server"
+    text: "快看，Hevi 正在 Discord 服务器里闹腾着打架。"
   },
   {
     id: "ai18",
-    text: "I just stole the \"Anti\" flag from a biker gang and I am packing it with dynamite, dynamite, dynamite, dynamite..."
+    text: "我刚从摩托帮偷到\"反\"旗我装上炸药,炸药,炸药..."
   },
   {
     id: "ai19",
-    text: "No matter how much antimatter you have, the matter will always outweigh the anti-matter."
+    text: "不管多少钱反物质事情总是比反物质更严重"
   },
   {
     id: "ai20",
-    text: "Franklin sealed the Omega squared. Now you can seal the Omega any way you want."
+    text: "富兰克林封印了欧米伽的平方。现在你想怎么封印欧米伽都行。"
   },
   {
     id: "ai21",
-    text: "Is this the real 9th Dimension?"
+    text: "这就是真正的第 9 维度吗？"
   },
   {
     id: "ai22",
-    text: "Click here to exit the game"
+    text: "单击这里退出游戏"
   },
   {
     id: "ai23",
-    text: "This news ticker will now only AIR in the 9th dimension"
+    text: "本条新闻滚动条今后只在第 9 维度播出。"
   },
   {
     id: "ai24",
-    text: "The 9th dimension doesn't exist because it was suppressed by the 9th dimension."
+    text: "第 9 维度不存在，因为它被第 9 维度压制了。"
   },
   {
     id: "ai25",
-    text: "To matter or to antimatter, that is the question."
+    text: "物质还是反物质，这是个问题。"
   },
   {
     id: "ai26",
-    text: "After 8 years of production and unstable universes, Chaosium will cease to exist in 5 hours."
+    text: "历经 8 年开发与无数不稳定宇宙后，Chaosium 将在五小时后停止存在。"
   },
   {
     id: "ai27",
-    text: "Half of the problems in the 9th dimension don't even make sense. What are they even doing with all of that energy anyway?"
+    text: "第 9 维度有一半的问题根本说不通。话说回来，他们拿那么多能量到底在做什么？"
   },
   {
     id: "ai28",
-    text: "Wait, there's a nin--"
+    text: "等等,这里有个..."
   },
   {
     id: "ai29",
-    text: "Somewhere, a madman and his army of Trimps are tampering with Matter Dimensions."
+    text: "某处，一名疯子正带着他的 Trimps 大军篡改物质维度。"
   },
   {
     id: "ai30",
-    text: "Why is there so many attached to this number? It doesn't make sense."
+    text: "为什么这个数字后面跟着这么多东西？完全说不通。"
   },
   {
     id: "ai31",
-    text: "The news ticker is in the anti-news-ticker"
+    text: "新闻栏就在反新闻栏里。"
   },
   {
     id: "ai32",
-    text: "the 9th dimension doesn't exist because we are using nonary"
+    text: "九维并不存在,因为我们在使用非维度"
   },
   {
     id: "ai33",
-    text: "BREAKING NEWS: New research has shown that not one, not two, but three people can be said to have felt the same emotion as me when they read that as a ticker suggestion."
+    text: "突发新闻：最新研究显示，读到那条滚动消息投稿时，与我感受相同的人不止一个、两个，而是足足三个。"
   },
   {
     id: "ai34",
-    text: "Here's an explanation of my 'problematic mood' - it's explained in the news ticker!"
+    text: "下面解释一下我的“问题情绪”——新闻滚动条里已经写得很清楚了！"
   },
   {
     id: "ai35",
-    text: "Local crazy person tries selling anti-cookies"
+    text: "本地疯子试图卖反-cookies"
   },
   {
     id: "ai36",
-    text: "Welcome to Antimatter Dimensions: Source, the free to play sequel to the cult classic AD:GO."
+    text: "欢迎来到《反物质维度：起源》，邪典经典 AD:GO 的免费续作。"
   },
   {
     id: "ai37",
-    text: "A new hand touches your antimatter!"
+    text: "又有一只手碰到了你的反物质！"
   },
   {
     id: "ai38",
-    text: "Who are we, anyways?"
+    text: "话说回来，我们是谁？"
   },
   {
     id: "ai39",
-    text: "We are the people who actually matter"
+    text: "我们是真正重要的人"
   },
   {
     id: "ai40",
-    text: "Matter?  Not even a hint."
+    text: "物质？连影子都没有。"
   },
   {
     id: "ai41",
-    text: "I am the news guy, I make news. You don't read this? Well you'll just have to wait until you look in the mirror."
+    text: "我是新闻人，我负责写新闻。你不读？那就等到照镜子时再看吧。"
   },
   {
     id: "ai42",
-    text: "\"BOO!\" (news ticker moves 90 degrees)"
+    text: "\"boo!\" (新闻提示器移动)90学位)"
   },
   {
     id: "ai43",
-    text: "BUY A JAR OF STICKERS, HIGH QUALITY STICKERS, GREAT QUALITY STICKERS!"
+    text: "买A罐装贴纸 优质贴纸 优质贴纸"
   },
   {
     id: "ai44",
-    text: "I made news, you read it."
+    text: "我新闻,你读它。"
   },
   {
     id: "ai45",
-    text: "I like news."
+    text: "我喜欢新闻。"
   },
   {
     id: "ai46",
-    text: "I don't make news."
+    text: "我不要做新闻。"
   },
   {
     id: "ai47",
-    text: "YOU MAKE NEWS AND I GET THE [REDACTED] NEWS"
+    text: "你做新闻和我获取[已编辑]新闻"
   },
   {
     id: "ai48",
-    text: "The term \"Anti-infinity\" is a verb and cannot be a noun. Learn about its usage here."
+    text: "“反无限”是动词，不能作名词。点击此处了解正确用法。"
   },
   {
     id: "ai49",
-    text: "And now, for the shopping list!"
+    text: "接下来播报购物清单！"
   },
   {
     id: "ai50",
-    text: "The 9th dimension is clearly real! It's just not in our dimension."
+    text: "第 9 维度显然存在！只是不在我们的维度里。"
   },
   {
     id: "ai51",
-    text: "I tried searching on google for the phrase \"9th dimension,\" and I'm okay with saying that, because it describes a very real thing."
+    text: "我尝试在google上搜索“第9维”这个短语,我说得没错,因为它描述的很真实"
   },
   {
     id: "ai52",
-    text: "You have no power here."
+    text: "你在这里没有权力。"
   },
   {
     id: "ai53",
-    text: "Some people had to settle for 10 dimensions because they couldn't break infinity. Big Crunch turned out to be just a short space in time."
+    text: "有些人无法突破无限，只好满足于 10 个维度。所谓大坍缩，结果不过是时间中的一小段空间。"
   },
   {
     id: "ai54",
-    text: "There once was a young man in a strange land, and he dreamed of a universe filled with possibilities. One day, he asked his mother \"What's Expansion like?\" Her reply was \"Expansion times back then were unbalanced, and I said that's why you can't have equal amounts of matter and antimatter."
+    text: "从前，异乡有个年轻人，梦想着一个充满可能性的宇宙。一天，他问母亲：“扩张是什么样的？”母亲回答：“那时的扩张并不平衡，所以物质与反物质才无法等量存在。”"
   },
   {
     id: "ai55",
-    text: "Market research firm tries to explain why some commodities don't perform as expected. Market research firm herself can't figure out why."
+    text: "市场研究公司试图解释某些商品为何表现不及预期。市场研究公司自己也没弄明白原因。"
   },
   {
     id: "ai56",
-    text: "Bid your antimatter today!"
+    text: "今天就来竞拍反物质吧！"
   },
   {
     id: "ai57",
-    text: "I am Alpha Centauri, Prime 001. My research has found that if you are alive in the 9th dimension, evil has taken over your dimension and is attempting to enact its plan to take over your mind and reverse time. You must do everything in your power to stop this plan from being implemented, now."
+    text: "我阿尔法半人马座,正版001我的研究发现,如果你活在第九维度,邪恶已经占据了你的维度,并试图制定计划,来控制你的思维和反向时间。 你必须尽全力阻止这个计划 现在"
   },
   {
     id: "ai58",
-    text: "Stand by and unlock the 9th dimension for a secret achievement."
+    text: "做好准备，解锁第 9 维度即可获得一个隐藏成就。"
   },
   {
     id: "ai59",
-    text: "I fix bugs in 5 hours"
+    text: "我正在修复错误5小时"
   },
   {
     id: "ai60",
-    text: "If you're reading this, that means you can read this."
+    text: "如果你读这个,这意味着你可以读这个。"
   },
   {
     id: "ai61",
-    text: "Uhh... Hi. Could you tell me your name?"
+    text: "呃……你好。能告诉我你的名字吗？"
   },
   {
     id: "ai62",
-    text: "Uh, no. This is too big for a QR code."
+    text: "呃，不行。这个内容太大，塞不进二维码。"
   },
   {
     id: "ai63",
-    text: "(right to left move it make)"
+    text: "(右左移动它做)"
   },
   {
     id: "ai64",
-    text: "Oh no the antimatter is coming for us!"
+    text: "不好，反物质冲我们来了！"
   },
   {
     id: "ai65",
-    text: "Why is there so much antimatter in this world? For a start, it's all produced by the antimatter factories on Earth. Secondly, the factories on"
+    text: "这个世界为什么有这么多反物质？首先，它们全由地球上的反物质工厂生产。其次，那些工厂位于"
   },
   {
     id: "ai66",
-    text: "It's nothing personal, bro. -All villager types"
+    text: "这不是私人恩怨,兄弟 - 所有村民类型"
   },
   {
     id: "ai67",
-    text: "I tried my best to read those tiny, handwritten messages, but whoever designed scythes hated me and stuck them in a corner. -Porygon-Z"
+    text: "我已经尽力去读那些细小的手写信息了，可设计镰刀的人一定恨我，偏把它们塞在角落里。——多边兽乙型"
   },
   {
     id: "ai68",
-    text: "Hmm... I don't know how I ended up here. I don't even know if I'm supposed to be here. I just sit here and imagine what could have been if I hadn't stopped. Oh god, what could have been..."
+    text: "垛...我不知道怎样我最后在这里。我甚至不知道,如果我应该在这里我坐在这里,想象一下如果我没有停下来。 哦,上帝,什么可能已经..."
   },
   {
     id: "ai69",
-    text: "Aw shucks, I finally hacked it enough to get to the C21 unlock, boss!"
+    text: "胡说八道我终于黑到了C21的锁上 老大"
   },
   {
     id: "ai70",
-    text: "Купил мужик антиматерию"
+    text: "有个男人买了反物质"
   },
   {
     id: "ai71",
-    text: "So you're telling me that I can post here, watch the titanic twice, come back and not be able to post?"
+    text: "所以我能在这里发帖，去看两遍《泰坦尼克号》，回来以后反而不能发了？"
   },
   {
     id: "ai72",
-    text: "The last update was 5 hours ago. There is no next update, because the last update was 5 hours ago. We will update our podcast in 5 hours to cover the entire topic of 5 hours, because this is the last podcast ever, everyone knows that the update is always 5 hours away, but in reality it's more like 1-2-3-4-5-6-7-8-9-10 minutes away, but in our heads it's closer to an actual accurate update date, like 5 hours away but with a few tickspeed upgrades."
+    text: "上次更新是在五小时前。没有下次更新，因为上次更新是在五小时前。我们将在五小时后更新播客，用整期节目讨论“五小时”这个完整议题，因为这是史上最后一期播客。人人都知道，更新永远还有五小时；但实际上，它大概只剩 1-2-3-4-5-6-7-8-9-10 分钟。只是在我们脑海中，它更接近一个真正准确的更新日期——比如五小时后，只不过附带几次计数频率升级。"
   },
   {
     id: "ai73",
-    text: "Yep. You. Get. Over. Your. Antidimensions."
+    text: "没错。就是你。快去。克服。你的。反维度。"
   },
   {
     id: "ai74",
-    get text() { return `Ad bonus: $${format(Number.MAX_VALUE, 2)} (random team)`; }
+    get text() { return `附加奖金:美元${format(Number.MAX_VALUE, 2)}(狂野队)`; }
   },
   {
     id: "ai75",
-    text: "Pass me that history, please"
+    text: "请把历史递给我"
   }
 ];
