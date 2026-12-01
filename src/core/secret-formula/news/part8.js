@@ -14,733 +14,733 @@ function newsAnimSpd(seconds) {
 export const newsPart8 = [
   {
     id: "ai816",
-    text: "The challenge of finding the ninth dimension has been solved. The universe is now your personal hell."
+    text: "寻找第九维的挑战已经解决。宇宙现在是你个人的地狱。"
   },
   {
     id: "ai817",
-    text: "\"That's not how you're supposed to play the game\" - Mee6"
+    text: "“这不是你应该玩游戏的方式” - Mee6"
   },
   {
     id: "ai818",
-    text: "It's Saturday, you're going to celebrate by making some really great music videos, maybe even a hit song. Then, you're going to take a walk along the beach. You'll see a huge wave, and you'll both be washed up. Your friends are waiting for you. \"Oh you want to go, take a look around!\", but don't actually go look around, you're too close to the action."
+    text: "今天是星期六，您将通过制作一些非常棒的音乐视频来庆祝，甚至可能是一首热门歌曲。然后，您将沿着海滩散步。你会看到巨大的波浪，然后你们都会被冲走。你的朋友正在等你。 “哦，你想去，看看周围！”，但实际上不要四处看看，你离动作太近了。"
   },
   {
     id: "ai819",
-    text: "Hevi has the best newsticker! GIVE HIM THE CRUNCH"
+    text: "Hevi 有最棒的新闻滚动条！让他大坍缩！"
   },
   {
     id: "ai820",
-    text: "By now you've seen a ton of news tickers, and you've probably seen the big news: The news ticker has been banned in this server."
+    text: "到目前为止，您已经看到了大量的新闻滚动条，并且您可能已经看到了重大新闻：新闻滚动条已在此服务器中被禁止。"
   },
   {
     id: "ai821",
-    text: "For example, if A is the square root of 3, then B is the square root of 2, therefore C is the square root of -2, therefore D is the cube root of -2, therefore E is the square root of 3, therefore F is the square root of 3, therefore G is the square root of 3, therefore and so on."
+    text: "例如，如果A是3的平方根，则B是2的平方根，因此C是-2的平方根，因此D是-2的立方根，因此E是3的平方根，因此F是3的平方根，因此G是3的平方根，因此等等。"
   },
   {
     id: "ai822",
-    text: "Positrons are those tiny, round, highly charged particles that are found in the nucleus of most living organisms. They are used to detect light, and are sometimes used to measure the distance between people and the moon."
+    text: "正电子是在大多数生物体的细胞核中发现的微小、圆形、带高电荷的粒子。它们用于探测光，有时用于测量人与月球之间的距离。"
   },
   {
     id: "ai823",
-    text: "There's only 4 types of people in this world: those who make games, those who make news, and those who make news again."
+    text: "这个世界上只有4类型的人：做游戏的人、做新闻的人、再做新闻的人。"
   },
   {
     id: "ai824",
-    text: "If you have any questions or concerns regarding the game, please don't hesitate to ask. We are here to help."
+    text: "如果您对游戏有任何疑问或疑虑，请随时询问。我们随时为您提供帮助。"
   },
   {
     id: "ai825",
-    text: "You must obtain a certain amount of antimatter in order to complete this challenge."
+    text: "你必须获得一定数量的反物质才能完成这一挑战。"
   },
   {
     id: "ai826",
-    text: "The number of dimensions is nothing. It's just the number of dimensions. But what if you transformed every number into a letter? That would be a lot of letters?"
+    text: "维度的数量不算什么。这只是维数。但如果你把每个数字都转换成一个字母呢？那会是很多字母吗？"
   },
   {
     id: "ai827",
-    text: "The following is an extract from my upcoming book, More Than Just 5: Building a Better You. It's 200 pages long, and it's on Amazon for $22.99. Click here to buy it now."
+    text: "以下是我即将出版的新书《不仅仅是 5：打造更好的你》的摘录。它有 200 页长，在亚马逊上售价为 $22.99。单击此处立即购买。"
   },
   {
     id: "ai828",
-    text: "SOME people are claiming they saw a UFO in the sky. Others say they saw a spaceship. Still others claim to have been abducted by the government and flown to some undisclosed location."
+    text: "有些人声称他们在天空中看到了不明飞行物。其他人说他们看到了一艘宇宙飞船。还有一些人声称被政府绑架并飞往某个秘密地点。"
   },
   {
     id: "ai829",
-    text: "The second half of the game is basically just long, long stretches of nothing where nothing happens. There's also a third challenge that you have to complete at some point in the game where you basically just skip a few seconds of nothing happening until the seconds are too late and you have to complete another challenge to get them."
+    text: "比赛的后半段基本上只是很长，很长的一段时间什么都没有发生。 还有第三个挑战，你必须在游戏的某个时刻完成，你基本上只需跳过几秒钟什么也没发生，直到秒数太晚，你必须完成另一个挑战才能获得它们。"
   },
   {
     id: "ai830",
-    text: "This is a news ticker, so if you tap this you're indicating that you wish to have your news ticker speed increased."
+    text: "这是一个新闻滚动条，因此如果您点击此按钮，则表明您希望提高新闻滚动条速度。"
   },
   {
     id: "ai831",
-    text: "The following is based on my personal experience with the game \"Antimatter Dimensions\" and may not be 100% true."
+    text: "以下内容基于我个人游玩《反物质维度》的经历，未必 100% 准确。"
   },
   {
     id: "ai832",
-    text: "This is the third part of the two part series on the pros and cons of body positivity."
+    text: "这是关于身体积极性的利弊的两部分系列的第三部分。"
   },
   {
     id: "ai833",
-    text: "The phrases \"Hevi dies in the 9th Dimension\" and \"I'll never let you down\" are two of the most important phrases in the game."
+    text: "“Hevi dies in the 9th Dimension”和“I 'll never let you down”是游戏中最重要的两个短语。"
   },
   {
     id: "ai834",
-    text: "It's been proven that not drinking water increases your risk of dying from antimatter annihilation."
+    text: "事实证明，不喝水会增加因反物质湮灭而死亡的风险。"
   },
   {
     id: "ai835",
-    text: "I'm a time traveler. I'm supposed to be going back in time to change history. But since I'm the one who's supposed to do it, I don't know what I should do. My present timeline doesn't include time that's supposed to be gone."
+    text: "我是时间旅行者。 我应该回到过去改变历史。 但既然我应该这么做，我不知道该怎么办。 我目前的时间表不包括应该消失的时间。"
   },
   {
     id: "ai836",
-    text: "A conference on artificial intelligence and human enhancement has been cancelled after someone announced that the talk was on how to turn a profit off of illegal downloads of the game \"Antimatter Dimensions\"."
+    text: "在有人宣布谈论如何从非法下载游戏“反物质维度”中获利后，一场关于人工智能和人类增强的会议被取消。"
   },
   {
     id: "ai837",
-    text: "When you're done playing, take your save with you and go to main menu. You can do that by tapping the big scary \"X\" button, or by going into options and changing \"Reset the game for new save\" to \"Reset the game for old save\"."
+    text: "游戏结束后，请随身携带优惠并转到主菜单。 您可以通过点击可怕的大“X”按钮，或进入选项并将“重置游戏以进行新保存”更改为“重置游戏以进行旧保存”来完成此操作。"
   },
   {
     id: "ai838",
-    text: "The most popular game on the App Store, Flappy Bird, has been secretly rewritten in C# to avoid detection."
+    text: "App Store 上最受欢迎的游戏《Flappy Bird》已被悄悄改用 C# 重写，以免遭人识破。"
   },
   {
     id: "ai839",
-    text: "About this mod Replaces the full version of the game with a longer intro, random news tickers and a companion voiced by the voice actor from the Harry Potter movies."
+    text: "关于此模块将游戏的完整版本替换为更长的介绍、随机新闻快讯和由哈利·波特电影中的配音演员配音的伴侣。"
   },
   {
     id: "ai840",
-    text: "kajfik is a master welder and will soon have his own news"
+    text: "kajfik是一名焊接大师，很快就会有自己的消息"
   },
   {
     id: "ai841",
-    text: "I am the most hated man on the planet! I have the power to change the course of history, and I will use it to my advantage. The people who died trying to stop me, and their sacrifice will forever be remembered in infinities of infinities. But if you oppose me, you will die along with you. You can either accept defeat and move on, or you can rise up through the ranks, become a legend, and become the most hated man in the history."
+    text: "我是这个星球上最讨厌的人！ 我有改变历史进程的力量，我将利用它来发挥我的优势。 那些为了阻止我而死去的人，他们的牺牲将永远被无限地铭记。 但如果你反对我，你就会和你一起死去。 你可以接受失败并继续前进，也可以通过排名上升，成为传奇，成为历史上最讨厌的人。"
   },
   {
     id: "ai842",
-    text: "Antimatter is like a young woman. She is looking for a man, and he runs into the woods. She dies of exposure soon after. His remains are found several miles away. Some say the universe was blown apart, others say he was swallowed by the universe, but the matter people know him!"
+    text: "反物质就像一个年轻的女人。 她在找一个男人，他跑进了树林。 她很快就死于暴露。 他的遗体在几英里外被发现。 有人说宇宙被吹散了，有人说他被宇宙吞噬了，但问题是人们认识他！"
   },
   {
     id: "ai843",
-    text: "I think I might have gotten the password for the 9th dimension, if only I hadn't deleted it."
+    text: "我想我可能已经获得了第 9 维度的密码，如果我没有删除它就好了。"
   },
   {
     id: "ai844",
-    text: "A group of people that worships Atreides have started a new faith, claiming to be a \"religion of tolerance\". Their website claims that it is \"a religion of inclusion\" and that it promotes tolerance and diversity. All of its members seem to be Christians, although they never mentioned them by name."
+    text: "一群崇拜阿崔迪斯的人开始了一种新的信仰，声称自己是“宽容的宗教”。 他们的网站声称这是一种“包容的宗教” ，并促进宽容和多样性。 其所有成员似乎都是基督徒，尽管他们从未提到过他们的名字。"
   },
   {
     id: "ai845",
-    text: "A new cryptocurrency, called ΔX, has been found. It has the potential to change everything about how we live our lives, and the world. However, it has one major flaw: it has a flaw for the people."
+    text: "发现了一种名为ΔX的新加密货币。 它有可能改变我们生活方式和世界的一切。 然而，它有一个主要缺陷：它对人民有一个缺陷。"
   },
   {
     id: "ai846",
-    text: "With the release of the new Android Pay app, the world will finally come to a close."
+    text: "随着全新Android Pay应用的发布，世界终将走到尽头。"
   },
   {
     id: "ai847",
-    text: "I'm not sure if it's just me but when you type something long enough it sounds like a helicopter"
+    text: "我不确定是不是我，但当你键入足够长的内容时，听起来像是直升机"
   },
   {
     id: "ai848",
-    text: "If someone were to add the word \"infinity\" to the end of every sentence in the English version of the game, it would become \"Infinity Challenge: Infinity Edition\"."
+    text: "如果有人在游戏英文版的每个句子的结尾加上“infinity”这个词，就会变成“Infinity Challenge: Infinity Edition”。"
   },
   {
     id: "ai849",
-    text: "Are you ready for some bad news?"
+    text: "你准备好迎接一些坏消息了吗？"
   },
   {
     id: "ai850",
-    text: "I don't know if you've heard this but it's true: You can walk into a bar and get the same beer twice in a row, and get the same amount of alcohol."
+    text: "我不知道你是否听说过这一点，但这是真的：你可以走进酒吧，连续两次喝同样的啤酒，得到同样数量的酒精。"
   },
   {
     id: "ai851",
-    text: "This is the magic sauce that marinades foods and turns them into something delicious. It is used in a wide variety of recipes, and can also be made by mixing together regular mustard and water. The sauce can be a little bit spicy, but it is well worth the risk. It is also very nutritious, providing lots of potassium, magnesium, and vitamin D3."
+    text: "这是一种神奇的酱汁，可以腌制食物并将其变成美味的东西。 它用于各种各样的食谱，也可以通过将普通芥末和水混合在一起制成。 酱汁可能有点辣，但非常值得冒险。 它也非常有营养，提供大量的钾、镁和维生素D3。"
   },
   {
     id: "ai852",
-    text: "IMPORTANT NEWS: We have just been informed by the manufacturer of this news-ticker, and as a result, all of our future news-tickers will now also be made from scratch!"
+    text: "重要消息：新闻滚动条的制造商刚刚通知我们，今后所有新闻滚动条也都会从零开始制作！"
   },
   {
     id: "ai853",
-    text: "The second half of the year is upon us, and with it comes a new craze. People are trying new things, experimenting with new products, and creating new things of themselves. One such craze has swept across the land. The people of this land have embraced this craze, and have created a new religion, one that worships the god of this land, Inigo Montoya."
+    text: "今年下半年即将到来，随之而来的是新的热潮。 人们正在尝试新事物，尝试新产品，并创造自己的新事物。 一股这样的热潮席卷了这片土地。 这片土地上的人们已经接受了这种热潮，并创造了一种新的宗教，一种崇拜这片土地之神伊尼戈·蒙托亚（ Inigo Montoya ）的宗教。"
   },
   {
     id: "ai854",
-    text: "The official website for the upcoming game, Antimatter Dimensions 2: it's like antimatter dimensions, but with a dash of Discord and a dash of Adele."
+    text: "即将推出的游戏《反物质维度 2》的官方网站：它就像反物质维度，但带有一点不和谐和一点阿黛尔。"
   },
   {
     id: "ai855",
-    get text() { return `Is the Big Crunch the end of the world? No, it's the beginning of a new era. The era will last for ${format(Number.MAX_VALUE, 2)} days.`; }
+    get text() { return `大坍缩是世界末日吗？不，它是新时代的开端。这个时代将持续 ${format(Number.MAX_VALUE, 2)} 天。`; }
   },
   {
     id: "ai856",
-    text: "The only 'right' way to play a game is to not play at all, right? That's what anti-jokes are all about. — Anti-joker"
+    text: "玩游戏唯一“正确”的方式就是根本不玩，对吧？这就是反笑话的意义所在。— 反小丑"
   },
   {
     id: "ai857",
-    text: "The Bulletin of the Atomic Scientists has just announced the existence of a second class of particles, which are named after the characters from Ghostbusters."
+    text: "《原子科学家公报》刚刚宣布存在第二类粒子，它们以《捉鬼敢死队》中的角色命名。"
   },
   {
     id: "ai858",
-    text: "We are currently in the process of turning the planet into a Comfort Zone for the people. It will be complete in 10 hours."
+    text: "我们目前正在将地球变成人们的舒适区。它将在 10 小时内完成。"
   },
   {
     id: "ai859",
-    text: "I'm gonna leave my milk here for a couple seconds. ♥"
+    text: "我要把牛奶留在这里几秒钟。♥"
   },
   {
     id: "ai860",
-    text: "And then there was Jesus, and Hevi, and Hevi was with Him; and the sea gave up its monthly cycle, and it was a great gale. And Hevi and Jesus went up into heaven; and Hevi was filled with the Holy Spirit. And Hevi was clothed with angels, and was numbered with them. And Hevi was taken up into heaven, and glorified and was exalted, and was numbered with them, and was called Wonderful; and His angels rejoiced."
+    text: "然后是耶稣和Hevi，Hevi和他在一起；大海停止了每月的循环，刮起了大风。Hevi和耶稣升天了。Hevi就被圣灵充满了。Hevi披着天使的外衣，也被数列在天使之中。Hevi被提到天上，得了荣耀，被高举，与他们同列，称为奇妙；他的天使们都很高兴。"
   },
   {
     id: "ai861",
-    text: "You will probably spend most of your day reading news ticker suggestions here."
+    text: "您可能会花一天的大部分时间在这里阅读新闻滚动条建议。"
   },
   {
     id: "ai862",
-    text: "The Fremen race of animals are a race of people who live in harmony with the earth, and thus are quite different from the other races of animals. Their society is based around hunting and gathering, and they are also highly spiritual people. They have many beliefs and practices that are in direct contrast to most other races of animals, such as eating meat and using stone tools. They also seem to be quite superstitious, as evidenced by the fact that they are known to perform..."
+    text: "弗里曼动物种族是与地球和谐相处的人类种族，因此与其他动物种族有很大不同。他们的社会以狩猎和采集为基础，他们也是高度精神化的人。他们有许多与大多数其他动物种族截然不同的信仰和做法，例如吃肉和使用石器。他们似乎也相当迷信，事实证明他们的表演......"
   },
   {
     id: "ai863",
-    text: "What if... the universe was just a ruse to keep the people in line? ...actually, no, it was actually intended, the universe was designed to keep the people in line. The problem was the people couldn't handle the idea of an outside force manipulating their lives, and ended up breaking out into uncontrolled chaos, eventually leading to thermonuclear annihilation."
+    text: "如果……宇宙只是一个让人们遵守规则的诡计呢？......实际上，不，这实际上是有意的，宇宙是为了让人们保持一致而设计的。问题是人们无法接受外部力量操纵他们生活的想法，最终陷入不受控制的混乱，最终导致热核毁灭。"
   },
   {
     id: "ai864",
-    text: "If you're reading this, you probably shouldn't have. If you aren't, then you probably should."
+    text: "如果你正在读这篇文章，你可能不应该读。如果你不是，那么你可能应该这样做。"
   },
   {
     id: "ai865",
-    text: "I'm a time traveler. I can tell you the history of the world. But, I can't tell you the future. That's why I'm here, to tell you the future. The future is an ever- expanding pile of past, present, and future, and it'll never stop growing. There's so much history, so little time. There's so much history, but it won't stop growing. Then, there's this, and then there's that, and then..."
+    text: "我是一个时间旅行者。我可以告诉你世界的历史。但是，我不能告诉你未来。这就是我来这里的原因，告诉你未来。未来是不断扩大的过去、现在和未来的堆砌，而且永远不会停止增长。历史如此悠久，时间却如此短暂。历史悠久，但它不会停止增长。然后，还有这个，然后还有那个，然后……"
   },
   {
     id: "ai866",
-    text: "A new, improved and more secure version of Antimatter Dimensions is now available: Antimatter Dimensions 2."
+    text: "现已推出改进且更安全的反物质维度新版本：反物质维度 2。"
   },
   {
     id: "ai867",
-    text: "In the beginning, there was nothing. Then the great Hevi made the game, and there was nothing to play with it."
+    text: "一开始，什么都没有。然后伟大的Hevi做了这个游戏，就没有什么可玩的了。"
   },
   {
     id: "ai868",
-    text: "Would you recommend Antimatter Dimensions to a friend? Yes"
+    text: "您会向朋友推荐反物质维度吗？是的"
   },
   {
     id: "ai869",
-    text: "\"We have 3 kinds of news: warnings, nudges and shade jokes."
+    text: "“我们有 3 种新闻：警告、轻推和阴暗笑话。"
   },
   {
     id: "ai870",
-    text: "I love you bro!"
+    text: "我爱你兄弟！"
   },
   {
     id: "ai871",
-    text: "I'm going to keep this short, because I don't have a much to say."
+    text: "我将长话短说，因为我没什么可说的。"
   },
   {
     id: "ai872",
-    text: "A large number of anti-kafawis are taking part in the Antimatter Goodies competition. Here's how you can win: 1. Make a suggestion 2. Give away the beta key 3. Tell me what you think about the game 4. Don't put it in the game yet (it's already there, you can't delete it) 5. Don't put it in the game yet (it's already in the game) 6. Don't put it in the game"
+    text: "大量反卡法维人正在参加反物质好东西竞赛。您可以通过以下方式获胜：1。提出建议2。赠送测试版密钥 3。告诉我你对《4》这款游戏的看法。暂时不要把它放入游戏中（它已经在那里了，你无法删除它）5。暂时不要放入游戏中（游戏中已经有）6。不要将其放入游戏中"
   },
   {
     id: "ai873",
-    text: "THe recipe for Crispy Shrimp is one of the most unique and favorite of all time! Crispy shrimp are known to be one of the best in all of food! This recipe is a must try in your favorite Italian restaurant!"
+    text: "脆皮虾的食谱是有史以来最独特和最受欢迎的食谱之一！脆皮虾被誉为所有食物中最好的之一！这个食谱是你最喜欢的意大利餐厅必须尝试的！"
   },
   {
     id: "ai874",
-    text: "After you have made 1 antimatter, go to the menu and press reset."
+    text: "制作完 1 反物质后，进入菜单并按重置。"
   },
   {
     id: "ai875",
-    text: "I think you know where this is going."
+    text: "我想你知道这是怎么回事。"
   },
   {
     id: "ai876",
-    text: "The catch? You have to be online for less than 5 hours to claim your reward."
+    text: "收获是什么？您的在线时间必须少于 5 小时才能领取奖励。"
   },
   {
     id: "ai877",
-    text: "Tetris was made by Hevi"
+    text: "俄罗斯方块是由 Hevi 制作的"
   },
   {
     id: "ai878",
-    text: "What if instead of making antimatter, we're actually removing it?"
+    text: "如果我们不是制造反物质，而是实际上将其去除怎么办？"
   },
   {
     id: "ai879",
-    text: "The new instalment in the long running series, Antimatter Dimensions - Exotic Matter Dimensions. Experience the most bizarre and wonderful worlds of Antimatter Dimensions with your Friends, or conquer the world in a single galaxy with hundreds of rivals in a single galaxy, all in under an hour."
+    text: "长篇系列的新作，反物质维度 - 奇异物质维度。与您的朋友一起体验反物质维度中最奇异、最美妙的世界，或者在一个星系中与数百个对手一起征服一个星系中的世界，所有这些都在一小时内完成。"
   },
   {
     id: "ai880",
-    text: "I hope you're ready for the big news, because that's the big news. The antimatter is spilling all over the place, and it's blowing up the neighborhood."
+    text: "我希望你已经准备好迎接这个大新闻，因为这就是大新闻。反物质溢出到各处，并炸毁了附近地区。"
   },
   {
     id: "ai881",
-    text: "You must get 33,333,333 IP to see this message",
+    text: "您必须获得 33,333,333 无限点数 才能看到此消息",
     get unlocked() { return Currency.infinityPoints.gte(33333333); }
   },
   {
     id: "ai882",
-    text: "You might think these are jokes, but trust us, you'll be shocked how much you'll love them after you read them!"
+    text: "您可能认为这些是笑话，但相信我们，读完它们后您会惊讶地发现您会多么喜欢它们！"
   },
   {
     id: "ai883",
-    text: "The God-Emperor himself, Hevi, the creator of balance, has a super secret achievement. It is to go flip your superflat apprenticed flatmate!"
+    text: "神帝本人，平衡的创造者Hevi，有着超级秘密的成就。是去翻转你的超扁平学徒室友！"
   },
   {
     id: "ai884",
-    text: "Sonic was born without a heart... but that didn't stop him from being a genius"
+    text: "索尼克生来就没有心脏……但这并没有阻止他成为天才"
   },
   {
     id: "ai885",
-    text: "The most common question I get is \"can i just skip the ads and get true\" and the answer is always a resounding NO. The reason being, ad revenue is just too damn high to overcome the cost of maintaining the servers, plus the fact that most players just don't care."
+    text: "我收到的最常见的问题是“我可以跳过广告并获得真实的结果吗”，而答案总是响亮的“不”。原因是，广告收入太高了，无法克服维护服务器的成本，而且大多数玩家根本不在乎。"
   },
   {
     id: "ai886",
-    text: "You haven't unlocked the ninth dimension yet? Just hold M and DROP."
+    text: "你还没有解锁第九维度吗？只需按住 M 并放下即可。"
   },
   {
     id: "ai887",
-    text: "The Great Matter War was a close one. The matter victory was short lived, the antimatter victory was not. The matter people saw too much, the antimatter people too weak, and the war was won."
+    text: "伟大的物质战争是一场势均力敌的战争。物质的胜利是短暂的，反物质的胜利则不然。物质人看到太多，反物质人太弱，战争胜利了。"
   },
   {
     id: "ai888",
-    text: "Turing-complete game about providing the update"
+    text: "关于提供更新的图灵完备游戏"
   },
   {
     id: "ai889",
-    text: "New research suggests that the more antimatter we make, the more matter we'll have"
+    text: "新研究表明，我们制造的反物质越多，我们拥有的物质就越多"
   },
   {
     id: "ai890",
-    text: "What is the meaning of life?"
+    text: "生命的意义是什么？"
   },
   {
     id: "ai891",
-    text: "You have enough antimatter to craft a new prestige layer! Prestige Layers are great."
+    text: "您有足够的反物质来制作新的声望层！Prestige Layers 很棒。"
   },
   {
     id: "ai892",
-    text: "The beta testers for Antimatter Dimensions 2 are the most loyal, most dedicated, and most implacable group of people I've ever met. They're also possibly the laziest, most self-indulgent bunch of people I've ever met."
+    text: "Antimatter Dimensions 2 的 Beta 测试人员是我见过的最忠诚、最敬业、最不妥协的一群人。他们也可能是我见过的最懒惰、最自我放纵的一群人。"
   },
   {
     id: "ai893",
-    text: "Shocking new study reveals that the more time you spend on the internet, the more likely you are to get starstruck."
+    text: "令人震惊的新研究表明，你花在互联网上的时间越多，你就越有可能追星。"
   },
   {
     id: "ai894",
-    text: "When you are done playing, and wish to play again, you should start a new game."
+    text: "当您玩完游戏并希望再次玩时，您应该开始新游戏。"
   },
   {
     id: "ai895",
-    text: "I don't know about you, but I don't buy paperclips."
+    text: "我不了解你，但我不买回形针。"
   },
   {
     id: "ai896",
-    text: "Hevipelle uses replicanti to speed up game speed.",
+    text: "Hevipelle 使用复制器 来加快游戏速度。",
     get unlocked() { return PlayerProgress.replicantiUnlocked(); }
   },
   {
     id: "ai897",
-    text: "So let's say you're making a game. You're making a singleton. You're making a game that's gonna be played offline. What happens when you play it? It crashes. What happens when you play it? It crashes more. What happens when you play it? You lose your save."
+    text: "假设您正在制作一款游戏。你正在创建一个单身人士。您正在制作一款可以离线玩的游戏。当你玩它时会发生什么？它崩溃了。当你玩它时会发生什么？更容易崩溃。当你玩它时会发生什么？你失去了你的保存。"
   },
   {
     id: "ai898",
-    text: "This is what happens when you OVER-RELY on your \"fake it til you make it\" attitude."
+    text: "当你过度依赖“假装成功”的态度时，就会发生这种情况。"
   },
   {
     id: "ai899",
-    text: "This is the fifth part of a two-part series looking at how science and magic are linked. Part one will be published on 5 October, part two will be published on 24 October, and you can follow the journey at part three."
+    text: "这是探讨科学与魔法如何联系的两部分系列的第五部分。第一部分将于十月5发布，第二部分将于十月24发布，您可以跟随第三部分的旅程。"
   },
   {
     id: "ai900",
-    text: "What is 5 hours? A giggle"
+    text: "5 小时是多少？咯咯笑"
   },
   {
     id: "ai901",
-    text: "A new beta test is now available for Antimatter Dimensions, coming in 5 hours. There are no refunds for this test, so please be patient as we try to finalise the test and get it ready for the public. The test will take place in -5 hours in the Antimatter Dimensions Discord."
+    text: "Antimatter Dimensions 现已推出新的 Beta 测试，预计将在 5 小时内推出。此测试不会退款，因此请耐心等待，我们会努力完成测试并为公众做好准备。测试将在 -5 小时后在反物质维度不和谐中进行。"
   },
   {
     id: "ai902",
-    text: "The Night is coming, and in its wake a terrible thing has been unleashed: ruin. Chaos. And decay. And death. And chaos is coming for all of us."
+    text: "夜晚即将来临，随之而来的是可怕的事情：毁灭。混乱。并腐烂。还有死亡。混乱即将降临到我们所有人身上。"
   },
   {
     id: "ai903",
-    text: "This article is a stub. You can help Deskthority by expanding it."
+    text: "这篇文章是一个存根。您可以通过扩展 Deskthority 来帮助它。"
   },
   {
     id: "ai904",
-    text: "A new, safer way to store and retrieve your data has been found! When you get to the AE, click on the big red button and the world will stop rotating!"
+    text: "已经找到了一种新的、更安全的存储和检索数据的方法！当你到达AE时，点击红色大按钮，世界将停止旋转！"
   },
   {
     id: "ai905",
-    text: "Ooh, what's this noise? A crash of some sort? More like, a crash of some greater magnitude? I don't know. Whatever it is, it's probably not being caused by me. I shouldn't be putting it through, it's just... well, you see, I was going to put it through, but then I just thought it might be a good idea to just put it through. Oh, it's gonna be a good one, I promise."
+    text: "哦，这是什么声音？某种崩溃？更像是一场更严重的崩溃？我不知道。无论如何，这可能不是我造成的。我不应该把它放进去，只是……好吧，你看，我本来打算把它放进去，但后来我觉得把它放进去可能是个好主意。哦，这会是一件好事，我保证。"
   },
   {
     id: "ai906",
-    text: "Last week, we reported that an unknown individual known only as \"Anti-Doctor\" has broken the game and claimed ownership of the game's data. Since then, he has spread the word that he has an \"explosive new app\" that will allow him to \"turn [he] antimatter.\" However, no one has come forward with information on how to use the app, or even if it is a reality. We will update this article if and when we find out."
+    text: "上周，我们报道称，一个被称为“Anti-Doctor”的身份不明的人破坏了游戏并声称拥有游戏数据的所有权。从那时起，他就散布了消息，说他有一个“爆炸性的新应用程序”，可以让他“转变[他]反物质”。然而，没有人提供有关如何使用该应用程序的信息，或者即使它是现实。如果我们发现的话，我们将更新这篇文章。"
   },
   {
     id: "ai907",
-    text: "The second thing I'm gonna do is go talk to the Devs in person. I don't know if I'll be able to do that without pissing someone off, so I'm gonna do it right here."
+    text: "我要做的第二件事是亲自与开发人员交谈。我不知道我是否能做到这一点而不惹恼别人，所以我就在这里做。"
   },
   {
     id: "ai908",
-    text: "The great majority of people don't get the full benefit of antimatter dimensions, and as such are not affected by it. However, there are certain people who are affected and at certain times of the day, depending on their mood and how much antimatter they have, they will manifest a dimensional shift, going from being idle to being actively involved in news ticker suggestions. This shift is due to the antimatter in their body emitting a certain wavelength, called \"red-shifted\"."
+    text: "绝大多数人没有得到反物质维度的全部好处，因此也不会受到它的影响。然而，有些人会受到影响，在一天中的某些时间，根据他们的心情和反物质的多少，他们会表现出维度的转变，从闲置到积极参与新闻滚动条建议。这种转变是由于它们体内的反物质发射出一定的波长，称为“红移”。"
   },
   {
     id: "ai909",
-    text: "By now we all know the drill. You get a new prestige layer just by spending eternity with someone."
+    text: "现在我们都知道了演习。只需与某人共度永恒，您就可以获得新的声望层。"
   },
   {
     id: "ai910",
-    text: "The real reason that the 9th dimension exists is to keep us all imprisoned in a virtual reality simulation."
+    text: "第 9 维度存在的真正原因是让我们所有人都被囚禁在虚拟现实模拟中。"
   },
   {
     id: "ai911",
-    text: "Your PC is infected with a weird, floating virus that's trying to steal all your antimatter. There's no cure, so get offline now!"
+    text: "你的电脑感染了一种奇怪的漂浮病毒，它试图窃取你所有的反物质。没有治愈方法，所以现在就下线吧！"
   },
   {
     id: "ai912",
-    text: "The year is 5303. Hevipelle, the creator of Antimatter Dimensions, has touched the ninth dimension."
+    text: "年份是5303。Hevipelle，反物质维度的创造者，已经触及第九维度。"
   },
   {
     id: "ai913",
-    text: "The phrase \"Hevipelle hates me\" is pretty funny."
+    text: "“Hevipelle讨厌我”这句话很有趣。"
   },
   {
     id: "ai914",
-    text: "The government shutdown has come and gone, the nation is still in a recession, and the Federal Reserve is still reading zero-hour contracts. The only thing that's getting better is your relationship with antimatter, obviously. It's been proven that knowing someone with an antimatter will bring you closer to extinction than any other kind of friend you can have."
+    text: "政府关门来了又去，国家仍处于衰退之中，美联储仍在阅读零时合同。显然，唯一变得更好的是你与反物质的关系。事实证明，认识一个拥有反物质的人比认识任何其他类型的朋友更会让你更接近灭绝。"
   },
   {
     id: "ai915",
-    text: "IMPORTANT NEWS: The developer Hevipelle has announced that Antimatter Dimensions: the game is now 100% free!"
+    text: "重要消息：开发商 Hevipelle 宣布 Antimatter Dimensions：该游戏现在 100% 免费！"
   },
   {
     id: "ai916",
-    text: "Someday, we shall come upon the day when a man will sit on the head of a dragon and call it a \"Dragonball\". Such a man would then go and perform the Dragon Ball Z: Battle Royale in which he would use Dragon Ball Z: Fusion to create a gigantic dragon that would then consume the universe in the process, thus creating a \"Big Bang\". Such a man would then be rewarded by being \"built again\" and sent back to the \"Heavens\"."
+    text: "总有一天，我们会有一天，一个人坐在龙的头上，并称它为“龙珠”。然后，这样的人就会去执行《龙珠Z：大逃杀》，在其中他将使用《龙珠Z：融合》创造出一条巨大的龙，然后在这个过程中吞噬宇宙，从而创造“大爆炸”。这样的人将获得“再次建造”并被送回“天堂”的奖励。"
   },
   {
     id: "ai917",
-    text: "\"I think that the greatest achievement a man can make in his life is to say that he has read every single news ticker suggestion and nothing happened.\" - Kajfik"
+    text: "“我认为一个人一生中能取得的最大成就就是说他已经阅读了每一条新闻滚动条建议，但什么也没发生。”- 卡菲克"
   },
   {
     id: "ai918",
-    text: "Titanfall 2 is now in closed beta. The beta is only for people who are willing to give up some personal information, such as email addresses. If you're in the beta and would like to leave, you can do so at any time by going to the Help tab and changing your beta settings to public."
+    text: "《泰坦天降》2 现已处于内测阶段。该测试版仅适用于愿意放弃一些个人信息（例如电子邮件地址）的人。如果您处于测试阶段并想退出，您可以随时转到“帮助”选项卡并将测试设置更改为公开。"
   },
   {
     id: "ai919",
-    text: "Personally I like to get a 4 or 5 star rating, it gives you an idea of how great your suggestion is and also shows me how much you care about the game. If you want I can also do a 6 star rating, which is fine with me. I don't care if people like it or not, I work for APG and I get paid to make money."
+    text: "就我个人而言，我喜欢获得 4 或 5 星级评级，它可以让您了解您的建议有多好，也可以让我知道您对游戏的关心程度。如果你愿意，我也可以做一个 6 星级评级，这对我来说没问题。我不在乎人们是否喜欢，我为 APG 工作，我拿钱是为了赚钱。"
   },
   {
     id: "ai920",
-    text: "The real reason no one talks about 9 is because it's not a big secret"
+    text: "没有人谈论 9 的真正原因是因为这不是一个大秘密"
   },
   {
     id: "ai921",
-    text: "The only difference between a man and a woman is their attitude towards petting animals."
+    text: "男人和女人唯一的区别就是对待宠物的态度。"
   },
   {
     id: "ai922",
-    text: "A number of recent television documentaries have featured the story of a dog named Louie. He was accidentally made a member of the public after his owner left the house. One day he decided to play 'Let's Play Let's Play' with his owner. He was immediately put to sleep."
+    text: "最近的一些电视纪录片都讲述了一只名叫路易的狗的故事。在主人离开家后，他意外地成为了公众的一员。有一天，他决定和他的主人一起玩“我们来玩吧”。他立即就被催眠了。"
   },
   {
     id: "ai923",
-    text: "The entire history of the world, every single idea, every single failure, every single downfall, every single achievement has been covered in one fell swoop."
+    text: "整个世界的历史，每一个想法，每一个失败，每一个失败，每一个成就都被一举涵盖了。"
   },
   {
     id: "ai924",
-    text: "This sentence contains two paradoxes."
+    text: "这句话包含两个悖论。"
   },
   {
     id: "ai925",
-    get text() { return `The time has come to reveal the next expansion for Antimatter Dimensions: the ${format(Number.MAX_VALUE, 2)}th Dimension. It will be released in -5 hours, it costs ${format(Number.MAX_VALUE, 2)} human souls as of now, and it has nothing to do with matter or antimatter.`; }
+    get text() { return `是时候揭晓《反物质维度》的下一个扩展内容了：第 ${format(Number.MAX_VALUE, 2)} 维度。它将在 -5 小时后发布，目前售价为 ${format(Number.MAX_VALUE, 2)} 个人类灵魂，而且与物质或反物质毫无关系。`; }
   },
   {
     id: "ai926",
-    text: "I wonder what the fuss is about with the 4th dimension? Well, if you have 4 of them, and you multiply them by 0, then you get to the magical number of 4. That's why the 4th dimension exists. But what if there were 5? Well, the 5th dimension could replace the 4th dimension, so why not have a 5th dimension? Well, that's what the 6th, the 7th, and the 8th dimension are."
+    text: "我想知道 第 4 维度有什么大惊小怪的？好吧，如果你有 4，然后将它们乘以 0，那么你就得到了神奇的数字 4。这就是 第 4 维度存在的原因。但如果有 5 呢？那么，第 5 维度可以替代 第 4 维度，那么为什么不使用 第 5 维度呢？嗯，这就是 6th、7th 和 8th 的尺寸。"
   },
   {
     id: "ai927",
-    text: "You are using the wrong version! The reality update is already out! Press Ctrl+Shift+Alt+Del to unlock the 9th Dimension!"
+    text: "您使用的版本错误！现实更新已经出来了！按 Ctrl+Shift+Alt+Del 解锁 第 9 维度！"
   },
   {
     id: "ai928",
-    text: "A man claims that he's been in a coma for 20 years now, and that he can't move his fingers. He was brought to the hospital with a compression fracture of his back, and since then he's been receiving medical help. He's since recovered, and now requires no medical attention. We still don't know where he's going with this, but we hope he finds some comfort in knowing that he'll never wake up."
+    text: "一名男子声称他已经昏迷了 20 年，而且他的手指无法动弹。他因背部压缩性骨折被送往医院，从那时起他就一直在接受医疗帮助。他现已康复，现在不需要医疗护理。我们仍然不知道他会怎么做，但我们希望他能在知道自己永远不会醒来时得到一些安慰。"
   },
   {
     id: "ai929",
-    text: "To move from left to right, turn right."
+    text: "要从左向右移动，请向右转。"
   },
   {
     id: "ai930",
-    text: "Then we have the matter dimensions. From what I can gather, they are made of antimatter. There is some debate about whether or not there are any dimensions left over that are made out of matter, but that is not the main question. The real question is \"why do they exist, and how does antimatter affect them?\""
+    text: "然后我们就有了物质维度。据我所知，它们是由反物质构成的。关于是否存在由物质构成的剩余维度存在一些争论，但这不是主要问题。真正的问题是“它们为什么存在，反物质如何影响它们？”"
   },
   {
     id: "ai931",
-    text: "A new breed of mad scientist is believed to be creating antimatter at an alarming rate."
+    text: "据信，新一代疯狂科学家正在以惊人的速度制造反物质。"
   },
   {
     id: "ai932",
-    text: "A new kind of justice has been discovered: mass deception. It works by tricking the player into thinking that he/she has done something wrong, when in fact he/she has just done something perfectly normal, i.e. going about his/her daily life normally, without thinking about it."
+    text: "人们发现了一种新的正义：大规模欺骗。它的工作原理是欺骗玩家认为他/她做错了什么，而实际上他/她只是做了一些完全正常的事情，即正常地过着他/她的日常生活，而不去思考它。"
   },
   {
     id: "ai933",
-    text: "Dedicated to the great and wonderful man behind the curtain, the great and wonderful name rick roll. RIP, good man. May you rest in peace."
+    text: "献给幕后伟大而奇妙的人，伟大而奇妙的名字里克·罗尔。安息吧，好人。愿你安息。"
   },
   {
     id: "ai934",
-    text: "For the last time, Antimatter Dimensions isn't a Clicker game."
+    text: "最后一次，反物质维度不是一款点击游戏。"
   },
   {
     id: "ai935",
-    text: "The number of dimensions is infinite, but the quality of your dimensions is limited. This is why we only produce the highest quality antimatter, and what makes us different from other factories."
+    text: "维度的数量是无限的，但维度的质量是有限的。这就是为什么我们只生产最高质量的反物质，也是我们与其他工厂不同的地方。"
   },
   {
     id: "ai936",
-    text: "I've heard of prestige layers before but never sure what to do with them."
+    text: "我以前听说过声望层，但不知道如何处理它们。"
   },
   {
     id: "ai937",
-    text: "A man walks into a bar. The bartender tells him to stay the heck out. The man continues walking."
+    text: "一个男人走进一家酒吧。酒保告诉他别出去。男人继续走着。"
   },
   {
     id: "ai938",
-    text: "The oldest and maybe the most famous game in all of AD, that certainly will be remembered long after you retire, is AD. Ever heard of someone winning the game with more than 2 1's? I have. Ever heard of someone losing it? I have. Ever heard of a 9th dimension existing in AD? I have never."
+    text: "AD 中最古老、也许也是最著名的游戏，在你退休后很长一段时间里肯定会被人们记住，那就是 AD。听说过有人用超过 2 1 的钱赢得了比赛吗？我有。听说过有人丢了吗？我有。听说过 AD 中存在 第 9 维度吗？我从来没有。"
   },
   {
     id: "ai939",
-    text: "Greetings, I am the first step of the step ladder."
+    text: "你好，我是阶梯的第一步。"
   },
   {
     id: "ai940",
-    get text() { return `It's the year ${format(Number.MAX_VALUE, 2)}, Hevi is still trying to figure out how to fix the update.`; }
+    get text() { return `现在是 ${format(Number.MAX_VALUE, 2)} 年，Hevi 仍在想办法修复这次更新。`; }
   },
   {
     id: "ai941",
-    text: "What if you could stretch your legs and not lose them forever?"
+    text: "如果你可以伸展双腿并且不会永远失去它们怎么办？"
   },
   {
     id: "ai942",
-    text: "T he most important thing to realize is that you don't have to play the game to get the achievement. You can actually get it by just reading the achievement descriptions."
+    text: "最重要的是要认识到，您不必玩游戏即可获得成就。实际上，您只需阅读成就描述即可获得它。"
   },
   {
     id: "ai943",
-    text: "A new bank has been set up to provide safe haven for cryptocurrencies."
+    text: "一家新银行已经成立，为加密货币提供安全港。"
   },
   {
     id: "ai944",
-    text: "Google+ is known to be a hit with teens, and today, they got their very own virtual reality (VR) version of Animal Farm, the classic 1950's farm story. The game is a blend of adventure, strategy and music, and was made by a small team of people with an eye towards engaging young people. The game offers an alternative to most other VR games, and is suitable for anyone who is not comfortable with large, complicated, graphics and sounds. The game features over 50 different..."
+    text: "众所周知，Google+ 在青少年中很受欢迎，今天，他们推出了自己的虚拟现实 (VR) 版本的《动物农场》，这是经典的 1950 的农场故事。该游戏融合了冒险、策略和音乐，由一小群人制作，着眼于吸引年轻人。该游戏提供了大多数其他 VR 游戏的替代方案，适合任何不喜欢大型、复杂的图形和声音的人。游戏特色与50不同..."
   },
   {
     id: "ai945",
-    text: "This game could be called anything. You could call it whatever you like. But you'd be wrong. It's mine."
+    text: "这个游戏可以被称为任何东西。你可以随意称呼它。但你错了。这是我的。"
   },
   {
     id: "ai946",
-    text: "Where does all the antimatter come from?"
+    text: "所有的反物质从哪里来？"
   },
   {
     id: "ai947",
-    text: "The Tickspeed Challenge is a team based game where you have to time-travel to the Andromeda galaxy to reach the 9th Dimension, the 1st Dimension being the shortest distance to the 9th Dimension. There is no perk for reaching the 9th Dimension, you just have to time-travel to the Andromeda galaxy to reach the 9th Dimension, and you'll be granted with a secret achievement for achieving instant [REDACTED] with no time-travelling."
+    text: "Tickspeed Challenge 是一款团队游戏，您必须穿越到仙女座星系才能到达 第 9 维度，第 1 维度是到 第 9 维度的最短距离。到达 第 9 维度没有任何额外奖励，你只需要时间旅行到仙女座星系即可到达 第 9 维度，并且你将获得一项秘密成就，无需时间旅行即可实现即时[已编辑]。"
   },
   {
     id: "ai948",
-    text: "This is the question that has been bothering me for so long. What is Antimatter? Is Antimatter an Antimatter? What does it mean when you say \"Antimatter\"? These are the kinds of questions that plague the Antimatter Dimensions..."
+    text: "这是困扰我很久的问题。什么是反物质？反物质是反物质吗？当你说“反物质”时，它是什么意思？这些是困扰反物质维度的问题......"
   },
   {
     id: "ai949",
-    text: "The term 'Antimatter Dimensions' is a play on words that literally means 'Antimatter Dimensions' in the dictionary."
+    text: "“反物质维度”一词是字典中字面意思“反物质维度”的文字游戏。"
   },
   {
     id: "ai950",
-    text: "I can suspend the laws of physics because I'm a genius and my universe is so big that I can literally suspend the laws of physics and create a universe that's twice as big as the current one and with twice the mass, i'm sure you can imagine how big that would be."
+    text: "我可以暂停物理定律，因为我是一个天才，我的宇宙太大了，我可以真正地暂停物理定律，创造一个比现在大一倍、质量两倍的宇宙，我相信你可以想象那会有多大。"
   },
   {
     id: "ai951",
-    text: "When you are fighting a losing war, you make peace with the Powers That Be. You give up the ghost, and move on to the next challenge."
+    text: "当你打一场失败的战争时，你就与当权者讲和。你放弃了幽灵，继续下一个挑战。"
   },
   {
     id: "ai952",
-    text: "Somewhere, in another galaxy, a superintelligence is trying to figure out how to get around the limitations of what a 2-dimensional vector space is. It's probably working on a 3-dimensional space."
+    text: "在另一个星系的某个地方，超级智能正在试图找出如何绕过 2 维向量空间的限制。它可能在 3 维空间上工作。"
   },
   {
     id: "ai953",
-    text: "The antagonist of the last few minutes is the mysterious, antimatter-covered being known only as \"The Man in Black.\" He was last seen running towards a news broadcast, seemingly lost, until he made it back to the news station and was interviewed about his experience. His story is told in the bottom right corner of the screen."
+    text: "最后几分钟的对手是神秘的、被反物质覆盖的、只被称为“黑衣人”的人。最后一次有人看到他跑向新闻广播，似乎迷失了方向，直到他回到新闻台并接受了关于他的经历的采访。他的故事在屏幕的右下角讲述。"
   },
   {
     id: "ai954",
-    text: "You have unlocked the 4th storyline."
+    text: "您已解锁 4th 故事情节。"
   },
   {
     id: "ai955",
-    text: "While you were busy farming that pesky \"real\" number, I was busy writing that news ticker."
+    text: "当你忙着计算那个讨厌的“真实”数字时，我正忙着写新闻滚动条。"
   },
   {
     id: "ai956",
-    text: "A new power has arisen: the antimatter."
+    text: "一种新的力量出现了：反物质。"
   },
   {
     id: "ai957",
-    text: "The day has come. The antimatter is falling from the sky, and the streets are silent."
+    text: "这一天已经到来。反物质从天而降，街道一片寂静。"
   },
   {
     id: "ai958",
-    text: "The most important thing is to understand that you are playing a simulation. You can win or lose, but you can't get anything from it other than a little itch on your neck."
+    text: "最重要的是要明白你正在玩模拟游戏。你可以赢也可以输，但除了脖子上的一点痒以外，你什么也得不到。"
   },
   {
     id: "ai959",
-    text: "The anti-snowman is a very special snowman. He's very timid, but has a very powerful wish to be picked up by a helicopter. The government doesn't want this to happen, so they lock him up in a special building and fly him over great distances. Finally, they drop him on the ground and begin to pick him up. The government didn't use force to pick him up, instead they invited the entire community in and started picking them up. The community refused."
+    text: "反雪人是一种很特别的雪人。他很胆怯，但有一个非常强烈的愿望，希望被直升机接走。政府不希望这种情况发生，所以他们把他关在一个特殊的建筑里，并用飞机飞很远的距离。最后，他们把他扔到地上并开始把他捡起来。政府没有使用武力来接他，而是邀请整个社区来接他。社区拒绝了。"
   },
   {
     id: "ai960",
-    text: "I'm surprised you didn't say \"Not my cup of anti-tea.\""
+    text: "我很惊讶你没有说“不是我的那杯反茶”。"
   },
   {
     id: "ai961",
-    text: "I see you are a man of culture as well. I wonder what it is that draws you to speak in such an ungainly, tortured voice? What attracts you to speak in a language no one can understand? I hear your fans rave about your videos, but what draws you to this place? I feel like I know you. You are... you are a man of mystery. One that intrigues me..."
+    text: "我看你也是个有文化的人。我想知道是什么吸引你用如此笨拙、痛苦的声音说话？是什么吸引你用一种没人能理解的语言说话？我听说你的粉丝对你的视频赞不绝口，但是是什么吸引你来到这个地方呢？我感觉我认识你。你是……你是一个神秘的人。一个让我感兴趣的..."
   },
   {
     id: "ai962",
-    text: "Note: this is a private message. Do not send it in public."
+    text: "注意：这是一条私人消息。不要公开发送。"
   },
   {
     id: "ai963",
-    text: "When you reach Infinity you unlock a new dimension: Pandemonium Dimensions. Go to the news ticker for more information."
+    text: "当您到达无限时，您将解锁一个新维度：Pandemonium Dimensions。请访问新闻滚动条了解更多信息。"
   },
   {
     id: "ai964",
-    get text() { return `Although the majority of players would say that the 9th dimension is not a thing, a handful of people would go and level it up in the most epic way imaginable. These people would use the power of the 9th dimension and achieve, like, ${format(Number.MAX_VALUE, 2)} EP with it. No? Well, they are the exceptions to the rule.`; },
+    get text() { return `尽管大多数玩家都说第 9 维度根本不存在，仍有少数人会用最史诗般的方式给它升级。这些人会借助第 9 维度的力量获得足足 ${format(Number.MAX_VALUE, 2)} 永恒点数。不信？好吧，他们只是规则之外的例外。`; },
     get unlocked() { return PlayerProgress.eternityUnlocked(); }
   },
   {
     id: "ai965",
-    text: "The story of the \"perish the thought of dying\" movement has been told before, but never quite accurately. The movement was originally organized by antievolutionists to stop the exponential growth of scientific notation, but soon spread to oppose any form of \"progress\". In its early days the movement was led by an enigmatic individual known only as \"The Great Hevipelle\". Their philosophy was simple: expand the possibilities of what is possible, and push the limits of what is tolerable."
+    text: "“消灭死亡的想法”运动的故事以前曾被讲述过，但从未十分准确。该运动最初是由反进化论者组织的，目的是阻止科学计数法的指数增长，但很快就蔓延到反对任何形式的“进步”。在其早期，该运动是由一位神秘人物领导的，人们只知道他是“伟大的Hevipelle”。他们的理念很简单：扩大可能的可能性，并突破可容忍的极限。"
   },
   {
     id: "ai966",
-    text: "This is the story of how the world ended. Earth was once a lush and green world. Then, some guy from outer space touched it and started growing mushrooms. He called himself Hevi. Some say Hevi was never satisfied. Some say he exploded. All we know is that Hevi is still out there expanding his reach, and we are stuck here in the void of space."
+    text: "这是世界如何终结的故事。地球曾经是一个郁郁葱葱的绿色世界。然后，一些来自外太空的家伙触摸了它并开始种植蘑菇。他自称Hevi。有人说Hevi永远不满足。有人说他爆炸了。我们所知道的是Hevi仍然在那里扩大他的影响范围，而我们被困在太空中。"
   },
   {
     id: "ai967",
-    text: "Antimatter Dimensions, the only place where you can trade real estate for virtual reality"
+    text: "反物质维度，唯一可以用房地产换取虚拟现实的地方"
   },
   {
     id: "ai968",
-    text: "This page contains spoilers for Antimatter Dimensions, you've been warned."
+    text: "本页包含《反物质维度》的剧透内容，后果自负。"
   },
   {
     id: "ai969",
-    text: "The best thing about being a news ticker is being able to slip into the news without anyone noticing."
+    text: "成为新闻播报员的最大好处是能够在没有人注意到的情况下进入新闻。"
   },
   {
     id: "ai970",
-    text: "This paperclip maximizer is a great idea. It's probably best not to let it run its course though, since it's quite possibly the most amazing thing you've ever seen. If you've somehow survived the first phase of the paperclip dimension, you're probably wondering what it's doing in your home. Fortunately, it's super simple to fix. Just go to options, and change \"Max all\" to \"Always max all\"."
+    text: "这个回形针最大化器是个好主意。不过，最好不要让它顺其自然，因为这很可能是你见过的最令人惊奇的事情。如果你以某种方式熬过了回形针维度的第一阶段，你可能想知道它在你家里做什么。幸运的是，修复起来非常简单。只需转到选项，然后将“最大所有”更改为“始终最大所有”。"
   },
   {
     id: "ai971",
-    text: "A powerful wizard chose to channel negative energy into antimatter, and now the antimatter is spilling out into the world."
+    text: "一位强大的巫师选择将负能量引入反物质，现在反物质正在溢出到世界各地。"
   },
   {
     id: "ai972",
-    text: "A new age of ultra low-cost, ultra-fast trains has been announced by Elon Musk. Users will be able to travel from A to Z in a mere 186ms."
+    text: "埃隆·马斯克宣布开启超低成本、超高速列车的新时代。用户将能够在短短 186 毫秒内从 A 移动到 Z。"
   },
   {
     id: "ai973",
-    text: "A group of researchers at the University of Manchester have created a 3D printer that can create any object out of thin air, including a 3D-printed replica of the Virgin Mary."
+    text: "曼彻斯特大学的一组研究人员创造了一种 3D 打印机，可以凭空创造任何物体，包括 3D 打印的圣母玛利亚复制器。"
   },
   {
     id: "ai974",
-    text: "Alright, here's a new game called Antimatter Dimensions, it's like Matter Dimensions except with less stuff and more fun. It's available on Android, iOS, and web. The game is very simple: you take the 6 dimensions and the antimatter, and in the 6 dimensions you take the matter and in the matter you take the antimatter, and you play the game the same way you would any other game."
+    text: "好吧，这是一个名为 Antimatter Dimensions 的新游戏，它与 Matter Dimensions 类似，只是内容更少，乐趣更多。它可在 Android、iOS 和 Web 上使用。游戏非常简单：您采用 6 维度和反物质，在 6 维度中您采用物质，在物质中您采用反物质，然后像玩其他游戏一样玩游戏。"
   },
   {
     id: "ai975",
-    text: "What arbitrary, subjective, meaningless number comes out of your mouth like a mercury thermometer? 1.79"
+    text: "什么样的数字像水银温度计一样从你嘴里说出来，任意的、主观的、毫无意义的？1.79"
   },
   {
     id: "ai976",
-    text: "\"Word on the street is that the word \"bank\" is an anagram of \"bank\" - that makes sense but i'm not there yet\" - Slabdrill"
+    text: "“街上有传言说‘银行’这个词是‘银行’的字谜——这是有道理的，但我还没有做到这一点”——Slabdrill"
   },
   {
     id: "ai977",
-    text: "The 9th dimension rose up like a volcano and began raining destruction on the empty 10th dimension. The smoke and debris from the exploding 9th dimension covered the entire 9th dimension. All that is left is a smoldering crater and the remains of the 9th dimension."
+    text: "第 9 维度像火山一样升起，开始向空旷的第 10 维度倾泻毁灭。第 9 维度爆炸产生的烟雾和碎片覆盖了整个第 9 维度。剩下的只是一个阴燃的陨石坑和 第 9 维度的遗迹。"
   },
   {
     id: "ai978",
-    text: "Help! How do I get the dots moving in my head coordinator?"
+    text: "帮助！如何让我的头部协调器中的点移动？"
   },
   {
     id: "ai979",
-    text: "Hi, could you please not disable the news ticker? Thank me later."
+    text: "嗨，可以请你不要关闭新闻滚动条吗？以后你会感谢我的。"
   },
   {
     id: "ai980",
-    text: "If you are suffering from low antimatter production, then worry not, friend! Our highly scientific antimatter government has recently reached the ninth dimension and will soon begin giving us the Anti-Hats as a sign of respect!"
+    text: "如果你正遭受反物质产量低的困扰，那么不用担心，朋友！我们高度科学的反物质政府最近已经达到了第九维度，并将很快开始向我们赠送反帽子以示尊重！"
   },
   {
     id: "ai981",
-    text: "You click the bottom left corner of the screen and a green tingle goes up your leg. It's a treat you get from scratching antimatter."
+    text: "你点击屏幕的左下角，你的腿就会感到一阵绿色的刺痛感。这是你从抓反物质中得到的一种享受。"
   },
   {
     id: "ai982",
-    text: "A quick note to those of you who buy into the Analytics subscription: we get a small percentage of your antimatter sales, but you do pay a small amount of money to support the research of the news ticker. It's a small price to pay for the convenience of browsing antimatter dimensions."
+    text: "对于那些购买 Analytics 订阅的人来说，请注意：我们会获得您反物质销售额的一小部分，但您确实需要支付少量资金来支持新闻滚动条的研究。为了方便浏览反物质维度而付出的代价很小。"
   },
   {
     id: "ai983",
-    text: "Why haven't we caused the antimatter stock market to crash yet?"
+    text: "为什么我们还没有导致反物质股市崩溃？"
   },
   {
     id: "ai984",
-    text: "Even after the Heavenly Pelle put a large amount of antimatter in the pool, it hasn't produced anything. The scientist who discovered the vulnerability was last seen climbing a tree in a group of 10, with a small notebook on his lap, drinking cheese juice and watching Nothing."
+    text: "即便是天灵池中投入了大量的反物质之后，也没有产生任何东西。发现该漏洞的科学家最后一次被看到是在 10 的一群人中爬树，腿上放着一个小笔记本，一边喝着奶酪汁，一边看《Nothing》。"
   },
   {
     id: "ai985",
-    text: "One-two-three, boo-two-three, three-four-five, anti-four-five, two-three-eight, nine-fifteen, five-six-seven, eight-nine-ten, nine-ten-ten, seven-seventy-eight... All has been going fine until last night, when four of the eight neighbors start complaining about a strange glow. A odd hum runs through the neighborhood, almost like a radio static. It gets more and more intense as you drive by, until it's practically pitch black. You try to explain it to the neighbors, but they won't listen. The neighborhood is unsafe, everyone knows that. You analyze it further, everyone thinks it's just some astrophysicist's idea. Then, s---. It's explodium. There's antimatter everywhere, and it's getting worse all the time. It turns out, there's about 1e31 Planck volumes in the entire observable universe. And that's just the antimatter we're talking about. There's also dark matter, normal matter, and extra matter. You know, the kind you create with your imagination."
+    text: "一二三、嘘二三、三四五、反四五、二三八、九十五、五六七、八九十、九十十、七七十八……一切都很顺利，直到昨晚，八个邻居中有四个开始抱怨奇怪的光芒。附近传来一阵奇怪的嗡嗡声，几乎就像无线电静电一样。当你开车经过时，它会变得越来越强烈，直到几乎漆黑一片。你试图向邻居解释，但他们不听。小区不安全，这是大家都知道的。你再分析一下，大家都认为这只是某个天体物理学家的想法。然后，s---。这是爆炸。反物质无处不在，而且情况一直在变得更糟。事实证明，整个可观测宇宙中大约有 1e31 普朗克体积。这就是我们正在谈论的反物质。还有暗物质、正常物质和额外物质。你知道，是你用想象力创造的那种。"
   },
   {
     id: "ai986",
-    text: "If you ever feel like making an antijoke, just remember that it could be pretty good."
+    text: "如果你想开一个反笑话，请记住，这可能会很好。"
   },
   {
     id: "ai987",
-    text: "You won't convince anyone to go to heaven, but you might get close."
+    text: "你无法说服任何人去天堂，但你可能会很接近。"
   },
   {
     id: "ai988",
-    text: "BREAKING NEWS: Hevipelle, the creator of the 9th dimension, has just announced that beta will be out in 5 hours!"
+    text: "突发新闻：第 9 维度的创造者 Hevipelle 刚刚宣布测试版将在 5 小时内发布！"
   },
   {
     id: "ai989",
-    text: "The Force is with you."
+    text: "原力与你同在。"
   },
   {
     id: "ai990",
-    text: "What if Jesus was an anti-matter ghost?"
+    text: "如果耶稣是反物质幽灵怎么办？"
   },
   {
     id: "ai991",
-    text: "In the summer of 711, the Great Calamity overtook Tyria. A great void was made, and Tyria was left to rot. The armies of the known world had given up, and the void was filled with darkness. Only the might of Kajfik remained, and he rose to become the greatest God in the known world. He is said to be the one who will face the Great Calamity alone, and destroy him."
+    text: "711 的夏天，大灾祸袭击了泰瑞亚。巨大的虚空被制造出来，泰瑞亚被留在那里腐烂。已知世界的军队已经放弃，虚空充满了黑暗。只剩下卡菲克的力量，他崛起成为已知世界中最伟大的神。据说，他将独自面对大劫，并毁灭他。"
   },
   {
     id: "ai992",
-    text: "In recent news clashes, the warlocks have been gathering looters for raid boss. He loves his 5 hour looters and wants to show off his mighty weapon of choice, the 9th Dimension. As the two beasts battle, the 1st dimension holder needs to be careful as the first one might get the same as the 2nd one as well. Meanwhile, the raid ends its journey with a bang as the boss squanders the Explodium exploit by flooding the area with Explodium, which before his, was filled with Marsh Mice. Both are promptly annihilated by the boss' relentless claw attacks. It's a grueling job, but the raid stalwarts manage to grab the stalagm and push him across the opal Gondwan . With the boss dead and the warlocks not far behind, the warlocks try their hand at farming looters, but the grinding continues apace. Things are looking bleak for the warlocks, as the boss seeks to take advantage of the people's greed, and steal their weaponry, making them unable to use any remaining of their  weapons, which are made of highly-stable antimatter. The warlocks attempt to use the no fluke policy as a weapon to smite the people, but the people take to the streets, physically attacking and mentally draining the people of all mental capacity they had been holding onto. The people resort to violence, using the 9th dimension just like they use to hold people back, but the people have faith in God that he will merciful, He will bring about a kinder and gentler time where everyone can use the last drop of their power."
+    text: "在最近的新闻冲突中，术士们一直在为突袭首领聚集掠夺者。他喜欢他的 5 小时掠夺者，并想炫耀他选择的强大武器，9th Dimension。当两只野兽战斗时，第 1 维度持有者需要小心，因为第一个维度持有者也可能会得到与 2nd 相同的结果。与此同时，突袭在一声巨响中结束了旅程，因为老板浪费了爆炸物的利用，用爆炸物淹没了该地区，在他之前，那里充满了沼泽老鼠。两人都很快被 Boss 的无情爪击消灭。这是一项艰苦的工作，但突袭中坚分子们设法抓住了石塔，并把他推过蛋白石冈多瓦。首领死了，术士们也不甘落后，术士们尝试着对付掠夺者，但磨难仍在继续。对于术士来说，事情看起来很惨淡，因为老板试图利用人们的贪婪，窃取他们的武器，使他们无法使用任何剩余的武器，这些武器是由高度稳定的反物质制成的。术士们试图利用绝无侥幸的政策作为打击人民的武器，但人民却走上街头，对人民进行身体攻击，并从精神上耗尽他们一直持有的所有精神能力。人们诉诸暴力，利用第 9 维度就像他们用来阻止人们一样，但人们相信上帝会仁慈，他会带来一个更仁慈、更温和的时代，让每个人都可以使用最后一滴力量。"
   },
   {
     id: "ai993",
-    text: "What if you wanted to but I told you it would be too painful for you."
+    text: "如果你愿意怎么办，但我告诉你这对你来说太痛苦了。"
   },
   {
     id: "ai994",
-    text: "how big of numbers do you have"
+    text: "你有多少个数字"
   },
   {
     id: "ai995",
-    text: "Just want to thank the dev team for putting so much effort into Antimatter Dimensions and the Antimatter Dimensions 2"
+    text: "只是想感谢开发团队为反物质维度和反物质维度 2 投入如此多的精力"
   },
   {
     id: "ai996",
-    text: "Hevipelle has broken the 9th wall! Get ready for everything to get pretty dark."
+    text: "Hevipelle 打破了 9th 墙！做好一切准备，一切都会变得很黑。"
   },
   {
     id: "ai997",
-    get text() { return `The intergalactic antimatter trade has been severely disrupted, trading entire galaxies for the occasional paperclip. Cargo stands are no longer used. Oddly enough, the entire dimension has become a dumping ground for discarded plastic and other useless garbage. It's almost as if the rest of the multiverse isn't producing enough good  antiparticles to feed the growing population. Unfortunately, the situation is forcing the entire multiverse to scramble to find ways to meet the growing needs of the antimatter-eating  dev, who claims to have over ${format(Number.MAX_VALUE, 2)} specimens left to collect.`; }
+    get text() { return `星系间的反物质贸易受到严重干扰，用整个星系交换偶尔的回形针。不再使用货站。奇怪的是，整个维度已经成为废弃塑料和其他无用垃圾的倾倒场。就好像多元宇宙的其他部分没有产生足够的优质反粒子来养活不断增长的人口。不幸的是，这种情况迫使整个多元宇宙争先恐后地寻找方法来满足反物质开发者日益增长的需求，该开发者声称还有超过 ${format(Number.MAX_VALUE, 2)} 的样本可供收集。`; }
   }
 ];
