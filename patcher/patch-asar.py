@@ -213,6 +213,7 @@ def collect_bundle_replacements(bundle_dir: Path):
         "js/chunk-vendors.js",
         "js/chunk-vendors.js.map",
         "js/steam-firebase-config.js",
+        "stylesheets/theme-S4.css",
         "stylesheets/zh-cn.css",
         "stylesheets/fonts/SourceHanSansCN-VF.woff2",
         "stylesheets/fonts/SourceHanSans-OFL.txt",

@@ -3,7 +3,8 @@
 :root {
   --ad-zh-font-sans: "Source Han Sans CN", "Source Han Sans SC", "Microsoft YaHei UI", "Microsoft YaHei",
     "PingFang SC", "Hiragino Sans GB", Typewriter, sans-serif;
-  --ad-zh-font-mono: "PT Mono", Consolas, "Courier New", var(--ad-zh-font-sans);
+  --ad-zh-font-han: "Source Han Sans Han";
+  --ad-zh-font-mono: var(--ad-zh-font-han), "PT Mono", Consolas, "Courier New", var(--ad-zh-font-sans);
 }
 
 @font-face {
@@ -12,6 +13,18 @@
   font-style: normal;
   font-weight: 250 900;
   font-display: swap;
+}
+
+/* Use the same file for Chinese text in controls that have their own Latin fonts. */
+@font-face {
+  font-family: "Source Han Sans Han";
+  src: url("fonts/SourceHanSansCN-VF.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 250 900;
+  font-display: swap;
+  unicode-range: U+00B7, U+2014, U+2018-2019, U+201C-201D, U+2025-2026, U+3000-303F, U+3100-312F,
+    U+31A0-31BF, U+31C0-31EF, U+3400-4DBF, U+4E00-9FFF, U+F900-FAFF, U+FE30-FE4F, U+FF00-FFEF,
+    U+20000-2FA1F, U+30000-323AF;
 }
 
 /* Many game controls name Typewriter directly. Keep the bundled face available for private-use game glyphs. */
@@ -46,6 +59,23 @@ textarea {
 .CodeMirror-code,
 .CodeMirror-hint {
   font-family: var(--ad-zh-font-mono);
+}
+
+.CodeMirror-lint-tooltip {
+  font-family: var(--ad-zh-font-han), monospace;
+}
+
+/* Keep the inline news fonts for Latin text and the theme's own stack in S4. */
+body:not(.t-s4) .c-news-line [style*="font-family: runescape"] {
+  font-family: var(--ad-zh-font-han), Runescape !important;
+}
+
+body:not(.t-s4) .c-news-line [style*='font-family: "Comic Sans MS"'] {
+  font-family: var(--ad-zh-font-han), "Comic Sans MS", cursive, sans-serif !important;
+}
+
+body:not(.t-s4) .c-news-line [style*="font-family: Barrio"] {
+  font-family: var(--ad-zh-font-han), Barrio !important;
 }
 
 /* Prevent awkward Chinese wrapping or overflow in tight buttons & cards */
