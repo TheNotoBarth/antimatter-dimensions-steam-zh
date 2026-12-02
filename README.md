@@ -57,4 +57,5 @@ python patcher/patch-asar.py --bundle dist-steam
 ## 许可与致谢
 
 - 原版游戏源代码版权归 Hevipelle / IvarK 及社区贡献者所有，遵循 **MIT License**（见 [LICENSE](./LICENSE) 与 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)）。
+- 感谢 [@Smirk1921](https://github.com/Smirk1921) 整理和维护 [AD-Zh-CN-Patch](https://github.com/Smirk1921/AD-Zh-CN-Patch) 的中文词库。本项目的大部分新闻译文取自该词库。
 - 本汉化 Mod 为免费非商业社区开源项目，不包含任何官方闭源二进制文件或非开源素材。
