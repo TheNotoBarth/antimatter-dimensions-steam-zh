@@ -7,11 +7,15 @@ export default {
   data() {
     return {
       enableAnimation: false,
+      useGlitchFont: false,
     };
   },
   computed: {
     lineClass() {
-      return this.enableAnimation ? undefined : "c-disable-ticker-animation";
+      return {
+        "c-disable-ticker-animation": !this.enableAnimation,
+        "c-news-line--glitch": this.useGlitchFont,
+      };
     }
   },
   beforeCreate() {
@@ -84,6 +88,7 @@ export default {
         );
       }
       line.innerHTML = text;
+      this.useGlitchFont = this.currentNews.id === "a184";
 
       line.style["transition-duration"] = "0ms";
       if (this.currentNews?.id === "a244" || this.currentNews?.id === "ai63") {

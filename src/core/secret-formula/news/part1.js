@@ -985,10 +985,11 @@ export const newsPart1 = [
   {
     id: "a184",
     text:
-      `<span style='animation: a-text-grow 1s infinite'>请保持警惕，</span>` +
-      `<span style='animation: a-text-shrink 1s infinite'>留意你的</span>` +
-      `<span style='animation: a-text-grow 1s infinite'>周围</span>` +
-      `<span style='animation: a-text-shrink 1s infinite'>环境。</span>`,
+      `<span style='animation: a-text-grow 1s infinite'>请̵̬̙͋͂̀̋͑̈́̇͠保̵͇͎̂͂̂̍̓̌̐̋̋̀̀̔持̶̨̲̯̘͙̬̥̮̣͚̱̫͛̽̃͌̚͝
+      警̴̨͍̝͐惕̷̨̛̲̯̫̘͌́̄̏͌̀̈́͝͝</span><span style='animation: a-text-shrink 1s infinite'>
+      留̷̛̥͂̈́͗̎̃̓͛́͘ͅ意̶̡̖͓̗̦̃̇̌̀͝你̵͇̭͉̓̎̈̿̊́̄̚͜的̶̝͚̲̭͎͇͎͓͖͚͇̀̈́͗̃̏̂̌͝͝</span><span style
+      ='animation: a-text-grow 1s infinite'> ̶̺̈́́̆̓͘͘周̸̢̢̮͓̯̗͙͚̬̂̀̉͊̿围̶̠̤̱̱̱͊̂̍̔̃͆̆̑̿͘</span><span style='animation:
+      a-text-shrink 1s infinite'> ̴̨̞̠̮͚̱͉͋̔͗̽̈́́́̅ͅ环̶̣̣̙̹͚̲͔̲̼̬̥̀͌̒̾͘͘境̵̪̠̗̝̗̘̜͚̮̊͒͆̃̀̌̒͝ͅ</span>`,
   },
   {
     id: "a185",

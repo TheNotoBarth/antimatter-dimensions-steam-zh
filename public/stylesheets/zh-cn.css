@@ -15,6 +15,15 @@
   font-display: swap;
 }
 
+/* Keep the glitch headline's Chinese characters and combining marks in one face. */
+@font-face {
+  font-family: "AD News Glitch";
+  src: url("fonts/ADNewsGlitch-Bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+}
+
 /* Use the same file for Chinese text in controls that have their own Latin fonts. */
 @font-face {
   font-family: "Source Han Sans Han";
@@ -76,6 +85,10 @@ body:not(.t-s4) .c-news-line [style*='font-family: "Comic Sans MS"'] {
 
 body:not(.t-s4) .c-news-line [style*="font-family: Barrio"] {
   font-family: var(--ad-zh-font-han), Barrio !important;
+}
+
+.c-news-line--glitch > span {
+  font-family: "AD News Glitch", Typewriter, serif !important;
 }
 
 /* Prevent awkward Chinese wrapping or overflow in tight buttons & cards */
