@@ -95,7 +95,7 @@ export default {
     },
     startRun() {
       if (this.isDoomed) return;
-      Modal.celestials.show({ name: "Ra's", number: 4 });
+      Modal.celestials.show({ number: 4 });
     },
     toggleMode() {
       Ra.toggleMode();

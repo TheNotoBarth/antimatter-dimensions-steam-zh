@@ -61,7 +61,7 @@ export default {
       class="o-primary-btn c-automator-docs-template--button l-automator__button"
       @click="showModal(template)"
     >
-      模板：{{ template.name }}
+      模板：{{ template.displayName }}
     </button>
     当前使用的是{{ isBlock ? "方块" : "文本" }}编辑器，本面板会{{ pasteText }}。
     <br>

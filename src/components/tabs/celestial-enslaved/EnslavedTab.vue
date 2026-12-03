@@ -168,7 +168,7 @@ export default {
     },
     startRun() {
       if (this.isDoomed) return;
-      Modal.celestials.show({ name: "The Nameless Ones'", number: 2 });
+      Modal.celestials.show({ number: 2 });
     },
     hasUnlock(info) {
       return Enslaved.has(info);

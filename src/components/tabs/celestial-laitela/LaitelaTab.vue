@@ -70,7 +70,7 @@ export default {
       Laitela.maxAllDMDimensions(4);
     },
     showLaitelaHowTo() {
-      ui.view.h2pForcedTab = GameDatabase.h2p.tabs.filter(tab => tab.name === "Lai'tela")[0];
+      ui.view.h2pForcedTab = GameDatabase.h2p.tabs.find(tab => tab.tab === "celestials/laitela");
       Modal.h2p.show();
     },
   }

@@ -111,7 +111,7 @@ export default {
     },
     startRun() {
       if (this.isDoomed) return;
-      Modal.celestials.show({ name: "V's", number: 3 });
+      Modal.celestials.show({ number: 3 });
     },
     has(info) {
       return info.isUnlocked;

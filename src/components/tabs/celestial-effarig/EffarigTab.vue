@@ -85,7 +85,7 @@ export default {
     },
     startRun() {
       if (this.isDoomed) return;
-      Modal.celestials.show({ name: "Effarig's", number: 1 });
+      Modal.celestials.show({ number: 1 });
     },
     createCursedGlyph() {
       Glyphs.giveCursedGlyph();

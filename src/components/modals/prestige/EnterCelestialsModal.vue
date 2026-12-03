@@ -13,10 +13,6 @@ export default {
       type: Number,
       required: true,
     },
-    name: {
-      type: String,
-      required: true
-    }
   },
   data() {
     return {
@@ -30,18 +26,20 @@ export default {
     };
   },
   computed: {
+    celestial() {
+      return GameDatabase.celestials.descriptions[this.number];
+    },
     effects() {
-      return GameDatabase.celestials.descriptions[this.number].effects().split("\n");
+      return this.celestial.effects().split("\n");
     },
     description() {
-      const description = GameDatabase.celestials.descriptions[this.number].description;
-      return description ? description() : "";
+      return this.celestial.description?.() ?? "";
     },
     topLabel() {
-      return `${this.name}的现实`;
+      return `${this.celestial.name}的现实`;
     },
     message() {
-      return `进行一次现实重置，进入${this.name}的现实：`;
+      return `进行一次现实重置，进入${this.topLabel}：`;
     },
     extraLine() {
       switch (this.number) {
@@ -59,7 +57,7 @@ export default {
         case 4: return `在太阳神的现实中，部分资源会根据各自的数量生成记忆碎片，用于积累天神记忆：`;
         case 5: return this.laitelaFastest >= 300
           ? "你尚未完成莱特拉的该层级现实。"
-          : `完成此层级的最快用时为 ${this.laitelaTime}.`;
+          : `完成此层级的最快用时为 ${this.laitelaTime}。`;
         case 6: return "";
         default: throw new Error(`Attempted to start an Unknown Celestial in Celestial Modal Confirmation.`);
       }

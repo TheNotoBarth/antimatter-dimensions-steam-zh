@@ -54,8 +54,8 @@ export const automatorTemplates = {
     * so that all of the required fields show up in the proper input formats. Actual script formatting requires
     * additionally writing a method to be called in the constructor of the ScriptTemplate class
     * {
-    *  @property {String} name          Name of script template, also used as a key within the constructor for
-    *   ScriptTemplate objects
+    *  @property {String} name          Key used within the constructor for ScriptTemplate objects
+    *  @property {String} displayName   Localized template name shown in the automator UI
     *  @property {String} description   Text description of what the template does when used in the automator
     *  @property {Object[]} inputs      Fields of the param object which need to be filled for the template to
     *   have all the information it needs. Contains the name of the field, the type (drawn from paramTypes above),
@@ -67,6 +67,7 @@ export const automatorTemplates = {
   scripts: [
     {
       name: "Climb EP",
+      displayName: "积累永恒点数",
       description: "此脚本会反复执行永恒，并在每次永恒时尝试重新购买指定的时间研究树。" +
         "需要为自动无限与自动永恒提供自动购买器设置。脚本将循环运行，直至达到目标永恒点数。",
       inputs: [
@@ -96,6 +97,7 @@ export const automatorTemplates = {
     },
     {
       name: "Grind Eternities",
+      displayName: "刷取永恒次数",
       description: "此脚本会在购买指定的时间研究树后反复执行快速永恒。" +
         "自动无限会被设为“最高值的 X 倍”并按指定的大坍缩次数触发，自动永恒则会尽快触发。脚本将循环运行，直至达到目标永恒次数。",
       inputs: [
@@ -115,6 +117,7 @@ export const automatorTemplates = {
     },
     {
       name: "Grind Infinities",
+      displayName: "刷取无限次数",
       description: "此脚本会购买指定的时间研究树，然后配置自动购买器以刷取无限次数。" +
         "脚本将循环运行直至达到目标无限次数；目标也可以设为储备无限次数，此时脚本会先刷满所需的无限次数，再执行一次永恒。",
       inputs: [
@@ -137,6 +140,7 @@ export const automatorTemplates = {
     },
     {
       name: "Complete Eternity Challenge",
+      displayName: "完成永恒挑战",
       description: "此脚本会购买指定的时间研究树，然后解锁指定的永恒挑战。" +
         "接着会将无限自动购买器配置为你指定的设置，并进入该永恒挑战。" +
         "最后会等待直至达到目标完成次数，再触发一次永恒以完成挑战。",
@@ -161,6 +165,7 @@ export const automatorTemplates = {
     },
     {
       name: "Unlock Dilation",
+      displayName: "解锁时间膨胀",
       description: "此脚本会反复执行永恒，并在每次永恒时尝试重新购买指定的时间研究树。" +
         "需要为永恒自动购买器提供设置；你的无限自动购买器将被关闭。脚本会一直循环，直至总时间之理达到解锁时间膨胀的要求，随后立即解锁时间膨胀。",
       inputs: [

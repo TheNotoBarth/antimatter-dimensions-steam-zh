@@ -163,7 +163,7 @@ export default {
       this.setRarityThreshold(type, newRarity);
     },
     showFilterHowTo() {
-      ui.view.h2pForcedTab = GameDatabase.h2p.tabs.filter(tab => tab.name === "Advanced Glyph Mechanics")[0];
+      ui.view.h2pForcedTab = GameDatabase.h2p.tabs.find(tab => tab.name === "进阶符文机制");
       Modal.h2p.show();
     },
     getSymbol(type) {

@@ -91,6 +91,10 @@ body:not(.t-s4) .c-news-line [style*="font-family: Barrio"] {
   font-family: "AD News Glitch", Typewriter, serif !important;
 }
 
+.t-s4 .c-achievements-tab__header--multipliers::after {
+  content: "在其他主题中，点击本行末尾的冒号即可开启成就图片。";
+}
+
 /* Prevent awkward Chinese wrapping or overflow in tight buttons & cards */
 .o-tab-btn,
 .o-subtab-btn,
