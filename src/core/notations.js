@@ -22,7 +22,7 @@ const NOTATION_DISPLAY_NAMES = {
   "Shi": "施氏食狮史",
   "Blind": "盲文",
   "Blobs": "液滴",
-  "All": "全部",
+  "ALL": "全部",
 };
 
 export const Notation = (function() {
@@ -30,6 +30,12 @@ export const Notation = (function() {
   const notation = type => {
     const n = new type();
     n.displayName = NOTATION_DISPLAY_NAMES[n.name] || n.name;
+    Object.defineProperty(n, "infinite", {
+      get() {
+        const text = Reflect.get(type.prototype, "infinite", this);
+        return text === "Infinite" ? "无穷大" : text;
+      },
+    });
     n.setAsCurrent = () => {
       player.options.notation = n.name;
       ui.notationName = n.name;

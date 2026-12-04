@@ -202,8 +202,9 @@ window.quantify = function quantify(name, value, places, placesUnder1000, format
 window.quantifyInt = function quantifyInt(name, value) {
   if (name === undefined || value === undefined) throw "Arguments must be defined";
 
+  const displayName = name === "paperclip" ? "枚回形针" : name;
   const number = formatInt(value);
-  const plural = pluralize(name, value);
+  const plural = pluralize(displayName, value);
   return `${number} ${plural}`;
 };
 

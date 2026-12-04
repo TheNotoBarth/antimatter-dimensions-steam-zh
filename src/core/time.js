@@ -1,3 +1,13 @@
+const dateTimeFormat = new Intl.DateTimeFormat("zh-CN", {
+  year: "numeric",
+  month: "long",
+  day: "numeric",
+  hour: "2-digit",
+  minute: "2-digit",
+  second: "2-digit",
+  hourCycle: "h23",
+});
+
 export const DeltaTimeState = {
   deltaTime: new TimeSpan(0),
   unscaledDeltaTime: new TimeSpan(0),
@@ -24,13 +34,13 @@ export const Time = {
     setValue(timespan.totalMilliseconds);
   },
   /**
-   * Returns a string indicating the current date and time of day, as indicated by a Date.now() timestamp. After
-   * regex formatting, this gives a string resembling "[month] [day] [year] HH:MM:SS"
+   * Formats a timestamp as a Chinese date and 24-hour local time.
    * @param {number} timestamp
    * @returns {string}
    */
   toDateTimeString(timestamp) {
-    return new Date(timestamp).toString().replace(/^.{4}(.*:..:..).*$/u, "$1");
+    const date = new Date(timestamp);
+    return Number.isNaN(date.getTime()) ? "未知" : dateTimeFormat.format(date);
   },
 
   /**

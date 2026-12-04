@@ -93,7 +93,7 @@ export default {
           </div>
           <div>
             你拥有 <span class="c-remnants-amount">{{ format(realityShards, 2) }}</span> 现实碎片。
-            <span class="c-remnants-amount">+{{ format(shardRate, 2, 2) }}/s</span>
+            <span class="c-remnants-amount">+{{ format(shardRate, 2, 2) }}/秒</span>
           </div>
         </div>
       </div>

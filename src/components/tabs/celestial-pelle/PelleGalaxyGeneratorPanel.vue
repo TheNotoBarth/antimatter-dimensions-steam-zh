@@ -93,7 +93,7 @@ export default {
           你总共拥有
           <span class="c-galaxies-amount">{{ galaxyText }}</span>
           个星系。
-          <span class="c-galaxies-amount">+{{ format(galaxiesPerSecond, 2, 1) }}/s</span>
+          <span class="c-galaxies-amount">+{{ format(galaxiesPerSecond, 2, 1) }}/秒</span>
         </div>
         <div>
           <button

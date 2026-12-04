@@ -65,7 +65,7 @@ export default {
       return !(this.canBuy ||
         this.isBought ||
         this.isCapped ||
-        (this.galaxyGenerator && this.config.currencyLabel !== "Galaxy")
+        (this.galaxyGenerator && this.config.currency() !== Currency.galaxyGeneratorGalaxies)
       );
     },
     shouldEstimateImprovement() {
@@ -157,7 +157,7 @@ export default {
     <CostDisplay
       v-if="!isCapped"
       :config="config"
-      :name="galaxyGenerator ? config.currencyLabel : 'Reality Shard'"
+      :name="galaxyGenerator ? config.currencyLabel : '现实碎片'"
     />
   </button>
 </template>

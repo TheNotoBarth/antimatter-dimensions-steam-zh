@@ -67,7 +67,7 @@ class AlchemyResourceState extends GameMechanicState {
   }
 
   get lockText() {
-    return `${this.unlockedWith.name} Level ${formatInt(this.unlockedAt)}`;
+    return `${this.unlockedWith.name}达到 ${formatInt(this.unlockedAt)} 级`;
   }
 
   get isCustomEffect() {

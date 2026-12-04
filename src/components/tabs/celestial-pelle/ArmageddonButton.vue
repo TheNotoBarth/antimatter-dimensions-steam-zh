@@ -60,8 +60,8 @@ export default {
     </span>
     <br>
     现实碎片
-    <span class="c-reality-shard-gain">{{ format(realityShardGain, 2, 2) }}</span>/s ➜
-    <span class="c-reality-shard-gain">{{ format(nextRealityShardGain, 2, 2) }}</span>/s
+    <span class="c-reality-shard-gain">{{ format(realityShardGain, 2, 2) }}</span>/秒 ➜
+    <span class="c-reality-shard-gain">{{ format(nextRealityShardGain, 2, 2) }}</span>/秒
   </button>
 </template>
 
