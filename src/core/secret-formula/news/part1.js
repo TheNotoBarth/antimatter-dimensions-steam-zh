@@ -733,7 +733,7 @@ export const newsPart1 = [
     id: "a138",
     get text() {
       return `快来参观 Avari 新建的、货真价实的无限泳池！占地面积高达
-        ${format(Number.MAX_VALUE, 2)} 平方兆米，保证让你畅游出无限乐趣！`;
+        ${format(Number.MAX_VALUE, 2)} Mm²，保证让你畅游出无限乐趣！`;
     },
     isAdvertising: true
   },

@@ -243,7 +243,7 @@ window.TimeSpan = class TimeSpan {
       // This conditional happens when when the time is less than 1 millisecond
       // but big enough not to round to 0 with 3 decimal places (so showing decimal places
       // won't just show 0 and waste space).
-      return `${format(1000 * totalSeconds, 0, 3)} 毫秒`;
+      return `${format(1000 * totalSeconds, 0, 3)} ms`;
     }
     if (totalSeconds < 1) {
       // This catches all the cases when totalSeconds is less than 1 but not
@@ -252,7 +252,7 @@ window.TimeSpan = class TimeSpan {
       // (the most notable case of this kind is 0 itself).
       // (2) those greater than or equal to 1e-3, which will be formatted with default settings
       // (for most notations, rounding to the nearest integer number of milliseconds)
-      return `${format(1000 * totalSeconds)} 毫秒`;
+      return `${format(1000 * totalSeconds)} ms`;
     }
     if (totalSeconds < 10) {
       return `${format(totalSeconds, 0, 3)} 秒`;

@@ -39,7 +39,7 @@ export default {
       return PlayerProgress.seenAlteredSpeed();
     },
     gameTickLength() {
-      return `${formatInt(player.options.updateRate)} 毫秒`;
+      return `${formatInt(player.options.updateRate)} ms`;
     }
   },
   methods: {
@@ -80,7 +80,7 @@ export default {
     </div>
     <b>未显示批量上限的自动购买器可无限批量购买。</b>
     <b>
-      当触发间隔低于 {{ formatInt(100) }} 毫秒时，可升级反物质维度自动购买器的批量上限。
+      当触发间隔低于 {{ formatInt(100) }} ms 时，可升级反物质维度自动购买器的批量上限。
     </b>
     <b v-if="hasInstant">间隔标为「立即」的自动购买器每个游戏刻（{{ gameTickLength }}）都会触发。</b>
     <RealityAutobuyerBox class="c-reality-pos" />

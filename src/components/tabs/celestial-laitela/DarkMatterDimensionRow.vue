@@ -65,7 +65,7 @@ export default {
     },
     intervalText() {
       const interval = this.hoverOverAscension ? this.intervalAfterAscension : this.interval;
-      const str = interval > 1000 ? `${format(interval / 1000, 2, 2)} 秒` : `${format(interval, 2, 2)} 毫秒`;
+      const str = interval > 1000 ? `${format(interval / 1000, 2, 2)} 秒` : `${format(interval, 2, 2)} ms`;
       const line1 = this.hoverOverAscension ? `<b>${str}</b>` : str;
 
       let line2;
@@ -95,7 +95,7 @@ export default {
       return `${line1}<br>${line2}`;
     },
     ascensionTooltip() {
-      return `间隔已缩至 ${formatInt(DarkMatterDimension(this.tier).intervalPurchaseCap)} 毫秒。升阶后，间隔乘以 ${formatInt(this.intervalAscensionBump)}，暗物质产量乘以 ${formatInt(this.powerDMPerAscension)}，暗能量产量乘以 ${formatInt(POWER_DE_PER_ASCENSION)}。`;
+      return `间隔已缩至 ${formatInt(DarkMatterDimension(this.tier).intervalPurchaseCap)} ms。升阶后，间隔乘以 ${formatInt(this.intervalAscensionBump)}，暗物质产量乘以 ${formatInt(this.powerDMPerAscension)}，暗能量产量乘以 ${formatInt(POWER_DE_PER_ASCENSION)}。`;
     }
   },
   methods: {
@@ -196,7 +196,7 @@ export default {
       </button>
     </div>
     <div v-if="interval > 200">
-      本轮已过：{{ formatInt(timer) }} 毫秒（{{ formatPercents(timerPercent, 1) }}）
+      本轮已过：{{ formatInt(timer) }} ms（{{ formatPercents(timerPercent, 1) }}）
     </div>
     <div v-else>
       {{ format(1000 / interval, 2, 2) }} 次/秒

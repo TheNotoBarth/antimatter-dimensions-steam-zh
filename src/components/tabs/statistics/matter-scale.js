@@ -52,9 +52,9 @@ export const MatterScale = {
   },
 
   microObjects: [
-    { amount: new Decimal("1e-54"), name: "立方阿米" },
-    { amount: new Decimal("1e-63"), name: "立方仄米" },
-    { amount: new Decimal("1e-72"), name: "立方幺米" },
+    { amount: new Decimal("1e-54"), name: "am³" },
+    { amount: new Decimal("1e-63"), name: "zm³" },
+    { amount: new Decimal("1e-72"), name: "ym³" },
     { amount: new Decimal("4.22419e-105"), name: "个普朗克体积" }
   ],
 
