@@ -95,19 +95,17 @@ class AlchemyResourceState extends GameMechanicState {
 }
 
 class BasicAlchemyResourceState extends AlchemyResourceState {
-  constructor(config) {
+  constructor(config, key) {
     super(config);
-    // The names are capitalized, so we need to convert them to lower case
-    // in order to access highestRefinementValue values which are not capitalized.
-    this._name = config.name.toLowerCase();
+    this._refinementKey = key;
   }
 
   get highestRefinementValue() {
-    return player.celestials.ra.highestRefinementValue[this._name];
+    return player.celestials.ra.highestRefinementValue[this._refinementKey];
   }
 
   set highestRefinementValue(value) {
-    player.celestials.ra.highestRefinementValue[this._name] = Math.max(this.highestRefinementValue, value);
+    player.celestials.ra.highestRefinementValue[this._refinementKey] = Math.max(this.highestRefinementValue, value);
   }
 
   get cap() {
@@ -226,14 +224,38 @@ class AlchemyReaction {
 
 export const AlchemyResource = mapGameDataToObject(
   GameDatabase.celestials.alchemy.resources,
-  config => (config.isBaseResource
-    ? new BasicAlchemyResourceState(config)
+  (config, key) => (config.isBaseResource
+    ? new BasicAlchemyResourceState(config, key)
     : new AdvancedAlchemyResourceState(config))
 );
 
 export const AlchemyResources = {
   all: AlchemyResource.all,
-  base: AlchemyResource.all.filter(r => r.isBaseResource)
+  base: AlchemyResource.all.filter(r => r.isBaseResource),
+
+  repairSavedData() {
+    const { alchemy, highestRefinementValue } = player.celestials.ra;
+    // Older Chinese builds used these translated names as refinement cap keys.
+    const legacyRefinementKeys = {
+      power: "力量",
+      infinity: "无限",
+      time: "时间",
+      replication: "复制",
+      dilation: "时间膨胀",
+      effarig: "鹿颈长"
+    };
+    for (const [key, legacyKey] of Object.entries(legacyRefinementKeys)) {
+      const legacyValue = highestRefinementValue[legacyKey];
+      if (legacyValue === undefined) continue;
+      highestRefinementValue[key] = Math.max(highestRefinementValue[key] ?? 0, legacyValue ?? 0);
+      delete highestRefinementValue[legacyKey];
+    }
+
+    // Invalid caps made resource amounts NaN, which was saved as null.
+    for (const resource of alchemy) {
+      resource.amount ??= 0;
+    }
+  }
 };
 
 export const AlchemyReactions = (function() {

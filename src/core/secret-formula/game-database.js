@@ -57,10 +57,9 @@ window.mapGameData = function mapGameData(gameData, mapFn) {
 };
 
 window.mapGameDataToObject = function mapGameDataToObject(gameData, mapFun) {
-  const array = Object.entries(gameData);
   const out = {};
-  for (let idx = 0; idx < array.length; idx++) {
-    out[array[idx][0]] = mapFun(array[idx][1]);
+  for (const [key, config] of Object.entries(gameData)) {
+    out[key] = mapFun(config, key);
   }
   return {
     all: Object.values(out),

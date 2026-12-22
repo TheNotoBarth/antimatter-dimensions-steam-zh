@@ -461,6 +461,7 @@ export const GameStorage = {
       player = migrations.patchPostReality(player);
     }
 
+    AlchemyResources.repairSavedData();
     this.saves[this.currentSlot] = player;
     this.lastUpdateOnLoad = player.lastUpdate;
 
